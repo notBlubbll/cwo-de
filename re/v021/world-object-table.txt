@@ -1,0 +1,332 @@
+world-object-table.txt - FUN_1803942f0 world-object sprite registrations (round 198)
+Names resolved EXACTLY: Ghidra s_ labels embed the .rdata string VA; resolved against the binary.
+Call order #k; record index per call comes from param_1[k] (array owned by caller FUN_180147080).
+[label] = resolved via s_-label; [imm] = decoded from hex immediates; blank = unresolved pattern.
+
+#0	L1846	[imm]	/grass.cub
+#1	L1858	[imm]	grass2.ccub
+#2	L1870	[imm]	grass3.ccub
+#3	L1882	[imm]	lava-graass.cub
+#4	L1894	[label]	thorn-plant.cub
+#5	L1906	[label]	grass-dark1.cub
+#6	L1918	[label]	grass-dark2.cub
+#7	L1930	[label]	dark-plant1.cub
+#8	L1942	[label]	dark-plant2.cub
+#9	L1954	[imm]	leaf.cub
+#10	L1966	[imm]	flowers.cub
+#11	L1978	[imm]	flowers2rs2.cub
+#12	L1990	[imm]	flowers3rs3.cub
+#13	L2002	[imm]	flowers4rs4.cub
+#14	L2017	[label]	tulips-colorful.cub
+#15	L2033	[label]	water-lily01.cub
+#16	L2049	[label]	water-lily02.cub
+#17	L2063	[imm]	
+#18	L2080	[label]	underwater-plant.cub
+#19	L2094	[imm]	
+#20	L2109	[imm]	
+#21	L2123	[imm]	corn.cub
+#22	L2138	[imm]	
+#23	L2153	[imm]	
+#24	L2169	[label]	bean-tendril.cub
+#25	L2188	[label]	pumpkin-leaves.cub
+#26	L2205	[label]	big-pumpkin.cub
+#27	L2222	[imm]	gray-cubube.cub
+#28	L2259	[imm]	door.cub
+#29	L2281	[imm]	
+#30	L2299	[label]	big-iron-door.cub
+#31	L2315	[label]	chest-base02.cub
+#32	L2331	[label]	chest-top02.cub
+#33	L2353	[label]	ancient-chest-base.cub
+#34	L2375	[label]	ancient-chest-top.cub
+#35	L2396	[imm]	
+#36	L2418	[imm]	altar.cu
+#37	L2443	[label]	magically-locked-book.cub
+#38	L2459	[imm]	cub
+#39	L2475	[label]	demon-portal.cub
+#40	L2496	[label]	building-stone-well.cub
+#41	L2513	[imm]	
+#42	L2530	[imm]	cage-basase.cub
+#43	L2551	[imm]	
+#44	L2576	[label]	torture-rack.cub
+#45	L2592	[imm]	
+#46	L2607	[imm]	
+#47	L2625	[label]	ceiling-chain.cub
+#48	L2642	[imm]	
+#49	L2661	[imm]	
+#50	L2681	[label]	sarcophagus.cub
+#51	L2708	[label]	market-stand1.cub
+#52	L2726	[label]	market-stand2.cub
+#53	L2743	[label]	market-stand3.cub
+#54	L2759	[imm]	
+#55	L2776	[imm]	
+#56	L2795	[label]	sprites/right-relic.cub
+#57	L2816	[imm]	
+#58	L2838	[imm]	pouch.cu
+#59	L2854	[imm]	
+#60	L2870	[imm]	b
+#61	L2887	[imm]	b
+#62	L2904	[imm]	
+#63	L2923	[imm]	
+#64	L2942	[imm]	comb.cub
+#65	L2964	[imm]	vase5.cu
+#66	L2990	[label]	ambient-ancient-tablet-01.cub
+#67	L3015	[label]	ambient-ancient-tablet-02.cub
+#68	L3040	[label]	ambient-ancient-tablet-03.cub
+#69	L3065	[label]	ambient-ancient-relief01.cub
+#70	L3090	[label]	ambient-ancient-relief02.cub
+#71	L3115	[label]	ambient-ancient-relief03.cub
+#72	L3140	[label]	ambient-ancient-statue-01.cub
+#73	L3165	[label]	ambient-ancient-statue-02.cub
+#74	L3191	[label]	ambient-ancient-broken-statue-01.cub
+#75	L3217	[label]	ambient-ancient-broken-statue-02.cub
+#76	L3240	[label]	ambient-ancient-pedestal-01.cub
+#77	L3263	[label]	ambient-ancient-pedestal-02.cub
+#78	L3289	[label]	ambient-ancient-memory-stone-01.cub
+#79	L3315	[label]	ambient-ancient-memory-stone-02.cub
+#80	L3340	[label]	ambient-ancient-seal-slab-01.cub
+#81	L3365	[label]	ambient-ancient-seal-slab-02.cub
+#82	L3390	[label]	ambient-crypt-gargoyle-01.cub
+#83	L3415	[label]	ambient-crypt-gargoyle-02.cub
+#84	L3440	[label]	ambient-crypt-tablet-01.cub
+#85	L3465	[label]	ambient-crypt-tablet-02.cub
+#86	L3490	[label]	ambient-crypt-sarcophagus-01.cub
+#87	L3515	[label]	ambient-crypt-sarcophagus-02.cub
+#88	L3540	[label]	ambient-mourning-statue-01.cub
+#89	L3565	[label]	ambient-mourning-statue-02.cub
+#90	L3590	[label]	ambient-crypt-reliquary-01.cub
+#91	L3615	[label]	ambient-crypt-reliquary-02.cub
+#92	L3640	[label]	ambient-druid-runestone-01.cub
+#93	L3665	[label]	ambient-druid-runestone-02.cub
+#94	L3690	[label]	ambient-druid-runestone-03.cub
+#95	L3716	[label]	ambient-druid-tree-carving-01.cub
+#96	L3742	[label]	ambient-druid-tree-carving-02.cub
+#97	L3768	[label]	ambient-druid-offering-stone-01.cub
+#98	L3794	[label]	ambient-druid-offering-stone-02.cub
+#99	L3819	[label]	ambient-order-lectern-01.cub
+#100	L3844	[label]	ambient-order-lectern-02.cub
+#101	L3867	[label]	ambient-order-ward-stone-01.cub
+#102	L3890	[label]	ambient-order-ward-stone-02.cub
+#103	L3915	[label]	ambient-order-memorial-01.cub
+#104	L3940	[label]	ambient-order-memorial-02.cub
+#105	L3965	[label]	ambient-order-altar-01.cub
+#106	L3990	[label]	ambient-order-altar-02.cub
+#107	L4014	[label]	ambient-dark-altar-01.cub
+#108	L4038	[label]	ambient-dark-altar-02.cub
+#109	L4062	[label]	ambient-open-folio-01.cub
+#110	L4086	[label]	ambient-open-folio-02.cub
+#111	L4110	[label]	ambient-open-folio-03.cub
+#112	L4134	[label]	ambient-gravestone-01.cub
+#113	L4150	[label]	grave-stone1.cub
+#114	L4166	[label]	grave-stone2.cub
+#115	L4183	[label]	grave-stone3.cub
+#116	L4209	[label]	ambient-gravestone-02.cub
+#117	L4233	[label]	ambient-gravestone-03.cub
+#118	L4256	[label]	ambient-cult-tome-01.cub
+#119	L4279	[label]	ambient-cult-tome-02.cub
+#120	L4302	[label]	ambient-cult-idol-01.cub
+#121	L4325	[label]	ambient-cult-idol-02.cub
+#122	L4350	[label]	ambient-necromancer-folio-01.cub
+#123	L4375	[label]	ambient-necromancer-folio-02.cub
+#124	L4398	[label]	ambient-weathered-plaque-01.cub
+#125	L4421	[label]	ambient-weathered-plaque-02.cub
+#126	L4436	[imm]	
+#127	L4451	[imm]	
+#128	L4469	[label]	castle-window.cub
+#129	L4487	[label]	flower-box01.cub
+#130	L4506	[label]	flower-box02.cub
+#131	L4529	[label]	flower-box03.cub
+#132	L4556	[label]	wall-roses-red.cub
+#133	L4574	[label]	wall-roses-white.cub
+#134	L4589	[imm]	
+#135	L4605	[imm]	
+#136	L4622	[imm]	
+#137	L4639	[imm]	wall-ivyvy4.cub
+#138	L4660	[imm]	bench.cu
+#139	L4684	[label]	bench-black.cub
+#140	L4700	[imm]	
+#141	L4716	[imm]	b
+#142	L4730	[imm]	
+#143	L4747	[imm]	
+#144	L4766	[imm]	
+#145	L4786	[imm]	cub
+#146	L4808	[imm]	
+#147	L4824	[imm]	
+#148	L4840	[label]	flower-vase1.cub
+#149	L4857	[label]	flower-vase2.cub
+#150	L4875	[label]	flower-vase3.cub
+#151	L4892	[imm]	
+#152	L4913	[imm]	vase2.cu
+#153	L4935	[imm]	vase3.cu
+#154	L4952	[imm]	b
+#155	L4969	[label]	castle-shelf1.cub
+#156	L4987	[label]	castle-shelf2.cub
+#157	L5006	[label]	castle-shelf3.cub
+#158	L5023	[imm]	stool2.ccub
+#159	L5043	[imm]	cub
+#160	L5065	[imm]	crate.cu
+#161	L5081	[imm]	
+#162	L5096	[imm]	
+#163	L5114	[imm]	
+#164	L5133	[label]	sitting-eagle.cub
+#165	L5152	[imm]	
+#166	L5177	[label]	beach-umbrella.cub
+#167	L5201	[label]	beach-towel.cub
+#168	L5217	[imm]	
+#169	L5232	[imm]	
+#170	L5249	[label]	zomos-statue.cub
+#171	L5266	[imm]	
+#172	L5288	[label]	icon-character.cub
+#173	L5311	[label]	icon-talents.cub
+#174	L5333	[imm]	anvil.cu
+#175	L5347	[imm]	
+#176	L5362	[imm]	
+#177	L5383	[label]	customization-bench.cub
+#178	L5403	[label]	spinning-wheel.cub
+#179	L5420	[imm]	
+#180	L5445	[label]	windmill-wheel.cub
+#181	L5470	[label]	street-light.cub
+#182	L5486	[imm]	
+#183	L5502	[imm]	b
+#184	L5519	[imm]	b
+#185	L5541	[label]	butterfly-blue1.cub
+#186	L5563	[label]	butterfly-blue2.cub
+#187	L5588	[label]	butterfly-red1.cub
+#188	L5615	[label]	butterfly-red2.cub
+#189	L5633	[label]	butterfly-yellow1.cub
+#190	L5651	[label]	butterfly-yellow2.cub
+#191	L5670	[label]	butterfly-white1.cub
+#192	L5692	[label]	butterfly-white2.cub
+#193	L5711	[imm]	
+#194	L5732	[imm]	fence02.
+#195	L5754	[imm]	fence03.
+#196	L5771	[imm]	cub
+#197	L5786	[label]	fence-iron1.cub
+#198	L5802	[label]	fence-iron2.cub
+#199	L5819	[label]	fence-iron3.cub
+#200	L5838	[imm]	
+#201	L5858	[imm]	cub
+#202	L5880	[imm]	
+#203	L5900	[label]	icon-skill-poison-vial.cub
+#204	L5916	[imm]	b
+#205	L5931	[imm]	
+#206	L5949	[imm]	
+#207	L5966	[imm]	
+#208	L5983	[imm]	icon-dawawn.cub
+#209	L6004	[imm]	
+#210	L6026	[imm]	
+#211	L6042	[imm]	
+#212	L6057	[imm]	
+#213	L6075	[label]	selector-wide.cub
+#214	L6093	[label]	top-selector.cub
+#215	L6112	[imm]	
+#216	L6133	[imm]	stars.cu
+#217	L6160	[label]	bulwark-shield.cub
+#218	L6178	[label]	swiftness-leaf.cub
+#219	L6194	[imm]	cub
+#220	L6210	[imm]	
+#221	L6227	[imm]	
+#222	L6244	[imm]	star-pinpin.cub
+#223	L6265	[imm]	
+#224	L6287	[imm]	
+#225	L6304	[imm]	cub
+#226	L6319	[label]	pet-whistle.cub
+#227	L6336	[label]	wall-lantern.cub
+#228	L6353	[imm]	
+#229	L6370	[imm]	inn-signign.cub
+#230	L6395	[label]	item-shop-sign.cub
+#231	L6422	[label]	armor-shop-sign.cub
+#232	L6440	[label]	weapon-shop-sign.cub
+#233	L6455	[label]	icon-delete.cub
+#234	L6471	[imm]	
+#235	L6491	[label]	icon-scroll-up.cub
+#236	L6511	[label]	icon-scroll-slider.cub
+#237	L6528	[label]	icon-equipment.cub
+#238	L6543	[imm]	
+#239	L6559	[imm]	
+#240	L6576	[imm]	
+#241	L6598	[label]	icon-climbing.cub
+#242	L6621	[label]	icon-hang-gliding.cub
+#243	L6638	[label]	icon-swimming.cub
+#244	L6654	[label]	icon-sailing.cub
+#245	L6672	[label]	sprites/icon-riding.cub
+#246	L6695	[label]	icon-craft-weapons.cub
+#247	L6719	[label]	icon-craft-armor.cub
+#248	L6742	[label]	icon-craft-jewelry.cub
+#249	L6759	[label]	icon-craft-cooking.cub
+#250	L6778	[label]	icon-craft-alchemy.cub
+#251	L6806	[label]	icon-craft-ingredients.cub
+#252	L6823	[label]	icon-berserker.cub
+#253	L6840	[label]	icon-guardian.cub
+#254	L6858	[imm]	
+#255	L6876	[imm]	ter.cub
+#256	L6900	[label]	icon-assassin.cub
+#257	L6922	[imm]	
+#258	L6946	[label]	icon-sniper.cub
+#259	L6962	[imm]	
+#260	L6981	[label]	icon-vendor-items.cub
+#261	L7002	[label]	icon-vendor-sold.cub
+#262	L7030	[label]	icon-skill-attack-left.cub
+#263	L7055	[label]	icon-skill-attack-right.cub
+#264	L7072	[label]	icon-skill-swirl.cub
+#265	L7089	[label]	icon-skill-slam.cub
+#266	L7110	[label]	icon-skill-jab.cub
+#267	L7137	[label]	icon-skill-slam-back.cub
+#268	L7154	[label]	icon-skill-crush.cub
+#269	L7179	[label]	icon-skill-shield-attack.cub
+#270	L7204	[label]	icon-skill-shield-slam.cub
+#271	L7221	[label]	icon-skill-block.cub
+#272	L7239	[label]	icon-skill-smash.cub
+#273	L7266	[label]	icon-skill-rock-fist.cub
+#274	L7283	[label]	icon-skill-execute.cub
+#275	L7302	[label]	icon-skill-cyclone.cub
+#276	L7330	[label]	icon-skill-heroic-shout.cub
+#277	L7347	[label]	icon-skill-bulwark.cub
+#278	L7371	[label]	icon-skill-war-frenzy.cub
+#279	L7388	[label]	icon-skill-shoot.cub
+#280	L7413	[label]	icon-skill-throw-boomerang.cub
+#281	L7438	[label]	icon-skill-charge-shoot.cub
+#282	L7463	[label]	icon-skill-charge-salvo.cub
+#283	L7486	[label]	icon-skill-charge-boomerang.cub
+#284	L7511	[label]	icon-skill-quicksand-trap.cub
+#285	L7534	[label]	icon-skill-swiftness.cub
+#286	L7551	[label]	icon-skill-retreat.cub
+#287	L7576	[label]	icon-skill-ranger-kick.cub
+#288	L7599	[label]	icon-skill-mark-prey.cub
+#289	L7624	[label]	icon-skill-waterbolt-left.cub
+#290	L7649	[label]	icon-skill-waterbolt-right.cub
+#291	L7674	[label]	icon-skill-firebolt-left.cub
+#292	L7699	[label]	icon-skill-firebolt-right.cub
+#293	L7722	[label]	icon-skill-waterbolt.cub
+#294	L7739	[label]	icon-skill-firebolt.cub
+#295	L7764	[label]	icon-skill-water-swirl.cub
+#296	L7788	[label]	icon-skill-fire-swirl.cub
+#297	L7811	[label]	icon-skill-waterball.cub
+#298	L7828	[label]	icon-skill-fireball.cub
+#299	L7853	[label]	icon-skill-water-vortex.cub
+#300	L7878	[label]	icon-skill-fire-vortex.cub
+#301	L7903	[label]	icon-skill-water-salvo.cub
+#302	L7927	[label]	icon-skill-fire-salvo.cub
+#303	L7950	[label]	icon-skill-whirlpool.cub
+#304	L7975	[label]	icon-skill-healing-stream.cub
+#305	L8000	[label]	icon-skill-fire-missiles.cub
+#306	L8025	[label]	icon-skill-fire-explosion.cub
+#307	L8042	[label]	icon-skill-teleport.cub
+#308	L8067	[label]	icon-skill-mana-shield.cub
+#309	L8084	[label]	icon-skill-sneak.cub
+#310	L8108	[label]	icon-skill-intercept.cub
+#311	L8125	[label]	icon-skill-shuriken.cub
+#312	L8149	[label]	icon-skill-camouflage.cub
+#313	L8166	[label]	icon-skill-ninjutsu.cub
+#314	L8191	[label]	icon-skill-poison-vial.cub
+#315	L8216	[label]	icon-skill-pierce-left.cub
+#316	L8241	[label]	icon-skill-pierce-right.cub
+#317	L8265	[label]	icon-skill-punch-left.cub
+#318	L8290	[label]	icon-skill-punch-right.cub
+#319	L8314	[label]	icon-skill-slash-left.cub
+#320	L8339	[label]	icon-skill-slash-right.cub
+#321	L8362	[label]	icon-skill-perforate.cub
+#322	L8379	[label]	icon-skill-ambush.cub
+#323	L8396	[label]	icon-skill-kick.cub
+#324	L8413	[imm]	
+#325	L8431	[imm]	x.cub
+#326	L8455	[label]	skill-tree-mockup.cub

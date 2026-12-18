@@ -1,0 +1,261 @@
+﻿INFO  Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences (Preferences)  
+INFO  Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (2218 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (7199 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 58 extension points (18 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\ghidra-proj\cwo025 (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\ghidra-proj\cwo025 (HeadlessProject)  
+INFO  REPORT: Processing read-only project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+DisasmFunc.java:22: error: cannot find symbol
+            InstructionIterator it = getInstructions(f.getEntryPoint(), true);
+                                     ^
+  symbol:   method getInstructions(ghidra.program.model.address.Address,boolean)
+  location: class DisasmFunc
+skipping C:\Users\User\Desktop\EXPERIMENTS\CWO\re\broken-scripts\DisasmFunc.java
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\DecompCreate.java (HeadlessAnalyzer)  
+INFO  DecompCreate.java> === FUN_18014aa30 @ 18014aa30  (size 285) === (GhidraScript)  
+INFO  DecompCreate.java> 
+void FUN_18014aa30(longlong param_1,undefined8 param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  float local_c;
+  float local_8;
+  float local_4;
+  
+  uVar1 = *(uint *)(param_1 + 0x10);
+  uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+  uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+  local_4 = (float)((uVar2 >> 0xf ^ uVar2) % 10);
+  uVar2 = (uVar1 + 1 >> 0x10 ^ uVar1 + 1 ^ 0x3d) * 9;
+  uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+  uVar2 = uVar2 >> 0xf ^ uVar2;
+  local_8 = (float)(int)((uVar2 / 0x1e) * -0x1f + uVar2 / 0x1e + uVar2 + 200);
+  uVar2 = (uVar1 >> 0x10 ^ uVar1 ^ 0x3d) * 9;
+  uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+  local_c = (float)((uVar2 >> 0xf ^ uVar2) % 0x19 + 0xe6);
+  FUN_180461670(param_2,uVar1 + 0xea,&local_c);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompCreate.java> === FUN_18014abc0 @ 18014abc0  (size 19) === (GhidraScript)  
+INFO  DecompCreate.java> 
+void FUN_18014abc0(longlong param_1,undefined8 param_2)
+
+{
+  FUN_180461e80(param_2,*(int *)(param_1 + 0x10) + 0x2668);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompCreate.java> === FUN_18014ac50 @ 18014ac50  (size 202) === (GhidraScript)  
+INFO  DecompCreate.java> 
+void FUN_18014ac50(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  float fVar2;
+  float fVar3;
+  float local_44;
+  float local_40;
+  float local_3c;
+  
+  iVar1 = rand();
+  fVar2 = (float)(iVar1 % 0x32 + 0x32);
+  iVar1 = rand();
+  fVar3 = (float)(iVar1 % 0x32 + 0x50);
+  iVar1 = rand();
+  local_44 = (float)(iVar1 % 0x37 + 200);
+  local_40 = fVar3;
+  local_3c = fVar2;
+  FUN_180453ef0(param_2,*(undefined4 *)(param_1 + 0x10),&local_44);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompCreate.java> === FUN_18014ad90 @ 18014ad90  (size 207) === (GhidraScript)  
+INFO  DecompCreate.java> 
+void FUN_18014ad90(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  float fVar2;
+  float fVar3;
+  float local_44;
+  float local_40;
+  float local_3c;
+  
+  iVar1 = rand();
+  fVar2 = (float)(iVar1 % 0x32 + 0x32);
+  iVar1 = rand();
+  fVar3 = (float)(iVar1 % 0x32 + 0x50);
+  iVar1 = rand();
+  local_44 = (float)(iVar1 % 0x37 + 200);
+  local_40 = fVar3;
+  local_3c = fVar2;
+  FUN_1804553b0(param_2,*(int *)(param_1 + 0x10) + 0x26d2,&local_44);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompCreate.java> === FUN_18014aed0 @ 18014aed0  (size 207) === (GhidraScript)  
+INFO  DecompCreate.java> 
+void FUN_18014aed0(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  float fVar2;
+  float fVar3;
+  float local_44;
+  float local_40;
+  float local_3c;
+  
+  iVar1 = rand();
+  fVar2 = (float)(iVar1 % 0x32 + 0x32);
+  iVar1 = rand();
+  fVar3 = (float)(iVar1 % 0x32 + 0x50);
+  iVar1 = rand();
+  local_44 = (float)(iVar1 % 0x37 + 200);
+  local_40 = fVar3;
+  local_3c = fVar2;
+  FUN_1804553b0(param_2,*(int *)(param_1 + 0x10) + 0x2be3,&local_44);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompCreate.java> === FUN_18014b010 @ 18014b010  (size 207) === (GhidraScript)  
+INFO  DecompCreate.java> 
+void FUN_18014b010(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  float fVar2;
+  float fVar3;
+  float local_44;
+  float local_40;
+  float local_3c;
+  
+  iVar1 = rand();
+  fVar2 = (float)(iVar1 % 0x32 + 0x32);
+  iVar1 = rand();
+  fVar3 = (float)(iVar1 % 0x32 + 0x50);
+  iVar1 = rand();
+  local_44 = (float)(iVar1 % 0x37 + 200);
+  local_40 = fVar3;
+  local_3c = fVar2;
+  FUN_180453d20(param_2,*(int *)(param_1 + 0x10) + 0x5bca,&local_44);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompCreate.java> === FUN_18014b150 @ 18014b150  (size 207) === (GhidraScript)  
+INFO  DecompCreate.java> 
+void FUN_18014b150(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  float fVar2;
+  float fVar3;
+  float local_44;
+  float local_40;
+  float local_3c;
+  
+  iVar1 = rand();
+  fVar2 = (float)(iVar1 % 0x32 + 0x32);
+  iVar1 = rand();
+  fVar3 = (float)(iVar1 % 0x32 + 0x50);
+  iVar1 = rand();
+  local_44 = (float)(iVar1 % 0x37 + 200);
+  local_40 = fVar3;
+  local_3c = fVar2;
+  FUN_180456510(param_2,*(int *)(param_1 + 0x10) + 0xc823,&local_44);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompCreate.java> === FUN_18014b290 @ 18014b290  (size 55) === (GhidraScript)  
+INFO  DecompCreate.java> 
+void FUN_18014b290(longlong param_1,undefined8 param_2)
+
+{
+  undefined8 local_10;
+  undefined4 local_8;
+  
+  local_10 = DAT_18050ba40;
+  local_8 = 0x43330000;
+  FUN_180450c90(param_2,*(int *)(param_1 + 0x10) + 0x26d2,&local_10);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompCreate.java> === FUN_18014b340 @ 18014b340  (size 14) === (GhidraScript)  
+INFO  DecompCreate.java> 
+void FUN_18014b340(longlong param_1,undefined8 param_2)
+
+{
+  FUN_180457230(param_2,*(undefined4 *)(param_1 + 0x10));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompCreate.java> === FUN_18014b3c0 @ 18014b3c0  (size 200) === (GhidraScript)  
+INFO  DecompCreate.java> 
+void FUN_18014b3c0(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  float fVar2;
+  float fVar3;
+  float local_44;
+  float local_40;
+  float local_3c;
+  
+  iVar1 = rand();
+  fVar2 = (float)(iVar1 % 0x37 + 200);
+  iVar1 = rand();
+  fVar3 = (float)(iVar1 % 100);
+  iVar1 = rand();
+  local_44 = (float)(iVar1 % 0x14 + 0x1e);
+  local_40 = fVar3;
+  local_3c = fVar2;
+  FUN_1804526d0(param_2,*(undefined4 *)(param_1 + 0x10),&local_44);
+  return;
+}
+
+ (GhidraScript)  

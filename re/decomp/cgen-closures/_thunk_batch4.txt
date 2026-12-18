@@ -1,0 +1,545 @@
+﻿INFO  Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences (Preferences)  
+INFO  Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (2306 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (5296 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 58 extension points (18 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\ghidra-proj\cwo025 (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\ghidra-proj\cwo025 (HeadlessProject)  
+INFO  REPORT: Processing read-only project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+DisasmFunc.java:22: error: cannot find symbol
+            InstructionIterator it = getInstructions(f.getEntryPoint(), true);
+                                     ^
+  symbol:   method getInstructions(ghidra.program.model.address.Address,boolean)
+  location: class DisasmFunc
+skipping C:\Users\User\Desktop\EXPERIMENTS\CWO\re\broken-scripts\DisasmFunc.java
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\DecompCreate.java (HeadlessAnalyzer)  
+INFO  DecompCreate.java> === FUN_180148930 @ 180148930  (size 420) === (GhidraScript)  
+INFO  DecompCreate.java> 
+void FUN_180148930(longlong param_1,undefined8 param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  undefined1 auVar4 [16];
+  undefined1 auVar5 [16];
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [16];
+  undefined1 auVar8 [16];
+  undefined1 auVar9 [16];
+  undefined1 auVar10 [16];
+  undefined8 local_10;
+  float local_8;
+  
+  uVar1 = *(uint *)(param_1 + 0x10);
+  uVar3 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+  uVar2 = (uVar3 >> 4 ^ uVar3) * 0x27d4eb2d;
+  uVar2 = uVar2 >> 0xf ^ uVar2;
+  uVar3 = (uVar1 + 3 >> 0x10 ^ uVar1 + 3 ^ 0x3d) * 9;
+  uVar3 = (uVar3 >> 4 ^ uVar3) * 0x27d4eb2d;
+  local_8 = ((float)((uVar3 >> 0xf ^ uVar3) % 999) / DAT_1804fb784) * DAT_1804fb6e8 + DAT_1804fe5a0;
+  auVar8 = vpinsrd_avx(ZEXT416(uVar1 >> 0x10 ^ uVar1),uVar1 + 1 >> 0x10 ^ uVar1 + 1,1);
+  auVar6._4_4_ = DAT_1805019e0;
+  auVar6._0_4_ = DAT_1805019e0;
+  auVar6._8_4_ = DAT_1805019e0;
+  auVar6._12_4_ = DAT_1805019e0;
+  auVar4 = vpslld_avx(auVar8 ^ auVar6,3);
+  auVar8 = vpaddd_avx(auVar8 ^ auVar6,auVar4);
+  auVar4 = vpsrld_avx(auVar8,4);
+  auVar5._4_4_ = DAT_1805019e4;
+  auVar5._0_4_ = DAT_1805019e4;
+  auVar5._8_4_ = DAT_1805019e4;
+  auVar5._12_4_ = DAT_1805019e4;
+  auVar8 = vpmulld_avx(auVar4 ^ auVar8,auVar5);
+  auVar6 = vpsrld_avx(auVar8,0xf);
+  auVar6 = auVar6 ^ auVar8;
+  auVar7._4_4_ = DAT_180501a70;
+  auVar7._0_4_ = DAT_180501a70;
+  auVar7._8_4_ = DAT_180501a70;
+  auVar7._12_4_ = DAT_180501a70;
+  auVar8 = vpshufd_avx(auVar6,0xf5);
+  auVar8 = vpmuludq_avx(auVar8,auVar7);
+  auVar4 = vpmuludq_avx(auVar6,auVar7);
+  auVar4 = vpshufd_avx(auVar4,0xf5);
+  auVar8 = vpblendd_avx2(auVar4,auVar8,10);
+  auVar8 = vpsrld_avx(auVar8,4);
+  auVar10._4_4_ = DAT_180501a74;
+  auVar10._0_4_ = DAT_180501a74;
+  auVar10._8_4_ = DAT_180501a74;
+  auVar10._12_4_ = DAT_180501a74;
+  auVar8 = vpmulld_avx(auVar8,auVar10);
+  auVar8 = vpsubd_avx(auVar6,auVar8);
+  auVar9._4_4_ = DAT_180501f60;
+  auVar9._0_4_ = DAT_180501f60;
+  auVar9._8_4_ = DAT_180501f60;
+  auVar9._12_4_ = DAT_180501f60;
+  auVar8 = vpaddd_avx(auVar8,auVar9);
+  auVar8 = vcvtdq2ps_avx(auVar8);
+  auVar4._0_4_ = local_8 * auVar8._0_4_;
+  auVar4._4_4_ = local_8 * auVar8._4_4_;
+  auVar4._8_4_ = local_8 * auVar8._8_4_;
+  auVar4._12_4_ = local_8 * auVar8._12_4_;
+  local_10 = vmovlps_avx(auVar4);
+  local_8 = local_8 * (float)(int)((uVar2 / 0x1e) * -0x1f + uVar2 / 0x1e + uVar2 + 0x78);
+  FUN_1804468e0(param_2,uVar1 + 0x3d7,&local_10,0);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompCreate.java> === FUN_180148b50 @ 180148b50  (size 423) === (GhidraScript)  
+INFO  DecompCreate.java> 
+void FUN_180148b50(longlong param_1,undefined8 param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  undefined1 auVar4 [16];
+  undefined1 auVar5 [16];
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [16];
+  undefined1 auVar8 [16];
+  undefined1 auVar9 [16];
+  undefined1 auVar10 [16];
+  undefined8 local_10;
+  float local_8;
+  
+  uVar1 = *(uint *)(param_1 + 0x10);
+  uVar3 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+  uVar2 = (uVar3 >> 4 ^ uVar3) * 0x27d4eb2d;
+  uVar2 = uVar2 >> 0xf ^ uVar2;
+  uVar3 = (uVar1 + 3 >> 0x10 ^ uVar1 + 3 ^ 0x3d) * 9;
+  uVar3 = (uVar3 >> 4 ^ uVar3) * 0x27d4eb2d;
+  local_8 = ((float)((uVar3 >> 0xf ^ uVar3) % 999) / DAT_1804fb784) * DAT_1804fb6e8 + DAT_1804fe5a0;
+  auVar8 = vpinsrd_avx(ZEXT416(uVar1 >> 0x10 ^ uVar1),uVar1 + 1 >> 0x10 ^ uVar1 + 1,1);
+  auVar6._4_4_ = DAT_1805019e0;
+  auVar6._0_4_ = DAT_1805019e0;
+  auVar6._8_4_ = DAT_1805019e0;
+  auVar6._12_4_ = DAT_1805019e0;
+  auVar4 = vpslld_avx(auVar8 ^ auVar6,3);
+  auVar8 = vpaddd_avx(auVar8 ^ auVar6,auVar4);
+  auVar4 = vpsrld_avx(auVar8,4);
+  auVar5._4_4_ = DAT_1805019e4;
+  auVar5._0_4_ = DAT_1805019e4;
+  auVar5._8_4_ = DAT_1805019e4;
+  auVar5._12_4_ = DAT_1805019e4;
+  auVar8 = vpmulld_avx(auVar4 ^ auVar8,auVar5);
+  auVar6 = vpsrld_avx(auVar8,0xf);
+  auVar6 = auVar6 ^ auVar8;
+  auVar7._4_4_ = DAT_180501a70;
+  auVar7._0_4_ = DAT_180501a70;
+  auVar7._8_4_ = DAT_180501a70;
+  auVar7._12_4_ = DAT_180501a70;
+  auVar8 = vpshufd_avx(auVar6,0xf5);
+  auVar8 = vpmuludq_avx(auVar8,auVar7);
+  auVar4 = vpmuludq_avx(auVar6,auVar7);
+  auVar4 = vpshufd_avx(auVar4,0xf5);
+  auVar8 = vpblendd_avx2(auVar4,auVar8,10);
+  auVar8 = vpsrld_avx(auVar8,4);
+  auVar10._4_4_ = DAT_180501a74;
+  auVar10._0_4_ = DAT_180501a74;
+  auVar10._8_4_ = DAT_180501a74;
+  auVar10._12_4_ = DAT_180501a74;
+  auVar8 = vpmulld_avx(auVar8,auVar10);
+  auVar8 = vpsubd_avx(auVar6,auVar8);
+  auVar9._4_4_ = DAT_180501f60;
+  auVar9._0_4_ = DAT_180501f60;
+  auVar9._8_4_ = DAT_180501f60;
+  auVar9._12_4_ = DAT_180501f60;
+  auVar8 = vpaddd_avx(auVar8,auVar9);
+  auVar8 = vcvtdq2ps_avx(auVar8);
+  auVar4._0_4_ = local_8 * auVar8._0_4_;
+  auVar4._4_4_ = local_8 * auVar8._4_4_;
+  auVar4._8_4_ = local_8 * auVar8._8_4_;
+  auVar4._12_4_ = local_8 * auVar8._12_4_;
+  local_10 = vmovlps_avx(auVar4);
+  local_8 = local_8 * (float)(int)((uVar2 / 0x1e) * -0x1f + uVar2 / 0x1e + uVar2 + 0x78);
+  FUN_1804468e0(param_2,uVar1 + 0x3d7,&local_10,1);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompCreate.java> === FUN_180148d70 @ 180148d70  (size 19) === (GhidraScript)  
+INFO  DecompCreate.java> 
+void FUN_180148d70(longlong param_1,undefined8 param_2)
+
+{
+  FUN_180469b20(param_2,*(int *)(param_1 + 0x10) + 0xea);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompCreate.java> === FUN_180148e00 @ 180148e00  (size 19) === (GhidraScript)  
+INFO  DecompCreate.java> 
+void FUN_180148e00(longlong param_1,undefined8 param_2)
+
+{
+  FUN_180451b50(param_2,*(int *)(param_1 + 0x10) + 0xc823);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompCreate.java> === FUN_180148e90 @ 180148e90  (size 279) === (GhidraScript)  
+INFO  DecompCreate.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_180148e90(longlong param_1,undefined8 param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  undefined1 auVar3 [16];
+  undefined1 auVar4 [16];
+  undefined1 auVar5 [16];
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [16];
+  undefined8 local_10;
+  float local_8;
+  
+  uVar1 = *(uint *)(param_1 + 0x10);
+  uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+  uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+  uVar2 = uVar2 >> 0xf ^ uVar2;
+  local_8 = (float)(int)((uVar2 / 0x1e) * -0x1f + uVar2 / 0x1e + uVar2 + 0x82);
+  auVar3 = vpsrld_avx(ZEXT416(uVar1),0x10);
+  auVar3 = vpinsrd_avx(auVar3,uVar1 + 1,1);
+  auVar4 = vpinsrd_avx(ZEXT416(uVar1),uVar1 + 1 >> 0x10,1);
+  auVar6._4_4_ = DAT_1805019e0;
+  auVar6._0_4_ = DAT_1805019e0;
+  auVar6._8_4_ = DAT_1805019e0;
+  auVar6._12_4_ = DAT_1805019e0;
+  auVar6 = auVar4 ^ auVar3 ^ auVar6;
+  auVar3 = vpslld_avx(auVar6,3);
+  auVar3 = vpaddd_avx(auVar6,auVar3);
+  auVar4 = vpsrld_avx(auVar3,4);
+  auVar5._4_4_ = DAT_1805019e4;
+  auVar5._0_4_ = DAT_1805019e4;
+  auVar5._8_4_ = DAT_1805019e4;
+  auVar5._12_4_ = DAT_1805019e4;
+  auVar3 = vpmulld_avx(auVar4 ^ auVar3,auVar5);
+  auVar6 = vpsrld_avx(auVar3,0xf);
+  auVar6 = auVar6 ^ auVar3;
+  auVar4._4_4_ = DAT_180501a70;
+  auVar4._0_4_ = DAT_180501a70;
+  auVar4._8_4_ = DAT_180501a70;
+  auVar4._12_4_ = DAT_180501a70;
+  auVar3 = vpshufd_avx(auVar6,0xf5);
+  auVar3 = vpmuludq_avx(auVar3,auVar4);
+  auVar4 = vpmuludq_avx(auVar6,auVar4);
+  auVar4 = vpshufd_avx(auVar4,0xf5);
+  auVar3 = vpblendd_avx2(auVar4,auVar3,10);
+  auVar3 = vpsrld_avx(auVar3,4);
+  auVar7._4_4_ = DAT_180501a74;
+  auVar7._0_4_ = DAT_180501a74;
+  auVar7._8_4_ = DAT_180501a74;
+  auVar7._12_4_ = DAT_180501a74;
+  auVar3 = vpmulld_avx(auVar3,auVar7);
+  auVar3 = vpsubd_avx(auVar6,auVar3);
+  auVar3 = vpaddd_avx(auVar3,_DAT_18050ba00);
+  auVar3 = vcvtdq2ps_avx(auVar3);
+  local_10 = vmovlps_avx(auVar3);
+  FUN_180448700(param_2,uVar1,&local_10);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompCreate.java> === FUN_180149020 @ 180149020  (size 280) === (GhidraScript)  
+INFO  DecompCreate.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_180149020(longlong param_1,undefined8 param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  undefined1 auVar3 [16];
+  undefined1 auVar4 [16];
+  undefined1 auVar5 [16];
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [16];
+  undefined8 local_10;
+  float local_8;
+  
+  uVar1 = *(uint *)(param_1 + 0x10);
+  uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+  uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+  uVar2 = uVar2 >> 0xf ^ uVar2;
+  local_8 = (float)(int)((uVar2 / 0x1e) * -0x1f + uVar2 / 0x1e + uVar2 + 0x82);
+  auVar3 = vpsrld_avx(ZEXT416(uVar1),0x10);
+  auVar3 = vpinsrd_avx(auVar3,uVar1 + 1,1);
+  auVar4 = vpinsrd_avx(ZEXT416(uVar1),uVar1 + 1 >> 0x10,1);
+  auVar6._4_4_ = DAT_1805019e0;
+  auVar6._0_4_ = DAT_1805019e0;
+  auVar6._8_4_ = DAT_1805019e0;
+  auVar6._12_4_ = DAT_1805019e0;
+  auVar6 = auVar4 ^ auVar3 ^ auVar6;
+  auVar3 = vpslld_avx(auVar6,3);
+  auVar3 = vpaddd_avx(auVar6,auVar3);
+  auVar4 = vpsrld_avx(auVar3,4);
+  auVar5._4_4_ = DAT_1805019e4;
+  auVar5._0_4_ = DAT_1805019e4;
+  auVar5._8_4_ = DAT_1805019e4;
+  auVar5._12_4_ = DAT_1805019e4;
+  auVar3 = vpmulld_avx(auVar4 ^ auVar3,auVar5);
+  auVar6 = vpsrld_avx(auVar3,0xf);
+  auVar6 = auVar6 ^ auVar3;
+  auVar4._4_4_ = DAT_180501a70;
+  auVar4._0_4_ = DAT_180501a70;
+  auVar4._8_4_ = DAT_180501a70;
+  auVar4._12_4_ = DAT_180501a70;
+  auVar3 = vpshufd_avx(auVar6,0xf5);
+  auVar3 = vpmuludq_avx(auVar3,auVar4);
+  auVar4 = vpmuludq_avx(auVar6,auVar4);
+  auVar4 = vpshufd_avx(auVar4,0xf5);
+  auVar3 = vpblendd_avx2(auVar4,auVar3,10);
+  auVar3 = vpsrld_avx(auVar3,4);
+  auVar7._4_4_ = DAT_180501a74;
+  auVar7._0_4_ = DAT_180501a74;
+  auVar7._8_4_ = DAT_180501a74;
+  auVar7._12_4_ = DAT_180501a74;
+  auVar3 = vpmulld_avx(auVar3,auVar7);
+  auVar3 = vpsubd_avx(auVar6,auVar3);
+  auVar3 = vpaddd_avx(auVar3,_DAT_18050ba00);
+  auVar3 = vcvtdq2ps_avx(auVar3);
+  local_10 = vmovlps_avx(auVar3);
+  FUN_180437b30(param_2,&local_10,0);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompCreate.java> === FUN_1801491b0 @ 1801491b0  (size 283) === (GhidraScript)  
+INFO  DecompCreate.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_1801491b0(longlong param_1,undefined8 param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  undefined1 auVar3 [16];
+  undefined1 auVar4 [16];
+  undefined1 auVar5 [16];
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [16];
+  undefined8 local_10;
+  float local_8;
+  
+  uVar1 = *(uint *)(param_1 + 0x10);
+  uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+  uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+  uVar2 = uVar2 >> 0xf ^ uVar2;
+  local_8 = (float)(int)((uVar2 / 0x1e) * -0x1f + uVar2 / 0x1e + uVar2 + 0x82);
+  auVar3 = vpsrld_avx(ZEXT416(uVar1),0x10);
+  auVar3 = vpinsrd_avx(auVar3,uVar1 + 1,1);
+  auVar4 = vpinsrd_avx(ZEXT416(uVar1),uVar1 + 1 >> 0x10,1);
+  auVar6._4_4_ = DAT_1805019e0;
+  auVar6._0_4_ = DAT_1805019e0;
+  auVar6._8_4_ = DAT_1805019e0;
+  auVar6._12_4_ = DAT_1805019e0;
+  auVar6 = auVar4 ^ auVar3 ^ auVar6;
+  auVar3 = vpslld_avx(auVar6,3);
+  auVar3 = vpaddd_avx(auVar6,auVar3);
+  auVar4 = vpsrld_avx(auVar3,4);
+  auVar5._4_4_ = DAT_1805019e4;
+  auVar5._0_4_ = DAT_1805019e4;
+  auVar5._8_4_ = DAT_1805019e4;
+  auVar5._12_4_ = DAT_1805019e4;
+  auVar3 = vpmulld_avx(auVar4 ^ auVar3,auVar5);
+  auVar6 = vpsrld_avx(auVar3,0xf);
+  auVar6 = auVar6 ^ auVar3;
+  auVar4._4_4_ = DAT_180501a70;
+  auVar4._0_4_ = DAT_180501a70;
+  auVar4._8_4_ = DAT_180501a70;
+  auVar4._12_4_ = DAT_180501a70;
+  auVar3 = vpshufd_avx(auVar6,0xf5);
+  auVar3 = vpmuludq_avx(auVar3,auVar4);
+  auVar4 = vpmuludq_avx(auVar6,auVar4);
+  auVar4 = vpshufd_avx(auVar4,0xf5);
+  auVar3 = vpblendd_avx2(auVar4,auVar3,10);
+  auVar3 = vpsrld_avx(auVar3,4);
+  auVar7._4_4_ = DAT_180501a74;
+  auVar7._0_4_ = DAT_180501a74;
+  auVar7._8_4_ = DAT_180501a74;
+  auVar7._12_4_ = DAT_180501a74;
+  auVar3 = vpmulld_avx(auVar3,auVar7);
+  auVar3 = vpsubd_avx(auVar6,auVar3);
+  auVar3 = vpaddd_avx(auVar3,_DAT_18050ba00);
+  auVar3 = vcvtdq2ps_avx(auVar3);
+  local_10 = vmovlps_avx(auVar3);
+  FUN_180437b30(param_2,&local_10,1);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompCreate.java> === FUN_180149340 @ 180149340  (size 284) === (GhidraScript)  
+INFO  DecompCreate.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_180149340(longlong param_1,undefined8 param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  undefined1 auVar3 [16];
+  undefined1 auVar4 [16];
+  undefined1 auVar5 [16];
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [16];
+  undefined8 local_10;
+  float local_8;
+  
+  uVar1 = *(uint *)(param_1 + 0x10);
+  uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+  uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+  uVar2 = uVar2 >> 0xf ^ uVar2;
+  local_8 = (float)(int)((uVar2 / 0x1e) * -0x1f + uVar2 / 0x1e + uVar2 + 0x82);
+  auVar3 = vpsrld_avx(ZEXT416(uVar1),0x10);
+  auVar3 = vpinsrd_avx(auVar3,uVar1 + 1,1);
+  auVar4 = vpinsrd_avx(ZEXT416(uVar1),uVar1 + 1 >> 0x10,1);
+  auVar6._4_4_ = DAT_1805019e0;
+  auVar6._0_4_ = DAT_1805019e0;
+  auVar6._8_4_ = DAT_1805019e0;
+  auVar6._12_4_ = DAT_1805019e0;
+  auVar6 = auVar4 ^ auVar3 ^ auVar6;
+  auVar3 = vpslld_avx(auVar6,3);
+  auVar3 = vpaddd_avx(auVar6,auVar3);
+  auVar4 = vpsrld_avx(auVar3,4);
+  auVar5._4_4_ = DAT_1805019e4;
+  auVar5._0_4_ = DAT_1805019e4;
+  auVar5._8_4_ = DAT_1805019e4;
+  auVar5._12_4_ = DAT_1805019e4;
+  auVar3 = vpmulld_avx(auVar4 ^ auVar3,auVar5);
+  auVar6 = vpsrld_avx(auVar3,0xf);
+  auVar6 = auVar6 ^ auVar3;
+  auVar4._4_4_ = DAT_180501a70;
+  auVar4._0_4_ = DAT_180501a70;
+  auVar4._8_4_ = DAT_180501a70;
+  auVar4._12_4_ = DAT_180501a70;
+  auVar3 = vpshufd_avx(auVar6,0xf5);
+  auVar3 = vpmuludq_avx(auVar3,auVar4);
+  auVar4 = vpmuludq_avx(auVar6,auVar4);
+  auVar4 = vpshufd_avx(auVar4,0xf5);
+  auVar3 = vpblendd_avx2(auVar4,auVar3,10);
+  auVar3 = vpsrld_avx(auVar3,4);
+  auVar7._4_4_ = DAT_180501a74;
+  auVar7._0_4_ = DAT_180501a74;
+  auVar7._8_4_ = DAT_180501a74;
+  auVar7._12_4_ = DAT_180501a74;
+  auVar3 = vpmulld_avx(auVar3,auVar7);
+  auVar3 = vpsubd_avx(auVar6,auVar3);
+  auVar3 = vpaddd_avx(auVar3,_DAT_18050ba00);
+  auVar3 = vcvtdq2ps_avx(auVar3);
+  local_10 = vmovlps_avx(auVar3);
+  FUN_18044fe00(param_2,uVar1 + 0xea,&local_10);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompCreate.java> === FUN_1801494d0 @ 1801494d0  (size 284) === (GhidraScript)  
+INFO  DecompCreate.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_1801494d0(longlong param_1,undefined8 param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  undefined1 auVar3 [16];
+  undefined1 auVar4 [16];
+  undefined1 auVar5 [16];
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [16];
+  undefined8 local_10;
+  float local_8;
+  
+  uVar1 = *(uint *)(param_1 + 0x10);
+  uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+  uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+  uVar2 = uVar2 >> 0xf ^ uVar2;
+  local_8 = (float)(int)((uVar2 / 0x1e) * -0x1f + uVar2 / 0x1e + uVar2 + 0x82);
+  auVar3 = vpsrld_avx(ZEXT416(uVar1),0x10);
+  auVar3 = vpinsrd_avx(auVar3,uVar1 + 1,1);
+  auVar4 = vpinsrd_avx(ZEXT416(uVar1),uVar1 + 1 >> 0x10,1);
+  auVar6._4_4_ = DAT_1805019e0;
+  auVar6._0_4_ = DAT_1805019e0;
+  auVar6._8_4_ = DAT_1805019e0;
+  auVar6._12_4_ = DAT_1805019e0;
+  auVar6 = auVar4 ^ auVar3 ^ auVar6;
+  auVar3 = vpslld_avx(auVar6,3);
+  auVar3 = vpaddd_avx(auVar6,auVar3);
+  auVar4 = vpsrld_avx(auVar3,4);
+  auVar5._4_4_ = DAT_1805019e4;
+  auVar5._0_4_ = DAT_1805019e4;
+  auVar5._8_4_ = DAT_1805019e4;
+  auVar5._12_4_ = DAT_1805019e4;
+  auVar3 = vpmulld_avx(auVar4 ^ auVar3,auVar5);
+  auVar6 = vpsrld_avx(auVar3,0xf);
+  auVar6 = auVar6 ^ auVar3;
+  auVar4._4_4_ = DAT_180501a70;
+  auVar4._0_4_ = DAT_180501a70;
+  auVar4._8_4_ = DAT_180501a70;
+  auVar4._12_4_ = DAT_180501a70;
+  auVar3 = vpshufd_avx(auVar6,0xf5);
+  auVar3 = vpmuludq_avx(auVar3,auVar4);
+  auVar4 = vpmuludq_avx(auVar6,auVar4);
+  auVar4 = vpshufd_avx(auVar4,0xf5);
+  auVar3 = vpblendd_avx2(auVar4,auVar3,10);
+  auVar3 = vpsrld_avx(auVar3,4);
+  auVar7._4_4_ = DAT_180501a74;
+  auVar7._0_4_ = DAT_180501a74;
+  auVar7._8_4_ = DAT_180501a74;
+  auVar7._12_4_ = DAT_180501a74;
+  auVar3 = vpmulld_avx(auVar3,auVar7);
+  auVar3 = vpsubd_avx(auVar6,auVar3);
+  auVar3 = vpaddd_avx(auVar3,_DAT_18050ba00);
+  auVar3 = vcvtdq2ps_avx(auVar3);
+  local_10 = vmovlps_avx(auVar3);
+  FUN_180450c90(param_2,uVar1 + 0xc823,&local_10);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompCreate.java> === FUN_180149640 @ 180149640  (size 8) === (GhidraScript)  
+INFO  DecompCreate.java> 
+void FUN_180149640(undefined8 param_1,undefined8 param_2)
+
+{
+  FUN_18042c6a0(param_2);
+  return;
+}
+
+ (GhidraScript)  

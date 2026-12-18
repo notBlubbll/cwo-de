@@ -1,0 +1,350 @@
+﻿INFO  Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences (Preferences)  
+INFO  Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (3049 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (7805 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 58 extension points (18 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025 (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025 (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\ghidra_scripts\DecompTargets.java (HeadlessAnalyzer)  
+INFO  DecompTargets.java> === FUN_180128900 @ 180128900  (size 1759) === (GhidraScript)  
+INFO  DecompTargets.java> 
+ulonglong FUN_180128900(float *param_1,char param_2,ulonglong param_3,byte param_4,char param_5)
+
+{
+  undefined8 uVar1;
+  byte bVar2;
+  ulonglong uVar3;
+  uint uVar4;
+  float fVar5;
+  ulonglong uVar6;
+  longlong lVar7;
+  longlong lVar8;
+  char cVar9;
+  undefined1 auVar10 [16];
+  float fVar11;
+  
+  bVar2 = *(byte *)(param_1 + 0x5c);
+  if (param_2 == '\0') {
+    if (bVar2 != 0) {
+      uVar3 = ((ulonglong)(uint)param_1[0x5a] * 700) / 1000;
+      param_1[1] = 0.0;
+      lVar7 = uVar3 + (uVar3 == 0);
+      *(longlong *)(param_1 + 4) = lVar7;
+      fVar5 = (float)lVar7;
+      param_1[2] = (0.0 - *param_1) / fVar5;
+      param_1[7] = 0.0;
+      *(longlong *)(param_1 + 10) = lVar7;
+      param_1[8] = (0.0 - param_1[6]) / fVar5;
+      param_1[0xd] = 0.0;
+      *(longlong *)(param_1 + 0x10) = lVar7;
+      param_1[0xe] = (0.0 - param_1[0xc]) / fVar5;
+      param_1[0x13] = 0.0;
+      *(longlong *)(param_1 + 0x16) = lVar7;
+      param_1[0x14] = (0.0 - param_1[0x12]) / fVar5;
+      param_1[0x19] = 0.0;
+      *(longlong *)(param_1 + 0x1c) = lVar7;
+      param_1[0x1a] = (0.0 - param_1[0x18]) / fVar5;
+      param_1[0x1f] = 0.0;
+      *(longlong *)(param_1 + 0x22) = lVar7;
+      param_1[0x20] = (0.0 - param_1[0x1e]) / fVar5;
+      param_1[0x25] = 0.0;
+      *(longlong *)(param_1 + 0x28) = lVar7;
+      param_1[0x26] = (0.0 - param_1[0x24]) / fVar5;
+      param_1[0x2b] = 0.0;
+      *(longlong *)(param_1 + 0x2e) = lVar7;
+      param_1[0x2c] = (0.0 - param_1[0x2a]) / fVar5;
+      param_1[0x31] = 0.0;
+      *(longlong *)(param_1 + 0x34) = lVar7;
+      param_1[0x32] = (0.0 - param_1[0x30]) / fVar5;
+      param_1[0x37] = 0.0;
+      *(longlong *)(param_1 + 0x3a) = lVar7;
+      param_1[0x38] = (0.0 - param_1[0x36]) / fVar5;
+      uVar3 = ((ulonglong)(uint)param_1[0x5a] * 700) / 1000;
+      param_1[0x3d] = 0.0;
+      lVar7 = uVar3 + (uVar3 == 0);
+      *(longlong *)(param_1 + 0x40) = lVar7;
+      fVar5 = (float)lVar7;
+      param_1[0x3e] = (0.0 - param_1[0x3c]) / fVar5;
+      param_1[0x43] = 0.0;
+      *(longlong *)(param_1 + 0x46) = lVar7;
+      param_1[0x44] = (0.0 - param_1[0x42]) / fVar5;
+      param_1[0x49] = 0.0;
+      *(longlong *)(param_1 + 0x4c) = lVar7;
+      param_1[0x4a] = (0.0 - param_1[0x48]) / fVar5;
+      param_1[0x4f] = 0.0;
+      *(longlong *)(param_1 + 0x52) = lVar7;
+      param_1[0x50] = (0.0 - param_1[0x4e]) / fVar5;
+      bVar2 = *(byte *)(param_1 + 0x5c);
+    }
+    uVar3 = (ulonglong)bVar2;
+    if ((bVar2 & 1) != 0) {
+      uVar3 = (ulonglong)(uint)param_1[0x5a] * -0x4ccccccccccccbc0;
+      uVar6 = ((ulonglong)(uint)param_1[0x5a] * 700) / 1000;
+      param_1[0x55] = 0.0;
+      lVar7 = uVar6 + (uVar6 == 0);
+      *(longlong *)(param_1 + 0x58) = lVar7;
+      param_1[0x56] = (0.0 - param_1[0x54]) / (float)lVar7;
+    }
+    param_1[0x1e] = 0.0;
+    param_1[0x1f] = 0.0;
+    param_1[0x20] = 0.0;
+    param_1[0x22] = 0.0;
+    param_1[0x23] = 0.0;
+    param_1[0x30] = 0.0;
+    param_1[0x31] = 0.0;
+    param_1[0x32] = 0.0;
+    param_1[0x34] = 0.0;
+    param_1[0x35] = 0.0;
+    *(undefined1 *)((longlong)param_1 + 0x175) = 0;
+    param_1[0x5c] = 0.0;
+    param_1[0x5e] = 0.0;
+    param_1[0x5f] = 0.0;
+    param_1[0x60] = 0.0;
+    param_1[0x61] = 0.0;
+    param_1[0x62] = 0.0;
+    param_1[99] = 0.0;
+    param_1[100] = 0.0;
+    param_1[0x65] = 0.0;
+    param_1[0x66] = 0.0;
+    param_1[0x67] = 0.0;
+    *(undefined1 (*) [16])(param_1 + 0x6a) = ZEXT416(0) << 0x40;
+    return uVar3;
+  }
+  cVar9 = (char)param_3;
+  if (bVar2 == 0) {
+    *(char *)(param_1 + 0x5d) = param_5;
+    param_1[0x38] = 0.0;
+    param_1[0x3a] = 0.0;
+    param_1[0x3b] = 0.0;
+    auVar10._4_4_ = DAT_1804fb290;
+    auVar10._0_4_ = DAT_1804fb290;
+    auVar10._8_4_ = DAT_1804fb290;
+    auVar10._12_4_ = DAT_1804fb290;
+    uVar1 = vmovlps_avx(auVar10);
+    *(undefined8 *)(param_1 + 0x36) = uVar1;
+    param_1[0x56] = 0.0;
+    param_1[0x58] = 0.0;
+    param_1[0x59] = 0.0;
+    fVar5 = 0.0;
+    if (cVar9 == '\0') {
+      fVar5 = DAT_1804fb290;
+    }
+    param_1[0x55] = fVar5;
+    param_1[0x54] = fVar5;
+    param_1[6] = 0.0;
+    *param_1 = 1.0;
+    param_1[4] = 0.0;
+    param_1[5] = 0.0;
+    param_1[10] = 0.0;
+    param_1[0xb] = 0.0;
+    uVar4 = (int)param_1[0x5b] << 0xd ^ (uint)param_1[0x5b];
+    uVar4 = uVar4 >> 0x11 ^ uVar4;
+    fVar5 = (float)(uVar4 << 5 ^ uVar4);
+    param_1[0x5b] = fVar5;
+    *(ulonglong *)(param_1 + 100) =
+         ((ulonglong)((uint)fVar5 % 0xafc9 + 30000) * (ulonglong)(uint)param_1[0x5a]) / 1000;
+    uVar4 = (int)param_1[0x68] << 0xd ^ (uint)param_1[0x68];
+    uVar4 = uVar4 >> 0x11 ^ uVar4;
+    fVar5 = (float)(uVar4 << 5 ^ uVar4);
+    param_1[0x68] = fVar5;
+    *(ulonglong *)(param_1 + 0x6a) =
+         ((ulonglong)((uint)fVar5 % 0xafc9 + 30000) * (ulonglong)(uint)param_1[0x5a]) / 1000;
+  }
+  *(char *)((longlong)param_1 + 0x175) = param_5;
+  if (*(char *)((longlong)param_1 + 0x171) != cVar9) {
+    uVar3 = (ulonglong)(uint)param_1[0x5a];
+    if (cVar9 == '\0') {
+      param_1[0x55] = 1.0;
+      lVar7 = uVar3 + (uVar3 == 0);
+      *(longlong *)(param_1 + 0x58) = lVar7;
+      fVar5 = DAT_1804fb290;
+      fVar11 = (float)lVar7;
+      param_1[0x56] = (DAT_1804fb290 - param_1[0x54]) / fVar11;
+      *(ulonglong *)(param_1 + 0x5e) = uVar3 * 5;
+      param_1[0x25] = 0.0;
+      *(longlong *)(param_1 + 0x28) = lVar7;
+      param_1[0x26] = (0.0 - param_1[0x24]) / fVar11;
+      if ((param_5 == '\0') && (*(char *)(param_1 + 0x5d) == '\0')) {
+        uVar6 = (uVar3 * 700) / 1000;
+        lVar8 = uVar6 + (uVar6 == 0);
+        param_1[0x13] = 1.0;
+        *(longlong *)(param_1 + 0x16) = lVar8;
+        param_1[0x14] = (fVar5 - param_1[0x12]) / (float)lVar8;
+        *(ulonglong *)(param_1 + 0x60) = uVar3 * 0x14;
+      }
+      param_1[0x19] = 1.0;
+      *(longlong *)(param_1 + 0x1c) = lVar7;
+      param_1[0x1a] = (fVar5 - param_1[0x18]) / fVar11;
+      *(ulonglong *)(param_1 + 0x62) = uVar3 * 0x28;
+    }
+    else {
+      uVar6 = (uVar3 * 0x226) / 1000;
+      param_1[0x55] = 0.0;
+      lVar7 = uVar6 + (uVar6 == 0);
+      *(longlong *)(param_1 + 0x58) = lVar7;
+      fVar11 = (float)lVar7;
+      param_1[0x56] = (0.0 - param_1[0x54]) / fVar11;
+      param_1[0xd] = 1.0;
+      *(longlong *)(param_1 + 0x10) = lVar7;
+      fVar5 = DAT_1804fb290;
+      param_1[0xe] = (DAT_1804fb290 - param_1[0xc]) / fVar11;
+      param_1[0x25] = 1.0;
+      *(longlong *)(param_1 + 0x28) = lVar7;
+      param_1[0x26] = (fVar5 - param_1[0x24]) / fVar11;
+      lVar7 = uVar3 + (uVar3 == 0);
+      param_1[0x13] = 0.0;
+      *(longlong *)(param_1 + 0x16) = lVar7;
+      param_1[0x14] = (0.0 - param_1[0x12]) / (float)lVar7;
+      param_1[0x19] = 0.0;
+      *(longlong *)(param_1 + 0x1c) = lVar7;
+      param_1[0x1a] = (0.0 - param_1[0x18]) / (float)lVar7;
+      param_1[0x5e] = 0.0;
+      param_1[0x5f] = 0.0;
+      param_1[0x60] = 0.0;
+      param_1[0x61] = 0.0;
+      param_1[0x62] = 0.0;
+      param_1[99] = 0.0;
+    }
+  }
+  uVar3 = param_3 & 0xffffffff ^ 1;
+  param_4 = param_4 & (byte)uVar3;
+  if (*(byte *)((longlong)param_1 + 0x173) != param_4) {
+    lVar7 = 0x5dc;
+    if (param_4 == 0) {
+      fVar5 = 0.0;
+    }
+    else {
+      lVar7 = 2000;
+      fVar5 = DAT_1804fb290;
+    }
+    uVar3 = lVar7 * (ulonglong)(uint)param_1[0x5a] * 0x4189374bc6a7f0;
+    uVar6 = (lVar7 * (ulonglong)(uint)param_1[0x5a]) / 1000;
+    lVar7 = uVar6 + (uVar6 == 0);
+    param_1[0x2b] = fVar5;
+    *(longlong *)(param_1 + 0x2e) = lVar7;
+    param_1[0x2c] = (fVar5 - param_1[0x2a]) / (float)lVar7;
+    *(byte *)((longlong)param_1 + 0x173) = param_4;
+  }
+  if (*(char *)(param_1 + 0x5d) == '\x01') {
+    param_1[0x12] = 0.0;
+    param_1[0x13] = 0.0;
+    param_1[0x14] = 0.0;
+    param_1[0x16] = 0.0;
+    param_1[0x17] = 0.0;
+    param_1[0x60] = 0.0;
+    param_1[0x61] = 0.0;
+  }
+  *(undefined1 *)(param_1 + 0x5c) = 1;
+  *(char *)((longlong)param_1 + 0x171) = cVar9;
+  return uVar3;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180126700 @ 180126700  (size 275) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180126700(longlong param_1,char param_2)
+
+{
+  undefined1 auVar1 [16];
+  undefined1 auVar2 [16];
+  int iVar3;
+  uint uVar4;
+  undefined8 uVar5;
+  longlong lVar6;
+  undefined1 auVar7 [16];
+  undefined1 in_ZMM2 [64];
+  
+  if ((*(byte *)(param_1 + 0x3b8) & 1) != 0) {
+    uVar5 = 0;
+    if ((in_ZMM2._0_4_ & 0x7fffffff) < 0x7f800000) {
+      auVar2 = vmaxss_avx(ZEXT816(0) << 0x40,in_ZMM2._0_16_);
+      auVar1 = vcmpss_avx(ZEXT416(DAT_1804fb290),in_ZMM2._0_16_,1);
+      auVar7._4_4_ = DAT_1804fb290;
+      auVar7._0_4_ = DAT_1804fb290;
+      auVar7._8_4_ = DAT_1804fb290;
+      auVar7._12_4_ = DAT_1804fb290;
+      auVar1 = vblendvps_avx(auVar2,auVar7,auVar1);
+      uVar5 = auVar1._0_8_;
+    }
+    FUN_18005d4f0(param_1,uVar5);
+    if (*(char *)(param_1 + 0x3b9) != param_2) {
+      if (param_2 == '\0') {
+        uVar5 = FUN_18005d2c0(param_1);
+        lVar6 = FUN_18005b8d0(uVar5);
+        uVar5 = FUN_18005d2c0(param_1);
+        uVar4 = FUN_18005a730(uVar5);
+        FUN_18005d3f0(param_1,lVar6 + (ulonglong)uVar4 * 4,(ulonglong)uVar4 << 2);
+      }
+      else {
+        FUN_18005e040(param_1,0xffffffffffffffff);
+        iVar3 = FUN_18005d2e0(param_1);
+        if (iVar3 == 0) {
+          FUN_18005e1e0(param_1,0);
+          FUN_18005de90(param_1,0,DAT_1804fb290,700);
+          iVar3 = FUN_18005c590(param_1);
+          if (iVar3 != 0) {
+            return;
+          }
+        }
+        else {
+          FUN_18005de90(param_1,DAT_1804fb3c0,DAT_1804fb290,500);
+        }
+      }
+      *(char *)(param_1 + 0x3b9) = param_2;
+    }
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180126820 @ 180126820  (size 35) === (GhidraScript)  
+INFO  DecompTargets.java> 
+bool FUN_180126820(longlong param_1)
+
+{
+  int iVar1;
+  
+  if ((*(byte *)(param_1 + 0x3b8) & 1) != 0) {
+    iVar1 = FUN_18005d2e0();
+    return iVar1 != 0;
+  }
+  return false;
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  

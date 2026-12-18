@@ -1,0 +1,92 @@
+--- undead painter 0x3cdcb0 prologue (pushes + sub) ---
+  0x3cdcb0: push r15
+  0x3cdcb2: push r14
+  0x3cdcb4: push r13
+  0x3cdcb6: push r12
+  0x3cdcb8: push rsi
+  0x3cdcb9: push rdi
+  0x3cdcba: push rbp
+  0x3cdcbb: push rbx
+  0x3cdcbc: sub rsp, 0x398
+  0x3cdcc3: vmovaps xmmword ptr [rsp + 0x380], xmm15
+  0x3cdccc: vmovaps xmmword ptr [rsp + 0x370], xmm14
+  0x3cdcd5: vmovaps xmmword ptr [rsp + 0x360], xmm13
+  0x3cdcde: vmovaps xmmword ptr [rsp + 0x350], xmm12
+  0x3cdce7: vmovaps xmmword ptr [rsp + 0x340], xmm11
+  0x3cdcf0: vmovaps xmmword ptr [rsp + 0x330], xmm10
+  0x3cdcf9: vmovaps xmmword ptr [rsp + 0x320], xmm9
+  0x3cdd02: vmovaps xmmword ptr [rsp + 0x310], xmm8
+  0x3cdd0b: vmovaps xmmword ptr [rsp + 0x300], xmm7
+  0x3cdd14: vmovaps xmmword ptr [rsp + 0x2f0], xmm6
+  0x3cdd1d: mov r14, r9
+  0x3cdd20: mov rdi, rcx
+  0x3cdd23: lea eax, [rdx + 1]
+--- dwarf painter 0x400400 prologue (pushes + sub) ---
+  0x400400: push r15
+  0x400402: push r14
+  0x400404: push r13
+  0x400406: push r12
+  0x400408: push rsi
+  0x400409: push rdi
+  0x40040a: push rbp
+  0x40040b: push rbx
+  0x40040c: sub rsp, 0x338
+  0x400413: vmovaps xmmword ptr [rsp + 0x320], xmm15
+  0x40041c: vmovaps xmmword ptr [rsp + 0x310], xmm14
+  0x400425: vmovaps xmmword ptr [rsp + 0x300], xmm13
+  0x40042e: vmovaps xmmword ptr [rsp + 0x2f0], xmm12
+  0x400437: vmovaps xmmword ptr [rsp + 0x2e0], xmm11
+  0x400440: vmovaps xmmword ptr [rsp + 0x2d0], xmm10
+  0x400449: vmovaps xmmword ptr [rsp + 0x2c0], xmm9
+  0x400452: vmovaps xmmword ptr [rsp + 0x2b0], xmm8
+  0x40045b: vmovaps xmmword ptr [rsp + 0x2a0], xmm7
+  0x400464: vmovaps xmmword ptr [rsp + 0x290], xmm6
+  0x40046d: mov rdi, r9
+  0x400470: mov r14d, r8d
+  0x400473: mov esi, edx
+--- orc painter 0x3ec1b0 prologue (pushes + sub) ---
+  0x3ec1b0: push r15
+  0x3ec1b2: push r14
+  0x3ec1b4: push r13
+  0x3ec1b6: push r12
+  0x3ec1b8: push rsi
+  0x3ec1b9: push rdi
+  0x3ec1ba: push rbp
+  0x3ec1bb: push rbx
+  0x3ec1bc: sub rsp, 0x418
+  0x3ec1c3: vmovaps xmmword ptr [rsp + 0x400], xmm15
+  0x3ec1cc: vmovaps xmmword ptr [rsp + 0x3f0], xmm14
+  0x3ec1d5: vmovaps xmmword ptr [rsp + 0x3e0], xmm13
+  0x3ec1de: vmovaps xmmword ptr [rsp + 0x3d0], xmm12
+  0x3ec1e7: vmovaps xmmword ptr [rsp + 0x3c0], xmm11
+  0x3ec1f0: vmovaps xmmword ptr [rsp + 0x3b0], xmm10
+  0x3ec1f9: vmovaps xmmword ptr [rsp + 0x3a0], xmm9
+  0x3ec202: vmovaps xmmword ptr [rsp + 0x390], xmm8
+  0x3ec20b: vmovaps xmmword ptr [rsp + 0x380], xmm7
+  0x3ec214: vmovaps xmmword ptr [rsp + 0x370], xmm6
+  0x3ec21d: mov rsi, r9
+  0x3ec220: mov qword ptr [rsp + 0x108], r8
+  0x3ec228: mov ebx, edx
+--- goblin painter 0x3da010 prologue (pushes + sub) ---
+  0x3da010: push r15
+  0x3da012: push r14
+  0x3da014: push r13
+  0x3da016: push r12
+  0x3da018: push rsi
+  0x3da019: push rdi
+  0x3da01a: push rbp
+  0x3da01b: push rbx
+  0x3da01c: sub rsp, 0x318
+  0x3da023: vmovaps xmmword ptr [rsp + 0x300], xmm15
+  0x3da02c: vmovaps xmmword ptr [rsp + 0x2f0], xmm14
+  0x3da035: vmovaps xmmword ptr [rsp + 0x2e0], xmm13
+  0x3da03e: vmovaps xmmword ptr [rsp + 0x2d0], xmm12
+  0x3da047: vmovaps xmmword ptr [rsp + 0x2c0], xmm11
+  0x3da050: vmovaps xmmword ptr [rsp + 0x2b0], xmm10
+  0x3da059: vmovaps xmmword ptr [rsp + 0x2a0], xmm9
+  0x3da062: vmovaps xmmword ptr [rsp + 0x290], xmm8
+  0x3da06b: vmovaps xmmword ptr [rsp + 0x280], xmm7
+  0x3da074: vmovaps xmmword ptr [rsp + 0x270], xmm6
+  0x3da07d: mov rdi, r9
+  0x3da080: mov qword ptr [rsp + 0x268], r8
+  0x3da088: mov r14d, edx

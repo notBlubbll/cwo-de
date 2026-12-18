@@ -1,0 +1,64 @@
+/* CWO chat in wollay.com design language.
+   Tokens: --bg #102440, --panel #142b49, --raised #1b3555, --text #e7f2ff,
+   --muted #a0b9d6, --border #2b405e, --accent #f0c378. Scoped under #cwo-chat-root. */
+#cwo-chat-root {
+  --cbg: #102440; --cpanel: #142b49; --craised: #1b3555; --ctext: #e7f2ff;
+  --cmuted: #a0b9d6; --cborder: #2b405e; --caccent: #f0c378; --caccent-soft: #293a50;
+  display: flex; flex-direction: column; height: 360px;
+  background: var(--cbg); color: var(--ctext);
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif; font-size: 14px; line-height: 1.5;
+  border: 1px solid var(--cborder); border-radius: .6rem; overflow: hidden;
+}
+#cwo-chat-root .cwo-chat-head { display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-bottom: 1px solid var(--cborder); background: var(--cpanel); flex-wrap: wrap; }
+#cwo-chat-root .cwo-channel { font-weight: 700; letter-spacing: -.01em; }
+#cwo-chat-root .cwo-status { font-size: 12px; color: var(--cmuted); }
+#cwo-chat-root .cwo-main { display: flex; flex: 1; min-height: 0; }
+#cwo-chat-box { flex: 1; overflow-y: auto; padding: 12px 16px; scrollbar-width: none; }
+#cwo-chat-box::-webkit-scrollbar { display: none; }
+#cwo-peer-side { width: 190px; background: var(--cpanel); border-left: 1px solid var(--cborder); padding: 10px; overflow-y: auto; scrollbar-width: none; flex-shrink: 0; }
+#cwo-peer-side::-webkit-scrollbar { display: none; }
+#cwo-chat-root .cwo-msg { display: flex; gap: 10px; position: relative; margin-bottom: 10px; }
+#cwo-chat-root .cwo-msg img.cwo-ava { width: 36px; height: 36px; border-radius: 50%; cursor: pointer; flex-shrink: 0; border: 1px solid var(--cborder); }
+#cwo-chat-root .cwo-msg .cwo-body { flex: 1; min-width: 0; }
+#cwo-chat-root .cwo-msg .cwo-head { display: flex; align-items: baseline; }
+#cwo-chat-root .cwo-msg .cwo-name { font-weight: 700; color: var(--caccent); }
+#cwo-chat-root .cwo-msg .cwo-time { font: .72rem Consolas, monospace; color: var(--cmuted); margin-left: 8px; }
+#cwo-chat-root .cwo-msg .cwo-text { color: var(--ctext); overflow-wrap: anywhere; }
+#cwo-chat-root .cwo-msg.mentioned { background: var(--caccent-soft); border-left: 3px solid var(--caccent); padding-left: 8px; border-radius: 0 .4rem .4rem 0; }
+#cwo-chat-root .cwo-replyref { font-size: 12px; color: var(--cmuted); background: var(--cpanel); border: 1px solid var(--cborder); padding: 2px 8px; border-radius: .4rem; margin-bottom: 4px; cursor: pointer; }
+#cwo-chat-root .cwo-hover { display: none; position: absolute; right: 6px; top: 0; background: var(--craised); border: 1px solid var(--cborder); padding: 4px 10px; border-radius: .4rem; font-size: 12px; cursor: pointer; color: var(--caccent); }
+#cwo-chat-root .cwo-msg:hover .cwo-hover { display: block; }
+#cwo-chat-root .cwo-sys { text-align: center; color: var(--cmuted); font-size: 12px; margin: 4px 0; }
+#cwo-chat-root .cwo-filecard { background: var(--cpanel); border: 1px solid var(--cborder); border-radius: .6rem; padding: 10px 12px; max-width: 280px; margin-top: 4px; }
+#cwo-chat-root .cwo-foot { display: flex; align-items: center; gap: 8px; padding: 10px 14px; background: var(--cpanel); border-top: 1px solid var(--cborder); position: relative; }
+#cwo-chat-root .cwo-iconbtn { background: none; border: none; color: var(--cmuted); font-size: 18px; cursor: pointer; padding: 0 2px; }
+#cwo-chat-root .cwo-iconbtn:hover { color: var(--caccent); }
+#cwo-reply-preview { background: var(--cpanel); font-size: 13px; padding: 4px 12px; border-left: 3px solid var(--caccent); margin: 6px 12px 0; border-radius: 0 .4rem .4rem 0; color: var(--cmuted); }
+#cwo-emoji-row { position: absolute; bottom: 54px; right: 12px; background: var(--craised); border: 1px solid var(--cborder); padding: 6px 10px; border-radius: .6rem; z-index: 30; }
+#cwo-emoji-row span { cursor: pointer; font-size: 20px; margin: 0 3px; }
+#cwo-profile-panel { position: absolute; left: 10px; bottom: 54px; width: 250px; background: var(--cpanel); border: 1px solid var(--cborder); padding: 14px; border-radius: .6rem; z-index: 30; }
+.cwo-profile-card { position: fixed; background: var(--cpanel, #142b49); color: var(--ctext, #e7f2ff); border: 1px solid var(--cborder, #2b405e); border-radius: .6rem; padding: 14px; width: 240px; z-index: 9999; box-shadow: none; font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif; }
+.cwo-toast { position: fixed; bottom: 16px; right: 16px; background: var(--caccent, #f0c378); color: #172a40; font-weight: 600; padding: 10px 16px; border-radius: .4rem; z-index: 9999; font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif; }
+#cwo-chat-root .cwo-peerrow { display: flex; align-items: center; gap: 6px; padding: 4px; border-radius: .4rem; cursor: pointer; }
+#cwo-chat-root .cwo-peerrow:hover { background: var(--craised); }
+#cwo-chat-root input.cwo-in { background: var(--cbg); border: 1px solid var(--cborder); color: var(--ctext); border-radius: .6rem; padding: 6px 10px; font-size: 13px; font-family: inherit; }
+#cwo-chat-root input.cwo-in:focus { outline: 2px solid var(--caccent); outline-offset: 1px; border-color: var(--caccent); }
+#cwo-chat-root input.cwo-in::placeholder { color: var(--cmuted); }
+#cwo-chat-root .btn-primary { background: var(--caccent); border-color: var(--caccent); color: #172a40; font-weight: 600; border-radius: .4rem; }
+#cwo-chat-root .btn-primary:hover { background: var(--caccent); border-color: var(--caccent); color: #172a40; transform: translateY(-1px); }
+#cwo-chat-root .btn-secondary { border-radius: .4rem; }
+#cwo-chat-root .cwo-subtabs { display: flex; gap: 8px; padding: 8px 12px 0; background: var(--cbg); }
+#cwo-chat-root .cwo-subtabs .btn { border-radius: .4rem; }
+#cwo-chat-root #cwo-pane-realm, #cwo-chat-root #cwo-pane-friends { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+#cwo-chat-root .cwo-dm-wrap { display: flex; flex: 1; min-height: 0; }
+#cwo-dm-list { width: 200px; flex-shrink: 0; background: var(--cpanel); border-right: 1px solid var(--cborder); padding: 10px; overflow-y: auto; max-height: 260px; }
+#cwo-dm-thread { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+#cwo-chat-root .cwo-dm-threadhead { display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-bottom: 1px solid var(--cborder); }
+#cwo-dm-box { flex: 1; overflow-y: auto; padding: 12px 16px; min-height: 120px; max-height: 230px; }
+#cwo-chat-root .cwo-dm-inputrow { display: flex; gap: 8px; padding: 10px 12px; background: var(--cpanel); border-top: 1px solid var(--cborder); }
+#cwo-chat-root .cwo-dmrow { display: flex; align-items: center; gap: 8px; padding: 6px; border-radius: .4rem; cursor: pointer; color: var(--ctext); }
+#cwo-chat-root .cwo-dmrow:hover { background: var(--craised); }
+#cwo-chat-root .cwo-unreaddot { width: 8px; height: 8px; border-radius: 50%; background: #ffa995; margin-left: auto; }
+#cwo-chat-root .text-muted { color: var(--cmuted) !important; }
+#cwo-chat-root .link-warning { color: var(--caccent); }
+#cwo-chat-root .bg-primary { background: var(--caccent) !important; color: #172a40 !important; }

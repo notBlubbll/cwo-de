@@ -1,0 +1,387 @@
+== outer species table 0x180506f2c: species -> case block ==
+species   0 -> target 0x1801456b5  NO LEA FOUND
+species   1 -> target 0x1801456b5  NO LEA FOUND
+species   2 -> target 0x1801456b5  NO LEA FOUND
+species   3 -> target 0x1801456b5  NO LEA FOUND
+species   4 -> target 0x180145785  NO LEA FOUND
+species   5 -> target 0x180145785  NO LEA FOUND
+species   6 -> target 0x1801457f7  NO LEA FOUND
+species   7 -> target 0x1801457f7  NO LEA FOUND
+species   8 -> target 0x18014574c  NO LEA FOUND
+species   9 -> target 0x18014574c  NO LEA FOUND
+species  10 -> target 0x180145830  NO LEA FOUND
+species  11 -> target 0x180145830  NO LEA FOUND
+species  12 -> target 0x180145713  NO LEA FOUND
+species  13 -> target 0x180145713  NO LEA FOUND
+species  14 -> target 0x1801457be  NO LEA FOUND
+species  15 -> target 0x1801457be  NO LEA FOUND
+species  16 -> target 0x180145ae3  NO LEA FOUND
+species  17 -> block 0x180145abe  vt=0x18050a0f8 invoke=0x14b500
+species  18 -> block 0x180145b54  vt=0x18050a058 invoke=0x14b3c0
+species  19 -> block 0x1801459f1  vt=0x18050a238 invoke=0x14b750
+species  20 -> block 0x180145a99  vt=0x18050a198 invoke=0x14b640
+species  21 -> block 0x180145b1c  vt=0x180509f18 invoke=0x14b290
+species  22 -> target 0x180145bfc  NO LEA FOUND
+species  23 -> target 0x180145b9e  NO LEA FOUND
+species  24 -> target 0x180145c7f  NO LEA FOUND
+species  25 -> target 0x180145869  NO LEA FOUND
+species  26 -> target 0x180145a60  NO LEA FOUND
+species  27 -> block 0x180145bd7  vt=0x180509158 invoke=0x149a30
+species  28 -> block 0x180145c35  vt=0x1805091f8 invoke=0x149ac0
+species  29 -> block 0x180145cb8  vt=0x180509298 invoke=0x149b50
+species  30 -> block 0x180145c5a  vt=0x180509338 invoke=0x149bd0
+species  31 -> block 0x180145a16  vt=0x1805093d8 invoke=0x149c50
+species  32 -> block 0x180145b79  vt=0x180509478 invoke=0x149cd0
+species  33 -> block 0x180145cdd  vt=0x180509518 invoke=0x149d50
+species  34 -> block 0x1801459cc  vt=0x1805095b8 invoke=0x149dd0
+species  35 -> block 0x180145a3b  vt=0x180509658 invoke=0x149e50
+species  36 -> NULL (target 0x180146011)
+species  37 -> NULL (target 0x180146011)
+species  38 -> NULL (target 0x180146011)
+species  39 -> NULL (target 0x180146011)
+species  40 -> NULL (target 0x180146011)
+species  41 -> NULL (target 0x180146011)
+species  42 -> NULL (target 0x180146011)
+species  43 -> NULL (target 0x180146011)
+species  44 -> NULL (target 0x180146011)
+species  45 -> NULL (target 0x180146011)
+species  46 -> NULL (target 0x180146011)
+species  47 -> NULL (target 0x180146011)
+species  48 -> NULL (target 0x180146011)
+species  49 -> NULL (target 0x180146011)
+species  50 -> NULL (target 0x180146011)
+species  51 -> NULL (target 0x180146011)
+species  52 -> NULL (target 0x180146011)
+species  53 -> NULL (target 0x180146011)
+species  54 -> NULL (target 0x180146011)
+species  55 -> NULL (target 0x180146011)
+species  56 -> NULL (target 0x180146011)
+species  57 -> NULL (target 0x180146011)
+species  58 -> NULL (target 0x180146011)
+species  59 -> NULL (target 0x180146011)
+species  60 -> NULL (target 0x180146011)
+species  61 -> NULL (target 0x180146011)
+species  62 -> NULL (target 0x180146011)
+species  63 -> NULL (target 0x180146011)
+species  64 -> NULL (target 0x180146011)
+species  65 -> NULL (target 0x180146011)
+species  66 -> NULL (target 0x180146011)
+species  67 -> NULL (target 0x180146011)
+species  68 -> NULL (target 0x180146011)
+species  69 -> NULL (target 0x180146011)
+species  70 -> NULL (target 0x180146011)
+species  71 -> NULL (target 0x180146011)
+species  72 -> NULL (target 0x180146011)
+species  73 -> NULL (target 0x180146011)
+species  74 -> NULL (target 0x180146011)
+species  75 -> NULL (target 0x180146011)
+species  76 -> NULL (target 0x180146011)
+species  77 -> NULL (target 0x180146011)
+species  78 -> NULL (target 0x180146011)
+species  79 -> NULL (target 0x180146011)
+species  80 -> NULL (target 0x180146011)
+species  81 -> NULL (target 0x180146011)
+species  82 -> NULL (target 0x180146011)
+species  83 -> NULL (target 0x180146011)
+species  84 -> NULL (target 0x180146011)
+species  85 -> NULL (target 0x180146011)
+species  86 -> NULL (target 0x180146011)
+species  87 -> NULL (target 0x180146011)
+species  88 -> NULL (target 0x180146011)
+species  89 -> NULL (target 0x180146011)
+species  90 -> NULL (target 0x180146011)
+species  91 -> NULL (target 0x180146011)
+species  92 -> NULL (target 0x180146011)
+species  93 -> NULL (target 0x180146011)
+species  94 -> NULL (target 0x180146011)
+species  95 -> NULL (target 0x180146011)
+species  96 -> NULL (target 0x180146011)
+species  97 -> NULL (target 0x180146011)
+species  98 -> NULL (target 0x180146011)
+species  99 -> NULL (target 0x180146011)
+species 100 -> NULL (target 0x180146011)
+species 101 -> NULL (target 0x180146011)
+species 102 -> NULL (target 0x180146011)
+species 103 -> NULL (target 0x180146011)
+species 104 -> NULL (target 0x180146011)
+species 105 -> NULL (target 0x180146011)
+species 106 -> NULL (target 0x180146011)
+species 107 -> NULL (target 0x180146011)
+species 108 -> NULL (target 0x180146011)
+species 109 -> NULL (target 0x180146011)
+species 110 -> NULL (target 0x180146011)
+species 111 -> NULL (target 0x180146011)
+species 112 -> NULL (target 0x180146011)
+species 113 -> NULL (target 0x180146011)
+species 114 -> NULL (target 0x180146011)
+species 115 -> NULL (target 0x180146011)
+species 116 -> NULL (target 0x180146011)
+species 117 -> NULL (target 0x180146011)
+species 118 -> NULL (target 0x180146011)
+species 119 -> NULL (target 0x180146011)
+species 120 -> NULL (target 0x180146011)
+species 121 -> NULL (target 0x180146011)
+species 122 -> NULL (target 0x180146011)
+species 123 -> NULL (target 0x180146011)
+species 124 -> NULL (target 0x180146011)
+species 125 -> NULL (target 0x180146011)
+species 126 -> NULL (target 0x180146011)
+species 127 -> NULL (target 0x180146011)
+species 128 -> NULL (target 0x180146011)
+species 129 -> NULL (target 0x180146011)
+species 130 -> block 0x1801456ee  vt=0x180507718 invoke=0x146780
+species 131 -> block 0x1801456ee  vt=0x180507718 invoke=0x146780
+species 132 -> NULL (target 0x180146011)
+species 133 -> NULL (target 0x180146011)
+species 134 -> NULL (target 0x180146011)
+species 135 -> NULL (target 0x180146011)
+species 136 -> NULL (target 0x180146011)
+species 137 -> NULL (target 0x180146011)
+species 138 -> NULL (target 0x180146011)
+species 139 -> NULL (target 0x180146011)
+species 140 -> NULL (target 0x180146011)
+species 141 -> NULL (target 0x180146011)
+species 142 -> NULL (target 0x180146011)
+species 143 -> NULL (target 0x180146011)
+species 144 -> NULL (target 0x180146011)
+species 145 -> NULL (target 0x180146011)
+species 146 -> NULL (target 0x180146011)
+species 147 -> NULL (target 0x180146011)
+species 148 -> NULL (target 0x180146011)
+species 149 -> NULL (target 0x180146011)
+species 150 -> NULL (target 0x180146011)
+species 151 -> NULL (target 0x180146011)
+species 152 -> NULL (target 0x180146011)
+species 153 -> NULL (target 0x180146011)
+species 154 -> NULL (target 0x180146011)
+species 155 -> NULL (target 0x180146011)
+species 156 -> NULL (target 0x180146011)
+species 157 -> NULL (target 0x180146011)
+species 158 -> NULL (target 0x180146011)
+species 159 -> NULL (target 0x180146011)
+species 160 -> NULL (target 0x180146011)
+species 161 -> NULL (target 0x180146011)
+species 162 -> NULL (target 0x180146011)
+species 163 -> NULL (target 0x180146011)
+species 164 -> NULL (target 0x180146011)
+species 165 -> NULL (target 0x180146011)
+species 166 -> NULL (target 0x180146011)
+species 167 -> NULL (target 0x180146011)
+species 168 -> NULL (target 0x180146011)
+species 169 -> NULL (target 0x180146011)
+species 170 -> NULL (target 0x180146011)
+species 171 -> NULL (target 0x180146011)
+species 172 -> NULL (target 0x180146011)
+species 173 -> NULL (target 0x180146011)
+species 174 -> NULL (target 0x180146011)
+species 175 -> NULL (target 0x180146011)
+species 176 -> NULL (target 0x180146011)
+species 177 -> NULL (target 0x180146011)
+species 178 -> NULL (target 0x180146011)
+species 179 -> NULL (target 0x180146011)
+species 180 -> NULL (target 0x180146011)
+species 181 -> NULL (target 0x180146011)
+species 182 -> NULL (target 0x180146011)
+species 183 -> NULL (target 0x180146011)
+species 184 -> NULL (target 0x180146011)
+species 185 -> NULL (target 0x180146011)
+species 186 -> NULL (target 0x180146011)
+species 187 -> NULL (target 0x180146011)
+species 188 -> NULL (target 0x180146011)
+species 189 -> NULL (target 0x180146011)
+species 190 -> NULL (target 0x180146011)
+species 191 -> NULL (target 0x180146011)
+species 192 -> NULL (target 0x180146011)
+species 193 -> NULL (target 0x180146011)
+species 194 -> NULL (target 0x180146011)
+species 195 -> NULL (target 0x180146011)
+species 196 -> NULL (target 0x180146011)
+species 197 -> NULL (target 0x180146011)
+species 198 -> NULL (target 0x180146011)
+species 199 -> NULL (target 0x180146011)
+species 200 -> NULL (target 0x180146011)
+species 201 -> NULL (target 0x180146011)
+species 202 -> target 0x180145869  NO LEA FOUND
+
+== inner part tables ==
+table 0x180507448  lea@0x1801456c3  bound cmp rcx,9  (10 entries)
+  served by species (outer target <=0x1801456c3 within 0x20): [0, 1, 2, 3]
+  part  0 -> block 0x180145d1d vt=0x180507478 invoke=0x146220
+  part  1 -> NULL
+  part  2 -> block 0x1801456d3 vt=0x180507538 invoke=0x146450
+  part  3 -> block 0x1801456d3 vt=0x180507538 invoke=0x146450
+  part  4 -> NULL
+  part  5 -> NULL
+  part  6 -> block 0x180145d02 vt=0x1805075d8 invoke=0x146660
+  part  7 -> NULL
+  part  8 -> block 0x1801459b1 vt=0x180507678 invoke=0x1466f0
+  part  9 -> block 0x1801459b1 vt=0x180507678 invoke=0x1466f0
+table 0x180507380  lea@0x180145721  bound cmp rcx,9  (10 entries)
+  served by species (outer target <=0x180145721 within 0x20): [12, 13]
+  part  0 -> block 0x180145e7c vt=0x1805081b8 invoke=0x147ca0
+  part  1 -> NULL
+  part  2 -> block 0x180145731 vt=0x180508258 invoke=0x147ed0
+  part  3 -> block 0x180145731 vt=0x180508258 invoke=0x147ed0
+  part  4 -> NULL
+  part  5 -> NULL
+  part  6 -> block 0x180145e2b vt=0x1805082f8 invoke=0x1480c0
+  part  7 -> NULL
+  part  8 -> block 0x180145d38 vt=0x180508398 invoke=0x148150
+  part  9 -> block 0x180145d38 vt=0x180508398 invoke=0x148150
+table 0x180507358  lea@0x18014575a  bound cmp rcx,9  (10 entries)
+  served by species (outer target <=0x18014575a within 0x20): [8, 9]
+  part  0 -> block 0x180145eb2 vt=0x180508438 invoke=0x1481e0
+  part  1 -> NULL
+  part  2 -> block 0x18014576a vt=0x1805084d8 invoke=0x148410
+  part  3 -> block 0x18014576a vt=0x1805084d8 invoke=0x148410
+  part  4 -> NULL
+  part  5 -> NULL
+  part  6 -> block 0x180145e46 vt=0x180508578 invoke=0x148600
+  part  7 -> NULL
+  part  8 -> block 0x180145d53 vt=0x180508618 invoke=0x148690
+  part  9 -> block 0x180145d53 vt=0x180508618 invoke=0x148690
+table 0x1805073d0  lea@0x180145793  bound cmp rcx,9  (10 entries)
+  served by species (outer target <=0x180145793 within 0x20): [4, 5]
+  part  0 -> block 0x180145ecd vt=0x180507cb8 invoke=0x1471e0
+  part  1 -> NULL
+  part  2 -> block 0x1801457a3 vt=0x180507d58 invoke=0x147410
+  part  3 -> block 0x1801457a3 vt=0x180507d58 invoke=0x147410
+  part  4 -> NULL
+  part  5 -> NULL
+  part  6 -> block 0x180145e61 vt=0x180507df8 invoke=0x147620
+  part  7 -> NULL
+  part  8 -> block 0x180145d6e vt=0x180507e98 invoke=0x1476b0
+  part  9 -> block 0x180145d6e vt=0x180507e98 invoke=0x1476b0
+table 0x1805073f8  lea@0x1801457cc  bound cmp rcx,9  (10 entries)
+  served by species (outer target <=0x1801457cc within 0x20): [14, 15]
+  part  0 -> block 0x180145f03 vt=0x180507a38 invoke=0x146d20
+  part  1 -> NULL
+  part  2 -> block 0x1801457dc vt=0x180507ad8 invoke=0x146f10
+  part  3 -> block 0x1801457dc vt=0x180507ad8 invoke=0x146f10
+  part  4 -> NULL
+  part  5 -> NULL
+  part  6 -> block 0x180145e97 vt=0x180507b78 invoke=0x1470c0
+  part  7 -> NULL
+  part  8 -> block 0x180145d89 vt=0x180507c18 invoke=0x147150
+  part  9 -> block 0x180145d89 vt=0x180507c18 invoke=0x147150
+table 0x180507420  lea@0x180145805  bound cmp rcx,9  (10 entries)
+  served by species (outer target <=0x180145805 within 0x20): [6, 7]
+  part  0 -> block 0x180145f39 vt=0x1805077b8 invoke=0x146860
+  part  1 -> NULL
+  part  2 -> block 0x180145815 vt=0x180507858 invoke=0x146a50
+  part  3 -> block 0x180145815 vt=0x180507858 invoke=0x146a50
+  part  4 -> NULL
+  part  5 -> NULL
+  part  6 -> block 0x180145ee8 vt=0x1805078f8 invoke=0x146c00
+  part  7 -> NULL
+  part  8 -> block 0x180145da4 vt=0x180507998 invoke=0x146c90
+  part  9 -> block 0x180145da4 vt=0x180507998 invoke=0x146c90
+table 0x1805073a8  lea@0x18014583e  bound cmp rcx,9  (10 entries)
+  served by species (outer target <=0x18014583e within 0x20): [10, 11]
+  part  0 -> block 0x180145f54 vt=0x180507f38 invoke=0x147740
+  part  1 -> NULL
+  part  2 -> block 0x18014584e vt=0x180507fd8 invoke=0x147970
+  part  3 -> block 0x18014584e vt=0x180507fd8 invoke=0x147970
+  part  4 -> NULL
+  part  5 -> NULL
+  part  6 -> block 0x180145f1e vt=0x180508078 invoke=0x147b80
+  part  7 -> NULL
+  part  8 -> block 0x180145dbf vt=0x180508118 invoke=0x147c10
+  part  9 -> block 0x180145dbf vt=0x180508118 invoke=0x147c10
+table 0x1805072e0  lea@0x180145994  bound cmp rcx,None  (13 entries)
+  served by species (outer target <=0x180145994 within 0x20): []
+  part  0 -> block 0x180145fc9 vt=0x180508d98 invoke=0x1496e0
+  part  1 -> block 0x180145ffd vt=0x180508cf8 invoke=0x149640
+  part  2 -> block 0x180145f93 vt=0x180508e38 invoke=0x149770
+  part  3 -> block 0x18014601c vt=0x180508ed8 invoke=0x149800
+  part  4 -> block 0x1801459a5 vt=0x1805090b8 invoke=0x1499b0
+  part  5 -> block 0x1801459a5 vt=0x1805090b8 invoke=0x1499b0
+  part  6 -> block 0x180145f9f vt=0x180508f78 invoke=0x149890
+  part  7 -> NULL
+  part  8 -> block 0x180145dda vt=0x180509018 invoke=0x149920
+  part  9 -> block 0x180145dda vt=0x180509018 invoke=0x149920
+  part 10 -> block 0x18014602a NO LEA
+  part 11 -> block 0x180145fe9 NO LEA
+  part 12 -> block 0x180146045 vt=0x180508b18 invoke=0x1491b0
+table 0x180507308  lea@0x180145a6e  bound cmp rcx,9  (10 entries)
+  served by species (outer target <=0x180145a6e within 0x20): [26]
+  part  0 -> block 0x180146052 vt=0x1805089d8 invoke=0x148e90
+  part  1 -> NULL
+  part  2 -> block 0x18014606d vt=0x180508a78 invoke=0x149020
+  part  3 -> block 0x180146037 NO LEA
+  part  4 -> NULL
+  part  5 -> NULL
+  part  6 -> block 0x180146088 vt=0x180508bb8 invoke=0x149340
+  part  7 -> NULL
+  part  8 -> block 0x180145a7e vt=0x180508c58 invoke=0x1494d0
+  part  9 -> block 0x180145a7e vt=0x180508c58 invoke=0x1494d0
+table 0x180507330  lea@0x180145af1  bound cmp rcx,9  (10 entries)
+  served by species (outer target <=0x180145af1 within 0x20): [16]
+  part  0 -> block 0x1801460be vt=0x1805086b8 invoke=0x148720
+  part  1 -> NULL
+  part  2 -> block 0x1801460d9 vt=0x180508758 invoke=0x148930
+  part  3 -> block 0x1801460a3 vt=0x1805087f8 invoke=0x148b50
+  part  4 -> NULL
+  part  5 -> NULL
+  part  6 -> block 0x18014610f vt=0x180508898 invoke=0x148d70
+  part  7 -> NULL
+  part  8 -> block 0x180145b01 vt=0x180508938 invoke=0x148e00
+  part  9 -> block 0x180145b01 vt=0x180508938 invoke=0x148e00
+table 0x180507258  lea@0x180145bac  bound cmp rcx,9  (10 entries)
+  served by species (outer target <=0x180145bac within 0x20): [23]
+  part  0 -> block 0x18014612a vt=0x180509bf8 invoke=0x14ac50
+  part  1 -> NULL
+  part  2 -> block 0x180146145 vt=0x180509c98 invoke=0x14ad90
+  part  3 -> block 0x1801460f4 vt=0x180509d38 invoke=0x14aed0
+  part  4 -> NULL
+  part  5 -> NULL
+  part  6 -> block 0x18014615d vt=0x180509dd8 invoke=0x14b010
+  part  7 -> NULL
+  part  8 -> block 0x180145bbc vt=0x180509e78 invoke=0x14b150
+  part  9 -> block 0x180145bbc vt=0x180509e78 invoke=0x14b150
+table 0x180507280  lea@0x180145c0a  bound cmp rcx,11  (12 entries)
+  served by species (outer target <=0x180145c0a within 0x20): [22]
+  part  0 -> block 0x18014618d vt=0x180509978 invoke=0x14a810
+  part  1 -> NULL
+  part  2 -> NULL
+  part  3 -> NULL
+  part  4 -> NULL
+  part  5 -> NULL
+  part  6 -> block 0x180146175 vt=0x180509ab8 invoke=0x14aa30
+  part  7 -> NULL
+  part  8 -> block 0x180145c1a vt=0x180509b58 invoke=0x14abc0
+  part  9 -> block 0x180145c1a vt=0x180509b58 invoke=0x14abc0
+  part 10 -> block 0x180145df5 vt=0x180509a18 invoke=0x14a9a0
+  part 11 -> block 0x180145df5 vt=0x180509a18 invoke=0x14a9a0
+table 0x1805072b0  lea@0x180145c8d  bound cmp rcx,11  (12 entries)
+  served by species (outer target <=0x180145c8d within 0x20): [24]
+  part  0 -> block 0x1801461bd vt=0x1805096f8 invoke=0x149ed0
+  part  1 -> NULL
+  part  2 -> NULL
+  part  3 -> NULL
+  part  4 -> NULL
+  part  5 -> NULL
+  part  6 -> block 0x1801461a5 vt=0x180509838 invoke=0x14a450
+  part  7 -> NULL
+  part  8 -> block 0x180145c9d vt=0x1805098d8 invoke=0x14a630
+  part  9 -> block 0x180145c9d vt=0x1805098d8 invoke=0x14a630
+  part 10 -> block 0x180145e10 vt=0x180509798 invoke=0x14a190
+  part 11 -> block 0x180145e10 vt=0x180509798 invoke=0x14a190
+
+== species with DIRECT case blocks (own vftable, no part table) ==
+species  17 -> block 0x180145abe vt=0x18050a0f8 invoke=0x14b500  (part selected inside)
+species  18 -> block 0x180145b54 vt=0x18050a058 invoke=0x14b3c0  (part selected inside)
+species  19 -> block 0x1801459f1 vt=0x18050a238 invoke=0x14b750  (part selected inside)
+species  20 -> block 0x180145a99 vt=0x18050a198 invoke=0x14b640  (part selected inside)
+species  21 -> block 0x180145b1c vt=0x180509f18 invoke=0x14b290  (part selected inside)
+species  27 -> block 0x180145bd7 vt=0x180509158 invoke=0x149a30  (part selected inside)
+species  28 -> block 0x180145c35 vt=0x1805091f8 invoke=0x149ac0  (part selected inside)
+species  29 -> block 0x180145cb8 vt=0x180509298 invoke=0x149b50  (part selected inside)
+species  30 -> block 0x180145c5a vt=0x180509338 invoke=0x149bd0  (part selected inside)
+species  31 -> block 0x180145a16 vt=0x1805093d8 invoke=0x149c50  (part selected inside)
+species  32 -> block 0x180145b79 vt=0x180509478 invoke=0x149cd0  (part selected inside)
+species  33 -> block 0x180145cdd vt=0x180509518 invoke=0x149d50  (part selected inside)
+species  34 -> block 0x1801459cc vt=0x1805095b8 invoke=0x149dd0  (part selected inside)
+species  35 -> block 0x180145a3b vt=0x180509658 invoke=0x149e50  (part selected inside)
+species 130 -> block 0x1801456ee vt=0x180507718 invoke=0x146780  (part selected inside)
+species 131 -> block 0x1801456ee vt=0x180507718 invoke=0x146780  (part selected inside)

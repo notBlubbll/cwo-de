@@ -1,0 +1,13 @@
+# pm-warps v2 - name idx (one per captured structure TYPE); modulus 40
+spire 0
+tree 1
+spire3 2
+tree3 3
+tree2 4
+spire2 5
+rock 6
+rock2 7
+fort 8
+tree5 9
+tree4 10
+fort2 11

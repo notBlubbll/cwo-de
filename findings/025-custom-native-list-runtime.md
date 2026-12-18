@@ -1,0 +1,16 @@
+# Native Realms and Friends — local 0.2.5 runtime observation
+
+Scope: the currently panel-owned CUSTOM game, PID 22452, on loopback. This is evidence about that session, not about production accounts. Screens: `025-native-list-failures.png`. The pause menus were dismissed without selecting a realm, changing a relationship, or restarting the game.
+
+## What made it to the game
+
+- **Realm data exists upstream of the game UI.** The panel endpoint `/api/cwo/realms` returned one row whose ID was `omega-remote-custom`. The realm fetch for this launch at `01:40:14.834` was HTTP 200, 172 bytes. The native Realms screen showed `AVAILABLE TEST REALMS` without a row.
+- **A channel mismatch is demonstrable independently of the exact parser.** The local list-specific experiment in `CWO/WollayClient.Blazor/Services/GameService.cs:2149–2152` reads `var realms9 = type == 9 && role == "join" && payload.Length == 0 ...` and `if (type == 3 || realms9)`. The observed type-9 polls came on **platform**; there were no recorded join/type-9 calls or type-3 calls in the measured session interval. The current launch had no `serving realms doc` entry. First list poll: platform type 9 ID 2 at `01:40:21.565`, replied 0 bytes at `.566`; later ID 313 got the same response at `02:00:30.484`. This is not a blocked pipe write.
+- **The native Friends menu does not show a clean empty state.** It recognized `@test`, then displayed `Invalid friends response. Try again.` The same status was visible after Refresh on the Realms screen; sharing status text is not by itself evidence that both lists have the same wire format. The local launch had `WOLLAY_REALMS`, `WOLLAY_REALM_SWITCH`, `WOLLAY_ANNOUNCEMENTS`, and `WOLLAY_SOCIAL_SETTINGS` all set to `1`.
+
+## Why local data is missing
+
+- The loopback HTTP emulator logged `EMU-ONLY POST /api/social/v1/list -> 404 local (forward disabled)`; the panel logged sixteen consecutive `list friends HTTP 404` responses from 01:40 to 01:55. In `CWO/WollayEmu/Program.cs:1089`, `bool fakeSocial = req.Host.Host.Equals("wollay.win", StringComparison.OrdinalIgnoreCase);`; at lines 1108 and 1327–1333 the local list handler requires `fakeSocial`, otherwise the emulator-only fallback returns `ctx.Response.StatusCode = 404;` and `not available (emulator)`. The dev panel's API host in `CWO/WollayClient/Protocol.cs:32` is `HostedBuild ? "wollay.win" : "wollay.com"`. Repeated 404 here means no applicable local route, not that a valid account was found with zero friends.
+- `CWO/WollayClient.Blazor/Services/GameService.cs:2345–2352` skips real friends prefill on `customLeg`; `CWO/WollayClient/WspSession.cs:677–688` tries `_liveFriends` for type 9, then `return Array.Empty<byte>();` when empty. Real friendship data should not be imported from a different account as a workaround. Echo's player nameplate is independent of account friendship and of the map icon.
+
+For the binary-level operation IDs, valid empty-list payload and per-menu acceptance checks, use current-build parser evidence separately from this runtime observation. Old comments in WspSession disagree with one another.

@@ -1,0 +1,247 @@
+INFO  Using log config file: jar:file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1527 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3905 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompTargets.java '-timeout' '600' '180214cb0'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\DecompTargets.java (HeadlessAnalyzer)  
+INFO  DecompTargets.java> bad address -timeout: ghidra.program.model.address.AddressFormatException: -timeout contains invalid address hex offset (GhidraScript)  
+INFO  DecompTargets.java> === no function at 00000600 (analysis may have been cut short) === (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180214cb0 @ 180214cb0  (size 104) === (GhidraScript)  
+INFO  DecompTargets.java> 
+uint FUN_180214cb0(undefined1 param_1,uint param_2)
+
+{
+  if ((param_2 < 0x12) && ((0x207ffU >> (param_2 & 0x1f) & 1) != 0)) {
+    return (uint)(byte)(&DAT_1804f7318)[param_2];
+  }
+  switch(param_1) {
+  case 1:
+    param_2 = param_2 - 0xb;
+    if (param_2 < 6) {
+      return CONCAT31((int3)(param_2 >> 8),(char)param_2 + '\f');
+    }
+    break;
+  case 2:
+    if (param_2 - 0xb < 6) {
+      return param_2 - 0xb | 0x18;
+    }
+    break;
+  case 3:
+    param_2 = param_2 - 0xb;
+    if (param_2 < 6) {
+      return CONCAT31((int3)(param_2 >> 8),(char)param_2 + '\x1e');
+    }
+    break;
+  case 4:
+    param_2 = param_2 - 0xb;
+    if (param_2 < 6) {
+      return CONCAT31((int3)(param_2 >> 8),(char)param_2 + '\x12');
+    }
+  }
+  return 0;
+}
+
+ (GhidraScript)  
+INFO  REPORT: Execute script: DumpAsm.java '180396a40' '180396e40'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\DumpAsm.java (HeadlessAnalyzer)  
+INFO  DumpAsm.java> 180396a43  MOV RCX,RDI (GhidraScript)  
+INFO  DumpAsm.java> 180396a46  CALL 0x1804d9c30 (GhidraScript)  
+INFO  DumpAsm.java> 180396a4b  MOV RAX,qword ptr [RSP + 0x128] (GhidraScript)  
+INFO  DumpAsm.java> 180396a53  MOV qword ptr [RSP + 0x1338],RDI (GhidraScript)  
+INFO  DumpAsm.java> 180396a5b  MOV qword ptr [RSP + 0x1340],RAX (GhidraScript)  
+INFO  DumpAsm.java> 180396a63  LEA RDX,[RSP + 0x1338] (GhidraScript)  
+INFO  DumpAsm.java> 180396a6b  MOV RCX,RBX (GhidraScript)  
+INFO  DumpAsm.java> 180396a6e  XOR R8D,R8D (GhidraScript)  
+INFO  DumpAsm.java> 180396a71  CALL 0x180392ea0 (GhidraScript)  
+INFO  DumpAsm.java> 180396a76  MOV R12D,dword ptr [RSI + 0x494] (GhidraScript)  
+INFO  DumpAsm.java> 180396a7d  MOV RBX,qword ptr [RSI + 0x443820] (GhidraScript)  
+INFO  DumpAsm.java> 180396a84  LEA RCX,[RSP + 0x11980] (GhidraScript)  
+INFO  DumpAsm.java> 180396a8c  LEA RDX,[RSP + 0x130] (GhidraScript)  
+INFO  DumpAsm.java> 180396a94  MOV R8D,0x108 (GhidraScript)  
+INFO  DumpAsm.java> 180396a9a  CALL 0x1804d9c30 (GhidraScript)  
+INFO  DumpAsm.java> 180396a9f  MOV RAX,qword ptr [RSP + 0x11a80] (GhidraScript)  
+INFO  DumpAsm.java> 180396aa7  LEA RCX,[RAX + -0xf2] (GhidraScript)  
+INFO  DumpAsm.java> 180396aae  CMP RCX,-0x101 (GhidraScript)  
+INFO  DumpAsm.java> 180396ab5  JBE 0x1803a2e6e (GhidraScript)  
+INFO  DumpAsm.java> 180396abb  IMUL RCX,R12,0x640c0 (GhidraScript)  
+INFO  DumpAsm.java> 180396ac2  ADD RBX,RCX (GhidraScript)  
+INFO  DumpAsm.java> 180396ac5  MOV RCX,0x6c65722d7466656c (GhidraScript)  
+INFO  DumpAsm.java> 180396acf  MOV qword ptr [RSP + RAX*0x1 + 0x11980],RCX (GhidraScript)  
+INFO  DumpAsm.java> 180396ad7  MOV RCX,0x6275632e63696c (GhidraScript)  
+INFO  DumpAsm.java> 180396ae1  MOV qword ptr [RSP + RAX*0x1 + 0x11987],RCX (GhidraScript)  
+INFO  DumpAsm.java> 180396ae9  ADD qword ptr [RSP + 0x11a80],0xe (GhidraScript)  
+INFO  DumpAsm.java> 180396af2  LEA RDX,[RSP + 0x11980] (GhidraScript)  
+INFO  DumpAsm.java> 180396afa  MOV R8D,0x108 (GhidraScript)  
+INFO  DumpAsm.java> 180396b00  MOV RCX,RDI (GhidraScript)  
+INFO  DumpAsm.java> 180396b03  CALL 0x1804d9c30 (GhidraScript)  
+INFO  DumpAsm.java> 180396b08  MOV RAX,qword ptr [RSP + 0x128] (GhidraScript)  
+INFO  DumpAsm.java> 180396b10  MOV qword ptr [RSP + 0x1328],RDI (GhidraScript)  
+INFO  DumpAsm.java> 180396b18  MOV qword ptr [RSP + 0x1330],RAX (GhidraScript)  
+INFO  DumpAsm.java> 180396b20  LEA RDX,[RSP + 0x1328] (GhidraScript)  
+INFO  DumpAsm.java> 180396b28  MOV RCX,RBX (GhidraScript)  
+INFO  DumpAsm.java> 180396b2b  XOR R8D,R8D (GhidraScript)  
+INFO  DumpAsm.java> 180396b2e  CALL 0x180392ea0 (GhidraScript)  
+INFO  DumpAsm.java> 180396b33  MOV R12D,dword ptr [RSI + 0x498] (GhidraScript)  
+INFO  DumpAsm.java> 180396b3a  MOV RBX,qword ptr [RSI + 0x443820] (GhidraScript)  
+INFO  DumpAsm.java> 180396b41  LEA RCX,[RSP + 0x15e98] (GhidraScript)  
+INFO  DumpAsm.java> 180396b49  LEA RDX,[RSP + 0x130] (GhidraScript)  
+INFO  DumpAsm.java> 180396b51  MOV R8D,0x108 (GhidraScript)  
+INFO  DumpAsm.java> 180396b57  CALL 0x1804d9c30 (GhidraScript)  
+INFO  DumpAsm.java> 180396b5c  MOV RAX,qword ptr [RSP + 0x15f98] (GhidraScript)  
+INFO  DumpAsm.java> 180396b64  LEA RCX,[RAX + -0xf1] (GhidraScript)  
+INFO  DumpAsm.java> 180396b6b  CMP RCX,-0x101 (GhidraScript)  
+INFO  DumpAsm.java> 180396b72  JBE 0x1803a2e6e (GhidraScript)  
+INFO  DumpAsm.java> 180396b78  IMUL RCX,R12,0x640c0 (GhidraScript)  
+INFO  DumpAsm.java> 180396b7f  ADD RBX,RCX (GhidraScript)  
+INFO  DumpAsm.java> 180396b82  VMOVUPS XMM0,xmmword ptr [0x180521fb7] (GhidraScript)  
+INFO  DumpAsm.java> 180396b8a  VMOVUPS xmmword ptr [RSP + RAX*0x1 + 0x15e98],XMM0 (GhidraScript)  
+INFO  DumpAsm.java> 180396b93  ADD qword ptr [RSP + 0x15f98],0xf (GhidraScript)  
+INFO  DumpAsm.java> 180396b9c  LEA RDX,[RSP + 0x15e98] (GhidraScript)  
+INFO  DumpAsm.java> 180396ba4  MOV R8D,0x108 (GhidraScript)  
+INFO  DumpAsm.java> 180396baa  MOV RCX,RDI (GhidraScript)  
+INFO  DumpAsm.java> 180396bad  CALL 0x1804d9c30 (GhidraScript)  
+INFO  DumpAsm.java> 180396bb2  MOV RAX,qword ptr [RSP + 0x128] (GhidraScript)  
+INFO  DumpAsm.java> 180396bba  MOV qword ptr [RSP + 0x1318],RDI (GhidraScript)  
+INFO  DumpAsm.java> 180396bc2  MOV qword ptr [RSP + 0x1320],RAX (GhidraScript)  
+INFO  DumpAsm.java> 180396bca  LEA RDX,[RSP + 0x1318] (GhidraScript)  
+INFO  DumpAsm.java> 180396bd2  MOV RCX,RBX (GhidraScript)  
+INFO  DumpAsm.java> 180396bd5  XOR R8D,R8D (GhidraScript)  
+INFO  DumpAsm.java> 180396bd8  CALL 0x180392ea0 (GhidraScript)  
+INFO  DumpAsm.java> 180396bdd  MOV R12D,dword ptr [RSI + 0x49c] (GhidraScript)  
+INFO  DumpAsm.java> 180396be4  MOV RBX,qword ptr [RSI + 0x443820] (GhidraScript)  
+INFO  DumpAsm.java> 180396beb  LEA RCX,[RSP + 0x11878] (GhidraScript)  
+INFO  DumpAsm.java> 180396bf3  LEA RDX,[RSP + 0x130] (GhidraScript)  
+INFO  DumpAsm.java> 180396bfb  MOV R8D,0x108 (GhidraScript)  
+INFO  DumpAsm.java> 180396c01  CALL 0x1804d9c30 (GhidraScript)  
+INFO  DumpAsm.java> 180396c06  MOV RAX,qword ptr [RSP + 0x11978] (GhidraScript)  
+INFO  DumpAsm.java> 180396c0e  LEA RCX,[RAX + -0xf4] (GhidraScript)  
+INFO  DumpAsm.java> 180396c15  CMP RCX,-0x101 (GhidraScript)  
+INFO  DumpAsm.java> 180396c1c  JBE 0x1803a2e6e (GhidraScript)  
+INFO  DumpAsm.java> 180396c22  IMUL RCX,R12,0x640c0 (GhidraScript)  
+INFO  DumpAsm.java> 180396c29  ADD RBX,RCX (GhidraScript)  
+INFO  DumpAsm.java> 180396c2c  MOV RCX,0x7463616669747261 (GhidraScript)  
+INFO  DumpAsm.java> 180396c36  MOV qword ptr [RSP + RAX*0x1 + 0x11878],RCX (GhidraScript)  
+INFO  DumpAsm.java> 180396c3e  MOV RCX,0x6275632e746361 (GhidraScript)  
+INFO  DumpAsm.java> 180396c48  MOV qword ptr [RSP + RAX*0x1 + 0x1187d],RCX (GhidraScript)  
+INFO  DumpAsm.java> 180396c50  ADD qword ptr [RSP + 0x11978],0xc (GhidraScript)  
+INFO  DumpAsm.java> 180396c59  LEA RDX,[RSP + 0x11878] (GhidraScript)  
+INFO  DumpAsm.java> 180396c61  MOV R8D,0x108 (GhidraScript)  
+INFO  DumpAsm.java> 180396c67  MOV RCX,RDI (GhidraScript)  
+INFO  DumpAsm.java> 180396c6a  CALL 0x1804d9c30 (GhidraScript)  
+INFO  DumpAsm.java> 180396c6f  MOV RAX,qword ptr [RSP + 0x128] (GhidraScript)  
+INFO  DumpAsm.java> 180396c77  MOV qword ptr [RSP + 0x1308],RDI (GhidraScript)  
+INFO  DumpAsm.java> 180396c7f  MOV qword ptr [RSP + 0x1310],RAX (GhidraScript)  
+INFO  DumpAsm.java> 180396c87  LEA RDX,[RSP + 0x1308] (GhidraScript)  
+INFO  DumpAsm.java> 180396c8f  MOV RCX,RBX (GhidraScript)  
+INFO  DumpAsm.java> 180396c92  XOR R8D,R8D (GhidraScript)  
+INFO  DumpAsm.java> 180396c95  CALL 0x180392ea0 (GhidraScript)  
+INFO  DumpAsm.java> 180396c9a  MOV R12D,dword ptr [RSI + 0x4a0] (GhidraScript)  
+INFO  DumpAsm.java> 180396ca1  MOV RBX,qword ptr [RSI + 0x443820] (GhidraScript)  
+INFO  DumpAsm.java> 180396ca8  LEA RCX,[RSP + 0x11770] (GhidraScript)  
+INFO  DumpAsm.java> 180396cb0  LEA RDX,[RSP + 0x130] (GhidraScript)  
+INFO  DumpAsm.java> 180396cb8  MOV R8D,0x108 (GhidraScript)  
+INFO  DumpAsm.java> 180396cbe  CALL 0x1804d9c30 (GhidraScript)  
+INFO  DumpAsm.java> 180396cc3  MOV RAX,qword ptr [RSP + 0x11870] (GhidraScript)  
+INFO  DumpAsm.java> 180396ccb  LEA RCX,[RAX + -0xf7] (GhidraScript)  
+INFO  DumpAsm.java> 180396cd2  CMP RCX,-0x101 (GhidraScript)  
+INFO  DumpAsm.java> 180396cd9  JBE 0x1803a2e6e (GhidraScript)  
+INFO  DumpAsm.java> 180396cdf  IMUL RCX,R12,0x640c0 (GhidraScript)  
+INFO  DumpAsm.java> 180396ce6  ADD RBX,RCX (GhidraScript)  
+INFO  DumpAsm.java> 180396ce9  MOV RCX,0x75632e6863756f70 (GhidraScript)  
+INFO  DumpAsm.java> 180396cf3  MOV qword ptr [RSP + RAX*0x1 + 0x11770],RCX (GhidraScript)  
+INFO  DumpAsm.java> 180396cfb  MOV word ptr [RSP + RAX*0x1 + 0x11778],0x62 (GhidraScript)  
+INFO  DumpAsm.java> 180396d05  ADD qword ptr [RSP + 0x11870],0x9 (GhidraScript)  
+INFO  DumpAsm.java> 180396d0e  LEA RDX,[RSP + 0x11770] (GhidraScript)  
+INFO  DumpAsm.java> 180396d16  MOV R8D,0x108 (GhidraScript)  
+INFO  DumpAsm.java> 180396d1c  MOV RCX,RDI (GhidraScript)  
+INFO  DumpAsm.java> 180396d1f  CALL 0x1804d9c30 (GhidraScript)  
+INFO  DumpAsm.java> 180396d24  MOV RAX,qword ptr [RSP + 0x128] (GhidraScript)  
+INFO  DumpAsm.java> 180396d2c  MOV qword ptr [RSP + 0x12f8],RDI (GhidraScript)  
+INFO  DumpAsm.java> 180396d34  MOV qword ptr [RSP + 0x1300],RAX (GhidraScript)  
+INFO  DumpAsm.java> 180396d3c  LEA RDX,[RSP + 0x12f8] (GhidraScript)  
+INFO  DumpAsm.java> 180396d44  MOV RCX,RBX (GhidraScript)  
+INFO  DumpAsm.java> 180396d47  XOR R8D,R8D (GhidraScript)  
+INFO  DumpAsm.java> 180396d4a  CALL 0x180392ea0 (GhidraScript)  
+INFO  DumpAsm.java> 180396d4f  MOV R12D,dword ptr [RSI + 0x4a4] (GhidraScript)  
+INFO  DumpAsm.java> 180396d56  MOV RBX,qword ptr [RSI + 0x443820] (GhidraScript)  
+INFO  DumpAsm.java> 180396d5d  LEA RCX,[RSP + 0x11668] (GhidraScript)  
+INFO  DumpAsm.java> 180396d65  LEA RDX,[RSP + 0x130] (GhidraScript)  
+INFO  DumpAsm.java> 180396d6d  MOV R8D,0x108 (GhidraScript)  
+INFO  DumpAsm.java> 180396d73  CALL 0x1804d9c30 (GhidraScript)  
+INFO  DumpAsm.java> 180396d78  MOV RAX,qword ptr [RSP + 0x11768] (GhidraScript)  
+INFO  DumpAsm.java> 180396d80  LEA RCX,[RAX + -0xf3] (GhidraScript)  
+INFO  DumpAsm.java> 180396d87  CMP RCX,-0x101 (GhidraScript)  
+INFO  DumpAsm.java> 180396d8e  JBE 0x1803a2e6e (GhidraScript)  
+INFO  DumpAsm.java> 180396d94  IMUL RCX,R12,0x640c0 (GhidraScript)  
+INFO  DumpAsm.java> 180396d9b  ADD RBX,RCX (GhidraScript)  
+INFO  DumpAsm.java> 180396d9e  MOV RCX,0x73616c6772756f68 (GhidraScript)  
+INFO  DumpAsm.java> 180396da8  MOV qword ptr [RSP + RAX*0x1 + 0x11668],RCX (GhidraScript)  
+INFO  DumpAsm.java> 180396db0  MOV qword ptr [RSP + RAX*0x1 + 0x1166e],R15 (GhidraScript)  
+INFO  DumpAsm.java> 180396db8  ADD qword ptr [RSP + 0x11768],0xd (GhidraScript)  
+INFO  DumpAsm.java> 180396dc1  LEA RDX,[RSP + 0x11668] (GhidraScript)  
+INFO  DumpAsm.java> 180396dc9  MOV R8D,0x108 (GhidraScript)  
+INFO  DumpAsm.java> 180396dcf  MOV RCX,RDI (GhidraScript)  
+INFO  DumpAsm.java> 180396dd2  CALL 0x1804d9c30 (GhidraScript)  
+INFO  DumpAsm.java> 180396dd7  MOV RAX,qword ptr [RSP + 0x128] (GhidraScript)  
+INFO  DumpAsm.java> 180396ddf  MOV qword ptr [RSP + 0x12e8],RDI (GhidraScript)  
+INFO  DumpAsm.java> 180396de7  MOV qword ptr [RSP + 0x12f0],RAX (GhidraScript)  
+INFO  DumpAsm.java> 180396def  LEA RDX,[RSP + 0x12e8] (GhidraScript)  
+INFO  DumpAsm.java> 180396df7  MOV RCX,RBX (GhidraScript)  
+INFO  DumpAsm.java> 180396dfa  XOR R8D,R8D (GhidraScript)  
+INFO  DumpAsm.java> 180396dfd  CALL 0x180392ea0 (GhidraScript)  
+INFO  DumpAsm.java> 180396e02  MOV R15D,dword ptr [RSI + 0x4a8] (GhidraScript)  
+INFO  DumpAsm.java> 180396e09  MOV RBX,qword ptr [RSI + 0x443820] (GhidraScript)  
+INFO  DumpAsm.java> 180396e10  LEA RCX,[RSP + 0x11560] (GhidraScript)  
+INFO  DumpAsm.java> 180396e18  LEA RDX,[RSP + 0x130] (GhidraScript)  
+INFO  DumpAsm.java> 180396e20  MOV R8D,0x108 (GhidraScript)  
+INFO  DumpAsm.java> 180396e26  CALL 0x1804d9c30 (GhidraScript)  
+INFO  DumpAsm.java> 180396e2b  MOV RAX,qword ptr [RSP + 0x11660] (GhidraScript)  
+INFO  DumpAsm.java> 180396e33  LEA RCX,[RAX + -0xf7] (GhidraScript)  
+INFO  DumpAsm.java> 180396e3a  CMP RCX,-0x101 (GhidraScript)  
+INFO  REPORT: Execute script: RefsTo.java '18019aad0'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\RefsTo.java (HeadlessAnalyzer)  
+INFO  RefsTo.java> ### refs to 18019aad0 (GhidraScript)  
+INFO  RefsTo.java>     180724e08 DATA (GhidraScript)  
+INFO  RefsTo.java>     180545760 DATA (GhidraScript)  
+INFO  RefsTo.java>     18019aa9a UNCONDITIONAL_CALL in FUN_18019aa90 @ 18019aa90 (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  

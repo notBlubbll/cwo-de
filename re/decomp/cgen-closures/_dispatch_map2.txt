@@ -1,0 +1,499 @@
+== inner part tables (bounds + served species) ==
+table 0x180507448  bound=cmp rcx,9  entries=10  served=[0, 1, 2, 3]
+  part  0 -> invoke 0x146220
+  part  1 -> block 0x180146011  NO LEA
+  part  2 -> invoke 0x146450
+  part  3 -> invoke 0x146450
+  part  4 -> block 0x180146011  NO LEA
+  part  5 -> block 0x180146011  NO LEA
+  part  6 -> invoke 0x146660
+  part  7 -> block 0x180146011  NO LEA
+  part  8 -> invoke 0x1466f0
+  part  9 -> invoke 0x1466f0
+table 0x180507380  bound=cmp rcx,9  entries=10  served=[12, 13]
+  part  0 -> invoke 0x147ca0
+  part  1 -> block 0x180146011  NO LEA
+  part  2 -> invoke 0x147ed0
+  part  3 -> invoke 0x147ed0
+  part  4 -> block 0x180146011  NO LEA
+  part  5 -> block 0x180146011  NO LEA
+  part  6 -> invoke 0x1480c0
+  part  7 -> block 0x180146011  NO LEA
+  part  8 -> invoke 0x148150
+  part  9 -> invoke 0x148150
+table 0x180507358  bound=cmp rcx,9  entries=10  served=[8, 9]
+  part  0 -> invoke 0x1481e0
+  part  1 -> block 0x180146011  NO LEA
+  part  2 -> invoke 0x148410
+  part  3 -> invoke 0x148410
+  part  4 -> block 0x180146011  NO LEA
+  part  5 -> block 0x180146011  NO LEA
+  part  6 -> invoke 0x148600
+  part  7 -> block 0x180146011  NO LEA
+  part  8 -> invoke 0x148690
+  part  9 -> invoke 0x148690
+table 0x1805073d0  bound=cmp rcx,9  entries=10  served=[4, 5]
+  part  0 -> invoke 0x1471e0
+  part  1 -> block 0x180146011  NO LEA
+  part  2 -> invoke 0x147410
+  part  3 -> invoke 0x147410
+  part  4 -> block 0x180146011  NO LEA
+  part  5 -> block 0x180146011  NO LEA
+  part  6 -> invoke 0x147620
+  part  7 -> block 0x180146011  NO LEA
+  part  8 -> invoke 0x1476b0
+  part  9 -> invoke 0x1476b0
+table 0x1805073f8  bound=cmp rcx,9  entries=10  served=[14, 15]
+  part  0 -> invoke 0x146d20
+  part  1 -> block 0x180146011  NO LEA
+  part  2 -> invoke 0x146f10
+  part  3 -> invoke 0x146f10
+  part  4 -> block 0x180146011  NO LEA
+  part  5 -> block 0x180146011  NO LEA
+  part  6 -> invoke 0x1470c0
+  part  7 -> block 0x180146011  NO LEA
+  part  8 -> invoke 0x147150
+  part  9 -> invoke 0x147150
+table 0x180507420  bound=cmp rcx,9  entries=10  served=[6, 7]
+  part  0 -> invoke 0x146860
+  part  1 -> block 0x180146011  NO LEA
+  part  2 -> invoke 0x146a50
+  part  3 -> invoke 0x146a50
+  part  4 -> block 0x180146011  NO LEA
+  part  5 -> block 0x180146011  NO LEA
+  part  6 -> invoke 0x146c00
+  part  7 -> block 0x180146011  NO LEA
+  part  8 -> invoke 0x146c90
+  part  9 -> invoke 0x146c90
+table 0x1805073a8  bound=cmp rcx,9  entries=10  served=[10, 11]
+  part  0 -> invoke 0x147740
+  part  1 -> block 0x180146011  NO LEA
+  part  2 -> invoke 0x147970
+  part  3 -> invoke 0x147970
+  part  4 -> block 0x180146011  NO LEA
+  part  5 -> block 0x180146011  NO LEA
+  part  6 -> invoke 0x147b80
+  part  7 -> block 0x180146011  NO LEA
+  part  8 -> invoke 0x147c10
+  part  9 -> invoke 0x147c10
+table 0x1805072e0  bound=cmp rcx,None  entries=10  served=[25, 202]
+  part  0 -> invoke 0x1496e0
+  part  1 -> invoke 0x149640
+  part  2 -> invoke 0x149770
+  part  3 -> invoke 0x149800
+  part  4 -> invoke 0x1499b0
+  part  5 -> invoke 0x1499b0
+  part  6 -> invoke 0x149890
+  part  7 -> block 0x180146011  NO LEA
+  part  8 -> invoke 0x149920
+  part  9 -> invoke 0x149920
+table 0x180507308  bound=cmp rcx,9  entries=10  served=[26]
+  part  0 -> invoke 0x148e90
+  part  1 -> block 0x180146011  NO LEA
+  part  2 -> invoke 0x149020
+  part  3 -> invoke 0x1491b0
+  part  4 -> block 0x180146011  NO LEA
+  part  5 -> block 0x180146011  NO LEA
+  part  6 -> invoke 0x149340
+  part  7 -> block 0x180146011  NO LEA
+  part  8 -> invoke 0x1494d0
+  part  9 -> invoke 0x1494d0
+table 0x180507330  bound=cmp rcx,9  entries=10  served=[16]
+  part  0 -> invoke 0x148720
+  part  1 -> block 0x180146011  NO LEA
+  part  2 -> invoke 0x148930
+  part  3 -> invoke 0x148b50
+  part  4 -> block 0x180146011  NO LEA
+  part  5 -> block 0x180146011  NO LEA
+  part  6 -> invoke 0x148d70
+  part  7 -> block 0x180146011  NO LEA
+  part  8 -> invoke 0x148e00
+  part  9 -> invoke 0x148e00
+table 0x180507258  bound=cmp rcx,9  entries=10  served=[23]
+  part  0 -> invoke 0x14ac50
+  part  1 -> block 0x180146011  NO LEA
+  part  2 -> invoke 0x14ad90
+  part  3 -> invoke 0x14aed0
+  part  4 -> block 0x180146011  NO LEA
+  part  5 -> block 0x180146011  NO LEA
+  part  6 -> invoke 0x14b010
+  part  7 -> block 0x180146011  NO LEA
+  part  8 -> invoke 0x14b150
+  part  9 -> invoke 0x14b150
+table 0x180507280  bound=cmp rcx,11  entries=12  served=[22]
+  part  0 -> invoke 0x14a810
+  part  1 -> block 0x180146011  NO LEA
+  part  2 -> block 0x180146011  NO LEA
+  part  3 -> block 0x180146011  NO LEA
+  part  4 -> block 0x180146011  NO LEA
+  part  5 -> block 0x180146011  NO LEA
+  part  6 -> invoke 0x14aa30
+  part  7 -> block 0x180146011  NO LEA
+  part  8 -> invoke 0x14abc0
+  part  9 -> invoke 0x14abc0
+  part 10 -> invoke 0x14a9a0
+  part 11 -> invoke 0x14a9a0
+table 0x1805072b0  bound=cmp rcx,11  entries=12  served=[24]
+  part  0 -> invoke 0x149ed0
+  part  1 -> block 0x180146011  NO LEA
+  part  2 -> block 0x180146011  NO LEA
+  part  3 -> block 0x180146011  NO LEA
+  part  4 -> block 0x180146011  NO LEA
+  part  5 -> block 0x180146011  NO LEA
+  part  6 -> invoke 0x14a450
+  part  7 -> block 0x180146011  NO LEA
+  part  8 -> invoke 0x14a630
+  part  9 -> invoke 0x14a630
+  part 10 -> invoke 0x14a190
+  part 11 -> invoke 0x14a190
+
+== species -> dispatch shape ==
+species   0 -> part table 0x180507448 (dispatch 0x1801456b5)
+species   1 -> part table 0x180507448 (dispatch 0x1801456b5)
+species   2 -> part table 0x180507448 (dispatch 0x1801456b5)
+species   3 -> part table 0x180507448 (dispatch 0x1801456b5)
+species   4 -> part table 0x1805073d0 (dispatch 0x180145785)
+species   5 -> part table 0x1805073d0 (dispatch 0x180145785)
+species   6 -> part table 0x180507420 (dispatch 0x1801457f7)
+species   7 -> part table 0x180507420 (dispatch 0x1801457f7)
+species   8 -> part table 0x180507358 (dispatch 0x18014574c)
+species   9 -> part table 0x180507358 (dispatch 0x18014574c)
+species  10 -> part table 0x1805073a8 (dispatch 0x180145830)
+species  11 -> part table 0x1805073a8 (dispatch 0x180145830)
+species  12 -> part table 0x180507380 (dispatch 0x180145713)
+species  13 -> part table 0x180507380 (dispatch 0x180145713)
+species  14 -> part table 0x1805073f8 (dispatch 0x1801457be)
+species  15 -> part table 0x1805073f8 (dispatch 0x1801457be)
+species  16 -> part table 0x180507330 (dispatch 0x180145ae3)
+species  17 -> DIRECT block 0x180145abe first vftable 0x18050a0f8 invoke 0x14b500
+species  18 -> DIRECT block 0x180145b54 first vftable 0x18050a058 invoke 0x14b3c0
+species  19 -> DIRECT block 0x1801459f1 first vftable 0x18050a238 invoke 0x14b750
+species  20 -> DIRECT block 0x180145a99 first vftable 0x18050a198 invoke 0x14b640
+species  21 -> DIRECT block 0x180145b1c first vftable 0x180509f18 invoke 0x14b290
+species  22 -> part table 0x180507280 (dispatch 0x180145bfc)
+species  23 -> part table 0x180507258 (dispatch 0x180145b9e)
+species  24 -> part table 0x1805072b0 (dispatch 0x180145c7f)
+species  25 -> part table 0x1805072e0 (dispatch 0x180145869)
+species  26 -> part table 0x180507308 (dispatch 0x180145a60)
+species  27 -> DIRECT block 0x180145bd7 first vftable 0x180509158 invoke 0x149a30
+species  28 -> DIRECT block 0x180145c35 first vftable 0x1805091f8 invoke 0x149ac0
+species  29 -> DIRECT block 0x180145cb8 first vftable 0x180509298 invoke 0x149b50
+species  30 -> DIRECT block 0x180145c5a first vftable 0x180509338 invoke 0x149bd0
+species  31 -> DIRECT block 0x180145a16 first vftable 0x1805093d8 invoke 0x149c50
+species  32 -> DIRECT block 0x180145b79 first vftable 0x180509478 invoke 0x149cd0
+species  33 -> DIRECT block 0x180145cdd first vftable 0x180509518 invoke 0x149d50
+species  34 -> DIRECT block 0x1801459cc first vftable 0x1805095b8 invoke 0x149dd0
+species  35 -> DIRECT block 0x180145a3b first vftable 0x180509658 invoke 0x149e50
+species  36 -> NULL
+species  37 -> NULL
+species  38 -> NULL
+species  39 -> NULL
+species  40 -> NULL
+species  41 -> NULL
+species  42 -> NULL
+species  43 -> NULL
+species  44 -> NULL
+species  45 -> NULL
+species  46 -> NULL
+species  47 -> NULL
+species  48 -> NULL
+species  49 -> NULL
+species  50 -> NULL
+species  51 -> NULL
+species  52 -> NULL
+species  53 -> NULL
+species  54 -> NULL
+species  55 -> NULL
+species  56 -> NULL
+species  57 -> NULL
+species  58 -> NULL
+species  59 -> NULL
+species  60 -> NULL
+species  61 -> NULL
+species  62 -> NULL
+species  63 -> NULL
+species  64 -> NULL
+species  65 -> NULL
+species  66 -> NULL
+species  67 -> NULL
+species  68 -> NULL
+species  69 -> NULL
+species  70 -> NULL
+species  71 -> NULL
+species  72 -> NULL
+species  73 -> NULL
+species  74 -> NULL
+species  75 -> NULL
+species  76 -> NULL
+species  77 -> NULL
+species  78 -> NULL
+species  79 -> NULL
+species  80 -> NULL
+species  81 -> NULL
+species  82 -> NULL
+species  83 -> NULL
+species  84 -> NULL
+species  85 -> NULL
+species  86 -> NULL
+species  87 -> NULL
+species  88 -> NULL
+species  89 -> NULL
+species  90 -> NULL
+species  91 -> NULL
+species  92 -> NULL
+species  93 -> NULL
+species  94 -> NULL
+species  95 -> NULL
+species  96 -> NULL
+species  97 -> NULL
+species  98 -> NULL
+species  99 -> NULL
+species 100 -> NULL
+species 101 -> NULL
+species 102 -> NULL
+species 103 -> NULL
+species 104 -> NULL
+species 105 -> NULL
+species 106 -> NULL
+species 107 -> NULL
+species 108 -> NULL
+species 109 -> NULL
+species 110 -> NULL
+species 111 -> NULL
+species 112 -> NULL
+species 113 -> NULL
+species 114 -> NULL
+species 115 -> NULL
+species 116 -> NULL
+species 117 -> NULL
+species 118 -> NULL
+species 119 -> NULL
+species 120 -> NULL
+species 121 -> NULL
+species 122 -> NULL
+species 123 -> NULL
+species 124 -> NULL
+species 125 -> NULL
+species 126 -> NULL
+species 127 -> NULL
+species 128 -> NULL
+species 129 -> NULL
+species 130 -> DIRECT block 0x1801456ee first vftable 0x180507718 invoke 0x146780
+species 131 -> DIRECT block 0x1801456ee first vftable 0x180507718 invoke 0x146780
+species 132 -> NULL
+species 133 -> NULL
+species 134 -> NULL
+species 135 -> NULL
+species 136 -> NULL
+species 137 -> NULL
+species 138 -> NULL
+species 139 -> NULL
+species 140 -> NULL
+species 141 -> NULL
+species 142 -> NULL
+species 143 -> NULL
+species 144 -> NULL
+species 145 -> NULL
+species 146 -> NULL
+species 147 -> NULL
+species 148 -> NULL
+species 149 -> NULL
+species 150 -> NULL
+species 151 -> NULL
+species 152 -> NULL
+species 153 -> NULL
+species 154 -> NULL
+species 155 -> NULL
+species 156 -> NULL
+species 157 -> NULL
+species 158 -> NULL
+species 159 -> NULL
+species 160 -> NULL
+species 161 -> NULL
+species 162 -> NULL
+species 163 -> NULL
+species 164 -> NULL
+species 165 -> NULL
+species 166 -> NULL
+species 167 -> NULL
+species 168 -> NULL
+species 169 -> NULL
+species 170 -> NULL
+species 171 -> NULL
+species 172 -> NULL
+species 173 -> NULL
+species 174 -> NULL
+species 175 -> NULL
+species 176 -> NULL
+species 177 -> NULL
+species 178 -> NULL
+species 179 -> NULL
+species 180 -> NULL
+species 181 -> NULL
+species 182 -> NULL
+species 183 -> NULL
+species 184 -> NULL
+species 185 -> NULL
+species 186 -> NULL
+species 187 -> NULL
+species 188 -> NULL
+species 189 -> NULL
+species 190 -> NULL
+species 191 -> NULL
+species 192 -> NULL
+species 193 -> NULL
+species 194 -> NULL
+species 195 -> NULL
+species 196 -> NULL
+species 197 -> NULL
+species 198 -> NULL
+species 199 -> NULL
+species 200 -> NULL
+species 201 -> NULL
+species 202 -> part table 0x1805072e0 (dispatch 0x180145869)
+
+== FINAL flat (species, part) -> invoke RVA ==
+s0 p0 -> 146220
+s0 p2 -> 146450
+s0 p3 -> 146450
+s0 p6 -> 146660
+s0 p8 -> 1466f0
+s0 p9 -> 1466f0
+s1 p0 -> 146220
+s1 p2 -> 146450
+s1 p3 -> 146450
+s1 p6 -> 146660
+s1 p8 -> 1466f0
+s1 p9 -> 1466f0
+s2 p0 -> 146220
+s2 p2 -> 146450
+s2 p3 -> 146450
+s2 p6 -> 146660
+s2 p8 -> 1466f0
+s2 p9 -> 1466f0
+s3 p0 -> 146220
+s3 p2 -> 146450
+s3 p3 -> 146450
+s3 p6 -> 146660
+s3 p8 -> 1466f0
+s3 p9 -> 1466f0
+s4 p0 -> 1471e0
+s4 p2 -> 147410
+s4 p3 -> 147410
+s4 p6 -> 147620
+s4 p8 -> 1476b0
+s4 p9 -> 1476b0
+s5 p0 -> 1471e0
+s5 p2 -> 147410
+s5 p3 -> 147410
+s5 p6 -> 147620
+s5 p8 -> 1476b0
+s5 p9 -> 1476b0
+s6 p0 -> 146860
+s6 p2 -> 146a50
+s6 p3 -> 146a50
+s6 p6 -> 146c00
+s6 p8 -> 146c90
+s6 p9 -> 146c90
+s7 p0 -> 146860
+s7 p2 -> 146a50
+s7 p3 -> 146a50
+s7 p6 -> 146c00
+s7 p8 -> 146c90
+s7 p9 -> 146c90
+s8 p0 -> 1481e0
+s8 p2 -> 148410
+s8 p3 -> 148410
+s8 p6 -> 148600
+s8 p8 -> 148690
+s8 p9 -> 148690
+s9 p0 -> 1481e0
+s9 p2 -> 148410
+s9 p3 -> 148410
+s9 p6 -> 148600
+s9 p8 -> 148690
+s9 p9 -> 148690
+s10 p0 -> 147740
+s10 p2 -> 147970
+s10 p3 -> 147970
+s10 p6 -> 147b80
+s10 p8 -> 147c10
+s10 p9 -> 147c10
+s11 p0 -> 147740
+s11 p2 -> 147970
+s11 p3 -> 147970
+s11 p6 -> 147b80
+s11 p8 -> 147c10
+s11 p9 -> 147c10
+s12 p0 -> 147ca0
+s12 p2 -> 147ed0
+s12 p3 -> 147ed0
+s12 p6 -> 1480c0
+s12 p8 -> 148150
+s12 p9 -> 148150
+s13 p0 -> 147ca0
+s13 p2 -> 147ed0
+s13 p3 -> 147ed0
+s13 p6 -> 1480c0
+s13 p8 -> 148150
+s13 p9 -> 148150
+s14 p0 -> 146d20
+s14 p2 -> 146f10
+s14 p3 -> 146f10
+s14 p6 -> 1470c0
+s14 p8 -> 147150
+s14 p9 -> 147150
+s15 p0 -> 146d20
+s15 p2 -> 146f10
+s15 p3 -> 146f10
+s15 p6 -> 1470c0
+s15 p8 -> 147150
+s15 p9 -> 147150
+s16 p0 -> 148720
+s16 p2 -> 148930
+s16 p3 -> 148b50
+s16 p6 -> 148d70
+s16 p8 -> 148e00
+s16 p9 -> 148e00
+s22 p0 -> 14a810
+s22 p6 -> 14aa30
+s22 p8 -> 14abc0
+s22 p9 -> 14abc0
+s22 p10 -> 14a9a0
+s22 p11 -> 14a9a0
+s23 p0 -> 14ac50
+s23 p2 -> 14ad90
+s23 p3 -> 14aed0
+s23 p6 -> 14b010
+s23 p8 -> 14b150
+s23 p9 -> 14b150
+s24 p0 -> 149ed0
+s24 p6 -> 14a450
+s24 p8 -> 14a630
+s24 p9 -> 14a630
+s24 p10 -> 14a190
+s24 p11 -> 14a190
+s25 p0 -> 1496e0
+s25 p1 -> 149640
+s25 p2 -> 149770
+s25 p3 -> 149800
+s25 p4 -> 1499b0
+s25 p5 -> 1499b0
+s25 p6 -> 149890
+s25 p8 -> 149920
+s25 p9 -> 149920
+s26 p0 -> 148e90
+s26 p2 -> 149020
+s26 p3 -> 1491b0
+s26 p6 -> 149340
+s26 p8 -> 1494d0
+s26 p9 -> 1494d0
+s202 p0 -> 1496e0
+s202 p1 -> 149640
+s202 p2 -> 149770
+s202 p3 -> 149800
+s202 p4 -> 1499b0
+s202 p5 -> 1499b0
+s202 p6 -> 149890
+s202 p8 -> 149920
+s202 p9 -> 149920

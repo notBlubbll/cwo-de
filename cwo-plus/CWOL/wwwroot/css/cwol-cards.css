@@ -1,0 +1,17 @@
+#root #ov-pos-card{position:fixed;left:8px;top:8px;z-index:9999;background:rgba(10,21,38,.55);border:3px solid #f2f8ff;border-radius:12px;padding:6px 10px;font-family:"CWO Small",monospace;white-space:nowrap}
+#root #ov-fr-card{position:fixed;left:50%;transform:translateX(-50%);top:8px;z-index:9999;background:rgba(10,21,38,.55);border:3px solid #f2f8ff;border-radius:12px;padding:10px 14px;max-width:520px;font-family:"CWO Small",monospace}
+#root>.Chitchatter,#root>div:first-child{position:fixed !important;left:8px !important;bottom:8px !important;width:420px !important;height:500px !important;max-height:500px !important;z-index:1}
+#root #ov-chat-chip{position:fixed;left:auto;right:8px;top:8px;bottom:auto;z-index:9999;background:rgba(10,21,38,.55);border:3px solid #f2f8ff;border-radius:12px;padding:6px 10px;font-family:"CWO Cube",monospace;font-size:18px;color:#fff;text-transform:uppercase;letter-spacing:.04em}
+#root .ovt{font-family:"CWO Cube",monospace;font-size:20px;color:#fff;text-transform:uppercase;letter-spacing:.04em;text-shadow:-2px 0 0 #000,2px 0 0 #000,0 -2px 0 #000,0 2px 0 #000,-2px -2px 0 #000,2px 2px 0 #000,-2px 2px 0 #000,2px -2px 0 #000}
+#root #ov-xyz{color:#fff;font-size:26px;font-family:"CWO Small",monospace;text-shadow:-2px 0 0 #000,2px 0 0 #000,0 -2px 0 #000,0 2px 0 #000,-2px -2px 0 #000,2px 2px 0 #000,-2px 2px 0 #000,2px -2px 0 #000}
+#root .ovrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:4px}
+#root .ovrow span{font-size:16px;color:#a0b9d6;font-family:"CWO Small",monospace}
+/* peer-list drawer has no business in the overlay (friends bar covers presence) */
+#root [class*=MuiDrawer-paper]{display:none !important}
+/* hidden fullscreen modal backdrops + backdrop-filters force the compositor
+   opaque (whole surface goes black) — remove them entirely */
+#root [class*=MuiModal-hidden]{display:none !important}
+#root [class*=MuiBackdrop-root]{display:none !important;backdrop-filter:none !important}
+#root *{backdrop-filter:none !important}
+/* force-open the collapsed room panel (hashed class + inline display:none change per build) */
+#root div[class*=Room]>div:first-child>div[style]{display:block !important}

@@ -1,0 +1,74 @@
+﻿INFO  Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences (Preferences)  
+INFO  Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (15929 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (41649 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 58 extension points (18 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025 (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025 (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+DisasmFunc.java:22: error: cannot find symbol
+            InstructionIterator it = getInstructions(f.getEntryPoint(), true);
+                                     ^
+  symbol:   method getInstructions(ghidra.program.model.address.Address,boolean)
+  location: class DisasmFunc
+skipping C:\Users\User\Desktop\EXPERIMENTS\CWO\re\broken-scripts\DisasmFunc.java
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\VTableDump.java (HeadlessAnalyzer)  
+INFO  VTableDump.java> slot 0 @ 180503828 -> 1801274f0  FUN_1801274f0  size=2165 (GhidraScript)  
+INFO  VTableDump.java> slot 1 @ 180503830 -> 00000000  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 2 @ 180503838 -> 180127d90  FUN_180127d90  size=80 (GhidraScript)  
+INFO  VTableDump.java> slot 3 @ 180503840 -> 180127de0  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 4 @ 180503848 -> 180127e20  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 5 @ 180503850 -> 00000000  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 6 @ 180503858 -> 00000000  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 7 @ 180503860 -> ffc243a7ffc243ac  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 8 @ 180503868 -> ffc243c0ffc243c3  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 9 @ 180503870 -> 4090000000000000  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 10 @ 180503878 -> 41efffff7fe00000  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 11 @ 180503880 -> 435f5453414c5f59  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 12 @ 180503888 -> 5245544341524148  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 13 @ 180503890 -> 4c5f59414c4c4f57  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 14 @ 180503898 -> 524148435f545341  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 15 @ 1805038a0 -> 6d75646873617263  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 16 @ 1805038a8 -> 00007370  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 17 @ 1805038b0 -> 1805396e5  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 18 @ 1805038b8 -> 18053637f  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 19 @ 1805038c0 -> 180537f30  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 20 @ 1805038c8 -> 180537f23  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 21 @ 1805038d0 -> 18053741f  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 22 @ 1805038d8 -> 180537414  (no function) (GhidraScript)  
+INFO  VTableDump.java> slot 23 @ 1805038e0 -> 180503910  (no function) (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  

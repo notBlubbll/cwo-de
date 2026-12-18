@@ -1,0 +1,59 @@
+2026-11-28 16:04:55 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-28 16:04:55 INFO  (LoggingInitialization) Using log file: stringhunt-proc4.log  
+2026-11-28 16:04:55 INFO  (Preferences) Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences  
+2026-11-28 16:04:55 INFO  (Preferences) Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences  
+2026-11-28 16:04:55 INFO  (ClassSearcher) Searching for classes...  
+2026-11-28 16:04:58 INFO  (ClassSearcher) Class search complete (3642 ms)  
+2026-11-28 16:04:59 INFO  (SSLContextInitializer) Initializing SSL Context  
+2026-11-28 16:04:59 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-28 16:04:59 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-28 16:04:59 INFO  (ApplicationTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-28 16:05:00 INFO  (AnalyzeHeadless) Headless startup complete (8231 ms)  
+2026-11-28 16:05:00 INFO  (ClassSearcher) Class searcher loaded 58 extension points (18 false positives)  
+2026-11-28 16:05:01 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts  
+2026-11-28 16:05:01 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-28 16:05:01 INFO  (HeadlessAnalyzer) Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025  
+2026-11-28 16:05:01 INFO  (HeadlessProject) Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025  
+2026-11-28 16:05:14 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /cubeworld-avx2.dll  
+2026-11-28 16:05:27 INFO  (HeadlessAnalyzer) SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\StringHunt.java  
+2026-11-28 16:05:28 INFO  (GhidraScript) StringHunt.java> ### STR @ 180538c08 len=9 : Too large  
+2026-11-28 16:05:28 INFO  (GhidraScript) StringHunt.java>     ref from 1800336aa in FUN_180033520 @ 180033520 size=562  
+2026-11-28 16:05:28 INFO  (GhidraScript) StringHunt.java> ### STR @ 18053c0ef len=14 : icon-elite.cub  
+2026-11-28 16:05:28 INFO  (GhidraScript) StringHunt.java>     ref from 180514258 (no containing function)  
+2026-11-28 16:05:28 INFO  (GhidraScript) StringHunt.java> ### STR @ 18053e4c9 len=21 : sprites/small8x12.tga  
+2026-11-28 16:05:28 INFO  (GhidraScript) StringHunt.java>     ref from 18014c609 in FUN_18014c390 @ 18014c390 size=3875  
+2026-11-28 16:05:28 INFO  (GhidraScript) StringHunt.java> ### STR @ 1805453c5 len=75 : The GPU's maximum Vulkan buffer allocation is too small for terrain meshes.  
+2026-11-28 16:05:28 INFO  (GhidraScript) StringHunt.java>     ref from 180272118 in FUN_18026de90 @ 18026de90 size=17258  
+2026-11-28 16:05:28 INFO  (GhidraScript) StringHunt.java> ### STR @ 1805457c1 len=79 : Vulkan driver returned a graphics-device count larger than the supplied buffer.  
+2026-11-28 16:05:28 INFO  (GhidraScript) StringHunt.java>     ref from 18029a495 in FUN_180299c70 @ 180299c70 size=2300  
+2026-11-28 16:05:28 INFO  (GhidraScript) StringHunt.java> ### STR @ 180549108 len=48 : could not load boss music sounds/music/boss.mp3\n  
+2026-11-28 16:05:28 INFO  (GhidraScript) StringHunt.java>     ref from 1801558f1 in FUN_1801557d0 @ 1801557d0 size=3647  
+2026-11-28 16:05:28 INFO  (GhidraScript) StringHunt.java> ### STR @ 18054a12b len=120 : [WASAPI] Not using IAudioClient3 because the desired period size is larger than the maximum supported by IAudioClient3.\n  
+2026-11-28 16:05:28 INFO  (GhidraScript) StringHunt.java>     ref from 18007a9e7 in FUN_18007a080 @ 18007a080 size=3203  
+2026-11-28 16:05:28 INFO  (GhidraScript) StringHunt.java> # scanned defined data items: 45128  hits: 7  
+2026-11-28 16:05:28 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /cubeworld-avx2.dll  

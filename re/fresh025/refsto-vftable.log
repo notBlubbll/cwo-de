@@ -1,0 +1,58 @@
+2026-11-28 16:15:16 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-28 16:15:16 INFO  (LoggingInitialization) Using log file: refsto-vftable.log  
+2026-11-28 16:15:16 INFO  (Preferences) Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences  
+2026-11-28 16:15:16 INFO  (Preferences) Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences  
+2026-11-28 16:15:16 INFO  (ClassSearcher) Searching for classes...  
+2026-11-28 16:15:19 INFO  (ClassSearcher) Class search complete (2749 ms)  
+2026-11-28 16:15:19 INFO  (SSLContextInitializer) Initializing SSL Context  
+2026-11-28 16:15:19 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-28 16:15:20 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-28 16:15:20 INFO  (ApplicationTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-28 16:15:20 INFO  (AnalyzeHeadless) Headless startup complete (6695 ms)  
+2026-11-28 16:15:20 INFO  (ClassSearcher) Class searcher loaded 58 extension points (18 false positives)  
+2026-11-28 16:15:21 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts  
+2026-11-28 16:15:21 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-28 16:15:21 INFO  (HeadlessAnalyzer) Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025  
+2026-11-28 16:15:21 INFO  (HeadlessProject) Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025  
+2026-11-28 16:15:30 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /cubeworld-avx2.dll  
+2026-11-28 16:15:42 INFO  (HeadlessAnalyzer) SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\RefsToAddr.java  
+2026-11-28 16:15:42 INFO  (GhidraScript) RefsToAddr.java> === refs to 180507478 : 6 ===  
+2026-11-28 16:15:42 INFO  (GhidraScript) RefsToAddr.java>   from 180145d2c in FUN_180145690 @ 180145690 size=2893  
+2026-11-28 16:15:42 INFO  (GhidraScript) RefsToAddr.java>   from 1801461d3 in FUN_180145690 @ 180145690 size=2893  
+2026-11-28 16:15:42 INFO  (GhidraScript) RefsToAddr.java>   from 1801461e3 in FUN_1801461e0 @ 1801461e0 size=30  
+2026-11-28 16:15:42 INFO  (GhidraScript) RefsToAddr.java>   from 1801461ea in FUN_1801461e0 @ 1801461e0 size=30  
+2026-11-28 16:15:42 INFO  (GhidraScript) RefsToAddr.java>   from 180146203 in FUN_180146200 @ 180146200 size=30  
+2026-11-28 16:15:42 INFO  (GhidraScript) RefsToAddr.java>   from 18014620a in FUN_180146200 @ 180146200 size=30  
+2026-11-28 16:15:42 INFO  (GhidraScript) RefsToAddr.java> === refs to 180507538 : 6 ===  
+2026-11-28 16:15:42 INFO  (GhidraScript) RefsToAddr.java>   from 1801456e2 in FUN_180145690 @ 180145690 size=2893  
+2026-11-28 16:15:42 INFO  (GhidraScript) RefsToAddr.java>   from 1801461d3 in FUN_180145690 @ 180145690 size=2893  
+2026-11-28 16:15:42 INFO  (GhidraScript) RefsToAddr.java>   from 180146413 in FUN_180146410 @ 180146410 size=30  
+2026-11-28 16:15:42 INFO  (GhidraScript) RefsToAddr.java>   from 18014641a in FUN_180146410 @ 180146410 size=30  
+2026-11-28 16:15:42 INFO  (GhidraScript) RefsToAddr.java>   from 180146433 in FUN_180146430 @ 180146430 size=30  
+2026-11-28 16:15:42 INFO  (GhidraScript) RefsToAddr.java>   from 18014643a in FUN_180146430 @ 180146430 size=30  
+2026-11-28 16:15:42 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /cubeworld-avx2.dll  

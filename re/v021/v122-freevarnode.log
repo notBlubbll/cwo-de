@@ -1,0 +1,414 @@
+INFO  Using log config file: jar:file:/C:/Tools/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (2054 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Loaded 70 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 110 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (4692 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-v122 (HeadlessAnalyzer)  
+INFO  Creating project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-v122 (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-v122 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///C:/Users/User/Desktop/EXPERIMENTS/CWO/re/v021/cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:clangwindows (ProgramLoader)  
+INFO  Using Library Search Path: [., C:\WINDOWS\SysWOW64, C:\Program Files\Java\jdk-25\bin, C:\WINDOWS\Sun\Java\bin, C:\WINDOWS\system32, C:\WINDOWS, C:\Program Files\dotnet, C:\Program Files\Common Files\Oracle\Java\javapath, C:\Program Files (x86)\Common Files\Oracle\Java\java8path, C:\Program Files (x86)\Common Files\Oracle\Java\javapath, C:\WINDOWS\System32\Wbem, C:\WINDOWS\System32\WindowsPowerShell\v1.0, C:\WINDOWS\System32\OpenSSH, C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common, C:\Program Files\Microsoft SQL Server\170\Tools\Binn, C:\Gradle\bin, C:\Program Files\PyManager, C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn, C:\Program Files (x86)\Microsoft SQL Server\170\Tools\Binn, C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\180\Tools\Binn, C:\Program Files\Microsoft SQL Server\170\DTS\Binn, C:\Program Files\Git\cmd, C:\Program Files\Git\mingw64\bin, C:\Program Files\Git\usr\bin, C:\Program Files\PuTTY, C:\Users\User\.wasmer\bin, C:\Users\User\.wasmer\globals\wapm_packages\.bin, C:\Program Files\nodejs, C:\Program Files (x86)\ZeroTier\One, C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit, C:\Program Files\Cloudflare\Cloudflare WARP, C:\Program Files\Tailscale, C:\Program Files (x86)\AOMEI Partition Assistant, C:\Program Files\PowerShell\7\, C:\Program Files\dotnet\, C:\Program Files\Process Lasso\, C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\, C:\Users\User\.cargo\bin, C:\Users\User\AppData\Local\Programs\muse, C:\Users\User\scoop\shims, C:\Users\User\AppData\Local\pnpm, C:\Users\User\AppData\Local\Microsoft\WindowsApps, C:\Users\User\.dotnet\tools, C:\Users\User\AppData\Roaming\npm, C:\Program Files\Airshipper, C:\Users\User\AppData\Local\Programs\Microsoft VS Code\bin, C:\Users\User\AppData\Local\Programs\Ollama, C:\Users\User\.bun\bin, C:\Users\User\psmux, C:\Users\User\AppData\Local\devin\cli\bin, C:\Users\User\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim] (ProgramLoader)  
+INFO  TLS callbacks at 18052ec98 (TLSDirectory)  
+INFO  TLS callbacks at 18011e640 (TLSDirectory)  
+WARN  Invalid or missing function at 18013f0f0 (ExportDataDirectory)  
+INFO  TLS callbacks at 254a29fc8 (TLSDirectory)  
+INFO  TLS callbacks at 29a271bf0 (TLSDirectory)  
+WARN  Invalid or missing function at 1800a0bb4 (ExportDataDirectory)  
+WARN  Invalid or missing function at 18004e7c0 (ExportDataDirectory)  
+INFO  Additional info:
+Loading file:///C:/Users/User/Desktop/EXPERIMENTS/CWO/re/v021/cubeworld-avx2.dll?MD5=2eb26ceb570891520e7f859e5727abdf...
+------------------------------------------------
+
+Searching 46 paths for library API-MS-WIN-CRT-ENVIRONMENT-L1-1-0.DLL...
+Loading file:///C:/Program Files/Java/jdk-25/bin/api-ms-win-crt-environment-l1-1-0.dll?MD5=4b2639aa215141a968dddefb30e5e21d...
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-environment-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library API-MS-WIN-CRT-FILESYSTEM-L1-1-0.DLL...
+Loading file:///C:/Program Files/Java/jdk-25/bin/api-ms-win-crt-filesystem-l1-1-0.dll?MD5=2708aaf92c87e569b312556e51fb11f8...
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-filesystem-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library API-MS-WIN-CRT-HEAP-L1-1-0.DLL...
+Loading file:///C:/Program Files/Java/jdk-25/bin/api-ms-win-crt-heap-l1-1-0.dll?MD5=011cf908bfb96ebe4f6dae19820b1c9f...
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-heap-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library API-MS-WIN-CRT-LOCALE-L1-1-0.DLL...
+Loading file:///C:/Program Files/Java/jdk-25/bin/api-ms-win-crt-locale-l1-1-0.dll?MD5=b86b2d5160adc92730398286e29f6a39...
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-locale-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library API-MS-WIN-CRT-MATH-L1-1-0.DLL...
+Loading file:///C:/Program Files/Java/jdk-25/bin/api-ms-win-crt-math-l1-1-0.dll?MD5=41f4e348b750a18e8599a756021f947a...
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-math-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library API-MS-WIN-CRT-RUNTIME-L1-1-0.DLL...
+Loading file:///C:/Program Files/Java/jdk-25/bin/api-ms-win-crt-runtime-l1-1-0.dll?MD5=7307d9479d874ec7df299f497c0b03f3...
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-runtime-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library API-MS-WIN-CRT-STDIO-L1-1-0.DLL...
+Loading file:///C:/Program Files/Java/jdk-25/bin/api-ms-win-crt-stdio-l1-1-0.dll?MD5=a3ac58404a0ceed624f9a18d0a65852b...
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-stdio-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library API-MS-WIN-CRT-STRING-L1-1-0.DLL...
+Loading file:///C:/Program Files/Java/jdk-25/bin/api-ms-win-crt-string-l1-1-0.dll?MD5=38f92437d012a0f6ad6e435dfaed6cea...
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-string-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library API-MS-WIN-CRT-TIME-L1-1-0.DLL...
+Loading file:///C:/Program Files/Java/jdk-25/bin/api-ms-win-crt-time-l1-1-0.dll?MD5=d709d32a2744df53af5fb8a50c85a32f...
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-time-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library API-MS-WIN-CRT-UTILITY-L1-1-0.DLL...
+Loading file:///C:/Program Files/Java/jdk-25/bin/api-ms-win-crt-utility-l1-1-0.dll?MD5=cc741d481aea80559546da3464b01ce0...
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-utility-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library BCRYPT.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/bcrypt.dll
+Loading file:///C:/Windows/System32/bcrypt.dll?MD5=cab906bbb1fade4d13fb0f5ee14a4548...
+[bcrypt.dll]: failed to create WEVTResource at 1800254d0: Failed to resolve data length for WEVTResource
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\bcrypt.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library CRYPT32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/crypt32.dll
+Loading file:///C:/Windows/System32/crypt32.dll?MD5=ed8a2e8444b1f0619284a23079d8aede...
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\crypt32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library DBGHELP.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/dbghelp.dll
+Loading file:///C:/Windows/System32/dbghelp.dll?MD5=419fd01aeca981023fbdb83b63647ea2...
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\dbghelp.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library KERNEL32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/kernel32.dll
+Loading file:///C:/Windows/System32/kernel32.dll?MD5=52975f78c458caa5a29563b0852253b1...
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\kernel32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library LIBCRYPTO-3-X64.DLL...
+Loading file:///C:/Program Files/Git/mingw64/bin/libcrypto-3-x64.dll?MD5=696340c2ee29da63757e2182510f2f8f...
+NOTE: Section '.debug' has SizeOfRawData (0x9c) that is not a multiple of the file alignment (0x200)
+NOTE: Section '.debug' exceeds file length...truncating aligned SizeOfRawData from 512 to 156
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\libcrypto-3-x64.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library LIBSSL-3-X64.DLL...
+Loading file:///C:/Program Files/Git/mingw64/bin/libssl-3-x64.dll?MD5=20906dd2778d5e21a774b1774867914f...
+NOTE: Section '.debug' has SizeOfRawData (0x9c) that is not a multiple of the file alignment (0x200)
+NOTE: Section '.debug' exceeds file length...truncating aligned SizeOfRawData from 512 to 156
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\libssl-3-x64.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library MSVCP140.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/msvcp140.dll
+Loading file:///C:/Program Files/Java/jdk-25/bin/msvcp140.dll?MD5=7acbc57d268a691247b4a94fecfa42b4...
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\msvcp140.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library MSVCP140_ATOMIC_WAIT.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/msvcp140_atomic_wait.dll
+Loading file:///C:/Windows/System32/msvcp140_atomic_wait.dll?MD5=1ca586ba1dbf7911f2cf23533127f65b...
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\msvcp140_atomic_wait.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library SDL2.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 46 paths for library USER32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/user32.dll
+Loading file:///C:/Windows/System32/user32.dll?MD5=e3934f79991ede68fe75a0d2a4be9353...
+[user32.dll]: failed to create WEVTResource at 1800bca70: Failed to resolve data length for WEVTResource
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\user32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library VCRUNTIME140.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/vcruntime140.dll
+Loading file:///C:/Program Files/Java/jdk-25/bin/vcruntime140.dll?MD5=32da96115c9d783a0769312c0482a62d...
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\vcruntime140.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library VCRUNTIME140_1.DLL...
+Loading file:///C:/Program Files/Java/jdk-25/bin/vcruntime140_1.dll?MD5=c0c0b4c611561f94798b62eb43097722...
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\vcruntime140_1.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library VULKAN-1.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/vulkan-1.dll
+Loading file:///C:/Windows/System32/vulkan-1.dll?MD5=e2cfae9081d53b91de20ae8d249d53b8...
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\vulkan-1.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 46 paths for library WS2_32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/ws2_32.dll
+Loading file:///C:/Windows/System32/ws2_32.dll?MD5=3922943e327b6ab54f1cbcb9be0bd8e1...
+[ws2_32.dll]: failed to create WEVTResource at 1800584b8: Failed to resolve data length for WEVTResource
+Created exports file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\ws2_32.exports
+Library not saved to project.
+------------------------------------------------
+
+Applying cached symbols from VULKAN-1.DLL
+Applying C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\dbghelp.exports
+Applying cached symbols from WS2_32.DLL
+Applying C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\bcrypt.exports
+Applying C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\kernel32.exports
+Applying cached symbols from USER32.DLL
+Applying cached symbols from MSVCP140.DLL
+Applying cached symbols from MSVCP140_ATOMIC_WAIT.DLL
+Applying C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\libcrypto-3-x64.exports
+Applying C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\libssl-3-x64.exports
+Applying C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\crypt32.exports
+Applying C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\vcruntime140.exports
+Applying C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\vcruntime140_1.exports
+Applying C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-locale-l1-1-0.exports
+Applying C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-stdio-l1-1-0.exports
+Applying C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-runtime-l1-1-0.exports
+Applying C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-time-l1-1-0.exports
+Applying C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-math-l1-1-0.exports
+Applying C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-filesystem-l1-1-0.exports
+Applying C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-string-l1-1-0.exports
+Applying C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-heap-l1-1-0.exports
+Applying C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-environment-l1-1-0.exports
+Applying C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win64\api-ms-win-crt-utility-l1-1-0.exports
+Linking the External Programs of 'cubeworld-avx2.dll' to imported libraries...
+  [SDL2.DLL] -> not found in project
+  [VULKAN-1.DLL] -> not found in project
+  [DBGHELP.DLL] -> not found in project
+  [WS2_32.DLL] -> not found in project
+  [BCRYPT.DLL] -> not found in project
+  [KERNEL32.DLL] -> not found in project
+  [USER32.DLL] -> not found in project
+  [MSVCP140.DLL] -> not found in project
+  [MSVCP140_ATOMIC_WAIT.DLL] -> not found in project
+  [LIBCRYPTO-3-X64.DLL] -> not found in project
+  [LIBSSL-3-X64.DLL] -> not found in project
+  [CRYPT32.DLL] -> not found in project
+  [VCRUNTIME140.DLL] -> not found in project
+  [VCRUNTIME140_1.DLL] -> not found in project
+  [API-MS-WIN-CRT-LOCALE-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-STDIO-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-RUNTIME-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-TIME-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-MATH-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-FILESYSTEM-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-STRING-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-HEAP-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-ENVIRONMENT-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-UTILITY-L1-1-0.DLL] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///C:/Users/User/Desktop/EXPERIMENTS/CWO/re/v021/cubeworld-avx2.dll (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: C:\Tools\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+INFO  Skipping PDB processing: failed to locate PDB file in configured locations (PdbUniversalAnalyzer)  
+INFO  Use a script to set the PDB file location. I.e.,
+    PdbAnalyzer.setPdbFileOption(currentProgram, new File("/path/to/pdb/file.pdb")); or
+    PdbUniversalAnalyzer.setPdbFileOption(currentProgram, new File("/path/to/pdb/file.pdb"));
+Or set the symbol server search configuration using:    PdbPlugin.saveSymbolServerServiceConfig(...);
+ This must be done using a pre-script (prior to analysis). (PdbUniversalAnalyzer)  
+INFO  Packed database cache: C:\Users\User\AppData\Local\ghidra\packed-db-cache (PackedDatabaseCache)  
+INFO  hit non-returning function, restarting decompiler switch analyzer later (DecompilerSwitchAnalyzer)  
+WARN  Decompiling 180108a80: Unable to read bytes at ram:5804e6d48 (DecompileCallback)  
+WARN  Decompiling 180108a80: Unable to read bytes at ram:5804e6d58 (DecompileCallback)  
+WARN  Decompiling 1804bb2b0: Unable to read bytes at ram:580517ca0 (DecompileCallback)  
+WARN  Decompiling 1802647f0: Unable to read bytes at ram:100a2b246 (DecompileCallback)  
+WARN  Decompiling 1802647f0, pcode error at 1804fc891: Unable to resolve constructor at 1804fc891 (DecompileCallback)  
+WARN  Decompiling 1802647f0, pcode error at 1804fc8ca: Unable to resolve constructor at 1804fc8ca (DecompileCallback)  
+WARN  Decompiling 1802647f0, pcode error at 1804fc8c6: Unable to resolve constructor at 1804fc8c6 (DecompileCallback)  
+WARN  Decompiling 1802647f0, pcode error at 1804fc8c2: Unable to resolve constructor at 1804fc8c2 (DecompileCallback)  
+WARN  Decompiling 18008ee00, pcode error at 180095241: Unable to resolve constructor at 180095241 (DecompileCallback)  
+WARN  Decompiling 1802e1c70: Unable to read bytes at ram:1c3ac5640 (DecompileCallback)  
+WARN  Decompiling 1802e1c70, pcode error at 180505751: Unable to resolve constructor at 180505751 (DecompileCallback)  
+WARN  Decompiling 1802e1c70, pcode error at 1805058b8: Unable to resolve constructor at 1805058b8 (DecompileCallback)  
+WARN  Decompiling 1802e1c70, pcode error at 180505939: Unable to resolve constructor at 180505939 (DecompileCallback)  
+WARN  Decompiling 1802e1c70, pcode error at 180505960: Unable to resolve constructor at 180505960 (DecompileCallback)  
+WARN  Decompiling 180107690: Unable to read bytes at ram:5804e6cc4 (DecompileCallback)  
+WARN  Decompiling 180107690: Unable to read bytes at ram:5804e6cc4 (DecompileCallback)  
+WARN  Decompiling 180107690: Unable to read bytes at ram:5804e6cc4 (DecompileCallback)  
+WARN  Decompiling 1801065e0: Unable to read bytes at ram:5804e6cb4 (DecompileCallback)  
+WARN  Decompiling 1800eaf90: Unable to read bytes at ram:5804e6a84 (DecompileCallback)  
+WARN  Decompiling 1800eaf90: Unable to read bytes at ram:5804e6a94 (DecompileCallback)  
+WARN  Decompiling 1800eaf90: Unable to read bytes at ram:5804e6a94 (DecompileCallback)  
+WARN  Decompiling 180105cd0: Unable to read bytes at ram:5804e6c34 (DecompileCallback)  
+WARN  Decompiling 180105cd0: Unable to read bytes at ram:5804e6c54 (DecompileCallback)  
+WARN  Decompiling 180105cd0: Unable to read bytes at ram:5804e6c74 (DecompileCallback)  
+WARN  Decompiling 180105cd0: Unable to read bytes at ram:5804e6c94 (DecompileCallback)  
+WARN  Decompiling 180108010: Unable to read bytes at ram:5804e6cd4 (DecompileCallback)  
+WARN  Decompiling 180108660: Unable to read bytes at ram:5804e6d38 (DecompileCallback)  
+WARN  Decompiling 18010abf0: Unable to read bytes at ram:5804e6d78 (DecompileCallback)  
+WARN  Decompiling 1800eaf90: Unable to read bytes at ram:5804e6a84 (DecompileCallback)  
+WARN  Decompiling 1800eaf90: Unable to read bytes at ram:5804e6a94 (DecompileCallback)  
+WARN  Decompiling 1800eaf90: Unable to read bytes at ram:5804e6a94 (DecompileCallback)  
+WARN  Decompiling 180105cd0: Unable to read bytes at ram:5804e6c34 (DecompileCallback)  
+WARN  Decompiling 180105cd0: Unable to read bytes at ram:5804e6c54 (DecompileCallback)  
+WARN  Decompiling 180105cd0: Unable to read bytes at ram:5804e6c74 (DecompileCallback)  
+WARN  Decompiling 180105cd0: Unable to read bytes at ram:5804e6c94 (DecompileCallback)  
+INFO  Applied data type archive: windows_vs12_64 (ApplyDataArchiveAnalyzer)  
+INFO  Applied data type archive: windows_vs12_64 (ApplyDataArchiveAnalyzer)  
+INFO  No functions detected that make variadic function calls with format strings containing format specifiers (FormatStringAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              1.883 secs
+    Apply Data Archives                        0.503 secs
+    Call Convention ID                         0.185 secs
+    Call-Fixup Installer                       1.770 secs
+    Create Address Tables                      1.691 secs
+    Create Address Tables - One Time           1.259 secs
+    Create Function                            0.337 secs
+    DWARF                                      0.004 secs
+    Data Reference                             2.398 secs
+    Decompiler Switch Analysis                11.416 secs
+    Decompiler Switch Analysis - One Time    150.316 secs
+    Demangler Microsoft                        0.404 secs
+    Disassemble Entry Points                  28.328 secs
+    Embedded Media                             0.129 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.115 secs
+    Non-Returning Functions - Discovered       8.889 secs
+    Non-Returning Functions - Known            0.063 secs
+    PDB Universal                              0.028 secs
+    Reference                                  2.135 secs
+    Scalar Operand References                 13.722 secs
+    Shared Return Calls                        1.938 secs
+    Source Language Support                    0.006 secs
+    Stack                                     38.823 secs
+    Subroutine References                      1.369 secs
+    Subroutine References - One Time           0.102 secs
+    Variadic Function Signature Override       1.856 secs
+    Windows x86 PE Exception Handling          7.627 secs
+    Windows x86 PE RTTI Analyzer               8.498 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.031 secs
+    WindowsResourceReference                   5.448 secs
+    x86 Constant Reference Analyzer           38.329 secs
+-----------------------------------------------------
+     Total Time   329 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///C:/Users/User/Desktop/EXPERIMENTS/CWO/re/v021/cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompBig.java '-timeout' '300' '180018800' '1801b3200' '18026a150' '1802907c0' '180296580' '1802c2260' '1802c2d00'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\DecompBig.java (HeadlessAnalyzer)  
+INFO  DecompBig.java> DecompBig: timeout=300s, 7 target(s) (GhidraScript)  
+INFO  DecompBig.java> === FUN_180018800 @ 180018800  (size 281) === (GhidraScript)  
+INFO  DecompBig.java>   [style=decompile] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=normalize] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=paramid] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=firstpass] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=register] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   ALL STYLES FAILED for FUN_180018800 (GhidraScript)  
+INFO  DecompBig.java> === FUN_1801b3200 @ 1801b3200  (size 5316) === (GhidraScript)  
+INFO  DecompBig.java>   [style=decompile] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=normalize] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=paramid] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=firstpass] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=register] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   ALL STYLES FAILED for FUN_1801b3200 (GhidraScript)  
+INFO  DecompBig.java> === FUN_18026a150 @ 18026a150  (size 2798) === (GhidraScript)  
+INFO  DecompBig.java>   [style=decompile] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=normalize] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=paramid] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=firstpass] completed but produced no C - next style (GhidraScript)  
+INFO  DecompBig.java>   [style=register] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   ALL STYLES FAILED for FUN_18026a150 (GhidraScript)  
+INFO  DecompBig.java> === FUN_1802907c0 @ 1802907c0  (size 2524) === (GhidraScript)  
+INFO  DecompBig.java>   [style=decompile] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=normalize] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=paramid] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=firstpass] completed but produced no C - next style (GhidraScript)  
+INFO  DecompBig.java>   [style=register] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   ALL STYLES FAILED for FUN_1802907c0 (GhidraScript)  
+INFO  DecompBig.java> === FUN_180296580 @ 180296580  (size 2589) === (GhidraScript)  
+INFO  DecompBig.java>   [style=decompile] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=normalize] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=paramid] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=firstpass] completed but produced no C - next style (GhidraScript)  
+INFO  DecompBig.java>   [style=register] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   ALL STYLES FAILED for FUN_180296580 (GhidraScript)  
+INFO  DecompBig.java> === FUN_1802c2260 @ 1802c2260  (size 2695) === (GhidraScript)  
+INFO  DecompBig.java>   [style=decompile] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=normalize] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=paramid] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=firstpass] completed but produced no C - next style (GhidraScript)  
+INFO  DecompBig.java>   [style=register] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   ALL STYLES FAILED for FUN_1802c2260 (GhidraScript)  
+INFO  DecompBig.java> === FUN_1802c2d00 @ 1802c2d00  (size 2885) === (GhidraScript)  
+INFO  DecompBig.java>   [style=decompile] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=normalize] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=paramid] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   [style=firstpass] completed but produced no C - next style (GhidraScript)  
+INFO  DecompBig.java>   [style=register] failed: Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  DecompBig.java>   ALL STYLES FAILED for FUN_1802c2d00 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///C:/Users/User/Desktop/EXPERIMENTS/CWO/re/v021/cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///C:/Users/User/Desktop/EXPERIMENTS/CWO/re/v021/cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  /cubeworld-avx2.dll: file created (User) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /cubeworld-avx2.dll (cwo-v122:/cubeworld-avx2.dll) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

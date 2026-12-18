@@ -1,0 +1,35 @@
+@rendermode RenderMode.InteractiveServer
+
+<section class="container py-3" aria-live="polite">
+    <h1>CWOE update · Cube World Omega 0.2.5</h1>
+    <p>This update uses your installed game. It does not install or repair game files.</p>
+    @if (result is null)
+    {
+        <p>Checking the selected stock library…</p>
+    }
+    else
+    {
+        <p role="@(result.Ok ? "status" : "alert")">@result.Message</p>
+        @if (!result.Ok)
+        {
+            <p>Start with <code>--game-library "path to beta"</code>, or set <code>CWO_BETA_DIR</code> to the folder containing <code>installed.json</code>.</p>
+            <button class="btn btn-secondary" @onclick="CheckAsync">Check installation again</button>
+        }
+    }
+</section>
+@if (result?.Ok == true)
+{
+    <HostedGuestPanel025 />
+}
+
+@code {
+    private WollayClient.Blazor.HostedStockInstall025.Result? result;
+
+    protected override Task OnInitializedAsync() => CheckAsync();
+
+    private async Task CheckAsync()
+    {
+        result = null;
+        result = await Task.Run(() => WollayClient.Blazor.HostedStockInstall025.Verify(WollayClient.CwoPaths.BetaDir));
+    }
+}

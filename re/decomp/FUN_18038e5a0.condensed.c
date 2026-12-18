@@ -1,0 +1,142 @@
+// FUN_18038e5a0 @ 18038e5a0 size 757
+// from cwo-tgen-road-network-decompile-2026-12-02 (Ghidra 11.4.3 headless, cwo-v1143 project, analyzeHeadless -postScript DecompTargets.java)
+ (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+longlong FUN_18038e5a0(longlong param_1,uint param_2,int param_3)
+
+{
+  byte bVar1;
+  uint uVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  undefined4 uVar6;
+  uint uVar7;
+  byte bVar8;
+  int iVar9;
+  undefined1 auVar10 [16];
+  undefined1 auVar11 [16];
+  undefined1 auVar12 [16];
+  undefined1 auVar13 [16];
+  undefined1 auVar14 [16];
+  undefined1 auVar15 [16];
+  undefined1 auVar16 [16];
+  undefined1 auVar17 [16];
+  undefined8 uVar18;
+  undefined8 uVar19;
+  undefined1 local_b0 [8];
+  char local_a8;
+  undefined8 local_a4;
+  undefined8 uStack_9c;
+  undefined4 local_94;
+  ulonglong local_90;
+  
+  auVar17._4_4_ = param_3;
+  auVar17._0_4_ = param_3;
+  auVar17._8_4_ = param_3;
+  auVar17._12_4_ = param_3;
+  auVar10 = vpinsrd_avx(auVar17,param_2,1);
+  auVar14 = vpshufd_avx(auVar10,0x50);
+  auVar14 = vpaddd_avx(auVar14,_DAT_180510240);
+  uVar7 = param_2 * 0x165667b1;
+  local_90 = (ulonglong)uVar7;
+  iVar9 = param_3 * 0x27d4eb2f;
+  uVar2 = uVar7 + iVar9 + 0x34395c85;
+  iVar3 = (uVar2 >> 0xd ^ uVar2) * 0x4bf19f61;
+  uVar2 = uVar7 + iVar9 + 0x2b262a80;
+  iVar4 = (uVar2 >> 0xd ^ uVar2) * 0x4bf19f61;
+  uVar2 = uVar7 + iVar9 + 0x14cfc2cf;
+  iVar5 = (uVar2 >> 0xd ^ uVar2) * 0x4bf19f61;
+  uVar18 = 0;
+  uVar19 = 0;
+  local_a4 = 0;
+  uStack_9c = 0;
+  local_94 = 0;
+  FUN_1801122c0(auVar14._8_4_,param_3,local_b0);
+  *(bool *)param_1 = local_a8 != '\r';
+  *(byte *)(param_1 + 1) = ~((byte)((uint)iVar5 >> 0x10) ^ (byte)iVar5) & 1;
+  local_94 = 0;
+  local_a4 = uVar18;
+  uStack_9c = uVar19;
+  FUN_1801122c0(auVar14._12_4_,param_3,local_b0);
+  *(bool *)(param_1 + 3) = local_a8 != '\r';
+  *(byte *)(param_1 + 4) = ~((byte)((uint)iVar4 >> 0x10) ^ (byte)iVar4) & 1;
+  local_94 = 0;
+  local_a4 = uVar18;
+  uStack_9c = uVar19;
+  FUN_1801122c0(param_2,auVar14._4_4_,local_b0);
+  *(bool *)(param_1 + 6) = local_a8 != '\r';
+  *(byte *)(param_1 + 7) = ~((byte)((uint)iVar3 >> 0x10) ^ (byte)iVar3) & 1;
+  local_94 = 0;
+  local_a4 = uVar18;
+  uStack_9c = uVar19;
+  FUN_1801122c0(param_2,auVar14._0_4_,local_b0);
+  auVar10 = vpshufd_avx(auVar10,5);
+  auVar10 = vpaddd_avx(auVar10,auVar14);
+  auVar10 = vpslld_avx(auVar10,0x1f);
+  uVar6 = vmovmskps_avx(auVar10);
+  bVar1 = (byte)uVar6 ^ 0xf;
+  auVar13._4_4_ = DAT_1804e8220;
+  auVar13._0_4_ = DAT_1804e8220;
+  auVar13._8_4_ = DAT_1804e8220;
+  auVar13._12_4_ = DAT_1804e8220;
+  auVar10 = vshufps_avx(ZEXT416(param_2),auVar14,0xb0);
+  auVar10 = vpmulld_avx(auVar10,auVar13);
+  auVar11._4_4_ = DAT_1804e8224;
+  auVar11._0_4_ = DAT_1804e8224;
+  auVar11._8_4_ = DAT_1804e8224;
+  auVar11._12_4_ = DAT_1804e8224;
+  auVar14 = vpblendd_avx2(auVar14,auVar17,0xc);
+  auVar14 = vpmulld_avx(auVar14,auVar11);
+  auVar15._4_4_ = DAT_180510250;
+  auVar15._0_4_ = DAT_180510250;
+  auVar15._8_4_ = DAT_180510250;
+  auVar15._12_4_ = DAT_180510250;
+  auVar14 = vpaddd_avx(auVar14,auVar10);
+  auVar14 = vpaddd_avx(auVar14,auVar15);
+  auVar10 = vpsrld_avx(auVar14,0xd);
+  auVar12._4_4_ = DAT_1804e7c00;
+  auVar12._0_4_ = DAT_1804e7c00;
+  auVar12._8_4_ = DAT_1804e7c00;
+  auVar12._12_4_ = DAT_1804e7c00;
+  auVar14 = vpmulld_avx(auVar10 ^ auVar14,auVar12);
+  auVar13 = vpsrld_avx(auVar14,0x10);
+  auVar13 = auVar13 ^ auVar14;
+  auVar14 = vpshufd_avx(auVar13,0xf5);
+  auVar10._4_4_ = DAT_1804e78a8;
+  auVar10._0_4_ = DAT_1804e78a8;
+  auVar10._8_4_ = DAT_1804e78a8;
+  auVar10._12_4_ = DAT_1804e78a8;
+  auVar14 = vpmuludq_avx(auVar14,auVar10);
+  auVar10 = vpmuludq_avx(auVar13,auVar10);
+  auVar10 = vpshufd_avx(auVar10,0xf5);
+  auVar14 = vpblendd_avx2(auVar10,auVar14,10);
+  auVar14 = vpsrld_avx(auVar14,5);
+  auVar16._4_4_ = DAT_1804e7980;
+  auVar16._0_4_ = DAT_1804e7980;
+  auVar16._8_4_ = DAT_1804e7980;
+  auVar16._12_4_ = DAT_1804e7980;
+  auVar14 = vpmulld_avx(auVar14,auVar16);
+  auVar10 = vpsubd_avx(auVar13,auVar14);
+  auVar14._4_4_ = DAT_1804e78b0;
+  auVar14._0_4_ = DAT_1804e78b0;
+  auVar14._8_4_ = DAT_1804e78b0;
+  auVar14._12_4_ = DAT_1804e78b0;
+  auVar14 = vpmaxud_avx(auVar10,auVar14);
+  auVar14 = vpcmpeqd_avx(auVar10,auVar14);
+  uVar6 = vmovmskps_avx(auVar14);
+  bVar8 = (byte)uVar6;
+  uVar2 = (int)local_90 + iVar9 + 0xc647156;
+  iVar3 = (uVar2 >> 0xd ^ uVar2) * 0x4bf19f61;
+  *(byte *)(param_1 + 2) = (bVar8 & 8) >> 3 & bVar1 >> 2;
+  *(byte *)(param_1 + 5) = (bVar8 & 4) >> 2 & bVar1 >> 3;
+  *(byte *)(param_1 + 8) = (bVar8 & bVar1 & 2) >> 1;
+  *(bool *)(param_1 + 9) = local_a8 != '\r';
+  *(byte *)(param_1 + 10) = ~((byte)((uint)iVar3 >> 0x10) ^ (byte)iVar3) & 1;
+  *(byte *)(param_1 + 0xb) = bVar1 & bVar8 & 1;
+  return param_1;
+}
+
+ (GhidraScript)  

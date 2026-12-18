@@ -1,0 +1,299 @@
+INFO  Using log config file: jar:file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (2778 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (5759 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompTargets.java '-timeout' '900' '1804b78c0'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\DecompTargets.java (HeadlessAnalyzer)  
+INFO  DecompTargets.java> bad address -timeout: ghidra.program.model.address.AddressFormatException: -timeout contains invalid address hex offset (GhidraScript)  
+INFO  DecompTargets.java> === no function at 00000900 (analysis may have been cut short) === (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1804b78c0 @ 1804b78c0  (size 1531) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: Type propagation algorithm not settling */
+
+undefined1 (*) [32]
+FUN_1804b78c0(undefined1 (*param_1) [32],char param_2,byte param_3,ulonglong param_4)
+
+{
+  longlong lVar1;
+  ulonglong uVar2;
+  undefined **ppuVar3;
+  size_t sVar4;
+  ulonglong uVar5;
+  uint uVar6;
+  longlong lVar7;
+  int iVar8;
+  char *pcVar9;
+  uint uVar10;
+  char *local_a0;
+  undefined8 local_98;
+  uint local_84;
+  undefined8 local_80;
+  undefined8 local_78;
+  undefined8 uStack_70;
+  undefined8 uStack_68;
+  undefined8 uStack_60;
+  undefined8 local_58;
+  undefined8 uStack_50;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined8 local_38;
+  
+  uVar5 = (ulonglong)(uint)param_3;
+  uVar6 = (uint)param_4;
+  iVar8 = (int)(param_4 >> 0x20);
+  switch(uVar5) {
+  case 0:
+    local_a0 = 
+    "{AELA|ALBA|ELI|EVA|LORA|MIRA|SERA|VALE|VERA|WIL}{DOR|LIA|MERE|NIA|RIA|VA|WEN|WYNN|YA}";
+    local_98 = 0x55;
+    break;
+  case 1:
+    local_a0 = "{ARD|BRAE|CAER|DUN|GLEN|KEL|MOR|PEN|TIR|TOR}{ACH|AN|EN|ETH|OCK|OR|WYN|YDD}";
+    local_98 = 0x4a;
+    break;
+  case 2:
+    local_a0 = "{AEL|EIL|ELA|FAY|LOR|LYS|SYL|THA|VEL|WYN}{ADOR|ARIA|EN|ETH|ION|ORIA|WEN|WYTH|YRA}";
+    goto LAB_1804b799e;
+  case 3:
+    local_a0 = 
+    "{AL|AZ|BA|DAR|HAS|KHA|NA|QAR|SA|ZAH}{A|I|U|AR|IR|UR}{BAN|DOR|IM|RA|RAN|SHAR|ZAD|ZIR}";
+    local_98 = 0x54;
+    break;
+  case 4:
+    local_a0 = "{FRO|HRA|ISA|KAL|NOR|SKA|SVAR|THRYM|ULF|VAN}{DAL|FELL|GAR|HEIM|HOLD|MARK|VIK|WYN}";
+LAB_1804b799e:
+    local_98 = 0x51;
+    break;
+  case 5:
+    local_a0 = "{EIR|FEN|FRO|GLIM|HAIL|ISEN|NIV|RIME|SKEL|WIN}{DALE|HOLM|LUND|MERE|VALE|WYN}";
+    goto LAB_1804b7dfa;
+  case 6:
+    local_a0 = "{BAR|DUR|GAR|GRIM|KAR|KHAZ|THOR|UR|VAR|ZOR}{AK|AN|DUN|GARD|GOR|KAZ|RIM|THAR}";
+LAB_1804b7dfa:
+    local_98 = 0x4c;
+    break;
+  case 7:
+    local_a0 = "{ASH|BRIM|CIN|EMBER|IGN|KAL|MAG|PYR|SCOR|VUL}{AR|AX|DRA|GOR|MOR|RAK|TH|ZAR}";
+    goto LAB_1804b79de;
+  case 8:
+    local_a0 = 
+    "{DRA|DREAD|DUSK|GRAV|MAL|MOR|NETH|NOX|SHADE|VOR}{ACH|AR|ETH|GARD|MIRE|MOR|RAITH|UL|YSS}";
+    local_98 = 0x57;
+    break;
+  case 9:
+    local_a0 = 
+    "{BLACK|BRAM|DUSK|GLOAM|MIRK|MOR|NIGHT|RAVEN|SHADE|THORN}{BORNE|FELL|HOLLOW|MERE|MOOR|WALD|WICK|WYN}"
+    ;
+    local_98 = 99;
+    break;
+  case 10:
+    local_a0 = "{AMA|CHA|IXA|JA|KA|MA|NA|ORO|TZA|ZAN}{BA|KA|LA|MA|NA|RA|TA|XIL|ZUL}{A|I|O|AN|AR}";
+    goto LAB_1804b7e3c;
+  case 0xb:
+    local_a0 = "{AKA|AMBA|KALA|KASA|MARA|NALA|SABA|TALA|ZAMA|ZURI}{BA|DA|KA|LA|MA|NA|RA|SA}";
+LAB_1804b79de:
+    local_98 = 0x4b;
+    break;
+  case 0xc:
+    local_a0 = "{ARA|BRAK|CARA|KOR|MESA|RAVA|RIVEN|SCAR|TAL|VAR}{DO|DAN|GOR|KAR|ROK|TAR|VAN|ZAN}";
+LAB_1804b7e3c:
+    local_98 = 0x50;
+    break;
+  case 0xd:
+    local_a0 = 
+    "{AE|AZU|COR|DEL|MAR|MER|NAU|PEL|THAL|VEL}{A|E|I|O|U|AR|EN|OR}{DRA|LIS|MERE|NIA|RIN|ROS|THYS}";
+    local_98 = 0x5c;
+    break;
+  case 0xe:
+    local_a0 = "{AER|DRAK|KAR|KOR|RAG|SKAR|TAR|THOR|VOR|YR}{AK|AX|GOR|KAR|MIR|OK|OTH|US}";
+    local_98 = 0x48;
+    break;
+  case 0xf:
+    local_a0 = "{AMA|CORA|KAI|LUMA|MANA|NALO|ORA|TALA|VAI|ZANA}{BA|KAI|LA|MA|NA|RA|TA|VA}";
+    goto LAB_1804b7d7f;
+  case 0x10:
+    local_a0 = "{AELA|BELA|ELDA|LORA|MIRA|NORA|SERA|VALE|WILLA}{DOR|LIA|MERE|RIA|VA|WEN|WYNN}";
+    local_98 = 0x4d;
+    break;
+  case 0x11:
+    local_a0 = "{EIR|FRO|HRA|ISA|NIV|RIME|SKA|THRYM|ULF|WIN}{DAL|FELL|HEIM|HOLM|MARK|VIK}";
+LAB_1804b7d7f:
+    local_98 = 0x49;
+    break;
+  case 0x12:
+    local_a0 = "{AEL|EIL|FAY|LOR|LYS|SYL|THA|VEL|WYN}{ARIA|EN|ETH|ION|ORIA|WEN|WYTH}";
+    local_98 = 0x44;
+    break;
+  case 0x13:
+    local_a0 = "{BAR|DUR|GAR|KAR|KHAZ|RAG|SKAR|THOR|VAR}{AK|AN|GOR|KAR|RIM|THAR}";
+    local_98 = 0x40;
+    break;
+  case 0x14:
+    *(undefined8 *)param_1[1] = 0;
+    *(undefined8 *)(param_1[1] + 8) = 0;
+    *(undefined8 *)(param_1[1] + 0x10) = 0;
+    *(undefined8 *)(param_1[1] + 0x18) = 0;
+    *(undefined8 *)*param_1 = 0;
+    *(undefined8 *)((longlong)*param_1 + 8) = 0;
+    *(undefined8 *)((longlong)*param_1 + 0x10) = 0;
+    *(undefined8 *)((longlong)*param_1 + 0x18) = 0;
+    *(undefined8 *)param_1[2] = 0;
+    return param_1;
+  default:
+    local_98 = 0;
+    local_a0 = (char *)0x0;
+  }
+  local_84 = uVar6;
+  if (param_4 >> 0x20 != 0) {
+    uVar10 = iVar8 * 0x27d4eb2f + uVar6 * 0x165667b1;
+    uVar10 = (uVar10 >> 0xd ^ uVar10) * 0x4bf19f61;
+    local_84 = uVar10 >> 0x10 ^ uVar10;
+  }
+  local_58 = 0;
+  uStack_50 = 0;
+  uStack_48 = 0;
+  uStack_40 = 0;
+  local_78 = 0;
+  uStack_70 = 0;
+  uStack_68 = 0;
+  uStack_60 = 0;
+  local_38 = 0;
+  local_80 = 0;
+  FUN_180209b30(&local_a0,&local_80,&local_84,&local_78,0);
+  param_1[1] = ZEXT1232(ZEXT812(0));
+  *param_1 = ZEXT1232(ZEXT812(0));
+  *(undefined8 *)param_1[2] = 0;
+  if (0x13 < param_3) {
+    return param_1;
+  }
+  if (param_4 >> 0x20 != 0) {
+    uVar6 = iVar8 * 0x27d4eb2f + uVar6 * 0x165667b1;
+    uVar6 = (uVar6 >> 0xd ^ uVar6) * 0x4bf19f61;
+    param_4 = (ulonglong)(uVar6 >> 0x10 ^ uVar6);
+  }
+  uVar6 = (int)param_4 * 0x165667b1 + (uint)param_3 * 0x27d4eb2f + 0x45d34afb;
+  uVar6 = (uVar6 >> 0xd ^ uVar6) * 0x4bf19f61;
+  uVar6 = uVar6 >> 0x10 ^ uVar6;
+  uVar2 = (ulonglong)uVar6 % (ulonglong)(byte)(&DAT_180517580)[uVar5 * 0x48];
+  ppuVar3 = &PTR_s_EBENE_1805269ce_8_180517560 + uVar5 * 9;
+  if (param_2 != '\x01') {
+    ppuVar3 = &PTR_s_PLAINS_180523e93_7_180517540 + uVar5 * 9;
+  }
+  pcVar9 = ppuVar3[uVar2];
+  iVar8 = (int)uVar2;
+  if (((param_2 == '\x01') || (param_3 != 0xe)) || (iVar8 != 2)) {
+    uVar6 = uVar6 + 0x9e3779b9;
+    uVar6 = (uVar6 >> 0x10 ^ uVar6 ^ 0x3d) * 9;
+    uVar6 = (uVar6 >> 4 ^ uVar6) * 0x27d4eb2d;
+    uVar6 = uVar6 >> 0xf ^ uVar6;
+    if (param_2 == '\x01') {
+      if (((((param_3 - 5 & 0xfb) == 0) && (iVar8 == 0)) || ((param_3 == 0xb && (iVar8 == 1)))) ||
+         ((param_3 == 0xd || param_3 == 8) && iVar8 == 3 || (uVar6 & 1) != 0)) goto LAB_1804b7c94;
+    }
+    else if ((uVar6 & 1) != 0) {
+LAB_1804b7c94:
+      sVar4 = strlen(pcVar9);
+      if (0x3f < sVar4) goto LAB_1804b7e98;
+      memcpy(param_1,pcVar9,sVar4 + 1);
+      lVar7 = *(longlong *)param_1[2] + sVar4;
+      *(longlong *)param_1[2] = lVar7;
+      uVar5 = (ulonglong)(param_2 != '\x01') ^ 5;
+      if (0x3f < lVar7 + uVar5) goto LAB_1804b7e98;
+      pcVar9 = " VON ";
+      if (param_2 != '\x01') {
+        pcVar9 = " OF ";
+      }
+      memcpy((void *)((longlong)*param_1 + lVar7),pcVar9,uVar5 + 1);
+      lVar7 = uVar5 + *(longlong *)param_1[2];
+      *(longlong *)param_1[2] = lVar7;
+      sVar4 = strlen((char *)&local_78);
+      uVar5 = sVar4 + lVar7;
+      goto joined_r0x0001804b7d20;
+    }
+    sVar4 = strlen((char *)&local_78);
+    if (sVar4 < 0x40) {
+      memcpy(param_1,&local_78,sVar4 + 1);
+      lVar1 = *(longlong *)param_1[2];
+      lVar7 = lVar1 + sVar4;
+      *(longlong *)param_1[2] = lVar7;
+      if (0xffffffffffffffbf < (lVar1 + sVar4) - 0x3f) {
+        *(undefined2 *)((longlong)*param_1 + lVar7) = 0x20;
+        lVar1 = *(longlong *)param_1[2];
+        lVar7 = lVar1 + 1;
+        *(longlong *)param_1[2] = lVar7;
+        sVar4 = strlen(pcVar9);
+        if (sVar4 + lVar1 + 1 < 0x40) goto LAB_1804b7d37;
+      }
+    }
+  }
+  else {
+    sVar4 = strlen(pcVar9);
+    if (0x3f < sVar4) goto LAB_1804b7e98;
+    memcpy(param_1,pcVar9,sVar4 + 1);
+    lVar1 = *(longlong *)param_1[2];
+    lVar7 = lVar1 + sVar4;
+    *(longlong *)param_1[2] = lVar7;
+    if ((lVar1 + sVar4) - 0x3f < 0xffffffffffffffc0) goto LAB_1804b7e98;
+    *(undefined2 *)((longlong)*param_1 + lVar7) = 0x20;
+    lVar1 = *(longlong *)param_1[2];
+    lVar7 = lVar1 + 1;
+    *(longlong *)param_1[2] = lVar7;
+    sVar4 = strlen((char *)&local_78);
+    uVar5 = sVar4 + lVar1 + 1;
+joined_r0x0001804b7d20:
+    if (uVar5 < 0x40) {
+      pcVar9 = (char *)&local_78;
+LAB_1804b7d37:
+      memcpy((void *)((longlong)*param_1 + lVar7),pcVar9,sVar4 + 1);
+      *(size_t *)param_1[2] = *(longlong *)param_1[2] + sVar4;
+      return param_1;
+    }
+  }
+LAB_1804b7e98:
+  FUN_1801d5900(&local_a0,"w::string capacity exceeded");
+                    /* WARNING: Subroutine does not return */
+  _CxxThrowException(&local_a0,(ThrowInfo *)&DAT_180545da0);
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  

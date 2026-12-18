@@ -1,0 +1,97 @@
+  91 fVar9 = (float)FUN_1800e2760(&DAT_18057f738,dVar13,dVar16);
+  92 dVar16 = auVar19._0_8_ + (double)fVar9;
+  93 uVar2 = 0;
+  94 if ((0.0 < dVar16) && (uVar2 = 0xffffffff, dVar16 < DAT_1804e7bd0)) {
+  95 uVar2 = (uint)(longlong)dVar16;
+  97 dVar16 = dVar17 + DAT_1804e8148;
+ 153 fVar9 = (float)FUN_1800e2760(&DAT_18057f738,dVar13,dVar16);
+ 154 dVar16 = auVar18._0_8_ + (double)fVar9;
+ 155 uVar8 = 0;
+ 156 if ((0.0 < dVar16) && (uVar8 = 0x3fffffff, dVar16 < DAT_1804e7bd0)) {
+ 157 uVar8 = (ulonglong)(longlong)dVar16 >> 2 & 0x3fffffff;
+ 159 *param_3 = (ulonglong)(uVar2 & 0xfffffffc) | uVar8 << 0x22;
+ 216 fVar9 = (float)FUN_1800e2760(&DAT_18057f738,dVar13,dVar16);
+ 217 fVar9 = fVar9 + DAT_1804e16e8;
+ 218 dVar16 = auVar18._0_8_ * DAT_1804e15c8;
+ 219 auVar20 = ZEXT864((ulonglong)dVar16);
+ 220 dVar16 = dVar16 + DAT_1804e8168;
+ 221 dVar13 = auVar19._0_8_ * DAT_1804e15c8;
+ 222 auVar21 = ZEXT864((ulonglong)dVar13);
+ 280 fVar10 = (float)FUN_1800e2760(&DAT_18057f738,dVar13,dVar16);
+ 281 auVar11 = ZEXT416((uint)(fVar9 + fVar10 * DAT_1804e44f8));
+ 282 auVar12 = vcmpss_avx(auVar11,ZEXT416(DAT_1804e13c0),1);
+ 283 auVar11 = vminss_avx(ZEXT416(DAT_1804e1290),auVar11);
+ 284 auVar15._4_4_ = DAT_1804e13c0;
+ 285 auVar15._0_4_ = DAT_1804e13c0;
+ 286 auVar15._8_4_ = DAT_1804e13c0;
+ 351 fVar9 = (float)FUN_1800e2760(&DAT_18057f738,dVar13,dVar16);
+ 352 *(float *)(param_3 + 2) = fVar9 * DAT_1804e4510 + DAT_1804e16e8;
+ 353 dVar17 = dVar17 + DAT_1804e8190;
+ 354 dVar14 = dVar14 + DAT_1804e8198;
+ 355 if ((*(int *)(*(longlong *)((longlong)ThreadLocalStoragePointer + (ulonglong)_tls_index * 8) +
+ 356 0x3c) < DAT_180580178) && (FUN_1804d5384(&DAT_180580178), DAT_180580178 == -1)) {
+ 357 memcpy(&DAT_18057f738,&DAT_1804e6da0,0x120);
+ 411 fVar9 = (float)FUN_1800e2760(&DAT_18057f738,dVar14,dVar17);
+ 412 *(float *)((longlong)param_3 + 0x14) = fVar9 * DAT_1804e4510 + DAT_1804e16e8;
+ 413 if (*(float *)((longlong)param_3 + 0xc) < DAT_1804e81a0) {
+ 414 auVar12 = vminss_avx(ZEXT416(DAT_1804e4734),ZEXT416((uint)*(float *)((longlong)param_3 + 0xc)));
+ 415 *(int *)((longlong)param_3 + 0xc) = auVar12._0_4_;
+ 416 *(undefined1 *)(param_3 + 1) = 0xd;
+ 417 *param_3 = *param_3 + 1;
+ 530 fVar9 = (float)FUN_1800e2760(&DAT_18057f738,dVar13,dVar16);
+ 531 *(float *)(param_3 + 2) = fVar9 * DAT_1804e4608 + DAT_1804e81a4;
+ 532 dVar16 = auVar20._0_8_ + DAT_1804e81a8;
+ 533 dVar13 = auVar21._0_8_ + DAT_1804e81b0;
+ 534 if ((*(int *)(*(longlong *)((longlong)ThreadLocalStoragePointer + (ulonglong)_tls_index * 8) +
+ 535 0x3c) < DAT_180580178) && (FUN_1804d5384(&DAT_180580178), DAT_180580178 == -1)) {
+ 536 memcpy(&DAT_18057f738,&DAT_1804e6da0,0x120);
+ 590 fVar9 = (float)FUN_1800e2760(&DAT_18057f738,dVar13,dVar16);
+ 591 fVar9 = fVar9 * DAT_1804e45e4 + DAT_1804e45e4;
+ 592 LAB_1801128bc:
+ 593 *(float *)((longlong)param_3 + 0x14) = fVar9;
+ 595 else if (uVar2 == 2) {
+ 596 *(undefined1 *)(param_3 + 1) = 4;
+ 655 fVar9 = (float)FUN_1800e2760(&DAT_18057f738,dVar13,dVar16);
+ 656 *(float *)(param_3 + 2) = fVar9 * DAT_1804e4608 + DAT_1804e4608;
+ 658 else {
+ 659 if (uVar2 == 3) {
+ 660 *(undefined1 *)(param_3 + 1) = 0xb;
+ 661 dVar16 = dVar16 + DAT_1804e8180;
+ 719 fVar9 = (float)FUN_1800e2760(&DAT_18057f738,dVar13,dVar16);
+ 720 *(float *)(param_3 + 2) = fVar9 * DAT_1804e4608 + DAT_1804e81a4;
+ 721 dVar16 = auVar20._0_8_ + DAT_1804e81a8;
+ 722 dVar13 = auVar21._0_8_ + DAT_1804e81b0;
+ 723 if ((*(int *)(*(longlong *)((longlong)ThreadLocalStoragePointer + (ulonglong)_tls_index * 8) +
+ 724 0x3c) < DAT_180580178) && (FUN_1804d5384(&DAT_180580178), DAT_180580178 == -1)) {
+ 725 memcpy(&DAT_18057f738,&DAT_1804e6da0,0x120);
+ 779 fVar9 = (float)FUN_1800e2760(&DAT_18057f738,dVar13,dVar16);
+ 780 fVar9 = fVar9 * DAT_1804e45e4 + DAT_1804e4510;
+ 781 goto LAB_1801128bc;
+ 783 *(undefined1 *)(param_3 + 1) = 0;
+ 785 dVar16 = auVar20._0_8_ + DAT_1804e81b8;
+ 843 fVar9 = (float)FUN_1800e2760(&DAT_18057f738,dVar13,dVar16);
+ 844 dVar16 = auVar19._0_8_ + (double)fVar9;
+ 845 iVar7 = -0x48624fd9;
+ 846 if ((0.0 < dVar16) && (iVar7 = 0x21474876, dVar16 < DAT_1804e7bd0)) {
+ 847 iVar7 = ((uint)((ulonglong)(longlong)dVar16 >> 1) & 0x7fffffff) * 0x165667b1 + -0x48624fd9;
+ 849 dVar16 = auVar20._0_8_ + DAT_1804e81c8;
+ 906 fVar9 = (float)FUN_1800e2760(&DAT_18057f738,dVar13,dVar16);
+ 907 dVar16 = auVar18._0_8_ + (double)fVar9;
+ 908 iVar3 = -0x33fce00f;
+ 909 if ((0.0 < dVar16) && (iVar3 = 0x242e34c2, dVar16 < DAT_1804e7bd0)) {
+ 910 iVar3 = ((uint)((ulonglong)(longlong)dVar16 >> 1) & 0x7fffffff) * 0x27d4eb2f + -0x33fce00f;
+ 912 uVar2 = ((uint)(iVar3 + iVar7) >> 0xd ^ iVar3 + iVar7) * 0x4bf19f61;
+ 975 fVar9 = (float)FUN_1800e2760(&DAT_18057f738,dVar13,dVar16);
+ 976 *(float *)(param_3 + 2) = fVar9 * DAT_1804e4608 + DAT_1804e44f4;
+ 977 dVar16 = auVar20._0_8_ + DAT_1804e81a8;
+ 978 dVar13 = auVar21._0_8_ + DAT_1804e81b0;
+ 979 if ((*(int *)(*(longlong *)((longlong)ThreadLocalStoragePointer + (ulonglong)_tls_index * 8) +
+ 980 0x3c) < DAT_180580178) && (FUN_1804d5384(&DAT_180580178), DAT_180580178 == -1)) {
+ 981 memcpy(&DAT_18057f738,&DAT_1804e6da0,0x120);
+1031 fVar9 = (float)FUN_1800e2760(&DAT_18057f738,dVar13,dVar16);
+1032 *(float *)((longlong)param_3 + 0x14) = fVar9 * DAT_1804e4608 + DAT_1804e44f4;
+1033 break;
+1034 case '\x04':
+1035 *(undefined1 *)(param_3 + 1) = 5;
+1036 break;
+1037 default:

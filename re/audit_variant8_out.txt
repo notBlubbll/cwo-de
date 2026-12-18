@@ -1,0 +1,12 @@
+--- FUN_1803c86b0: ALL movzx ... byte ptr [rsp+...] ---
+0x3c935f: movzx ebx, byte ptr [rsp + 0x260]
+0x3c9367: movzx ebp, byte ptr [rsp + 0x258]
+0x3c9386: movzx ebx, byte ptr [rsp + 0x260]
+0x3c939c: movzx ebp, byte ptr [rsp + 0x258]
+0x3c93fb: movzx ebp, byte ptr [rsp + 0x258]
+--- writes to bl (8/32-bit) before 0x3ca8fa ---
+0x3c891b: mov edx, ebx
+0x3c899a: vcvtsi2ss xmm5, xmm7, ebx
+0x3c89fc: xor ebx, ebx
+0x3c9042: mov r12d, ebx
+bl/ebx writes: 4

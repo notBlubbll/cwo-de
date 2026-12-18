@@ -1,0 +1,23 @@
+/* Loaded after Bootstrap 6 so our overrides win. */
+body { background: var(--bs-body-bg); }
+
+.wollay-label {
+    width: 130px;
+    margin: 0;
+    font-size: .85rem;
+    color: var(--bs-secondary-color);
+}
+
+.wollay-log {
+    height: 360px;
+    overflow: auto;
+    font: 9pt ui-monospace, monospace;
+    margin: 0;
+    padding: .6rem;
+    border-radius: var(--bs-border-radius);
+}
+
+.wollay-sel { width: 260px; }
+.wollay-narrow { width: 110px; }
+.wollay-wide { width: 420px; }
+.hint { font-size: 11px; color: var(--bs-secondary-color); }

@@ -1,0 +1,12 @@
+{
+	"schema": 1,
+	"id": "no-menu-music",
+	"name": "No Menu Music",
+	"version": "1.0.0",
+	"authors": ["CWO"],
+	"description": "Replaces the main-menu loop (sounds/music/omega.mp3) with silence.",
+	"loader": ">=0.8.0",
+	"files": {
+		"sounds/music/omega.mp3": "assets/silence.mp3"
+	}
+}

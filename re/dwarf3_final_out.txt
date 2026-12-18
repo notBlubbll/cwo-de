@@ -1,0 +1,482 @@
+decoded=10352
+
+=== census [rsp+0x100] (LOCAL MIRROR of param_6 -- FULL access list) ===
+W 0x180401829: mov      qword ptr [rsp + 0x100], r11
+R 0x18040190c: mov      r11, qword ptr [rsp + 0x100]
+R 0x180401a26: mov      r14, qword ptr [rsp + 0x100]
+R 0x180401c9f: mov      rax, qword ptr [rsp + 0x100]
+W 0x1804029ab: mov      qword ptr [rsp + 0x100], r12
+R 0x180402dd2: mov      r12, qword ptr [rsp + 0x100]
+W 0x180402e34: cmp      dword ptr [rsp + 0x100], 1
+W 0x180404078: mov      dword ptr [rsp + 0x100], ecx
+R 0x18040421e: mov      r13d, dword ptr [rsp + 0x100]
+W 0x180404870: mov      qword ptr [rsp + 0x100], rdi
+R 0x180404b55: mov      rcx, qword ptr [rsp + 0x100]
+R 0x180404f64: mov      rcx, qword ptr [rsp + 0x100]
+R 0x180405479: mov      rcx, qword ptr [rsp + 0x100]
+W 0x180405857: mov      dword ptr [rsp + 0x100], edx
+W 0x180405902: add      dword ptr [rsp + 0x100], 0x165667b1
+R 0x1804061c6: mov      r14d, dword ptr [rsp + 0x100]
+W 0x1804067c4: mov      byte ptr [rsp + 0x100], r8b
+W 0x180406958: cmp      byte ptr [rsp + 0x100], 0
+W 0x180406fdb: mov      dword ptr [rsp + 0x100], eax
+W 0x180407144: mov      qword ptr [rsp + 0x100], r11
+R 0x180407317: mov      rcx, qword ptr [rsp + 0x100]
+R 0x18040756a: mov      rcx, qword ptr [rsp + 0x100]
+R 0x180407983: mov      rcx, qword ptr [rsp + 0x100]
+R 0x180407e28: add      ecx, dword ptr [rsp + 0x100]
+W 0x180409d30: mov      dword ptr [rsp + 0x100], eax
+W 0x180409dc0: add      dword ptr [rsp + 0x100], ecx
+R 0x180409e49: mov      ebp, dword ptr [rsp + 0x100]
+total=27 writes=13
+
+=== census [rsp+0x3a8] (ARG6 param_6 home) ===
+R 0x180402688: movzx    eax, byte ptr [rsp + 0x3a8]
+R 0x180402839: movzx    r13d, byte ptr [rsp + 0x3a8]
+R 0x180402c9e: movzx    r13d, byte ptr [rsp + 0x3a8]
+R 0x180404261: movzx    r10d, byte ptr [rsp + 0x3a8]
+total=4 writes=0
+
+=== census [rsp+0x3a0] (ARG5 female flag home) ===
+R 0x180402694: movzx    r8d, byte ptr [rsp + 0x3a0]
+W 0x18040280e: cmp      byte ptr [rsp + 0x3a0], 0
+R 0x180402db4: movzx    r11d, byte ptr [rsp + 0x3a0]
+R 0x1804033fc: movzx    r11d, byte ptr [rsp + 0x3a0]
+R 0x180403478: movzx    r11d, byte ptr [rsp + 0x3a0]
+R 0x18040357a: movzx    r11d, byte ptr [rsp + 0x3a0]
+R 0x1804036d7: movzx    r11d, byte ptr [rsp + 0x3a0]
+R 0x180403c3f: movzx    r11d, byte ptr [rsp + 0x3a0]
+R 0x180403c9f: movzx    r11d, byte ptr [rsp + 0x3a0]
+W 0x180404725: cmp      byte ptr [rsp + 0x3a0], 0
+R 0x18040b902: movzx    r11d, byte ptr [rsp + 0x3a0]
+total=11 writes=2
+
+=== census [rsp+0xd0] (iVar7 slot) ===
+W 0x180401664: mov      qword ptr [rsp + 0xd0], rax
+R 0x180402196: mov      r13, qword ptr [rsp + 0xd0]
+R 0x180402718: mov      r14, qword ptr [rsp + 0xd0]
+R 0x180402734: mov      r13, qword ptr [rsp + 0xd0]
+R 0x180402847: mov      r14, qword ptr [rsp + 0xd0]
+R 0x180402dca: mov      r14, qword ptr [rsp + 0xd0]
+R 0x180402e26: mov      r14, qword ptr [rsp + 0xd0]
+R 0x1804033b9: mov      r14, qword ptr [rsp + 0xd0]
+R 0x1804040ad: mov      rdx, qword ptr [rsp + 0xd0]
+W 0x1804048db: mov      dword ptr [rsp + 0xd0], r11d
+R 0x1804049e7: add      ecx, dword ptr [rsp + 0xd0]
+W 0x1804057af: mov      qword ptr [rsp + 0xd0], r9
+R 0x180405a3a: mov      rdx, qword ptr [rsp + 0xd0]
+R 0x180405d22: cmp      ecx, dword ptr [rsp + 0xd0]
+R 0x180405d2f: mov      rcx, qword ptr [rsp + 0xd0]
+R 0x1804064d8: mov      rdx, qword ptr [rsp + 0xd0]
+R 0x18040664b: cmp      ecx, dword ptr [rsp + 0xd0]
+R 0x180406658: mov      rcx, qword ptr [rsp + 0xd0]
+W 0x180406fa7: mov      qword ptr [rsp + 0xd0], rdx
+W 0x180407cb0: cmp      qword ptr [rsp + 0xd0], rax
+W 0x180407cc6: cmp      qword ptr [rsp + 0xd0], rax
+R 0x180407cd4: imul     eax, dword ptr [rsp + 0xd0]
+R 0x18040818f: mov      rcx, qword ptr [rsp + 0xd0]
+R 0x1804089ec: mov      rcx, qword ptr [rsp + 0xd0]
+W 0x1804098cc: cmp      qword ptr [rsp + 0xd0], rax
+W 0x1804098e2: cmp      qword ptr [rsp + 0xd0], rax
+R 0x1804098f0: imul     eax, dword ptr [rsp + 0xd0]
+W 0x180409a03: cmp      qword ptr [rsp + 0xd0], rax
+W 0x180409a19: cmp      qword ptr [rsp + 0xd0], rax
+R 0x180409a27: imul     eax, dword ptr [rsp + 0xd0]
+W 0x180409d8d: mov      dword ptr [rsp + 0xd0], eax
+R 0x180409dd9: mov      r11d, dword ptr [rsp + 0xd0]
+R 0x18040b4b2: mov      r8, qword ptr [rsp + 0xd0]
+total=33 writes=11
+
+=== census [rsp+0xc8] (eyeZ+1 slot) ===
+W 0x18040180e: mov      dword ptr [rsp + 0xc8], ecx
+R 0x180401cc0: mov      r10d, dword ptr [rsp + 0xc8]
+R 0x180401d42: mov      r11d, dword ptr [rsp + 0xc8]
+R 0x180401dc6: mov      r11d, dword ptr [rsp + 0xc8]
+R 0x180401e4a: mov      r11d, dword ptr [rsp + 0xc8]
+R 0x180401ece: mov      r11d, dword ptr [rsp + 0xc8]
+R 0x180401f52: mov      r11d, dword ptr [rsp + 0xc8]
+R 0x180401fd6: mov      r11d, dword ptr [rsp + 0xc8]
+R 0x18040205a: mov      r11d, dword ptr [rsp + 0xc8]
+R 0x1804020d7: mov      r11d, dword ptr [rsp + 0xc8]
+R 0x180402378: mov      eax, dword ptr [rsp + 0xc8]
+W 0x1804029b3: mov      dword ptr [rsp + 0xc8], edx
+R 0x180402e52: mov      edi, dword ptr [rsp + 0xc8]
+W 0x1804047ab: mov      dword ptr [rsp + 0xc8], ecx
+R 0x180405436: mov      r8d, dword ptr [rsp + 0xc8]
+R 0x180405499: mov      r8d, dword ptr [rsp + 0xc8]
+R 0x180405509: mov      r8d, dword ptr [rsp + 0xc8]
+R 0x18040556c: mov      r8d, dword ptr [rsp + 0xc8]
+R 0x1804055dc: mov      r8d, dword ptr [rsp + 0xc8]
+R 0x180405643: mov      r8d, dword ptr [rsp + 0xc8]
+W 0x180405862: mov      dword ptr [rsp + 0xc8], ecx
+W 0x180405a42: cmp      dword ptr [rsp + 0xc8], edx
+W 0x180405b3d: cmp      dword ptr [rsp + 0xc8], ecx
+R 0x180405d1b: mov      ecx, dword ptr [rsp + 0xc8]
+R 0x180405e15: mov      ecx, dword ptr [rsp + 0xc8]
+W 0x1804064e0: cmp      dword ptr [rsp + 0xc8], edx
+W 0x180406560: cmp      dword ptr [rsp + 0xc8], ecx
+R 0x180406644: mov      ecx, dword ptr [rsp + 0xc8]
+R 0x1804066c3: mov      ecx, dword ptr [rsp + 0xc8]
+W 0x18040712e: mov      qword ptr [rsp + 0xc8], rcx
+R 0x180407178: mov      r12, qword ptr [rsp + 0xc8]
+R 0x1804075e5: mov      r11, qword ptr [rsp + 0xc8]
+R 0x1804088b7: mov      esi, dword ptr [rsp + 0xc8]
+R 0x18040892a: mov      esi, dword ptr [rsp + 0xc8]
+R 0x180408998: mov      esi, dword ptr [rsp + 0xc8]
+R 0x180408a0b: mov      esi, dword ptr [rsp + 0xc8]
+R 0x180408a7a: mov      r11d, dword ptr [rsp + 0xc8]
+R 0x180408af4: mov      r11d, dword ptr [rsp + 0xc8]
+W 0x180409cd9: mov      dword ptr [rsp + 0xc8], r10d
+W 0x180409e10: cmp      dword ptr [rsp + 0xc8], r10d
+total=40 writes=11
+
+=== STRICT r12*/r13* first-operand scan (whole fn) ===
+WRITE          0x1804009b1: mov      r13d, 5
+WRITE          0x1804009c0: inc      r13
+WRITE          0x1804009d9: mov      r12, qword ptr [rsp + 0x60]
+WRITE          0x180400a39: mov      r12, qword ptr [rsp + 0x60]
+WRITE          0x180400a85: mov      r12, qword ptr [rsp + 0x60]
+WRITE          0x180400ad8: mov      r12, qword ptr [rsp + 0x60]
+WRITE          0x180400b11: mov      r12, qword ptr [rsp + 0x60]
+WRITE          0x180401716: movsxd   r12, eax
+WRITE          0x180401821: mov      r13d, dword ptr [rsp + 0x18c]
+WRITE          0x180401964: mov      r12d, r14d
+WRITE          0x180401967: sub      r12d, ecx
+WRITE          0x18040196d: add      r12d, ecx
+WRITE          0x1804019dd: mov      r12, qword ptr [rsp + 0x90]
+WRITE          0x180401c09: lea      r12d, [r15 + r14]
+WRITE          0x180401c17: mov      r13, r9
+WRITE          0x180401c3d: mov      r13d, dword ptr [rsp + 0x68]
+WRITE          0x180401c49: mov      r12, qword ptr [rsp + 0x90]
+WRITE          0x180402191: mov      r12d, dword ptr [rsp + 0x68]
+WRITE          0x180402196: mov      r13, qword ptr [rsp + 0xd0]
+WRITE          0x180402648: mov      r12, qword ptr [rsp + 0xf8]
+WRITE          0x180402690: movzx    r12d, al
+WRITE          0x180402734: mov      r13, qword ptr [rsp + 0xd0]
+WRITE          0x180402839: movzx    r13d, byte ptr [rsp + 0x3a8]
+WRITE          0x1804029c9: lea      r13d, [r11 + r11]
+WRITE          0x180402a1e: mov      r12d, eax
+WRITE          0x180402a6b: mov      r13d, r11d
+WRITE          0x180402a6e: sub      r13d, r10d
+WRITE          0x180402a71: add      r13d, 9
+WRITE          0x180402aab: inc      r13
+WRITE          0x180402b1f: mov      r13d, r8d
+WRITE          0x180402c9e: movzx    r13d, byte ptr [rsp + 0x3a8]
+WRITE          0x180402d40: inc      r12
+nonwrite(cmp)  0x180402d4a: cmp      r12, rax
+WRITE          0x180402dd2: mov      r12, qword ptr [rsp + 0x100]
+nonwrite(cmp)  0x180402df7: cmp      r13b, 2
+WRITE          0x18040325c: inc      r13
+WRITE          0x1804032c0: mov      r13, qword ptr [rsp + 0xa0]
+WRITE          0x1804032c8: sub      r13d, r11d
+WRITE          0x1804032cb: add      r13d, 9
+WRITE          0x180403300: inc      r13
+WRITE          0x180403d11: lea      r12d, [r14 - 8]
+WRITE          0x1804040a5: lea      r12d, [rcx + rdx*2]
+WRITE          0x1804040a9: add      r12d, 2
+WRITE          0x1804040c7: mov      r13d, 9
+WRITE          0x1804040cd: sub      r13d, eax
+WRITE          0x1804040d0: add      r12d, r13d
+WRITE          0x180404140: inc      r13d
+WRITE          0x18040421e: mov      r13d, dword ptr [rsp + 0x100]
+WRITE          0x18040426a: mov      r12, qword ptr [rsp + 0xa0]
+WRITE          0x180404682: add      r12d, dword ptr [rsp + 0x68]
+WRITE          0x1804046be: imul     r12d, dword ptr [rsp + 0x80]
+WRITE          0x1804046c7: add      r12d, 0x10
+WRITE          0x1804046cb: imul     r12d, dword ptr [rsp + 0x78]
+WRITE          0x1804046d1: add      r12d, eax
+WRITE          0x180404935: mov      r13d, dword ptr [rsp + 0x18c]
+WRITE          0x180404f50: mov      r12d, 0xc
+WRITE          0x180404f95: inc      r12
+WRITE          0x18040587f: mov      r13d, dword ptr [rsp + 0x18c]
+WRITE          0x180405f24: mov      r12, rbp
+WRITE          0x180405f55: inc      r12
+WRITE          0x180406161: lea      r13, [rcx + rcx*2]
+WRITE          0x180406180: mov      r13d, dword ptr [rsp + 0xa0]
+WRITE          0x1804061ce: mov      r12, qword ptr [rsp + 0x158]
+WRITE          0x1804061f5: inc      r12
+WRITE          0x180406411: lea      r13, [rcx + rcx*2]
+WRITE          0x180406430: mov      r13d, dword ptr [rsp + 0xa0]
+WRITE          0x1804067de: lea      r12, [r10 + r10*2]
+WRITE          0x18040707c: mov      r13d, ecx
+WRITE          0x18040707f: xor      r13d, 5
+WRITE          0x180407178: mov      r12, qword ptr [rsp + 0xc8]
+WRITE          0x18040735e: mov      r12, qword ptr [rsp + 0xb8]
+WRITE          0x180407996: mov      r12, qword ptr [rsp + 0xb8]
+WRITE          0x180407bf7: mov      r12d, dword ptr [rsp + 0x90]
+WRITE          0x1804083b0: mov      r12d, 0xc
+WRITE          0x1804083f5: inc      r12
+WRITE          0x1804093cf: sub      r13d, ecx
+WRITE          0x18040948f: lea      r13d, [r15 + 0xe]
+WRITE          0x180409493: imul     r13d, r12d
+WRITE          0x1804094af: mov      r12, 0xfffffffffffffffe
+WRITE          0x1804094c8: mov      r12d, dword ptr [rsp + 0x90]
+WRITE          0x180409508: mov      r12, qword ptr [rsp + 0x60]
+WRITE          0x180409529: mov      r12, 0xfffffffffffffffe
+WRITE          0x180409542: mov      r12d, dword ptr [rsp + 0x90]
+WRITE          0x18040956c: mov      r12, qword ptr [rsp + 0x60]
+WRITE          0x18040958d: mov      r12, 0xfffffffffffffffe
+WRITE          0x1804095a6: mov      r12d, dword ptr [rsp + 0x90]
+WRITE          0x1804095cd: mov      r12, qword ptr [rsp + 0x60]
+WRITE          0x1804095ee: mov      r12, 0xfffffffffffffffe
+WRITE          0x180409607: mov      r12d, dword ptr [rsp + 0x90]
+WRITE          0x180409635: mov      r12, qword ptr [rsp + 0x60]
+WRITE          0x180409685: mov      r13d, dword ptr [rsp + 0x68]
+WRITE          0x18040968a: mov      r12, qword ptr [rsp + 0x120]
+WRITE          0x1804096ca: add      r12d, 9
+WRITE          0x180409c43: mov      r12d, dword ptr [rsp + 0x90]
+WRITE          0x180409e50: mov      r12d, r11d
+WRITE          0x180409e60: inc      r12d
+WRITE          0x180409eec: mov      r13, qword ptr [rsp + 0x60]
+WRITE          0x180409f2f: mov      r13d, dword ptr [rsp + 0x68]
+WRITE          0x180409f5b: mov      r12d, r11d
+WRITE          0x180409f60: inc      r12d
+WRITE          0x180409fec: mov      r13, qword ptr [rsp + 0x60]
+WRITE          0x18040a02f: mov      r13d, dword ptr [rsp + 0x68]
+WRITE          0x18040a060: mov      r12d, r11d
+WRITE          0x18040a070: inc      r12d
+WRITE          0x18040a0fc: mov      r13, qword ptr [rsp + 0x60]
+WRITE          0x18040a110: mov      r13d, dword ptr [rsp + 0x68]
+WRITE          0x18040a223: mov      r12, qword ptr [rsp + 0x60]
+WRITE          0x18040a257: mov      r12d, dword ptr [rsp + 0x90]
+WRITE          0x18040a464: mov      r12, r11
+WRITE          0x18040a470: inc      r12
+WRITE          0x18040a529: mov      r13d, dword ptr [rsp + 0x68]
+WRITE          0x18040a540: mov      r12d, dword ptr [rsp + 0x90]
+WRITE          0x18040af7e: lea      r12d, [rax + rcx]
+WRITE          0x18040af82: add      r12d, 8
+WRITE          0x18040b092: lea      r12d, [rdi + rax]
+WRITE          0x18040b25f: pop      r12
+WRITE          0x18040b261: pop      r13
+
+=== CHAIN START: param_6 byte load -> r12d ===
+0x180402680: mov      r9d, r12d
+0x180402683: call     0x18040bea0
+0x180402688: movzx    eax, byte ptr [rsp + 0x3a8]
+0x180402690: movzx    r12d, al
+0x180402694: movzx    r8d, byte ptr [rsp + 0x3a0]
+0x18040269d: test     r8b, r8b
+
+=== CHAIN END: r12 -> [rsp+0x100] ; eyeZ+1 slot store ===
+0x1804029ab: mov      qword ptr [rsp + 0x100], r12
+0x1804029b3: mov      dword ptr [rsp + 0xc8], edx
+0x1804029ba: imul     eax, r10d, 0xab
+
+=== MALE V1 ARM MID (rows + x=0xa/0xb) ===
+0x180402f95: cmp      eax, 0x1fffb
+0x180402f9a: jae      0x18040b1e6
+0x180402fa0: mov      eax, ecx
+0x180402fa2: mov      rdx, 0xfffffffffffffffe
+0x180402fa9: rol      rdx, cl
+0x180402fac: shr      eax, 6
+0x180402faf: and      qword ptr [rbx + rax*8], rdx
+0x180402fb3: cmp      dword ptr [rsp + 0x68], 8
+0x180402fb8: jb       0x180403a24
+0x180402fbe: cmp      ebp, 0xf
+0x180402fc1: jl       0x18040300f
+0x180402fc3: cmp      r10d, dword ptr [rsp + 0x58]
+0x180402fc8: jge      0x18040300f
+0x180402fca: mov      eax, ebp
+0x180402fcc: imul     eax, r10d
+0x180402fd0: add      eax, 0xe
+0x180402fd3: imul     eax, dword ptr [rsp + 0x68]
+0x180402fd8: lea      ecx, [rax + 7]
+0x180402fdb: lea      rdx, [rcx + rcx*2]
+0x180402fdf: mov      r8, qword ptr [rsp + 0x60]
+0x180402fe4: mov      word ptr [r8 + rdx], 0x101
+0x180402feb: mov      byte ptr [r8 + rdx + 2], 1
+0x180402ff1: cmp      eax, 0x1fff9
+0x180402ff6: jae      0x18040b1e6
+0x180402ffc: mov      eax, ecx
+0x180402ffe: mov      rdx, 0xfffffffffffffffe
+0x180403005: rol      rdx, cl
+0x180403008: shr      eax, 6
+0x18040300b: and      qword ptr [rbx + rax*8], rdx
+0x18040300f: cmp      dword ptr [rsp + 0x68], 0xb
+0x180403014: jb       0x180403a24
+0x18040301a: cmp      ebp, 0xf
+0x18040301d: jl       0x180403067
+0x18040301f: cmp      edi, dword ptr [rsp + 0x58]
+0x180403023: jge      0x180403067
+0x180403025: mov      ecx, r9d
+0x180403028: add      rcx, 0xa
+0x18040302c: lea      rax, [rcx + rcx*2]
+0x180403030: mov      rdx, qword ptr [rsp + 0x60]
+0x180403035: mov      word ptr [rdx + rax], 0x101
+0x18040303b: mov      byte ptr [rdx + rax + 2], 1
+0x180403040: lea      eax, [r9 - 0x1fff6]
+0x180403047: cmp      eax, 0xfffe0000
+0x18040304c: jb       0x18040b1e6
+0x180403052: mov      rax, rcx
+0x180403055: mov      rdx, 0xfffffffffffffffe
+0x18040305c: rol      rdx, cl
+0x18040305f: shr      rax, 6
+0x180403063: and      qword ptr [rbx + rax*8], rdx
+0x180403067: cmp      dword ptr [rsp + 0x68], 0xb
+0x18040306c: je       0x180403119
+0x180403072: cmp      ebp, 0xf
+0x180403075: jl       0x1804030bf
+0x180403077: cmp      edi, dword ptr [rsp + 0x58]
+0x18040307b: jge      0x1804030bf
+0x18040307d: mov      ecx, r9d
+0x180403080: add      rcx, 0xb
+0x180403084: lea      rax, [rcx + rcx*2]
+0x180403088: mov      rdx, qword ptr [rsp + 0x60]
+0x18040308d: mov      word ptr [rdx + rax], 0x101
+0x180403093: mov      byte ptr [rdx + rax + 2], 1
+0x180403098: lea      eax, [r9 - 0x1fff5]
+0x18040309f: cmp      eax, 0xfffe0000
+0x1804030a4: jb       0x18040b1e6
+0x1804030aa: mov      rax, rcx
+0x1804030ad: mov      rdx, 0xfffffffffffffffe
+0x1804030b4: rol      rdx, cl
+0x1804030b7: shr      rax, 6
+0x1804030bb: and      qword ptr [rbx + rax*8], rdx
+0x1804030bf: cmp      dword ptr [rsp + 0x68], 0xd
+0x1804030c4: jb       0x180403119
+0x1804030c6: cmp      ebp, 0xf
+0x1804030c9: jl       0x180403a24
+0x1804030cf: cmp      edi, dword ptr [rsp + 0x58]
+0x1804030d3: jge      0x180403119
+0x1804030d5: mov      ecx, r9d
+0x1804030d8: add      rcx, 0xc
+0x1804030dc: lea      rax, [rcx + rcx*2]
+0x1804030e0: mov      rdx, qword ptr [rsp + 0x60]
+0x1804030e5: mov      word ptr [rdx + rax], 0x101
+0x1804030eb: mov      byte ptr [rdx + rax + 2], 1
+0x1804030f0: add      r9d, 0xfffe000c
+0x1804030f7: cmp      r9d, 0xfffe0000
+0x1804030fe: jb       0x18040b1e6
+0x180403104: mov      rax, rcx
+0x180403107: mov      rdx, 0xfffffffffffffffe
+0x18040310e: rol      rdx, cl
+0x180403111: shr      rax, 6
+0x180403115: and      qword ptr [rbx + rax*8], rdx
+0x180403119: cmp      ebp, 0xf
+0x18040311c: mov      r9, qword ptr [rsp + 0xb0]
+0x180403124: jl       0x180403172
+0x180403126: cmp      r10d, dword ptr [rsp + 0x58]
+0x18040312b: jge      0x180403172
+0x18040312d: mov      eax, ebp
+0x18040312f: imul     eax, r10d
+0x180403133: add      eax, 0xe
+0x180403136: imul     eax, dword ptr [rsp + 0x68]
+0x18040313b: lea      ecx, [rax + 0xa]
+0x18040313e: lea      rdx, [rcx + rcx*2]
+0x180403142: mov      r8, qword ptr [rsp + 0x60]
+
+=== LATE [rsp+0x100] READER CONTEXT (~0x18040421e) ===
+0x180404200: shr      esi, 6
+0x180404203: mov      rcx, qword ptr [rsp + 0x88]
+0x18040420b: and      qword ptr [rcx + rsi*8], rbx
+0x18040420f: mov      rbx, rcx
+0x180404212: mov      esi, dword ptr [rsp + 0xc0]
+0x180404219: jmp      0x180404140
+0x18040421e: mov      r13d, dword ptr [rsp + 0x100]
+0x180404226: mov      edi, r13d
+0x180404229: shr      edi, 1
+0x18040422b: mov      r14d, 9
+0x180404231: vcvttss2si ebp, xmm7
+0x180404235: vcvttss2si r15d, xmm4
+0x180404239: sub      r14d, edi
+0x18040423c: vcvttss2si eax, xmm3
+0x180404240: mov      dword ptr [rsp + 0x9c], eax
+0x180404247: cmp      dword ptr [rsp + 0x80], 0x11
+0x18040424f: setl     al
+0x180404252: cmp      r14d, dword ptr [rsp + 0x78]
+0x180404257: setge    cl
+0x18040425a: or       cl, al
+0x18040425c: mov      r8, qword ptr [rsp + 0x60]
+
+=== COLD BAND x>=8 HEAD [0x18040b268..) ===
+0x18040b268: cmp      dword ptr [rsp + 0x80], 0xf
+0x18040b270: jl       0x18040b2be
+0x18040b272: cmp      r12d, dword ptr [rsp + 0x58]
+0x18040b277: jge      0x18040b2be
+0x18040b279: mov      ecx, r10d
+0x18040b27c: add      rcx, 8
+0x18040b280: lea      rax, [rcx + rcx*2]
+0x18040b284: mov      r8, qword ptr [rsp + 0x60]
+0x18040b289: mov      byte ptr [r8 + rax], dl
+0x18040b28d: mov      byte ptr [r8 + rax + 1], r9b
+0x18040b292: mov      byte ptr [r8 + rax + 2], sil
+0x18040b297: lea      eax, [r10 - 0x1fff8]
+0x18040b29e: cmp      eax, 0xfffe0000
+0x18040b2a3: jb       0x18040b1e6
+0x18040b2a9: mov      rax, rcx
+0x18040b2ac: mov      rdi, 0xfffffffffffffffe
+0x18040b2b3: rol      rdi, cl
+0x18040b2b6: shr      rax, 6
+0x18040b2ba: and      qword ptr [rbx + rax*8], rdi
+0x18040b2be: cmp      dword ptr [rsp + 0x78], 0xa
+0x18040b2c3: jb       0x18040b457
+0x18040b2c9: cmp      dword ptr [rsp + 0x80], 0xf
+0x18040b2d1: jl       0x18040b31f
+0x18040b2d3: cmp      r12d, dword ptr [rsp + 0x58]
+0x18040b2d8: jge      0x18040b31f
+0x18040b2da: mov      ecx, r10d
+0x18040b2dd: add      rcx, 9
+0x18040b2e1: lea      rax, [rcx + rcx*2]
+0x18040b2e5: mov      r8, qword ptr [rsp + 0x60]
+0x18040b2ea: mov      byte ptr [r8 + rax], dl
+0x18040b2ee: mov      byte ptr [r8 + rax + 1], r9b
+0x18040b2f3: mov      byte ptr [r8 + rax + 2], sil
+0x18040b2f8: lea      eax, [r10 - 0x1fff7]
+0x18040b2ff: cmp      eax, 0xfffe0000
+0x18040b304: jb       0x18040b1e6
+0x18040b30a: mov      rax, rcx
+0x18040b30d: mov      rdi, 0xfffffffffffffffe
+0x18040b314: rol      rdi, cl
+0x18040b317: shr      rax, 6
+0x18040b31b: and      qword ptr [rbx + rax*8], rdi
+0x18040b31f: mov      bpl, 1
+0x18040b322: cmp      dword ptr [rsp + 0x78], 0xa
+0x18040b327: je       0x18040b443
+0x18040b32d: cmp      dword ptr [rsp + 0x80], 0xf
+0x18040b335: jl       0x18040b383
+0x18040b337: cmp      r12d, dword ptr [rsp + 0x58]
+0x18040b33c: jge      0x18040b383
+0x18040b33e: mov      ecx, r10d
+0x18040b341: add      rcx, 0xa
+0x18040b345: lea      rax, [rcx + rcx*2]
+0x18040b349: mov      r8, qword ptr [rsp + 0x60]
+0x18040b34e: mov      byte ptr [r8 + rax], dl
+0x18040b352: mov      byte ptr [r8 + rax + 1], r9b
+0x18040b357: mov      byte ptr [r8 + rax + 2], sil
+0x18040b35c: lea      eax, [r10 - 0x1fff6]
+0x18040b363: cmp      eax, 0xfffe0000
+0x18040b368: jb       0x18040b1e6
+0x18040b36e: mov      rax, rcx
+0x18040b371: mov      rdi, 0xfffffffffffffffe
+0x18040b378: rol      rdi, cl
+0x18040b37b: shr      rax, 6
+0x18040b37f: and      qword ptr [rbx + rax*8], rdi
+0x18040b383: cmp      dword ptr [rsp + 0x78], 0xc
+0x18040b388: jb       0x18040b443
+0x18040b38e: cmp      dword ptr [rsp + 0x80], 0xf
+0x18040b396: jl       0x18040b3e4
+0x18040b398: cmp      r12d, dword ptr [rsp + 0x58]
+0x18040b39d: jge      0x18040b3e4
+0x18040b39f: mov      ecx, r10d
+0x18040b3a2: add      rcx, 0xb
+0x18040b3a6: lea      rax, [rcx + rcx*2]
+0x18040b3aa: mov      r8, qword ptr [rsp + 0x60]
+0x18040b3af: mov      byte ptr [r8 + rax], dl
+0x18040b3b3: mov      byte ptr [r8 + rax + 1], r9b
+0x18040b3b8: mov      byte ptr [r8 + rax + 2], sil
+0x18040b3bd: lea      eax, [r10 - 0x1fff5]
+0x18040b3c4: cmp      eax, 0xfffe0000
+0x18040b3c9: jb       0x18040b1e6
+0x18040b3cf: mov      rax, rcx
+0x18040b3d2: mov      rdi, 0xfffffffffffffffe
+0x18040b3d9: rol      rdi, cl
+0x18040b3dc: shr      rax, 6
+0x18040b3e0: and      qword ptr [rbx + rax*8], rdi
+0x18040b3e4: cmp      dword ptr [rsp + 0x78], 0xc
+0x18040b3e9: je       0x18040b443
+0x18040b3eb: cmp      dword ptr [rsp + 0x80], 0xf
+0x18040b3f3: jl       0x18040b443
+0x18040b3f5: cmp      r12d, dword ptr [rsp + 0x58]
+0x18040b3fa: jge      0x18040b443
+0x18040b3fc: mov      ecx, r10d
+0x18040b3ff: add      rcx, 0xc

@@ -1,0 +1,58 @@
+0x3b8890: push rbp
+0x3b8891: push r15
+0x3b8893: push r14
+0x3b8895: push r13
+0x3b8897: push r12
+0x3b8899: push rsi
+0x3b889a: push rdi
+0x3b889b: push rbx
+0x3b889c: sub rsp, 0x458
+0x3b88a3: lea rbp, [rsp + 0x80]
+0x3b88ab: mov qword ptr [rbp + 0x3d0], 0xfffffffffffffffe
+0x3b88b6: mov r14, r9
+0x3b88b9: mov r9d, r8d
+0x3b88bc: mov rdi, rdx
+0x3b88bf: mov rsi, rcx
+0x3b88c2: mov r8d, dword ptr [r14 + 4]
+0x3b88c6: xor eax, eax
+0x3b88c8: mov ecx, 0
+0x3b88cd: cmp r8d, 0x10
+0x3b88d1: jae 0x3b88da
+0x3b88d3: mov ecx, dword ptr [r14 + 0x114]
+0x3b88da: mov r15, qword ptr [rbp + 0x440]
+0x3b88e1: test r9b, r9b
+0x3b88e4: cmove eax, ecx
+0x3b88e7: mov dword ptr [rbp + 0x3ac], r8d
+0x3b88ee: mov byte ptr [rbp + 0x3b0], r9b
+0x3b88f5: mov ecx, dword ptr [r14 + 0xc]
+0x3b88f9: mov dword ptr [rbp + 0x3b4], ecx
+0x3b88ff: mov edx, dword ptr [r14 + 0x10]
+0x3b8903: mov dword ptr [rbp + 0x3b8], edx
+0x3b8909: mov byte ptr [rbp + 0x3bc], al
+0x3b890f: vxorps xmm0, xmm0, xmm0
+0x3b8913: vmovups ymmword ptr [rbp + 0x130], ymm0
+0x3b891b: vmovups ymmword ptr [rbp + 0x110], ymm0
+0x3b8923: vmovups ymmword ptr [rbp + 0xf0], ymm0
+0x3b892b: vmovups ymmword ptr [rbp + 0xd0], ymm0
+0x3b8933: mov qword ptr [rbp + 0x150], 0
+0x3b893e: mov dword ptr [rbp + 0x37c], 0
+0x3b8948: mov dword ptr [rsp + 0x28], edx
+0x3b894c: mov dword ptr [rsp + 0x20], ecx
+0x3b8950: lea rcx, [rbp + 0xd0]
+0x3b8957: lea rdx, [rbp + 0x37c]
+0x3b895e: vzeroupper 
+0x3b8961: call 0x3ba800
+0x3b8966: test al, al
+0x3b8968: je 0x3b8bcd
+0x3b896e: mov eax, dword ptr [rbp + 0x37c]
+0x3b8974: mov dword ptr [rbp + 0x3b4], eax
+0x3b897a: mov dword ptr [rbp + 0x3b8], 0
+0x3b8984: mov rax, qword ptr [rbp + 0x150]
+0x3b898b: mov qword ptr [rbp + 0x1e0], rax
+0x3b8992: vmovups ymm0, ymmword ptr [rbp + 0xd0]
+0x3b899a: vmovups ymm1, ymmword ptr [rbp + 0xf0]
+0x3b89a2: vmovups ymm2, ymmword ptr [rbp + 0x110]
+0x3b89aa: vmovups ymm3, ymmword ptr [rbp + 0x130]
+0x3b89b2: vmovups ymmword ptr [rbp + 0x1c0], ymm3
+0x3b89ba: vmovups ymmword ptr [rbp + 0x1a0], ymm2
+0x3b89c2: vmovups ymmword ptr [rbp + 0x180], ymm1

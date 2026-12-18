@@ -1,0 +1,228 @@
+﻿INFO  Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences (Preferences)  
+INFO  Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (2135 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (5088 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 58 extension points (18 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\ghidra-proj\cwo025 (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\ghidra-proj\cwo025 (HeadlessProject)  
+INFO  REPORT: Processing read-only project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+DisasmFunc.java:22: error: cannot find symbol
+            InstructionIterator it = getInstructions(f.getEntryPoint(), true);
+                                     ^
+  symbol:   method getInstructions(ghidra.program.model.address.Address,boolean)
+  location: class DisasmFunc
+skipping C:\Users\User\Desktop\EXPERIMENTS\CWO\re\broken-scripts\DisasmFunc.java
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\DecompCreate.java (HeadlessAnalyzer)  
+INFO  DecompCreate.java> === FUN_180289d90 @ 180289d90  (size 691) === (GhidraScript)  
+INFO  DecompCreate.java> 
+void FUN_180289d90(longlong *param_1,ulonglong param_2,longlong param_3,longlong param_4,
+                  longlong param_5,longlong *param_6)
+
+{
+  undefined8 *puVar1;
+  undefined8 *puVar2;
+  longlong lVar3;
+  void *_Memory;
+  undefined1 auVar4 [16];
+  undefined8 uVar5;
+  __uint64 _Var6;
+  void *pvVar7;
+  ulonglong uVar8;
+  ulonglong uVar9;
+  longlong lVar10;
+  ulonglong uVar11;
+  ulonglong uVar12;
+  longlong lVar13;
+  ulonglong uVar14;
+  ulonglong uVar15;
+  
+  uVar8 = param_1[1];
+  uVar14 = param_2;
+  if (uVar8 < param_2) {
+    uVar14 = uVar8;
+  }
+  uVar9 = param_3 + uVar14;
+  if (uVar8 < param_3 + uVar14) {
+    uVar9 = uVar8;
+  }
+  if (uVar9 <= param_2) {
+    return;
+  }
+  uVar11 = uVar8 + 0x3f >> 6;
+  uVar8 = uVar14 >> 6;
+  if (uVar11 <= uVar8) {
+    return;
+  }
+  do {
+    uVar8 = (*(ulonglong *)(*param_1 + uVar8 * 8) >> ((byte)uVar14 & 0x3f)) << ((byte)uVar14 & 0x3f)
+    ;
+    uVar15 = uVar14 & 0xffffffffffffffc0;
+    uVar14 = uVar15 + 0x40;
+    if (uVar9 < uVar14) {
+      uVar12 = ~(-1L << ((byte)(uVar9 - uVar15) & 0x3f));
+      if (uVar9 - uVar15 == 0x40) {
+        uVar12 = 0xffffffffffffffff;
+      }
+      uVar8 = uVar8 & uVar12;
+    }
+    if (uVar8 != 0) {
+      uVar12 = 0;
+      for (; (uVar8 & 1) == 0; uVar8 = uVar8 >> 1 | 0x8000000000000000) {
+        uVar12 = uVar12 + 1;
+      }
+      uVar12 = uVar12 | uVar15;
+      if (uVar12 < uVar9) break;
+    }
+    if (uVar9 <= uVar14) {
+      return;
+    }
+    uVar8 = uVar14 >> 6;
+    if (uVar11 <= uVar8) {
+      return;
+    }
+  } while( true );
+LAB_180289e65:
+  lVar13 = (uVar12 - param_2) * param_4 + param_5;
+  uVar14 = param_6[1];
+  if (uVar14 != 0) {
+    lVar10 = *param_6;
+    lVar3 = *(longlong *)(lVar10 + -8 + uVar14 * 0x18);
+    if (*(longlong *)(lVar10 + -0x10 + uVar14 * 0x18) + lVar3 == lVar13) {
+      *(longlong *)(lVar10 + uVar14 * 0x18 + -8) = lVar3 + param_4;
+      goto LAB_180289fb9;
+    }
+  }
+  uVar8 = param_6[2];
+  if (uVar8 <= uVar14) {
+    uVar11 = uVar8 * 2;
+    if (uVar8 == 0) {
+      uVar11 = 4;
+    }
+    if (uVar8 < uVar11) {
+      auVar4._8_8_ = 0;
+      auVar4._0_8_ = uVar11;
+      _Var6 = SUB168(auVar4 * ZEXT816(0x18),0);
+      if (SUB168(auVar4 * ZEXT816(0x18),8) != 0) {
+        _Var6 = 0xffffffffffffffff;
+      }
+      pvVar7 = operator_new(_Var6);
+      _Memory = (void *)*param_6;
+      if (uVar14 == 0) {
+        if (_Memory != (void *)0x0) goto LAB_180289f7d;
+        uVar14 = 0;
+      }
+      else {
+        if (uVar14 == 1) {
+          uVar8 = 0;
+        }
+        else {
+          lVar10 = 0;
+          uVar8 = 0;
+          do {
+            *(undefined8 *)((longlong)pvVar7 + lVar10 + 0x10) =
+                 *(undefined8 *)((longlong)_Memory + lVar10 + 0x10);
+            uVar5 = ((undefined8 *)((longlong)_Memory + lVar10))[1];
+            *(undefined8 *)((longlong)pvVar7 + lVar10) = *(undefined8 *)((longlong)_Memory + lVar10)
+            ;
+            ((undefined8 *)((longlong)pvVar7 + lVar10))[1] = uVar5;
+            puVar1 = (undefined8 *)((longlong)_Memory + lVar10 + 0x18);
+            uVar5 = puVar1[1];
+            puVar2 = (undefined8 *)((longlong)pvVar7 + lVar10 + 0x18);
+            *puVar2 = *puVar1;
+            puVar2[1] = uVar5;
+            *(undefined8 *)((longlong)pvVar7 + lVar10 + 0x28) =
+                 *(undefined8 *)((longlong)_Memory + lVar10 + 0x28);
+            uVar8 = uVar8 + 2;
+            lVar10 = lVar10 + 0x30;
+          } while ((uVar14 & 0xfffffffffffffffe) != uVar8);
+        }
+        if ((uVar14 & 1) != 0) {
+          lVar10 = uVar8 * 0x18;
+          *(undefined8 *)((longlong)pvVar7 + lVar10 + 0x10) =
+               *(undefined8 *)((longlong)_Memory + lVar10 + 0x10);
+          uVar5 = ((undefined8 *)((longlong)_Memory + lVar10))[1];
+          *(undefined8 *)((longlong)pvVar7 + lVar10) = *(undefined8 *)((longlong)_Memory + lVar10);
+          ((undefined8 *)((longlong)pvVar7 + lVar10))[1] = uVar5;
+        }
+LAB_180289f7d:
+        free(_Memory);
+        uVar14 = param_6[1];
+      }
+      *param_6 = (longlong)pvVar7;
+      param_6[2] = uVar11;
+    }
+  }
+  lVar10 = *param_6;
+  param_6[1] = uVar14 + 1;
+  *(longlong *)(lVar10 + uVar14 * 0x18) = lVar13;
+  *(longlong *)(lVar10 + 8 + uVar14 * 0x18) = lVar13;
+  *(longlong *)(lVar10 + 0x10 + uVar14 * 0x18) = param_4;
+LAB_180289fb9:
+  uVar14 = uVar12 + 1;
+  if (uVar9 <= uVar14) {
+    return;
+  }
+  do {
+    if (param_1[1] + 0x3fU >> 6 <= uVar14 >> 6) {
+      return;
+    }
+    uVar8 = (*(ulonglong *)(*param_1 + (uVar14 >> 6) * 8) >> ((byte)uVar14 & 0x3f)) <<
+            ((byte)uVar14 & 0x3f);
+    uVar11 = uVar14 & 0xffffffffffffffc0;
+    uVar14 = uVar11 + 0x40;
+    if (uVar9 < uVar14) {
+      uVar15 = ~(-1L << ((byte)(uVar9 - uVar11) & 0x3f));
+      if (uVar9 - uVar11 == 0x40) {
+        uVar15 = 0xffffffffffffffff;
+      }
+      uVar8 = uVar8 & uVar15;
+    }
+    if (uVar8 != 0) {
+      uVar12 = 0;
+      for (; (uVar8 & 1) == 0; uVar8 = uVar8 >> 1 | 0x8000000000000000) {
+        uVar12 = uVar12 + 1;
+      }
+      uVar12 = uVar12 | uVar11;
+      if (uVar12 < uVar9) goto LAB_180289e65;
+    }
+    if (uVar9 <= uVar14) {
+      return;
+    }
+  } while( true );
+}
+
+ (GhidraScript)  

@@ -1,0 +1,5 @@
+# tables ranked by float-op density of best slot (strings stripped)
+4 0x180501298 6 FUN_00290630 218 1
+2 0x1804f4728 6 FUN_001a4100 6811 16
+1 0x1805045c8 6 FUN_002c0d30 554 1
+0 0x1804f9d88 4 FUN_002e9740 4968 1

@@ -1,0 +1,8 @@
+cwoml loader 0.3.0
+plan built for game release gh-39029415916-1-5523e971
+waiting for the game to load its client
+module cubeworld-avx2.dll at 0x7ffb51e50000 matches the plan
+patch groups applied: 3, skipped: 0
+file redirection: 3 override(s), 6/6 import hooks installed
+redirect sounds/music/omega.mp3 -> C:\Users\User\Desktop\EXPERIMENTS\CWO\CWO\tools\cwoml\cwoml-data\mods\no-menu-music\assets\silence.mp3
+redirect sounds/drop-coin.wav -> C:\Users\User\Desktop\EXPERIMENTS\CWO\CWO\tools\cwoml\cwoml-data\mods\rupees\assets\rupee-get.wav

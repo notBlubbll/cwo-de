@@ -1,0 +1,46 @@
+--- FUN_1803c86b0 prologue (first 45 insns) ---
+0x3c86b0: push r15
+0x3c86b2: push r14
+0x3c86b4: push r13
+0x3c86b6: push r12
+0x3c86b8: push rsi
+0x3c86b9: push rdi
+0x3c86ba: push rbp
+0x3c86bb: push rbx
+0x3c86bc: sub rsp, 0x1e8
+0x3c86c3: vmovaps xmmword ptr [rsp + 0x1d0], xmm15
+0x3c86cc: vmovaps xmmword ptr [rsp + 0x1c0], xmm14
+0x3c86d5: vmovaps xmmword ptr [rsp + 0x1b0], xmm13
+0x3c86de: vmovaps xmmword ptr [rsp + 0x1a0], xmm12
+0x3c86e7: vmovaps xmmword ptr [rsp + 0x190], xmm11
+0x3c86f0: vmovaps xmmword ptr [rsp + 0x180], xmm10
+0x3c86f9: vmovaps xmmword ptr [rsp + 0x170], xmm9
+0x3c8702: vmovaps xmmword ptr [rsp + 0x160], xmm8
+0x3c870b: vmovaps xmmword ptr [rsp + 0x150], xmm7
+0x3c8714: vmovaps xmmword ptr [rsp + 0x140], xmm6
+0x3c871d: mov dword ptr [rsp + 0xfc], r9d
+0x3c8725: mov rsi, rcx
+0x3c8728: lea eax, [rdx + 2]
+0x3c872b: mov ecx, eax
+0x3c872d: shr ecx, 0x10
+0x3c8730: xor ecx, eax
+0x3c8732: xor ecx, 0x3d
+0x3c8735: lea eax, [rcx + rcx*8]
+0x3c8738: mov ecx, eax
+0x3c873a: shr ecx, 4
+0x3c873d: xor ecx, eax
+0x3c873f: imul eax, ecx, 0x27d4eb2d
+0x3c8745: mov ecx, eax
+0x3c8747: shr ecx, 0xf
+0x3c874a: xor ecx, eax
+0x3c874c: mov eax, 0x88888889
+0x3c8751: mov r9, rcx
+0x3c8754: imul r9, rax
+0x3c8758: shr r9, 0x27
+0x3c875c: imul r9d, r9d, 0xf0
+0x3c8763: neg r9d
+0x3c8766: add ecx, r9d
+0x3c8769: add ecx, 0xa
+0x3c876c: vcvtsi2ss xmm5, xmm0, ecx
+0x3c8770: lea ecx, [rdx + 1]
+0x3c8773: mov qword ptr [rsp + 0x118], rdx

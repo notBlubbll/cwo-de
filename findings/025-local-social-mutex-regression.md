@@ -1,0 +1,19 @@
+# Local social store: Windows writer starvation correction
+
+**Outcome:** The requested command `dotnet run --project CWO/WollayEmu.Social.Tests -c Release --no-restore -v quiet` passed on Windows. Then three parallel batches of three full runs of the resulting Release DLL all passed: **10/10**, including the reported cross-process writer regression, with no retries of failed tests. No active forge or panel was deployed, restarted, or used by the fixtures.
+
+## Correction
+
+The earlier `.lock` sharing protocol retried file opens after a fixed sleep. A new reader could acquire a shared handle while a waiting writer was sleeping; exhausting its five-second allowance did not require a hung transaction. The tests documented in `025-local-social-store-regression.md` had passed in that earlier run but did not rule out starvation under sustained load. This report supersedes that report's locking description.
+
+- The updated forge and panel now use the same named OS mutex, keyed by the normalized absolute data-file path, case folded on Windows and scoped across Windows sessions. `CWO/Shared/EmulatedSocial.cs:42–44`: `var pathKey = OperatingSystem.IsWindows() ? file.ToUpperInvariant() : file;` / `var hash = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(pathKey)));`. Separate installations have separate mutexes.
+- Reads and writes enter the same kernel wait. `CWO/Shared/EmulatedSocial.cs:251–252`: `if (!mutex.WaitOne(TimeSpan.FromSeconds(5)))` / `throw new IOException("Timed out waiting for the local social store; another operation still holds the lock.");`. The existing local HTTP dispatcher translates I/O unavailability to 503. Dead-owner recovery uses ownership transferred by `AbandonedMutexException`. `CWO/Shared/EmulatedSocial.cs:265–268`: `try { mutex.ReleaseMutex(); }` / `finally { mutex.Dispose(); }`.
+- The transaction format is unchanged: one same-directory rename commits both edges and the retry receipt. `CWO/Shared/EmulatedSocial.cs:287`: `try { File.Move(temporary, file, overwrite: true); return; }`. An incompletely staged write can be overwritten safely after abandonment. This is a synchronization-protocol change; an older executable which only knows the sidecar lock does not participate in the new mutex.
+
+## Regression coverage
+
+Four independent writers each make eight changes while four continuously arriving readers check snapshot consistency. `CWO/WollayEmu.Social.Tests/Program.cs:233–234`: `Check(final.Outgoing.Length == 32 && final.Revision == 32 && final.Entries.Select(e => e.Revision).Distinct().Count() == 32, "lost concurrent mutation");` / `Check(final.Outgoing.All(e => store.Snapshot(e.Uid).Incoming.Single().Uid == "shared"), "missing reciprocal entry");`.
+
+A separate fixture process holds the mutex and leaves an incomplete scratch file. A caller using an equivalent differently cased `..` path times out on mutation, a social summary request returns **503**, and an unrelated installation completes a write while the lock is held. The child then exits while owning the mutex; the next writer recovers the last committed graph, adds exactly one reciprocal request with its receipt, and the timed-out operation remains absent. `CWO/WollayEmu.Social.Tests/Program.cs:275–277`: `var after = new EmulatedSocial(directory).Snapshot(account);` / `Check(committed.Ok && after.Revision == original.Revision + 1 && after.Entries.Length == original.Entries.Length + 1 &&` / `!after.Entries.Any(e => e.Uid == "timed-out"), "abandoned mutex recovery lost state or committed a timed-out operation");`.
+
+The existing busy-destination, account isolation, settings, menu, and replay tests also passed. Final line in every run: `PASS: local HTTP menus, settings and lookups; isolated reciprocal changes and replay; contended, timed-out and abandoned mutex; busy-file commit.`

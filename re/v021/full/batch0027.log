@@ -1,0 +1,4700 @@
+INFO  Using log config file: jar:file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1537 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3819 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompTargets.java '-timeout' '1500' '1802f68f0' '1802f6930' '1802f6970' '1802f69b0' '1802f6aa0' '1802f6ad0' '1802f6b00' '1802f6cb0' '1802f6f30' '1802f7250' '1802f7320' '1802f75c0' '1802f7600' '1802f7640' '1802f76a0' '1802f7810' '1802f78c0' '1802f78f0' '1802f7920' '1802f7be0' '1802f7c00' '1802f7c20' '1802f7c40' '1802f7c60' '1802f7d50' '1802f7d80' '1802f8040' '1802f8080' '1802f80b0' '1802f8470' '1802f9f30' '1802f9f90' '1802f9ff0' '1802fa090' '1802fa140' '1802fa1a0' '1802fa240' '1802fa2e0' '1802fa340' '1802fa3a0' '1802fa400' '1802fa460' '1802fa510' '1802fa5b0' '1802fa650' '1802fa6f0' '1802fa7a0' '1802fa990' '1802fa9d0' '1802faa00' '1802fad30' '1802fd4d0' '1802fd5a0' '1802fd690' '1802fd760' '1802fd850' '1802fd920' '1802fd9f0' '1802fdb20' '1802fdc50' '1802fdc80' '1802fdfa0' '1802fdff0' '1802fe5f0' '1802fe6c0' '1802feda0' '1802fee50' '1802feef0' '1802fef10' '1802fef30' '1802fef50' '1802fef90' '1802fefa0' '1802fefb0' '1802fefc0' '1802fefe0' '1802ff000' '1802ff0c0' '1802ff0d0' '1802ff0e0' '1802ff0f0' '1802ff110' '1802ff130' '1802ff140' '1802ff150' '1802ff160' '1802ff170' '1802ff190' '1802ff1b0' '1802ff1c0' '1802ff1d0' '1802ff1e0' '1802ff1f0' '1802ff210' '1802ff230' '1802ff240' '1802ff250' '1802ff260' '1802ff270' '1802ff290' '1802ff2b0' '1802ff370' '1802ff380' '1802ff390' '1802ff3a0' '1802ff3c0' '1802ff3e0' '1802ff3f0' '1802ff400' '1802ff410' '1802ff420' '1802ff440' '1802ff460' '1802ff7f0' '1802ff800' '1802ff810' '1802ff820' '1802ff840' '1802ff860' '1802ff9e0' '1802ff9f0' '1802ffa00' '1802ffa10' '1802ffa30' '1802ffa50' '1802ffa60' '1802ffa70' '1802ffa80' '1802ffa90' '1802ffab0' '1802ffad0' '1802ffae0' '1802ffaf0' '1802ffb00' '1802ffb10' '1802ffb30' '1802ffb50' '1802ffba0' '1802ffbb0' '1802ffbc0' '1802ffbd0' '1802ffbf0' '1802ffc10' '1802ffc70' '1802ffc80' '1802ffc90' '1802ffca0' '1802ffcc0' '1802ffce0' '1802ffd60' '1802ffd70' '1802ffd80' '1802ffd90' '1802ffdb0' '1802ffdd0' '1802ffde0' '1802ffdf0' '1802ffe00' '1802ffe10' '1802ffe30' '1802ffe50' '1802ffe60' '1802ffe70' '1802ffe80' '1802ffe90' '1802ffeb0' '1802ffed0' '1802ffee0' '1802ffef0' '1802fff00' '1802fff10' '1802fff30' '1802fff50' '1802fff80' '1802fff90' '1802fffa0' '1802fffb0' '1802fffd0' '1802ffff0' '180300000' '180300010' '180300020' '180300030' '180300050' '180300070' '1803000a0' '1803000b0' '1803000c0' '1803000d0' '1803000f0' '180300110' '180300130' '180300140' '180300150' '180300160' '180300170' '180300180' '180300190' '1803001a0' '1803001b0'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\DecompTargets.java (HeadlessAnalyzer)  
+INFO  DecompTargets.java> bad address -timeout: ghidra.program.model.address.AddressFormatException: -timeout contains invalid address hex offset (GhidraScript)  
+INFO  DecompTargets.java> === no function at 00001500 (analysis may have been cut short) === (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f68f0 @ 1802f68f0  (size 55) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f68f0(undefined8 param_1,longlong param_2)
+
+{
+  FUN_1800a3e00(param_2 + 0x60);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f6930 @ 1802f6930  (size 55) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f6930(undefined8 param_1,longlong param_2)
+
+{
+  FUN_1800a3e00(param_2 + 0x60);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f6970 @ 1802f6970  (size 55) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f6970(undefined8 param_1,longlong param_2)
+
+{
+  FUN_1800a3e00(param_2 + 0x60);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802f69b0 @ 1802f69b0  (size 235) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802f69b0(longlong *param_1)
+
+{
+  longlong *plVar1;
+  undefined8 *puVar2;
+  longlong *plVar3;
+  longlong local_58 [7];
+  longlong *local_20;
+  undefined8 local_18;
+  
+  local_18 = 0xfffffffffffffffe;
+  if ((param_1[0x14] != 1 || *(int *)((longlong)param_1 + 0x190adc) != 2) ||
+     (*(char *)(*param_1 + 0x162d718) == '\x01')) {
+    plVar3 = (longlong *)param_1[0x18];
+    plVar1 = (longlong *)param_1[0x19];
+    if (plVar3 == plVar1) {
+LAB_1802f6a25:
+      if ((plVar3 != plVar1) && (puVar2 = (undefined8 *)plVar3[0xb], puVar2 != (undefined8 *)0x0)) {
+        local_20 = (longlong *)0x0;
+        local_20 = (longlong *)(**(code **)*puVar2)(puVar2,local_58);
+        if (local_20 == (longlong *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          std::_Xbad_function_call();
+        }
+        (**(code **)(*local_20 + 0x10))(local_20);
+        FUN_180150e40(*param_1,0x65,DAT_1804e1290,DAT_1804e1290);
+        if (local_20 != (longlong *)0x0) {
+          (**(code **)(*local_20 + 0x20))(local_20,local_20 != local_58);
+          return;
+        }
+      }
+    }
+    else {
+      do {
+        if (*plVar3 == param_1[0x14]) goto LAB_1802f6a25;
+        plVar3 = plVar3 + 0xc;
+      } while (plVar3 != plVar1);
+    }
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f6aa0 @ 1802f6aa0  (size 48) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f6aa0(undefined8 param_1,longlong param_2)
+
+{
+  longlong *plVar1;
+  
+  plVar1 = *(longlong **)(param_2 + 0x58);
+  if (plVar1 != (longlong *)0x0) {
+    (**(code **)(*plVar1 + 0x20))(plVar1,plVar1 != (longlong *)(param_2 + 0x20));
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f6ad0 @ 1802f6ad0  (size 48) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f6ad0(undefined8 param_1,longlong param_2)
+
+{
+  longlong *plVar1;
+  
+  plVar1 = *(longlong **)(param_2 + 0x58);
+  if (plVar1 != (longlong *)0x0) {
+    (**(code **)(*plVar1 + 0x20))(plVar1,plVar1 != (longlong *)(param_2 + 0x20));
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802f6b00 @ 1802f6b00  (size 420) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802f6b00(longlong *param_1,int param_2)
+
+{
+  byte bVar1;
+  char cVar2;
+  uint uVar3;
+  int iVar4;
+  longlong lVar5;
+  longlong lVar6;
+  bool bVar7;
+  
+  lVar6 = *param_1;
+  uVar3 = *(uint *)((longlong)param_1 + 0x190adc);
+  if (uVar3 == 0xb) {
+    if ((int)param_1[0x3215b] != 1) {
+      cVar2 = FUN_180146fb0(lVar6);
+      if (cVar2 == '\0') {
+        lVar5 = FUN_180159540(lVar6,0);
+      }
+      else {
+        lVar5 = lVar6 + 0x443ab8;
+      }
+      bVar1 = *(byte *)(lVar5 + 2);
+      iVar4 = _Mtx_lock(lVar6 + 0x10088248);
+      if (iVar4 == 0) {
+        if (*(int *)(lVar6 + 0x10088294) != 0x7fffffff) {
+          *(undefined1 *)(lVar6 + 0x101cb658) = 0x17;
+          *(uint *)(lVar6 + 0x101cb65c) = ~(uint)bVar1 & 1;
+          *(undefined8 *)(lVar6 + 0x101cb660) = 0;
+          *(int *)(lVar6 + 0x101cb710) = *(int *)(lVar6 + 0x101cb710) + 1;
+          _Mtx_unlock(lVar6 + 0x10088248);
+          return;
+        }
+        *(undefined4 *)(lVar6 + 0x10088294) = 0x7ffffffe;
+                    /* WARNING: Subroutine does not return */
+        std::_Throw_Cpp_error(6);
+      }
+                    /* WARNING: Subroutine does not return */
+      std::_Throw_Cpp_error(5);
+    }
+    if (param_2 < 0) {
+      *(undefined4 *)(param_1 + 0x3215b) = 0;
+    }
+  }
+  else if (param_2 < 0 && uVar3 == 8) {
+    FUN_180160910(lVar6);
+    *(undefined4 *)(param_1 + 0x3215b) = 0;
+  }
+  else if ((uVar3 < 0xf) && ((0x46c0U >> (uVar3 & 0x1f) & 1) != 0)) {
+    if (*(char *)((longlong)param_1 + 0x190b22) == '\x01') {
+      FUN_180265100(lVar6 + 0xc3e658);
+      *(undefined1 *)((longlong)param_1 + 0x190b22) = 0;
+      uVar3 = *(uint *)((longlong)param_1 + 0x190adc);
+    }
+    if ((uVar3 & 0xfffffffe) == 6) {
+      bVar7 = param_2 < 1;
+    }
+    else {
+      if ((0 < param_2) && ((*(byte *)(lVar6 + 0xaac8c0) & 1) == 0)) {
+        lVar6 = lVar6 + 0x9e4680;
+        FUN_180289c70(lVar6);
+        FUN_180289e80(lVar6);
+        FUN_18028c900(lVar6);
+      }
+      bVar7 = -1 < param_2;
+    }
+    *(uint *)(param_1 + 0x3215b) = (uint)bVar7;
+    *(undefined4 *)(param_1 + 0x15) = 0;
+    param_1[0x16] = 0;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802f6cb0 @ 1802f6cb0  (size 636) === (GhidraScript)  
+INFO  DecompTargets.java> 
+ulonglong FUN_1802f6cb0(longlong *param_1,int param_2)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  uint uVar3;
+  uint uVar4;
+  int iVar5;
+  ulonglong uVar6;
+  char cVar7;
+  undefined1 in_register_00001204 [12];
+  undefined1 extraout_var [12];
+  undefined1 extraout_var_00 [12];
+  undefined1 extraout_var_01 [12];
+  undefined1 extraout_var_02 [12];
+  undefined1 auVar8 [16];
+  undefined1 auVar10 [16];
+  ulonglong uVar9;
+  
+  lVar2 = *param_1;
+  uVar3 = *(uint *)((longlong)param_1 + 0x190adc);
+  uVar6 = (ulonglong)uVar3;
+  switch(uVar3) {
+  case 9:
+  case 10:
+  case 0xb:
+  case 0xe:
+    if ((int)param_1[0x3215b] != 1) {
+      if (uVar3 == 9) {
+        LOCK();
+        *(uint *)(lVar2 + 0xf5f340) = (uint)(*(int *)(lVar2 + 0xf5f340) == 0);
+        UNLOCK();
+        FUN_1802e1440(lVar2 + 0xe97088,0);
+        FUN_1802dfdf0(lVar2 + 0xe97088);
+        *(undefined4 *)((longlong)param_1 + 0x190b04) = 0;
+        uVar6 = (ulonglong)*(uint *)((longlong)param_1 + 0x190adc);
+        in_register_00001204 = extraout_var_01;
+        if (*(uint *)((longlong)param_1 + 0x190adc) != 10) goto LAB_1802f6d44;
+LAB_1802f6e8f:
+        lVar1 = lVar2 + 0xc3e658;
+        FUN_180265100(lVar1);
+        *(undefined1 *)((longlong)param_1 + 0x190b22) = 0;
+        iVar5 = FUN_180264220(lVar1);
+        FUN_180264230(lVar1,(iVar5 + param_2 + 6) % 6);
+        *(undefined4 *)(param_1 + 0x32161) = 0;
+        uVar3 = *(uint *)((longlong)param_1 + 0x190adc);
+        uVar6 = (ulonglong)uVar3;
+        in_register_00001204 = extraout_var_02;
+      }
+      else {
+        if (uVar3 == 10) goto LAB_1802f6e8f;
+LAB_1802f6d44:
+        uVar3 = (uint)uVar6;
+      }
+      if (uVar3 == 0xb) {
+        FUN_1802a4240(lVar2 + 0xf5f3f8,*(char *)(lVar2 + 0x1027dbc) == '\0');
+        uVar6 = (ulonglong)*(uint *)((longlong)param_1 + 0x190adc);
+        in_register_00001204 = extraout_var;
+      }
+      goto switchD_1802f6ce1_caseD_c;
+    }
+  case 8:
+    iVar5 = (uint)*(byte *)(lVar2 + 0xaacb60) + param_2 + 9;
+    FUN_18028cfe0(lVar2 + 0x9e4680,
+                  iVar5 + ((uint)((ulonglong)((longlong)iVar5 * 0x38e38e39) >> 0x21) -
+                          (iVar5 >> 0x1f)) * -9);
+    uVar6 = (ulonglong)*(uint *)(lVar2 + 0xaacd24);
+    *(uint *)(param_1 + 0x32160) = *(uint *)(lVar2 + 0xaacd24);
+    break;
+  default:
+switchD_1802f6ce1_caseD_c:
+    if ((int)uVar6 == 0xe) {
+      FUN_1802eca50(lVar2 + 0xdcec00,param_2);
+      uVar6 = (ulonglong)*(uint *)((longlong)param_1 + 0x190adc);
+      in_register_00001204 = extraout_var_00;
+    }
+    if ((int)uVar6 != 0xc) {
+      return uVar6;
+    }
+    if (*(char *)(lVar2 + 0x51e0174) != '\0') {
+      return uVar6;
+    }
+    if (*(char *)(lVar2 + 0x51e0175) != '\0') {
+      return uVar6;
+    }
+    if (*(char *)(lVar2 + 0x51e0176) != '\0') {
+      return uVar6;
+    }
+    if (*(char *)(lVar2 + 0x51cb86f) != '\0') {
+      return uVar6;
+    }
+    uVar4 = param_2 + (uint)*(byte *)(lVar2 + 0x51cb871) + 8;
+    uVar3 = (uint)*(byte *)(lVar2 + 0x51cb871) + param_2 + 0xf;
+    if (-1 < (int)uVar4) {
+      uVar3 = uVar4;
+    }
+    iVar5 = uVar4 - (uVar3 & 0xfffffff8);
+    if (iVar5 < 6) {
+      cVar7 = (char)((iVar5 * 0x56 & 0xffffU) >> 0xf) + (char)((uint)(iVar5 * 0x56) >> 8);
+      auVar10._0_4_ = (float)((char)(cVar7 * '\x11') + 0x30);
+      auVar10._4_12_ = in_register_00001204;
+      uVar9 = auVar10._0_8_;
+      auVar8._0_4_ = (float)((char)((char)iVar5 + cVar7 * -3) * 0x46 + 0xf);
+      auVar8._4_12_ = in_register_00001204;
+      uVar6 = auVar8._0_8_;
+LAB_1802f6f0b:
+      uVar6 = FUN_1801f5980(lVar2 + 0x50d49c0,uVar6,uVar9);
+    }
+    else {
+      if (iVar5 == 6) {
+        uVar6 = (ulonglong)DAT_1804f80a8;
+        uVar9 = (ulonglong)DAT_1804e4538;
+        goto LAB_1802f6f0b;
+      }
+      uVar6 = FUN_180303990(lVar2 + 0x50d49c0);
+    }
+    *(undefined4 *)(param_1 + 0x32162) = 0;
+    break;
+  case 0xd:
+    LOCK();
+    lVar2 = param_1[0x1e];
+    *(bool *)(param_1 + 0x1e) = 0 < param_2;
+    uVar6 = (ulonglong)CONCAT31((int3)(uVar3 >> 8),(char)lVar2);
+    UNLOCK();
+    *(undefined4 *)(param_1 + 0x15) = 0;
+    param_1[0x16] = 0;
+  }
+  return uVar6;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802f6f30 @ 1802f6f30  (size 794) === (GhidraScript)  
+INFO  DecompTargets.java> 
+uint * FUN_1802f6f30(longlong *param_1)
+
+{
+  byte bVar1;
+  uint uVar2;
+  longlong lVar3;
+  longlong *plVar4;
+  undefined4 uVar5;
+  uint *puVar6;
+  undefined **local_58;
+  longlong local_50;
+  undefined ***local_20;
+  
+  lVar3 = *param_1;
+  if ((*(byte *)((longlong)param_1 + 0x190b8b) & 1) == 0) {
+    if (((*(byte *)(param_1 + 0x32171) & 1) == 0) &&
+       ((*(byte *)((longlong)param_1 + 0x190b89) & 1) == 0)) {
+      uVar2 = *(uint *)((longlong)param_1 + 0x190adc);
+      puVar6 = &switchD_1802f6ff6::switchdataD_180507504;
+      switch(uVar2) {
+      case 2:
+        goto switchD_1802f6ff6_caseD_2;
+      case 3:
+        FUN_1802d2b20(lVar3 + 0x1370c50);
+        break;
+      case 4:
+        FUN_1802dcf70(lVar3 + 0x16f5aa8,0);
+        break;
+      case 5:
+        FUN_1802d8030(lVar3 + 0x162d748);
+        *(undefined1 *)(param_1 + 0x321a3) = 0;
+        break;
+      case 6:
+        if ((int)param_1[0x3215b] == 1) {
+          *(undefined4 *)(param_1 + 0x3215b) = 0;
+          return puVar6;
+        }
+      case 7:
+        FUN_18025bb10(lVar3 + 0x12a89f0);
+        FUN_18025e890(lVar3 + 0x11e0720);
+        FUN_180259be0(lVar3 + 0x17bddc8);
+        LOCK();
+        *(undefined1 *)(lVar3 + 0x10027260) = 1;
+        UNLOCK();
+        break;
+      default:
+        if ((*(byte *)(lVar3 + 0x51cb869) & 1) == 0) {
+          if ((uVar2 < 0xf) && ((0x4e00U >> (uVar2 & 0x1f) & 1) != 0)) {
+            if ((int)param_1[0x3215b] == 1) {
+              FUN_180289b50(lVar3 + 0x9e4680);
+            }
+            else if (uVar2 == 9) {
+              FUN_1802df490(lVar3 + 0xe97088);
+            }
+            else if (uVar2 == 0xb) {
+              FUN_1802a9ee0(lVar3 + 0xf5f3f8);
+            }
+            else if (uVar2 == 10) {
+              FUN_1802626c0(lVar3 + 0xc3e658);
+            }
+            else {
+              FUN_1802e8700(lVar3 + 0xdcec00);
+            }
+            *(uint *)(param_1 + 0x3215b) = *(byte *)(lVar3 + 0xaac8c0) & 1;
+          }
+          else {
+            FUN_1802e8700(lVar3 + 0xdcec00);
+            FUN_180289b50(lVar3 + 0x9e4680);
+            FUN_1802626c0(lVar3 + 0xc3e658);
+            FUN_1802df490(lVar3 + 0xe97088);
+            FUN_1802a9ee0(lVar3 + 0xf5f3f8);
+            FUN_1802a06b0(lVar3 + 0x100236f8);
+            local_58 = std::
+                       _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::back(void)___ptr64'::`1'::<lambda_37>,void>
+                       ::vftable;
+            local_20 = &local_58;
+            local_50 = lVar3;
+            FUN_180160940(lVar3);
+          }
+        }
+        else {
+          uVar5 = DAT_1804f81b0;
+          if (*(char *)(lVar3 + 0x51e0174) != '\0') {
+LAB_1802f70a7:
+            puVar6 = (uint *)FUN_1801f5980(lVar3 + 0x50d49c0,DAT_1804e4dbc,uVar5);
+            return puVar6;
+          }
+          if (*(char *)(lVar3 + 0x51e0175) != '\0') {
+            return (uint *)(ulonglong)uVar2;
+          }
+          if (*(char *)(lVar3 + 0x51e0176) != '\0') {
+            return (uint *)(ulonglong)uVar2;
+          }
+          uVar5 = DAT_1805047e4;
+          if (*(char *)(lVar3 + 0x51cb86f) == '\x01') goto LAB_1802f70a7;
+          FUN_1801b2b60(lVar3 + 0x50d49c0);
+        }
+      }
+      if (*(char *)((longlong)param_1 + 0x190b22) == '\x01') {
+        FUN_180265100(lVar3 + 0xc3e658);
+        *(undefined1 *)((longlong)param_1 + 0x190b22) = 0;
+      }
+      puVar6 = (uint *)FUN_18011b030(lVar3 + 0x9e4008);
+      *(undefined4 *)(param_1 + 0x15) = 0;
+      param_1[0x16] = 0;
+    }
+    else {
+      LOCK();
+      *(undefined1 *)(param_1 + 0x32171) = 0;
+      UNLOCK();
+      LOCK();
+      bVar1 = *(byte *)((longlong)param_1 + 0x190b89);
+      *(byte *)((longlong)param_1 + 0x190b89) = 0;
+      puVar6 = (uint *)(ulonglong)bVar1;
+      UNLOCK();
+      plVar4 = (longlong *)param_1[0x32190];
+      if (plVar4 != (longlong *)0x0) {
+        puVar6 = (uint *)(**(code **)(*plVar4 + 0x20))(plVar4,plVar4 != param_1 + 0x32189);
+        param_1[0x32190] = 0;
+      }
+    }
+  }
+  else {
+    LOCK();
+    bVar1 = *(byte *)((longlong)param_1 + 0x190b8b);
+    *(byte *)((longlong)param_1 + 0x190b8b) = 0;
+    puVar6 = (uint *)(ulonglong)bVar1;
+    UNLOCK();
+    plVar4 = (longlong *)param_1[0x32188];
+    if (plVar4 != (longlong *)0x0) {
+      puVar6 = (uint *)(**(code **)(*plVar4 + 0x20))(plVar4,plVar4 != param_1 + 0x32181);
+      param_1[0x32188] = 0;
+    }
+  }
+switchD_1802f6ff6_caseD_2:
+  return puVar6;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802f7250 @ 1802f7250  (size 199) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802f7250(longlong *param_1)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  
+  lVar2 = *param_1;
+  if ((3 < *(int *)((longlong)param_1 + 0x190adc) - 8U) &&
+     (*(int *)((longlong)param_1 + 0x190adc) != 0xe)) {
+    FUN_1802f6f30(param_1);
+    return;
+  }
+  FUN_18011b030(lVar2 + 0x9e4008);
+  if (*(char *)((longlong)param_1 + 0x190b22) == '\x01') {
+    FUN_180265100(lVar2 + 0xc3e658);
+    *(undefined1 *)((longlong)param_1 + 0x190b22) = 0;
+  }
+  lVar1 = lVar2 + 0x9e4680;
+  if (((*(byte *)(lVar2 + 0xaac8c0) & 1) == 0) || ((int)param_1[0x3215b] != 1)) {
+    FUN_180289c70(lVar1);
+    FUN_180289e80(lVar1);
+    FUN_18028c900(lVar1);
+    *(undefined4 *)(param_1 + 0x3215b) = 1;
+  }
+  else {
+    FUN_180289b50(lVar1);
+    *(undefined4 *)(param_1 + 0x3215b) = 0;
+  }
+  *(undefined4 *)(param_1 + 0x15) = 0;
+  param_1[0x16] = 0;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802f7320 @ 1802f7320  (size 671) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802f7320(longlong *param_1,int param_2)
+
+{
+  longlong lVar1;
+  undefined1 (*pauVar2) [32];
+  undefined8 *puVar3;
+  longlong lVar4;
+  char cVar5;
+  int iVar6;
+  undefined4 uVar7;
+  longlong lVar8;
+  longlong lVar9;
+  uint uVar10;
+  ulonglong uVar11;
+  longlong local_a8;
+  uint uStack_a0;
+  undefined4 uStack_9c;
+  undefined4 uStack_98;
+  undefined4 uStack_94;
+  undefined4 uStack_90;
+  undefined4 uStack_8c;
+  undefined8 local_88;
+  longlong local_78;
+  longlong local_70;
+  undefined8 local_68;
+  undefined8 uStack_60;
+  undefined4 local_58;
+  undefined8 local_48;
+  
+  local_48 = 0xfffffffffffffffe;
+  if (0xffffff37 < (int)param_1[0x14] - 0xc9U) {
+    lVar4 = *param_1;
+    uVar10 = (int)param_1[0x14] - 1;
+    cVar5 = FUN_180146fb0(lVar4);
+    local_70 = lVar4 + 0x10023ec8;
+    lVar1 = lVar4 + 0x101d51c8;
+    lVar8 = local_70;
+    if (cVar5 != '\0') {
+      lVar8 = lVar1;
+    }
+    uVar11 = (ulonglong)uVar10;
+    if ((*(int *)(lVar8 + uVar11 * 0x18) != 0) && (*(int *)(lVar4 + 0xb762e4) == 0)) {
+      cVar5 = FUN_180146fb0(lVar4);
+      lVar8 = local_70;
+      lVar9 = local_70;
+      if (cVar5 != '\0') {
+        lVar9 = lVar1;
+      }
+      puVar3 = (undefined8 *)(lVar9 + 4 + uVar11 * 0x18);
+      local_68 = *puVar3;
+      uStack_60 = puVar3[1];
+      local_58 = *(undefined4 *)(lVar9 + 0x14 + uVar11 * 0x18);
+      if ((*(byte *)(lVar4 + 0xe96e40) & 1) == 0) {
+        if ((*(byte *)(lVar4 + 0xf5f2c8) & 1) == 0) {
+          if (param_2 == 3) {
+            LOCK();
+            *(undefined1 *)((longlong)param_1 + 0x190b89) = 1;
+            UNLOCK();
+            FUN_180302e80(param_1 + 0x3217a,"DROP ITEM?");
+            uStack_9c = (undefined4)local_68;
+            uStack_98 = (undefined4)((ulonglong)local_68 >> 0x20);
+            uStack_94 = (undefined4)uStack_60;
+            uStack_90 = (undefined4)((ulonglong)uStack_60 >> 0x20);
+            uStack_8c = local_58;
+            local_a8 = lVar4;
+            uStack_a0 = uVar10;
+            FUN_1802f7640(param_1 + 0x32189,&local_a8);
+          }
+          else if (param_2 == 2) {
+            iVar6 = FUN_1800dfd90(&local_68);
+            if ((iVar6 == 1) || (iVar6 = FUN_1800dfd90(&local_68), iVar6 == 3)) {
+              FUN_18028db70(lVar4 + 0x9e4680,uVar10,0,0,0);
+            }
+            else {
+              iVar6 = FUN_1800dfd90(&local_68);
+              if ((iVar6 == 4) || (iVar6 = FUN_1800dfd90(&local_68), iVar6 == 6)) {
+                FUN_18021c5c0(lVar4,&local_68);
+              }
+            }
+          }
+        }
+        else {
+          if (param_2 == 3) {
+            FUN_1801aaa20(&local_78,lVar4 + 0xaac8c8);
+            pauVar2 = (undefined1 (*) [32])(lVar4 + 0xaacd28);
+            cVar5 = FUN_180146fb0(lVar4);
+            if (cVar5 != '\0') {
+              lVar8 = lVar1;
+            }
+            FUN_1802911b0(pauVar2,lVar8);
+            if (*pauVar2 == (undefined1  [32])0x0) {
+              FUN_180292af0(lVar4,uVar10);
+            }
+            else {
+              cVar5 = FUN_180146fb0(lVar4);
+              lVar8 = local_70;
+              if (cVar5 != '\0') {
+                lVar8 = lVar1;
+              }
+              local_a8 = *(longlong *)*pauVar2;
+              uStack_a0 = (uint)*(undefined8 *)(lVar4 + 0xaacd30);
+              uStack_9c = (undefined4)((ulonglong)*(undefined8 *)(lVar4 + 0xaacd30) >> 0x20);
+              uStack_98 = (undefined4)*(undefined8 *)(lVar4 + 0xaacd38);
+              uStack_94 = (undefined4)((ulonglong)*(undefined8 *)(lVar4 + 0xaacd38) >> 0x20);
+              uStack_90 = (undefined4)*(undefined8 *)(lVar4 + 0xaacd40);
+              uStack_8c = (undefined4)((ulonglong)*(undefined8 *)(lVar4 + 0xaacd40) >> 0x20);
+              local_88 = FUN_1802943f0(lVar8,pauVar2);
+              uVar7 = FUN_1802928d0(lVar4,&local_a8);
+              *(undefined4 *)(lVar4 + 0xb762e4) = uVar7;
+            }
+          }
+          else {
+            if (param_2 != 2) {
+              return;
+            }
+            FUN_1801aaa20(&local_a8,lVar4 + 0xaac8c8);
+            cVar5 = FUN_180146fb0(lVar4);
+            if (cVar5 != '\0') {
+              lVar8 = lVar1;
+            }
+            FUN_180292a00(lVar4 + 0xaacd28,uVar11,lVar8);
+            local_78 = local_a8;
+          }
+          _Mtx_unlock(local_78);
+          FUN_180289e80(lVar4 + 0x9e4680);
+        }
+      }
+    }
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f75c0 @ 1802f75c0  (size 55) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f75c0(undefined8 param_1,longlong param_2)
+
+{
+  _Mtx_unlock(*(undefined8 *)(param_2 + 0x30));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f7600 @ 1802f7600  (size 55) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f7600(undefined8 param_1,longlong param_2)
+
+{
+  _Mtx_unlock(*(undefined8 *)(param_2 + 0x60));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802f7640 @ 1802f7640  (size 87) === (GhidraScript)  
+INFO  DecompTargets.java> 
+undefined8 FUN_1802f7640(undefined8 param_1,undefined8 *param_2)
+
+{
+  undefined **local_50;
+  undefined8 local_48;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined ***local_18;
+  
+  local_50 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::inventory_button(unsigned_int)___ptr64'::`1'::<lambda_38>,void>
+             ::vftable;
+  local_48 = *param_2;
+  uStack_40 = param_2[1];
+  uStack_38 = param_2[2];
+  uStack_30 = param_2[3];
+  local_18 = &local_50;
+  FUN_1800a9780(&local_50,param_1);
+  if (local_18 != (undefined ***)0x0) {
+    (*(code *)(*local_18)[4])(local_18,local_18 != &local_50);
+  }
+  return param_1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802f76a0 @ 1802f76a0  (size 355) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: Type propagation algorithm not settling */
+
+void FUN_1802f76a0(longlong *param_1,undefined4 param_2,undefined4 param_3,byte *param_4,
+                  undefined8 param_5)
+
+{
+  longlong lVar1;
+  char local_30;
+  char local_2f;
+  char local_2e;
+  char local_2d;
+  char local_2c;
+  char local_2b;
+  char local_2a;
+  int local_28;
+  undefined4 local_24;
+  
+  lVar1 = *param_1 + 0xdcec00;
+  FUN_180303b60(param_1 + 0x3216d,&local_30,param_2,param_3,*(undefined4 *)param_4,param_5);
+  if (((char)param_2 == '\0') && ((int)param_1[0x32170] == 0)) {
+    *(undefined4 *)(param_1 + 0x32170) = local_24;
+  }
+  else {
+    FUN_1802ec9d0(lVar1,local_24);
+    *(undefined4 *)(param_1 + 0x32170) = local_24;
+    if ((char)param_2 != '\0') {
+      if (local_28 != 0) {
+        FUN_1802eca50(lVar1);
+      }
+      if (local_2d == '\x01') {
+        FUN_1802ed0a0(lVar1);
+      }
+      if (local_30 == '\x01') {
+        FUN_1802ecb70(lVar1,0);
+      }
+      if (local_2f == '\x01') {
+        FUN_1802ecb70(lVar1,1);
+      }
+      if (local_2e == '\x01') {
+        FUN_1802ecdc0(lVar1);
+      }
+      if (local_2c == '\x01') {
+        FUN_1802ec340(lVar1);
+      }
+      if (local_2b == '\x01') {
+        FUN_1802ec570(lVar1);
+      }
+      if (local_2a == '\x01') {
+        FUN_1802ec7a0(lVar1);
+      }
+      *param_4 = *param_4 & 0x82;
+      return;
+    }
+  }
+  FUN_1802ecb60(lVar1);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802f7810 @ 1802f7810  (size 172) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802f7810(longlong param_1,uint param_2)
+
+{
+  undefined8 *puVar1;
+  longlong local_58 [7];
+  longlong *local_20;
+  undefined8 local_18;
+  
+  local_18 = 0xfffffffffffffffe;
+  if ((-1 < (int)param_2) &&
+     ((int)param_2 <
+      (int)((ulonglong)(*(longlong *)(param_1 + 0x190c90) - *(longlong *)(param_1 + 0x190c88)) >> 5)
+      * -0x55555555)) {
+    local_20 = (longlong *)0x0;
+    puVar1 = *(undefined8 **)((ulonglong)param_2 * 0x60 + *(longlong *)(param_1 + 0x190c88) + 0x58);
+    if (puVar1 != (undefined8 *)0x0) {
+      local_20 = (longlong *)(**(code **)*puVar1)(puVar1,local_58);
+    }
+    LOCK();
+    *(undefined1 *)(param_1 + 0x190b88) = 0;
+    UNLOCK();
+    if (local_20 == (longlong *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      std::_Xbad_function_call();
+    }
+    (**(code **)(*local_20 + 0x10))();
+    if (local_20 != (longlong *)0x0) {
+      (**(code **)(*local_20 + 0x20))(local_20,local_20 != local_58);
+    }
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f78c0 @ 1802f78c0  (size 48) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f78c0(undefined8 param_1,longlong param_2)
+
+{
+  longlong *plVar1;
+  
+  plVar1 = *(longlong **)(param_2 + 0x58);
+  if (plVar1 != (longlong *)0x0) {
+    (**(code **)(*plVar1 + 0x20))(plVar1,plVar1 != (longlong *)(param_2 + 0x20));
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f78f0 @ 1802f78f0  (size 48) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f78f0(undefined8 param_1,longlong param_2)
+
+{
+  longlong *plVar1;
+  
+  plVar1 = *(longlong **)(param_2 + 0x58);
+  if (plVar1 != (longlong *)0x0) {
+    (**(code **)(*plVar1 + 0x20))(plVar1,plVar1 != (longlong *)(param_2 + 0x20));
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802f7920 @ 1802f7920  (size 695) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802f7920(longlong param_1,longlong *param_2,longlong *param_3,longlong *param_4)
+
+{
+  longlong *plVar1;
+  void *pvVar2;
+  longlong *plVar3;
+  longlong lVar4;
+  longlong lVar5;
+  longlong lVar6;
+  undefined8 uVar7;
+  void *pvVar8;
+  
+  LOCK();
+  *(undefined1 *)(param_1 + 0x190b8b) = 1;
+  UNLOCK();
+  plVar1 = (longlong *)(param_1 + 0x190bb0);
+  if (plVar1 != param_2) {
+    if (0xf < *(ulonglong *)(param_1 + 0x190bc8)) {
+      pvVar2 = (void *)*plVar1;
+      pvVar8 = pvVar2;
+      if ((0xfff < *(ulonglong *)(param_1 + 0x190bc8) + 1) &&
+         (pvVar8 = *(void **)((longlong)pvVar2 + -8),
+         0x1f < (ulonglong)((longlong)pvVar2 + (-8 - (longlong)pvVar8)))) {
+                    /* WARNING: Subroutine does not return */
+        _invalid_parameter_noinfo_noreturn();
+      }
+      free(pvVar8);
+    }
+    *(undefined8 *)(param_1 + 0x190bc0) = 0;
+    *(undefined8 *)(param_1 + 0x190bc8) = 0xf;
+    *(undefined1 *)(param_1 + 0x190bb0) = 0;
+    lVar4 = param_2[1];
+    lVar5 = param_2[2];
+    lVar6 = param_2[3];
+    *plVar1 = *param_2;
+    *(longlong *)(param_1 + 0x190bb8) = lVar4;
+    *(longlong *)(param_1 + 0x190bc0) = lVar5;
+    *(longlong *)(param_1 + 0x190bc8) = lVar6;
+    param_2[2] = 0;
+    param_2[3] = 0xf;
+    *(undefined1 *)param_2 = 0;
+  }
+  plVar1 = (longlong *)(param_1 + 0x190b90);
+  if (plVar1 != param_3) {
+    if (0xf < *(ulonglong *)(param_1 + 0x190ba8)) {
+      pvVar2 = (void *)*plVar1;
+      pvVar8 = pvVar2;
+      if ((0xfff < *(ulonglong *)(param_1 + 0x190ba8) + 1) &&
+         (pvVar8 = *(void **)((longlong)pvVar2 + -8),
+         0x1f < (ulonglong)((longlong)pvVar2 + (-8 - (longlong)pvVar8)))) {
+                    /* WARNING: Subroutine does not return */
+        _invalid_parameter_noinfo_noreturn();
+      }
+      free(pvVar8);
+    }
+    *(undefined8 *)(param_1 + 0x190ba0) = 0;
+    *(undefined8 *)(param_1 + 0x190ba8) = 0xf;
+    *(undefined1 *)(param_1 + 0x190b90) = 0;
+    lVar4 = param_3[1];
+    lVar5 = param_3[2];
+    lVar6 = param_3[3];
+    *plVar1 = *param_3;
+    *(longlong *)(param_1 + 0x190b98) = lVar4;
+    *(longlong *)(param_1 + 0x190ba0) = lVar5;
+    *(longlong *)(param_1 + 0x190ba8) = lVar6;
+    param_3[2] = 0;
+    param_3[3] = 0xf;
+    *(undefined1 *)param_3 = 0;
+  }
+  plVar1 = (longlong *)(param_1 + 0x190c08);
+  if (plVar1 != param_4) {
+    plVar3 = *(longlong **)(param_1 + 0x190c40);
+    if (plVar3 != (longlong *)0x0) {
+      (**(code **)(*plVar3 + 0x20))(plVar3,plVar3 != plVar1);
+      *(undefined8 *)(param_1 + 0x190c40) = 0;
+    }
+    plVar3 = (longlong *)param_4[7];
+    if (plVar3 != (longlong *)0x0) {
+      if (plVar3 == param_4) {
+        uVar7 = (**(code **)(*plVar3 + 8))(plVar3,plVar1);
+        *(undefined8 *)(param_1 + 0x190c40) = uVar7;
+        plVar1 = (longlong *)param_4[7];
+        if (plVar1 == (longlong *)0x0) goto LAB_1802f7ad7;
+        (**(code **)(*plVar1 + 0x20))(plVar1,plVar1 != param_4);
+      }
+      else {
+        *(longlong **)(param_1 + 0x190c40) = plVar3;
+      }
+      param_4[7] = 0;
+    }
+  }
+LAB_1802f7ad7:
+  *(undefined8 *)(param_1 + 0x190bf0) = 0;
+  if (0xf < (ulonglong)param_2[3]) {
+    pvVar2 = (void *)*param_2;
+    pvVar8 = pvVar2;
+    if ((0xfff < param_2[3] + 1U) &&
+       (pvVar8 = *(void **)((longlong)pvVar2 + -8),
+       0x1f < (ulonglong)((longlong)pvVar2 + (-8 - (longlong)pvVar8)))) {
+                    /* WARNING: Subroutine does not return */
+      _invalid_parameter_noinfo_noreturn();
+    }
+    free(pvVar8);
+  }
+  param_2[2] = 0;
+  param_2[3] = 0xf;
+  *(undefined1 *)param_2 = 0;
+  if (0xf < (ulonglong)param_3[3]) {
+    pvVar2 = (void *)*param_3;
+    pvVar8 = pvVar2;
+    if ((0xfff < param_3[3] + 1U) &&
+       (pvVar8 = *(void **)((longlong)pvVar2 + -8),
+       0x1f < (ulonglong)((longlong)pvVar2 + (-8 - (longlong)pvVar8)))) {
+                    /* WARNING: Subroutine does not return */
+      _invalid_parameter_noinfo_noreturn();
+    }
+    free(pvVar8);
+  }
+  param_3[2] = 0;
+  param_3[3] = 0xf;
+  *(undefined1 *)param_3 = 0;
+  plVar1 = (longlong *)param_4[7];
+  if (plVar1 != (longlong *)0x0) {
+    (**(code **)(*plVar1 + 0x20))(plVar1,plVar1 != param_4);
+    param_4[7] = 0;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f7be0 @ 1802f7be0  (size 26) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f7be0(void)
+
+{
+                    /* WARNING: Subroutine does not return */
+  __std_terminate();
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f7c00 @ 1802f7c00  (size 26) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f7c00(void)
+
+{
+                    /* WARNING: Subroutine does not return */
+  __std_terminate();
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f7c20 @ 1802f7c20  (size 26) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f7c20(void)
+
+{
+                    /* WARNING: Subroutine does not return */
+  __std_terminate();
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f7c40 @ 1802f7c40  (size 26) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f7c40(void)
+
+{
+                    /* WARNING: Subroutine does not return */
+  __std_terminate();
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802f7c60 @ 1802f7c60  (size 237) === (GhidraScript)  
+INFO  DecompTargets.java> 
+byte FUN_1802f7c60(longlong param_1,undefined8 *param_2)
+
+{
+  ulonglong uVar1;
+  byte bVar2;
+  longlong lVar3;
+  ulonglong _Size;
+  void *_Src;
+  int iVar4;
+  longlong lVar5;
+  longlong lVar6;
+  undefined8 uVar7;
+  
+  uVar7 = 0xfffffffffffffffe;
+  lVar6 = param_1 + 8;
+  iVar4 = _Mtx_lock(lVar6);
+  if (iVar4 != 0) {
+                    /* WARNING: Subroutine does not return */
+    std::_Throw_Cpp_error(5);
+  }
+  if (*(int *)(param_1 + 0x54) != 0x7fffffff) {
+    bVar2 = *(byte *)(param_1 + 0x190b8b);
+    if ((bVar2 & 1) != 0) {
+      lVar3 = *(longlong *)(param_1 + 0x190ba0);
+      _Size = param_2[1];
+      uVar1 = _Size + lVar3;
+      if (uVar1 < 0x60) {
+        lVar5 = param_1 + 0x190b90;
+        _Src = (void *)*param_2;
+        if (*(ulonglong *)(param_1 + 0x190ba8) - lVar3 < _Size) {
+          FUN_1800a7d50(lVar5,_Size,_Size,_Src,_Size,lVar6,uVar7);
+        }
+        else {
+          *(ulonglong *)(param_1 + 0x190ba0) = uVar1;
+          if (0xf < *(ulonglong *)(param_1 + 0x190ba8)) {
+            lVar5 = *(longlong *)(param_1 + 0x190b90);
+          }
+          memmove((void *)(lVar3 + lVar5),_Src,_Size);
+          *(undefined1 *)(lVar5 + uVar1) = 0;
+        }
+      }
+    }
+    _Mtx_unlock(lVar6);
+    return bVar2 & 1;
+  }
+  *(undefined4 *)(param_1 + 0x54) = 0x7ffffffe;
+                    /* WARNING: Subroutine does not return */
+  std::_Throw_Cpp_error(6);
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f7d50 @ 1802f7d50  (size 44) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f7d50(undefined8 param_1,longlong param_2)
+
+{
+  _Mtx_unlock(*(undefined8 *)(param_2 + 0x28));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802f7d80 @ 1802f7d80  (size 689) === (GhidraScript)  
+INFO  DecompTargets.java> 
+ulonglong FUN_1802f7d80(longlong *param_1,ulonglong param_2)
+
+{
+  longlong lVar1;
+  longlong *plVar2;
+  int iVar3;
+  uint uVar4;
+  int iVar5;
+  longlong *plVar6;
+  ulonglong uVar7;
+  longlong local_70 [7];
+  longlong *local_38;
+  longlong *local_30;
+  undefined8 local_28;
+  
+  local_28 = 0xfffffffffffffffe;
+  plVar6 = (longlong *)(param_2 & 0xffffffff);
+  plVar2 = param_1 + 1;
+  iVar3 = _Mtx_lock(plVar2);
+  if (iVar3 != 0) {
+                    /* WARNING: Subroutine does not return */
+    std::_Throw_Cpp_error(5);
+  }
+  if (*(int *)((longlong)param_1 + 0x54) == 0x7fffffff) {
+    *(undefined4 *)((longlong)param_1 + 0x54) = 0x7ffffffe;
+                    /* WARNING: Subroutine does not return */
+    std::_Throw_Cpp_error(6);
+  }
+  local_30 = plVar2;
+  if ((((*(byte *)((longlong)param_1 + 0x190b8b) & 1) == 0) &&
+      ((*(byte *)(param_1 + 0x32171) & 1) == 0)) &&
+     ((*(byte *)((longlong)param_1 + 0x190b89) & 1) == 0)) {
+    uVar7 = 0;
+    goto LAB_1802f8002;
+  }
+  uVar4 = (uint)param_2 & 0xffff;
+  if ((*(byte *)((longlong)param_1 + 0x190b8b) & 1) == 0) {
+    if (uVar4 == 0x100) {
+      FUN_1802f6f30(param_1);
+    }
+    else if ((uVar4 == 0x101) && ((*(byte *)((longlong)param_1 + 0x190b89) & 1) != 0)) {
+      local_38 = (longlong *)0x0;
+      plVar2 = (longlong *)param_1[0x32190];
+      if (plVar2 != (longlong *)0x0) {
+        plVar6 = param_1 + 0x32189;
+        if (plVar2 == plVar6) {
+          local_38 = (longlong *)(**(code **)(*plVar2 + 8))(plVar2,local_70);
+          plVar2 = (longlong *)param_1[0x32190];
+          if (plVar2 == (longlong *)0x0) goto LAB_1802f7f74;
+          (**(code **)(*plVar2 + 0x20))(plVar2,plVar2 != plVar6);
+          plVar2 = local_38;
+        }
+        local_38 = plVar2;
+        param_1[0x32190] = 0;
+      }
+LAB_1802f7f74:
+      LOCK();
+      *(undefined1 *)((longlong)param_1 + 0x190b89) = 0;
+      UNLOCK();
+      if ((local_38 != (longlong *)0x0) &&
+         ((**(code **)(*local_38 + 0x10))(), local_38 != (longlong *)0x0)) {
+        (**(code **)(*local_38 + 0x20))(local_38,local_38 != local_70);
+      }
+    }
+    else if ((*(byte *)(param_1 + 0x32171) & 1) != 0) {
+      if (uVar4 == 0x108) {
+        iVar5 = (int)param_1[0x3217f] + 1;
+        iVar3 = (int)((ulonglong)(param_1[0x32192] - param_1[0x32191]) >> 5) * -0x55555555 + -1;
+        if (iVar5 < iVar3) {
+          iVar3 = iVar5;
+        }
+        *(int *)(param_1 + 0x3217f) = iVar3;
+      }
+      else if (uVar4 == 0x109) {
+        iVar3 = 1;
+        if (1 < (int)param_1[0x3217f]) {
+          iVar3 = (int)param_1[0x3217f];
+        }
+        *(int *)(param_1 + 0x3217f) = iVar3 + -1;
+      }
+      else if (uVar4 == 0x101) {
+        FUN_1802f7810(param_1,(int)param_1[0x3217f]);
+      }
+    }
+  }
+  else if (uVar4 == 0x100) {
+    LOCK();
+    *(undefined1 *)((longlong)param_1 + 0x190b8b) = 0;
+    UNLOCK();
+    plVar2 = (longlong *)param_1[0x32188];
+    if (plVar2 != (longlong *)0x0) {
+      (**(code **)(*plVar2 + 0x20))(plVar2,plVar2 != param_1 + 0x32181);
+      param_1[0x32188] = 0;
+    }
+  }
+  else if (uVar4 == 0x101) {
+    FUN_1802f80b0(param_1,0xd);
+  }
+  else if ((uVar4 == 0x103) && (lVar1 = param_1[0x32174], lVar1 != 0)) {
+    param_1[0x32174] = lVar1 + -1;
+    if ((ulonglong)param_1[0x32175] < 0x10) {
+      *(undefined1 *)((longlong)param_1 + lVar1 + 0x190b8f) = 0;
+    }
+    else {
+      *(undefined1 *)(param_1[0x32172] + -1 + lVar1) = 0;
+    }
+  }
+  FUN_18011b030(*param_1 + 0x9e4008);
+  uVar7 = CONCAT71((int7)((ulonglong)plVar6 >> 8),1);
+  FUN_1802f84b0(param_1);
+LAB_1802f8002:
+  _Mtx_unlock(local_30);
+  return uVar7 & 0xffffffff;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f8040 @ 1802f8040  (size 52) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f8040(undefined8 param_1,longlong param_2)
+
+{
+  longlong *plVar1;
+  
+  plVar1 = *(longlong **)(param_2 + 0x60);
+  if (plVar1 != (longlong *)0x0) {
+    (**(code **)(*plVar1 + 0x20))(plVar1,plVar1 != (longlong *)(param_2 + 0x28));
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f8080 @ 1802f8080  (size 36) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f8080(undefined8 param_1,longlong param_2)
+
+{
+  _Mtx_unlock(*(undefined8 *)(param_2 + 0x68));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802f80b0 @ 1802f80b0  (size 945) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802f80b0(longlong param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  longlong *plVar2;
+  ulonglong uVar3;
+  uint uVar4;
+  ulonglong uVar5;
+  longlong lVar6;
+  undefined1 (*_Src) [16];
+  void *_Dst;
+  ulonglong uVar7;
+  longlong local_88 [7];
+  longlong *local_50;
+  undefined1 local_48 [32];
+  undefined8 local_28;
+  
+  local_28 = 0xfffffffffffffffe;
+  switch(param_2) {
+  case 1:
+    iVar1 = *(int *)(param_1 + 0x190bf0);
+    uVar4 = iVar1 + 6;
+    if (-1 < (int)(iVar1 + 3U)) {
+      uVar4 = iVar1 + 3U;
+    }
+    *(uint *)(param_1 + 0x190bf0) = (iVar1 - (uVar4 & 0xfffffffc)) + 3;
+    break;
+  case 2:
+    iVar1 = *(int *)(param_1 + 0x190bf0);
+    uVar4 = iVar1 + 4;
+    if (-1 < (int)(iVar1 + 1U)) {
+      uVar4 = iVar1 + 1U;
+    }
+    *(uint *)(param_1 + 0x190bf0) = (iVar1 - (uVar4 & 0xfffffffc)) + 1;
+    break;
+  case 3:
+    *(int *)(param_1 + 0x190bf4) =
+         *(int *)(param_1 + 0x190bf4) + ((*(int *)(param_1 + 0x190bf4) + 9) / 10) * -10 + 9;
+    break;
+  case 4:
+    *(int *)(param_1 + 0x190bf4) =
+         *(int *)(param_1 + 0x190bf4) + ((*(int *)(param_1 + 0x190bf4) + 1) / 10) * -10 + 1;
+    break;
+  case 5:
+    lVar6 = (longlong)*(int *)(param_1 + 0x190bf4) + (longlong)*(int *)(param_1 + 0x190bf0) * 10;
+    if (((int)lVar6 < 0x28) && (uVar3 = *(ulonglong *)(param_1 + 0x190ba0), uVar3 < 0x5f)) {
+      uVar4 = (uint)(byte)"ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_- ."[lVar6];
+      if (*(char *)(param_1 + 0x190b8a) == '\0') {
+        uVar4 = tolower((int)"ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_- ."[lVar6]);
+      }
+      lVar6 = param_1 + 0x190b90;
+      if (*(ulonglong *)(param_1 + 0x190ba8) <= uVar3) {
+        FUN_1800a7160(lVar6,1,lVar6,uVar4);
+        return;
+      }
+      *(ulonglong *)(param_1 + 0x190ba0) = uVar3 + 1;
+      if (0xf < *(ulonglong *)(param_1 + 0x190ba8)) {
+        lVar6 = *(longlong *)(param_1 + 0x190b90);
+      }
+      *(char *)(lVar6 + uVar3) = (char)uVar4;
+      *(undefined1 *)(lVar6 + 1 + uVar3) = 0;
+    }
+    break;
+  case 6:
+    LOCK();
+    *(undefined1 *)(param_1 + 0x190b8b) = 0;
+    UNLOCK();
+    plVar2 = *(longlong **)(param_1 + 0x190c40);
+    if (plVar2 != (longlong *)0x0) {
+      (**(code **)(*plVar2 + 0x20))
+                (plVar2,CONCAT71((int7)((ulonglong)(param_1 + 0x190c08) >> 8),
+                                 plVar2 != (longlong *)(param_1 + 0x190c08)));
+      *(undefined8 *)(param_1 + 0x190c40) = 0;
+    }
+    break;
+  case 0xb:
+    lVar6 = *(longlong *)(param_1 + 0x190ba0);
+    if (lVar6 != 0) {
+      *(longlong *)(param_1 + 0x190ba0) = lVar6 + -1;
+      if (*(ulonglong *)(param_1 + 0x190ba8) < 0x10) {
+        *(undefined1 *)(param_1 + 0x190b8f + lVar6) = 0;
+      }
+      else {
+        *(undefined1 *)(*(longlong *)(param_1 + 0x190b90) + -1 + lVar6) = 0;
+      }
+    }
+    break;
+  case 0xc:
+    *(byte *)(param_1 + 0x190b8a) = *(byte *)(param_1 + 0x190b8a) ^ 1;
+    break;
+  case 0xd:
+    local_50 = (longlong *)0x0;
+    plVar2 = *(longlong **)(param_1 + 0x190c40);
+    if (plVar2 != (longlong *)0x0) {
+      if (plVar2 == (longlong *)(param_1 + 0x190c08)) {
+        local_50 = (longlong *)(**(code **)(*plVar2 + 8))(plVar2,local_88);
+        plVar2 = *(longlong **)(param_1 + 0x190c40);
+        if (plVar2 == (longlong *)0x0) goto LAB_1802f8341;
+        (**(code **)(*plVar2 + 0x20))(plVar2,plVar2 != (longlong *)(param_1 + 0x190c08));
+        plVar2 = local_50;
+      }
+      local_50 = plVar2;
+      *(undefined8 *)(param_1 + 0x190c40) = 0;
+    }
+LAB_1802f8341:
+    LOCK();
+    *(undefined1 *)(param_1 + 0x190b8b) = 0;
+    UNLOCK();
+    if (local_50 != (longlong *)0x0) {
+      local_48 = ZEXT1232(ZEXT812(0));
+      uVar3 = *(ulonglong *)(param_1 + 0x190ba0);
+      if (*(ulonglong *)(param_1 + 0x190ba8) < 0x10) {
+        _Src = (undefined1 (*) [16])(param_1 + 0x190b90);
+      }
+      else {
+        _Src = *(undefined1 (**) [16])(param_1 + 0x190b90);
+      }
+      if ((longlong)uVar3 < 0) {
+                    /* WARNING: Subroutine does not return */
+        FUN_1800a72f0();
+      }
+      if (uVar3 < 0x10) {
+        local_48._12_4_ = 0;
+        local_48._0_12_ = ZEXT812(0);
+        local_48._16_8_ = uVar3;
+        local_48._24_8_ = 0xf;
+        local_48._0_16_ = *_Src;
+      }
+      else {
+        uVar5 = uVar3 | 0xf;
+        uVar7 = 0x16;
+        if (0x16 < uVar5) {
+          uVar7 = uVar5;
+        }
+        if (uVar5 < 0xfff) {
+          _Dst = (void *)FUN_1804d5294(uVar7 + 1);
+        }
+        else {
+          lVar6 = FUN_1804d5294(uVar7 + 0x28);
+          _Dst = (void *)(lVar6 + 0x27U & 0xffffffffffffffe0);
+          *(longlong *)((longlong)_Dst - 8) = lVar6;
+        }
+        local_48._0_8_ = _Dst;
+        local_48._16_8_ = uVar3;
+        local_48._24_8_ = uVar7;
+        memcpy(_Dst,_Src,uVar3 + 1);
+      }
+      FUN_180303d00(local_88,local_48);
+      if (local_50 != (longlong *)0x0) {
+        (**(code **)(*local_50 + 0x20))(local_50,local_50 != local_88);
+      }
+    }
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f8470 @ 1802f8470  (size 55) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f8470(undefined8 param_1,longlong param_2)
+
+{
+  longlong *plVar1;
+  
+  plVar1 = *(longlong **)(param_2 + 0x58);
+  if (plVar1 != (longlong *)0x0) {
+    (**(code **)(*plVar1 + 0x20))(plVar1,plVar1 != (longlong *)(param_2 + 0x20));
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f9f30 @ 1802f9f30  (size 84) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f9f30(void)
+
+{
+                    /* WARNING: Subroutine does not return */
+  __std_terminate();
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f9f90 @ 1802f9f90  (size 84) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f9f90(void)
+
+{
+                    /* WARNING: Subroutine does not return */
+  __std_terminate();
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802f9ff0 @ 1802f9ff0  (size 159) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802f9ff0(undefined8 param_1,longlong param_2)
+
+{
+  FUN_1800a4e90(param_2 + 0x2c0);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fa090 @ 1802fa090  (size 171) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fa090(undefined8 param_1,longlong param_2)
+
+{
+  FUN_1800a4e90(param_2 + 0x2f0);
+  FUN_1800a4e90(param_2 + 0x290);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fa140 @ 1802fa140  (size 84) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fa140(void)
+
+{
+                    /* WARNING: Subroutine does not return */
+  __std_terminate();
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fa1a0 @ 1802fa1a0  (size 159) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fa1a0(undefined8 param_1,longlong param_2)
+
+{
+  FUN_1800a4e90(param_2 + 0x130);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fa240 @ 1802fa240  (size 159) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fa240(undefined8 param_1,longlong param_2)
+
+{
+  FUN_1800a4e90(param_2 + 0x130);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fa2e0 @ 1802fa2e0  (size 84) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fa2e0(void)
+
+{
+                    /* WARNING: Subroutine does not return */
+  __std_terminate();
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fa340 @ 1802fa340  (size 84) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fa340(void)
+
+{
+                    /* WARNING: Subroutine does not return */
+  __std_terminate();
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fa3a0 @ 1802fa3a0  (size 84) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fa3a0(void)
+
+{
+                    /* WARNING: Subroutine does not return */
+  __std_terminate();
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fa400 @ 1802fa400  (size 84) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fa400(void)
+
+{
+                    /* WARNING: Subroutine does not return */
+  __std_terminate();
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fa460 @ 1802fa460  (size 171) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fa460(undefined8 param_1,longlong param_2)
+
+{
+  FUN_1800a4e90(param_2 + 0x2f0);
+  FUN_1803040e0(param_2 + 0x130);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fa510 @ 1802fa510  (size 159) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fa510(undefined8 param_1,longlong param_2)
+
+{
+  FUN_1800a4e90(param_2 + 0x2c0);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fa5b0 @ 1802fa5b0  (size 156) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fa5b0(undefined8 param_1,longlong param_2)
+
+{
+  FUN_180304150(param_2 + 0x38);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fa650 @ 1802fa650  (size 159) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fa650(undefined8 param_1,longlong param_2)
+
+{
+  FUN_1800a4e90(param_2 + 0x130);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fa6f0 @ 1802fa6f0  (size 171) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fa6f0(undefined8 param_1,longlong param_2)
+
+{
+  FUN_1800a4e90(param_2 + 0x2f0);
+  FUN_1803040e0(param_2 + 0x130);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fa7a0 @ 1802fa7a0  (size 492) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802fa7a0(longlong param_1,int param_2,char param_3)
+
+{
+  longlong lVar1;
+  int iVar2;
+  longlong local_80 [7];
+  longlong *local_48;
+  float local_40;
+  float local_3c;
+  longlong local_38;
+  undefined8 local_30;
+  
+  local_30 = 0xfffffffffffffffe;
+  lVar1 = param_1 + 8;
+  iVar2 = _Mtx_lock(lVar1);
+  if (iVar2 != 0) {
+                    /* WARNING: Subroutine does not return */
+    std::_Throw_Cpp_error(5);
+  }
+  local_38 = lVar1;
+  if (*(int *)(param_1 + 0x54) != 0x7fffffff) {
+    if ((param_3 != '\0') &&
+       ((((*(byte *)(param_1 + 0x190b8b) & 1) != 0 || ((*(byte *)(param_1 + 0x190b88) & 1) != 0)) ||
+        ((*(byte *)(param_1 + 0x190b89) & 1) != 0)))) {
+      if (param_2 == 0) {
+        FUN_180307fe0(param_1 + 0x190d68,&local_40);
+        if ((0.0 <= local_40) && (local_40 < (float)*(int *)(param_1 + 0x190ddc))) {
+          local_3c = ((float)*(int *)(param_1 + 0x190de0) + DAT_1804e13c0) - local_3c;
+          if ((*(byte *)(param_1 + 0x190b89) & 1) == 0) {
+            if (((*(byte *)(param_1 + 0x190b88) & 1) != 0) && (DAT_1804e473c <= local_3c)) {
+              if ((int)((local_3c + DAT_180509ee0) / DAT_1804e45d8) <
+                  (int)((ulonglong)
+                        (*(longlong *)(param_1 + 0x190c90) - *(longlong *)(param_1 + 0x190c88)) >> 5
+                       ) * -0x55555555) {
+                FUN_1802f7810(param_1);
+              }
+            }
+          }
+          else if ((local_3c < DAT_180509ee4) || (DAT_1804fdb9c <= local_3c)) {
+            if ((DAT_1804fdb9c <= local_3c) && (local_3c < DAT_180505244)) {
+              FUN_1802f6f30(param_1);
+            }
+          }
+          else {
+            FUN_180301d90(local_80,param_1 + 0x190c48);
+            LOCK();
+            *(undefined1 *)(param_1 + 0x190b89) = 0;
+            UNLOCK();
+            if (local_48 != (longlong *)0x0) {
+              (**(code **)(*local_48 + 0x10))();
+              if (local_48 != (longlong *)0x0) {
+                (**(code **)(*local_48 + 0x20))(local_48,local_48 != local_80);
+              }
+            }
+          }
+          FUN_1802f84b0(param_1);
+        }
+      }
+      else if (param_2 == 1) {
+        FUN_1802f6f30(param_1);
+      }
+    }
+    _Mtx_unlock(local_38);
+    return;
+  }
+  *(undefined4 *)(param_1 + 0x54) = 0x7ffffffe;
+                    /* WARNING: Subroutine does not return */
+  std::_Throw_Cpp_error(6);
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fa990 @ 1802fa990  (size 59) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fa990(undefined8 param_1,longlong param_2)
+
+{
+  longlong *plVar1;
+  
+  plVar1 = *(longlong **)(param_2 + 0x60);
+  if (plVar1 != (longlong *)0x0) {
+    (**(code **)(*plVar1 + 0x20))(plVar1,plVar1 != (longlong *)(param_2 + 0x28));
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fa9d0 @ 1802fa9d0  (size 43) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fa9d0(undefined8 param_1,longlong param_2)
+
+{
+  _Mtx_unlock(*(undefined8 *)(param_2 + 0x70));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802faa00 @ 1802faa00  (size 814) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802faa00(longlong *param_1,char param_2,char param_3,ulonglong param_4)
+
+{
+  short sVar1;
+  longlong lVar2;
+  bool bVar3;
+  longlong lVar4;
+  int iVar5;
+  uint uVar6;
+  ulonglong uVar7;
+  uint uVar8;
+  undefined1 auVar9 [16];
+  undefined1 auVar10 [16];
+  
+  lVar2 = *param_1;
+  iVar5 = _Mtx_lock(lVar2 + 0x12a8960);
+  if (iVar5 != 0) {
+                    /* WARNING: Subroutine does not return */
+    std::_Throw_Cpp_error(5);
+  }
+  if (*(int *)(lVar2 + 0x12a89ac) == 0x7fffffff) {
+    *(undefined4 *)(lVar2 + 0x12a89ac) = 0x7ffffffe;
+                    /* WARNING: Subroutine does not return */
+    std::_Throw_Cpp_error(6);
+  }
+  lVar4 = param_1[0x14];
+  if (((((*(byte *)(lVar2 + 0x9e4164) & 1) == 0) || ((*(byte *)(param_1 + 0x32164) & 1) == 0)) ||
+      ((*(byte *)((longlong)param_1 + 0x190b8b) & 1) != 0)) ||
+     (((((*(byte *)(param_1 + 0x32171) & 1) != 0 ||
+        ((*(byte *)((longlong)param_1 + 0x190b89) & 1) != 0)) ||
+       ((*(int *)((longlong)param_1 + 0x190adc) != 6 ||
+        (((int)param_1[0x3215b] != 0 || (*(char *)(lVar2 + 0x12a89e8) != '\x01')))))) ||
+      (param_1[0x32158] != lVar2 + 0x11e0720)))) {
+LAB_1802faa8e:
+    uVar6 = *(uint *)(param_1 + 0x32165);
+    uVar8 = 0xffffffff;
+LAB_1802faaa1:
+    *(undefined4 *)(param_1 + 0x32165) = 0xffffffff;
+    auVar9._0_12_ = ZEXT812(0);
+    auVar9._12_4_ = 0;
+    *(undefined1 (*) [16])(param_1 + 0x32166) = auVar9;
+    if ((int)uVar6 < 0) goto LAB_1802fab49;
+    bVar3 = false;
+    uVar6 = 0xffffffff;
+LAB_1802faac7:
+    FUN_18025e770(lVar2 + 0x11e0720,uVar6,(param_1[0x32167] * 0x5a + 0x9c4U) / 5000 & 0xffffffff);
+    if (!bVar3) goto LAB_1802fab49;
+  }
+  else {
+    iVar5 = _Mtx_lock(lVar2 + 0x10088248);
+    if (iVar5 != 0) {
+                    /* WARNING: Subroutine does not return */
+      std::_Throw_Cpp_error(5);
+    }
+    if (*(int *)(lVar2 + 0x10088294) == 0x7fffffff) {
+      *(undefined4 *)(lVar2 + 0x10088294) = 0x7ffffffe;
+                    /* WARNING: Subroutine does not return */
+      std::_Throw_Cpp_error(6);
+    }
+    sVar1 = *(short *)(lVar2 + 0x101cb220);
+    _Mtx_unlock(lVar2 + 0x10088248);
+    if ((((int)lVar4 - 9U < 0xfffffff8) || (uVar8 = (int)lVar4 - 1, uVar8 != (int)sVar1)) ||
+       (*(char *)(lVar2 + 0x12a89c4 + (ulonglong)uVar8) == '\0')) goto LAB_1802faa8e;
+    uVar6 = *(uint *)(param_1 + 0x32165);
+    if (param_3 == '\0') goto LAB_1802faaa1;
+    if (param_2 == '\0') {
+      uVar7 = param_1[0x32166];
+      if (param_4 < uVar7 || uVar6 != uVar8) goto LAB_1802faaa1;
+    }
+    else {
+      param_1[0x32167] = 0;
+      *(uint *)(param_1 + 0x32165) = uVar8;
+      param_1[0x32166] = param_4;
+      uVar7 = param_4;
+    }
+    param_1[0x32167] = param_4 - uVar7;
+    if (param_4 - uVar7 < 5000) {
+      bVar3 = false;
+      uVar6 = uVar8;
+      goto LAB_1802faac7;
+    }
+    *(undefined4 *)(param_1 + 0x32165) = 0xffffffff;
+    auVar10._0_12_ = ZEXT812(0);
+    auVar10._12_4_ = 0;
+    *(undefined1 (*) [16])(param_1 + 0x32166) = auVar10;
+    if (-1 < (int)uVar6) {
+      uVar6 = 0xffffffff;
+      bVar3 = true;
+      goto LAB_1802faac7;
+    }
+  }
+  iVar5 = _Mtx_lock(lVar2 + 0x10088248);
+  if (iVar5 != 0) {
+                    /* WARNING: Subroutine does not return */
+    std::_Throw_Cpp_error(5);
+  }
+  if (*(int *)(lVar2 + 0x10088294) == 0x7fffffff) {
+    *(undefined4 *)(lVar2 + 0x10088294) = 0x7ffffffe;
+                    /* WARNING: Subroutine does not return */
+    std::_Throw_Cpp_error(6);
+  }
+  *(undefined1 *)(lVar2 + 0x101cb658) = 0xc;
+  *(uint *)(lVar2 + 0x101cb65c) = uVar8 & 0xff;
+  *(int *)(lVar2 + 0x101cb710) = *(int *)(lVar2 + 0x101cb710) + 1;
+  _Mtx_unlock(lVar2 + 0x10088248);
+LAB_1802fab49:
+  _Mtx_unlock(lVar2 + 0x12a8960);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fad30 @ 1802fad30  (size 52) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fad30(undefined8 param_1,longlong param_2)
+
+{
+  _Mtx_unlock(*(undefined8 *)(param_2 + 0x38));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fd4d0 @ 1802fd4d0  (size 207) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fd4d0(undefined8 param_1,longlong param_2)
+
+{
+  FUN_1800a4e90(param_2 + 0x130);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fd5a0 @ 1802fd5a0  (size 237) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fd5a0(undefined8 param_1,longlong param_2)
+
+{
+  longlong *plVar1;
+  
+  plVar1 = *(longlong **)(param_2 + 0x188);
+  if (plVar1 != (longlong *)0x0) {
+    (**(code **)(*plVar1 + 0x20))(plVar1,plVar1 != (longlong *)(param_2 + 0x150));
+    *(undefined8 *)(param_2 + 0x188) = 0;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fd690 @ 1802fd690  (size 207) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fd690(undefined8 param_1,longlong param_2)
+
+{
+  FUN_1800a5560(param_2 + 0x240);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fd760 @ 1802fd760  (size 226) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fd760(undefined8 param_1,longlong param_2)
+
+{
+  longlong *plVar1;
+  
+  plVar1 = *(longlong **)(param_2 + 0x278);
+  if (plVar1 != (longlong *)0x0) {
+    (**(code **)(*plVar1 + 0x20))(plVar1,plVar1 != (longlong *)(param_2 + 0x240));
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fd850 @ 1802fd850  (size 207) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fd850(undefined8 param_1,longlong param_2)
+
+{
+  FUN_1800a4e90(param_2 + 400);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fd920 @ 1802fd920  (size 207) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fd920(undefined8 param_1,longlong param_2)
+
+{
+  _Mtx_unlock(*(undefined8 *)(param_2 + 0x2d0));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fd9f0 @ 1802fd9f0  (size 301) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_1802fd9f0(longlong *param_1)
+
+{
+  undefined8 uVar1;
+  longlong lVar2;
+  undefined1 auVar3 [16];
+  int iVar4;
+  undefined1 auVar5 [16];
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [16];
+  undefined1 auVar8 [64];
+  undefined **local_a8;
+  longlong local_a0;
+  undefined ***local_70;
+  undefined **local_68;
+  longlong local_60;
+  undefined ***local_30;
+  
+  lVar2 = *param_1;
+  if (*(char *)(lVar2 + 0x10838430) == '\x01') {
+    auVar8 = ZEXT1664(*(undefined1 (*) [16])(lVar2 + 0x10838410));
+    iVar4 = _Mtx_lock(lVar2 + 0x10088248);
+    if (iVar4 != 0) {
+                    /* WARNING: Subroutine does not return */
+      std::_Throw_Cpp_error(5);
+    }
+    if (*(int *)(lVar2 + 0x10088294) == 0x7fffffff) {
+      *(undefined4 *)(lVar2 + 0x10088294) = 0x7ffffffe;
+                    /* WARNING: Subroutine does not return */
+      std::_Throw_Cpp_error(6);
+    }
+    auVar3 = vmaxpd_avx(auVar8._0_16_,ZEXT816(0));
+    auVar6._0_8_ = CONCAT44((int)auVar3._8_8_,(int)auVar3._0_8_);
+    auVar6._8_8_ = 0;
+    auVar7 = vpsrad_avx(auVar6,0x1f);
+    auVar5._8_8_ = 0;
+    auVar5._0_8_ = auVar6._0_8_ |
+                   CONCAT44((int)(auVar3._8_8_ + _UNK_1804f83b8),
+                            (int)(auVar3._0_8_ + _DAT_1804f83b0)) & auVar7._0_8_;
+    *(undefined1 *)(lVar2 + 0x101cb658) = 0x10;
+    uVar1 = vmovlpd_avx(auVar5);
+    *(undefined8 *)(lVar2 + 0x101cb65c) = uVar1;
+    *(undefined4 *)(lVar2 + 0x101cb664) = 0;
+    *(undefined8 *)(lVar2 + 0x101cb66c) = *(undefined8 *)(lVar2 + 0x10838434);
+    *(undefined8 *)(lVar2 + 0x101cb674) = *(undefined8 *)(lVar2 + 0x1083843c);
+    *(undefined4 *)(lVar2 + 0x101cb67c) = *(undefined4 *)(lVar2 + 0x10838444);
+    *(int *)(lVar2 + 0x101cb710) = *(int *)(lVar2 + 0x101cb710) + 1;
+    _Mtx_unlock(lVar2 + 0x10088248);
+    local_68 = std::
+               _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::map_accept(void)___ptr64'::`1'::<lambda_43>,void>
+               ::vftable;
+    local_30 = &local_68;
+    local_60 = lVar2;
+  }
+  else {
+    local_a8 = std::
+               _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::map_accept(void)___ptr64'::`1'::<lambda_44>,void>
+               ::vftable;
+    local_70 = &local_a8;
+    local_a0 = lVar2;
+  }
+  FUN_180160940(lVar2);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fdb20 @ 1802fdb20  (size 293) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802fdb20(longlong *param_1)
+
+{
+  longlong *plVar1;
+  int iVar2;
+  
+  iVar2 = _Mtx_lock(param_1 + 1);
+  if (iVar2 != 0) {
+                    /* WARNING: Subroutine does not return */
+    std::_Throw_Cpp_error(5);
+  }
+  if (*(int *)((longlong)param_1 + 0x54) != 0x7fffffff) {
+    if ((*(uint *)((longlong)param_1 + 0x190adc) < 0xf) &&
+       ((0x6f08U >> (*(uint *)((longlong)param_1 + 0x190adc) & 0x1f) & 1) != 0)) {
+      LOCK();
+      *(undefined1 *)((longlong)param_1 + 0x190b8b) = 0;
+      UNLOCK();
+      LOCK();
+      *(undefined1 *)((longlong)param_1 + 0x190b89) = 0;
+      UNLOCK();
+      LOCK();
+      *(undefined1 *)(param_1 + 0x32171) = 0;
+      UNLOCK();
+      plVar1 = (longlong *)param_1[0x32190];
+      if (plVar1 != (longlong *)0x0) {
+        (**(code **)(*plVar1 + 0x20))(plVar1,plVar1 != param_1 + 0x32189);
+        param_1[0x32190] = 0;
+      }
+      plVar1 = (longlong *)param_1[0x32188];
+      if (plVar1 != (longlong *)0x0) {
+        (**(code **)(*plVar1 + 0x20))(plVar1,plVar1 != param_1 + 0x32181);
+        param_1[0x32188] = 0;
+      }
+      if (*(char *)((longlong)param_1 + 0x190b22) == '\x01') {
+        FUN_180265100(*param_1 + 0xc3e658);
+      }
+      *(undefined1 *)((longlong)param_1 + 0x190b22) = 0;
+      *(undefined4 *)(param_1 + 0x15) = 0;
+      param_1[0x16] = 0;
+    }
+    _Mtx_unlock(param_1 + 1);
+    return;
+  }
+  *(undefined4 *)((longlong)param_1 + 0x54) = 0x7ffffffe;
+                    /* WARNING: Subroutine does not return */
+  std::_Throw_Cpp_error(6);
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fdc50 @ 1802fdc50  (size 34) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fdc50(undefined8 param_1,longlong param_2)
+
+{
+  _Mtx_unlock(*(undefined8 *)(param_2 + 0x20));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fdc80 @ 1802fdc80  (size 795) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802fdc80(longlong *param_1,float param_2)
+
+{
+  undefined1 auVar1 [32];
+  int iVar2;
+  ulonglong uVar3;
+  ulonglong uVar4;
+  longlong lVar5;
+  ulonglong uVar6;
+  uint uVar7;
+  longlong *plVar8;
+  uint uVar9;
+  undefined1 auVar10 [16];
+  undefined1 auVar11 [16];
+  undefined1 auVar12 [16];
+  undefined1 auVar13 [32];
+  undefined1 auVar14 [16];
+  undefined1 auVar15 [64];
+  undefined1 auVar16 [64];
+  undefined1 auVar17 [64];
+  undefined1 local_104 [32];
+  undefined1 local_e4 [32];
+  undefined8 local_c4;
+  undefined **local_a8;
+  longlong *local_a0;
+  int local_98;
+  undefined ***local_70;
+  longlong *local_68;
+  undefined8 local_60;
+  
+  local_60 = 0xfffffffffffffffe;
+  *(float *)((longlong)param_1 + 0x190b84) = param_2 + *(float *)((longlong)param_1 + 0x190b84);
+  FUN_18011b560(*param_1 + 0x9e4008);
+  plVar8 = param_1 + 1;
+  iVar2 = _Mtx_trylock(plVar8);
+  if (iVar2 == 0) {
+    if (*(int *)((longlong)param_1 + 0x54) == 0x7fffffff) {
+      *(undefined4 *)((longlong)param_1 + 0x54) = 0x7ffffffe;
+    }
+    else {
+      uVar7 = *(uint *)((longlong)param_1 + 0x190b84);
+      *(undefined4 *)((longlong)param_1 + 0x190b84) = 0;
+      if (((((*(byte *)(*param_1 + 0x9e4164) & 1) == 0) ||
+           (*(int *)((longlong)param_1 + 0x190adc) != 0xe)) || ((int)param_1[0x3215b] != 0)) ||
+         ((((*(byte *)((longlong)param_1 + 0x190b8b) & 1) != 0 ||
+           ((*(byte *)(param_1 + 0x32171) & 1) != 0)) ||
+          (((*(byte *)((longlong)param_1 + 0x190b89) & 1) != 0 ||
+           ((*(byte *)(*param_1 + 0xe96e40) & 1) == 0)))))) {
+        auVar12._0_12_ = ZEXT812(0);
+        auVar12._12_4_ = 0;
+        *(undefined1 (*) [16])(param_1 + 0x3216a) = auVar12;
+        param_1[0x3216c] = 0;
+      }
+      else {
+        auVar13._4_4_ = DAT_1804e16e8;
+        auVar13._0_4_ = DAT_1804e16e8;
+        auVar13._8_4_ = DAT_1804e16e8;
+        auVar13._12_4_ = DAT_1804e16e8;
+        auVar13._16_4_ = DAT_1804e16e8;
+        auVar13._20_4_ = DAT_1804e16e8;
+        auVar13._24_4_ = DAT_1804e16e8;
+        auVar13._28_4_ = DAT_1804e16e8;
+        auVar1 = vcmpps_avx(auVar13,local_e4,1);
+        auVar13 = vcmpps_avx(auVar13,local_104,1);
+        auVar1 = vpackssdw_avx2(auVar13,auVar1);
+        auVar12 = vpacksswb_avx(auVar1._0_16_,auVar1._16_16_);
+        auVar12 = vpshufd_avx(auVar12,0xd8);
+        auVar15 = ZEXT1664(auVar1._16_16_);
+        auVar16 = ZEXT464(uVar7);
+        auVar17 = ZEXT864((ulonglong)param_1[0x32169]);
+        uVar3 = _Query_perf_frequency();
+        uVar4 = _Query_perf_counter();
+        if (uVar3 == 10000000) {
+          lVar5 = uVar4 * 100;
+        }
+        else if (uVar3 == 24000000) {
+          lVar5 = (((longlong)uVar4 % 24000000) * 1000000000) / 24000000 +
+                  ((longlong)uVar4 / 24000000) * 1000000000;
+        }
+        else {
+          if ((uVar4 | uVar3) >> 0x20 == 0) {
+            uVar6 = (uVar4 & 0xffffffff) / (uVar3 & 0xffffffff);
+            uVar4 = (uVar4 & 0xffffffff) % (uVar3 & 0xffffffff);
+          }
+          else {
+            uVar6 = (longlong)uVar4 / (longlong)uVar3;
+            uVar4 = (longlong)uVar4 % (longlong)uVar3;
+          }
+          uVar4 = uVar4 * 1000000000;
+          if ((uVar3 | uVar4) >> 0x20 == 0) {
+            uVar4 = (uVar4 & 0xffffffff) / (uVar3 & 0xffffffff);
+          }
+          else {
+            uVar4 = (longlong)uVar4 / (longlong)uVar3;
+          }
+          lVar5 = uVar4 + uVar6 * 1000000000;
+        }
+        uVar9 = (uint)(ushort)((ushort)(SUB161(auVar12 >> 7,0) & 1) |
+                               (ushort)(SUB161(auVar12 >> 0xf,0) & 1) << 1 |
+                               (ushort)(SUB161(auVar12 >> 0x17,0) & 1) << 2 |
+                               (ushort)(SUB161(auVar12 >> 0x1f,0) & 1) << 3 |
+                               (ushort)(SUB161(auVar12 >> 0x27,0) & 1) << 4 |
+                               (ushort)(SUB161(auVar12 >> 0x2f,0) & 1) << 5 |
+                               (ushort)(SUB161(auVar12 >> 0x37,0) & 1) << 6 |
+                               (ushort)(SUB161(auVar12 >> 0x3f,0) & 1) << 7 |
+                               (ushort)(SUB161(auVar12 >> 0x47,0) & 1) << 8 |
+                               (ushort)(SUB161(auVar12 >> 0x4f,0) & 1) << 9 |
+                               (ushort)(SUB161(auVar12 >> 0x57,0) & 1) << 10 |
+                               (ushort)(SUB161(auVar12 >> 0x5f,0) & 1) << 0xb |
+                               (ushort)(SUB161(auVar12 >> 0x67,0) & 1) << 0xc |
+                               (ushort)(SUB161(auVar12 >> 0x6f,0) & 1) << 0xd |
+                               (ushort)(SUB161(auVar12 >> 0x77,0) & 1) << 0xe |
+                              (ushort)(byte)(auVar12[0xf] >> 7) << 0xf);
+        uVar7 = *(uint *)(param_1 + 0x17) & uVar9;
+        *(uint *)(param_1 + 0x17) = uVar7;
+        local_68 = plVar8;
+        iVar2 = FUN_180304240(param_1 + 0x32169,uVar7 ^ uVar9,auVar16._0_8_,lVar5 / 1000000,local_c4
+                             );
+        auVar10._8_8_ = 0;
+        auVar10._0_8_ = param_1[0x32169];
+        auVar12 = vcmpps_avx(auVar10,auVar17._0_16_,0);
+        auVar10 = vshufps_avx(auVar12,auVar12,0x50);
+        auVar12 = vpcmpeqd_avx(auVar15._0_16_,auVar15._0_16_);
+        if ((SUB161((auVar12 & ~auVar10) >> 0x3f,0) & 1) != 0 ||
+            SUB161(auVar12 & ~auVar10,0xf) < '\0') {
+          FUN_1802ecb60(*param_1 + 0xdcec00);
+        }
+        if (iVar2 != 0) {
+          local_a8 = std::
+                     _Func_impl_no_alloc<`public:_void___cdecl_plasma::controller_ui::advance_editor_cursor(float)___ptr64'::`1'::<lambda_45>,void>
+                     ::vftable;
+          local_70 = &local_a8;
+          local_a0 = param_1;
+          local_98 = iVar2;
+          FUN_180151720(*param_1);
+        }
+        auVar11._8_8_ = 0;
+        auVar11._0_8_ = param_1[0x32169];
+        auVar14._4_4_ = DAT_1804e1290;
+        auVar14._0_4_ = DAT_1804e1290;
+        auVar14._8_4_ = DAT_1804e1290;
+        auVar14._12_4_ = DAT_1804e1290;
+        auVar12 = vmovlhps_avx(auVar11,auVar14);
+        *(undefined1 (*) [16])(param_1 + 0x32159) = auVar12;
+        lVar5 = *param_1;
+        LOCK();
+        *(float *)(lVar5 + 0xdcec1c) = (float)param_1[0x32169] + DAT_1804e16e8;
+        UNLOCK();
+        LOCK();
+        *(float *)(lVar5 + 0xdcec20) =
+             (DAT_180509f60 - *(float *)((longlong)param_1 + 0x190acc)) + DAT_1804e4520;
+        UNLOCK();
+        plVar8 = local_68;
+      }
+      _Mtx_unlock(plVar8);
+    }
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fdfa0 @ 1802fdfa0  (size 74) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fdfa0(undefined8 param_1,longlong param_2)
+
+{
+  _Mtx_unlock(*(undefined8 *)(param_2 + 0xd0));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fdff0 @ 1802fdff0  (size 1530) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined8 * FUN_1802fdff0(longlong *param_1,undefined8 *param_2)
+
+{
+  float fVar1;
+  float fVar2;
+  float fVar3;
+  float fVar4;
+  float fVar5;
+  float fVar6;
+  float fVar7;
+  float fVar8;
+  float fVar9;
+  float fVar10;
+  float fVar11;
+  float fVar12;
+  float fVar13;
+  float fVar14;
+  float fVar15;
+  float fVar16;
+  undefined8 uVar17;
+  undefined1 auVar18 [16];
+  float fVar19;
+  float fVar20;
+  float fVar21;
+  float fVar22;
+  float fVar23;
+  float fVar24;
+  float fVar25;
+  float fVar26;
+  float fVar27;
+  float fVar28;
+  float fVar29;
+  undefined1 uVar30;
+  int iVar31;
+  uint uVar32;
+  longlong *plVar33;
+  undefined8 extraout_XMM0_Qa;
+  undefined1 auVar34 [16];
+  undefined1 auVar35 [16];
+  undefined1 auVar36 [16];
+  undefined1 extraout_var [56];
+  undefined1 extraout_var_00 [56];
+  undefined1 auVar37 [64];
+  undefined1 auVar38 [64];
+  undefined1 auVar39 [16];
+  undefined1 auVar40 [16];
+  undefined1 auVar41 [16];
+  undefined1 auVar42 [16];
+  undefined1 in_ZMM2 [64];
+  undefined1 auVar43 [16];
+  undefined1 auVar44 [64];
+  undefined1 auVar45 [64];
+  undefined1 local_13c [16];
+  char local_12c;
+  undefined1 local_128 [12];
+  float local_11c;
+  undefined8 local_118;
+  float local_10c;
+  undefined8 local_108;
+  float local_fc;
+  undefined8 local_f8;
+  float local_ec;
+  undefined1 local_e8 [16];
+  undefined8 local_d0;
+  undefined1 extraout_var_01 [56];
+  undefined1 extraout_var_02 [56];
+  
+  local_d0 = 0xfffffffffffffffe;
+  plVar33 = param_1 + 1;
+  iVar31 = _Mtx_trylock(plVar33);
+  auVar44._8_56_ = extraout_var;
+  auVar44._0_8_ = extraout_XMM0_Qa;
+  if (iVar31 == 0) {
+    if (*(int *)((longlong)param_1 + 0x54) != 0x7fffffff) {
+      if (((*(byte *)(param_1 + 0x32164) & 1) == 0) &&
+         ((*(byte *)((longlong)param_1 + 0x190b8b) & 1) == 0)) {
+        *(undefined1 *)(param_2 + 1) = 0;
+      }
+      else {
+        *(undefined1 *)(param_2 + 1) = 0;
+        if (((*(byte *)((longlong)param_1 + 0x190b8b) & 1) == 0) &&
+           (((*(byte *)(param_1 + 0x32171) & 1) == 0 &&
+            ((*(byte *)((longlong)param_1 + 0x190b89) & 1) == 0)))) {
+          iVar31 = *(int *)((longlong)param_1 + 0x190adc);
+          if (iVar31 == 1) {
+            if ((*(byte *)(*param_1 + 0x10f0188) & 1) != 0) {
+              local_e8._0_8_ = plVar33;
+              auVar45._0_8_ = FUN_1802bb110(*param_1 + 0x1027ef8,local_13c);
+              auVar45._8_56_ = extraout_var_00;
+              if (local_12c == '\x01') {
+                auVar44 = ZEXT1664(CONCAT124(auVar45._4_12_,(float)DAT_180702988._4_4_));
+                auVar45 = ZEXT1664(CONCAT124(auVar45._4_12_,(float)(uint)DAT_180702988));
+                auVar37._0_8_ = FUN_1801bab60(local_128,&DAT_1807025fc,&DAT_18070257c);
+                auVar37._8_56_ = extraout_var_01;
+                auVar41._0_4_ = (float)*(int *)(*param_1 + 0x1027f70);
+                auVar41._4_12_ = auVar37._4_12_;
+                FUN_1803044a0(param_2,local_13c,auVar41._0_8_,*param_1 + 0x1027f28,local_128,
+                              auVar45._0_4_,auVar44._0_4_);
+              }
+              plVar33 = (longlong *)local_e8._0_8_;
+              goto LAB_1802fe476;
+            }
+            iVar31 = *(int *)((longlong)param_1 + 0x190adc);
+          }
+          if ((iVar31 == 0xd) && ((*(byte *)(param_1 + 0x1e) & 1) == 0)) {
+            auVar35._8_8_ = DAT_1804e7a20;
+            auVar35._0_8_ = DAT_1804e7a20;
+            auVar18._4_4_ = DAT_180702988._4_4_;
+            auVar18._0_4_ = (uint)DAT_180702988;
+            auVar18._8_8_ = 0;
+            auVar41 = vpmovzxdq_avx(auVar18);
+            auVar41 = vpor_avx(auVar41,auVar35);
+            auVar41 = vsubpd_avx(auVar41,auVar35);
+            auVar41 = vcvtpd2ps_avx(auVar41);
+            *(undefined1 *)(param_2 + 1) = 1;
+            auVar36._0_4_ = auVar41._0_4_ * _DAT_180509f70;
+            auVar36._4_4_ = auVar41._4_4_ * _UNK_180509f74;
+            auVar36._8_4_ = auVar41._8_4_ * _UNK_180509f78;
+            auVar36._12_4_ = auVar41._12_4_ * _UNK_180509f7c;
+            uVar17 = vmovlps_avx(auVar36);
+            *param_2 = uVar17;
+          }
+          else if (param_1[0x32158] != 0) {
+            auVar45 = ZEXT1664(CONCAT124(auVar44._4_12_,(float)DAT_180702988._4_4_));
+            auVar44 = ZEXT1664(CONCAT124(auVar44._4_12_,(float)(uint)DAT_180702988));
+            auVar38._0_8_ = FUN_1801bab60(local_128,&DAT_1807025fc,&DAT_18070257c);
+            auVar38._8_56_ = extraout_var_02;
+            auVar42._0_4_ = (float)*(int *)(param_1[0x32158] + 0x78);
+            auVar42._4_12_ = auVar38._4_12_;
+            FUN_1803044a0(param_2,param_1 + 0x32159,auVar42._0_8_,param_1[0x32158] + 0x30,local_128,
+                          auVar44._0_4_,auVar45._0_4_);
+          }
+        }
+        else {
+          auVar44 = ZEXT864(CONCAT44(DAT_180702988._4_4_,(uint)DAT_180702988));
+          FUN_1801bab60(local_128,&DAT_1807025fc,&DAT_18070257c);
+          auVar40 = in_ZMM2._0_16_;
+          auVar41 = vpcmpeqd_avx(auVar44._0_16_,(undefined1  [16])0x0);
+          auVar41 = vpmovsxdq_avx(auVar41);
+          uVar32 = vmovmskpd_avx(auVar41);
+          uVar30 = 0;
+          if (((uVar32 & 2) == 0) && (uVar30 = 0, (uVar32 & 1) == 0)) {
+            fVar29 = (((float)(int)param_1[0x321bc] + DAT_1804e13c0) -
+                     *(float *)((longlong)param_1 + 0x258fac)) -
+                     DAT_1804e16e8 * *(float *)((longlong)param_1 + 0x258fb4);
+            fVar1 = *(float *)(param_1 + 0x321b3);
+            fVar2 = *(float *)((longlong)param_1 + 0x190d9c);
+            fVar3 = *(float *)(param_1 + 0x321b4);
+            fVar4 = *(float *)((longlong)param_1 + 0x190da4);
+            fVar5 = *(float *)(param_1 + 0x321b5);
+            fVar6 = *(float *)((longlong)param_1 + 0x190dac);
+            fVar7 = *(float *)(param_1 + 0x321b6);
+            fVar8 = *(float *)((longlong)param_1 + 0x190db4);
+            fVar9 = *(float *)(param_1 + 0x321b7);
+            fVar10 = *(float *)((longlong)param_1 + 0x190dbc);
+            fVar11 = *(float *)(param_1 + 0x321b8);
+            fVar12 = *(float *)((longlong)param_1 + 0x190dc4);
+            fVar13 = *(float *)((longlong)param_1 + 0x190dcc);
+            fVar14 = *(float *)(param_1 + 0x321b9);
+            fVar15 = *(float *)(param_1 + 0x321ba);
+            fVar16 = *(float *)((longlong)param_1 + 0x190dd4);
+            fVar19 = DAT_1804e16e8 * *(float *)(param_1 + 0x4b1f6) + *(float *)(param_1 + 0x4b1f5);
+            local_e8 = ZEXT416((uint)fVar29);
+            fVar20 = fVar13 * local_10c + fVar14 * local_11c + fVar15 * local_fc + fVar16 * local_ec
+                     + (fVar12 * local_ec +
+                       fVar11 * local_fc + fVar9 * local_11c + fVar10 * local_10c) * DAT_1804e45cc +
+                       (fVar4 * local_ec + fVar3 * local_fc + fVar1 * local_11c + fVar2 * local_10c)
+                       * fVar19 +
+                       fVar29 * (fVar8 * local_ec +
+                                fVar7 * local_fc + fVar5 * local_11c + fVar6 * local_10c);
+            auVar40 = ZEXT816(0);
+            uVar30 = 0;
+            if (0.0 < fVar20) {
+              auVar41 = vpmovzxdq_avx(auVar44._0_16_);
+              auVar43._8_8_ = DAT_1804e7a20;
+              auVar43._0_8_ = DAT_1804e7a20;
+              auVar41 = vpor_avx(auVar41,auVar43);
+              auVar41 = vsubpd_avx(auVar41,auVar43);
+              fVar21 = (float)local_118;
+              fVar25 = (float)((ulonglong)local_118 >> 0x20);
+              fVar22 = (float)local_128._0_8_;
+              fVar26 = SUB84(local_128._0_8_,4);
+              fVar23 = (float)local_108;
+              fVar27 = (float)((ulonglong)local_108 >> 0x20);
+              fVar24 = (float)local_f8;
+              fVar28 = (float)((ulonglong)local_f8 >> 0x20);
+              auVar34._0_4_ =
+                   fVar16 * fVar24 + fVar15 * fVar23 + fVar14 * fVar22 + fVar13 * fVar21 +
+                   (fVar12 * fVar24 + fVar11 * fVar23 + fVar9 * fVar22 + fVar10 * fVar21) *
+                   DAT_1804e45cc +
+                   (fVar4 * fVar24 + fVar3 * fVar23 + fVar1 * fVar22 + fVar2 * fVar21) * fVar19 +
+                   fVar29 * (fVar8 * fVar24 + fVar7 * fVar23 + fVar5 * fVar22 + fVar6 * fVar21);
+              auVar34._4_4_ =
+                   fVar16 * fVar28 + fVar15 * fVar27 + fVar14 * fVar26 + fVar13 * fVar25 +
+                   (fVar12 * fVar28 + fVar11 * fVar27 + fVar9 * fVar26 + fVar10 * fVar25) *
+                   DAT_1804e45cc +
+                   (fVar4 * fVar28 + fVar3 * fVar27 + fVar1 * fVar26 + fVar2 * fVar25) * fVar19 +
+                   fVar29 * (fVar8 * fVar28 + fVar7 * fVar27 + fVar5 * fVar26 + fVar6 * fVar25);
+              auVar34._8_4_ =
+                   fVar16 * 0.0 + fVar15 * 0.0 + fVar14 * 0.0 + fVar13 * 0.0 +
+                   (fVar12 * 0.0 + fVar11 * 0.0 + fVar9 * 0.0 + fVar10 * 0.0) * DAT_1804e45cc +
+                   (fVar4 * 0.0 + fVar3 * 0.0 + fVar1 * 0.0 + fVar2 * 0.0) * fVar19 +
+                   fVar29 * (fVar8 * 0.0 + fVar7 * 0.0 + fVar5 * 0.0 + fVar6 * 0.0);
+              auVar34._12_4_ =
+                   fVar16 * 0.0 + fVar15 * 0.0 + fVar14 * 0.0 + fVar13 * 0.0 +
+                   (fVar12 * 0.0 + fVar11 * 0.0 + fVar9 * 0.0 + fVar10 * 0.0) * DAT_1804e45cc +
+                   (fVar4 * 0.0 + fVar3 * 0.0 + fVar1 * 0.0 + fVar2 * 0.0) * fVar19 +
+                   fVar29 * (fVar8 * 0.0 + fVar7 * 0.0 + fVar5 * 0.0 + fVar6 * 0.0);
+              auVar39._4_4_ = fVar20;
+              auVar39._0_4_ = fVar20;
+              auVar39._8_4_ = fVar20;
+              auVar39._12_4_ = fVar20;
+              auVar34 = vdivps_avx(auVar34,auVar39);
+              auVar41 = vcvtpd2ps_avx(auVar41);
+              auVar40._0_4_ =
+                   (auVar34._0_4_ + DAT_1804e1290) * DAT_1804e16e8 * auVar41._0_4_ + DAT_1804e4520;
+              auVar40._4_4_ =
+                   (auVar34._4_4_ + DAT_1804e1290) * DAT_1804e16e8 * auVar41._4_4_ + DAT_1804e4520;
+              auVar40._8_4_ =
+                   (auVar34._8_4_ + DAT_1804e1290) * DAT_1804e16e8 * auVar41._8_4_ + DAT_1804e4520;
+              auVar40._12_4_ =
+                   (auVar34._12_4_ + DAT_1804e1290) * DAT_1804e16e8 * auVar41._12_4_ + DAT_1804e4520
+              ;
+              uVar30 = 1;
+            }
+          }
+          uVar17 = vmovlps_avx(auVar40);
+          *param_2 = uVar17;
+          *(undefined1 *)(param_2 + 1) = uVar30;
+        }
+      }
+LAB_1802fe476:
+      _Mtx_unlock(plVar33);
+      return param_2;
+    }
+    *(undefined4 *)((longlong)param_1 + 0x54) = 0x7ffffffe;
+  }
+  *(undefined1 *)(param_2 + 1) = 0;
+  return param_2;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802fe5f0 @ 1802fe5f0  (size 201) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802fe5f0(undefined8 param_1,longlong param_2)
+
+{
+  _Mtx_unlock(*(undefined8 *)(param_2 + 0x110));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fe6c0 @ 1802fe6c0  (size 1745) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_1802fe6c0(longlong *param_1,undefined8 param_2)
+
+{
+  ulonglong *puVar1;
+  uint uVar2;
+  undefined1 auVar3 [16];
+  float fVar4;
+  float fVar5;
+  float fVar6;
+  float fVar7;
+  float fVar8;
+  float fVar9;
+  int iVar10;
+  ulonglong uVar11;
+  ulonglong uVar12;
+  longlong lVar13;
+  longlong *plVar14;
+  ulonglong uVar15;
+  float fVar16;
+  undefined1 auVar17 [16];
+  float fVar18;
+  float fVar19;
+  undefined1 auVar20 [64];
+  float fVar21;
+  float fVar22;
+  float fVar23;
+  float fVar24;
+  float fVar25;
+  float fVar26;
+  float fVar27;
+  float fVar28;
+  float fVar29;
+  float fVar30;
+  float fVar31;
+  float fVar32;
+  float fVar33;
+  float fVar34;
+  float fVar35;
+  float fVar36;
+  float fVar37;
+  undefined8 local_118;
+  float fStack_110;
+  float fStack_10c;
+  float fStack_108;
+  float fStack_104;
+  float fStack_100;
+  float fStack_fc;
+  float local_f8;
+  float fStack_f4;
+  float fStack_f0;
+  float fStack_ec;
+  float local_e8;
+  float fStack_e4;
+  float fStack_e0;
+  float fStack_dc;
+  longlong *local_d8;
+  undefined8 local_d0;
+  undefined4 local_c8;
+  undefined8 local_c0;
+  
+  local_c0 = 0xfffffffffffffffe;
+  plVar14 = param_1 + 1;
+  iVar10 = _Mtx_trylock(plVar14);
+  if (iVar10 == 0) {
+    if (*(int *)((longlong)param_1 + 0x54) == 0x7fffffff) {
+      *(undefined4 *)((longlong)param_1 + 0x54) = 0x7ffffffe;
+    }
+    else {
+      local_d8 = plVar14;
+      if (((*(byte *)(param_1 + 0x32164) & 1) == 0) &&
+         ((*(byte *)((longlong)param_1 + 0x190b8b) & 1) == 0)) {
+        if ((*(byte *)(*param_1 + 0x9e4164) & 1) != 0) {
+          *(undefined1 *)(*param_1 + 0x10027338) = 0;
+        }
+        lVar13 = 0xf8;
+        do {
+          FUN_1801b8dd0((longlong)param_1 + lVar13);
+          lVar13 = lVar13 + 0x64270;
+        } while (lVar13 != 0x12c848);
+        FUN_1801b8dd0(param_1 + 0x2590a);
+        FUN_18030a150(param_1 + 0x321ad);
+      }
+      else {
+        if ((*(int *)((longlong)param_1 + 0x190adc) == 3) &&
+           ((*(byte *)(*param_1 + 0x9e4164) & 1) != 0)) {
+          FUN_18030a150(*param_1 + 0x1370c50);
+        }
+        if (((((*(byte *)((longlong)param_1 + 0x190b8b) & 1) == 0) &&
+             ((*(byte *)(param_1 + 0x32171) & 1) == 0)) &&
+            ((*(byte *)((longlong)param_1 + 0x190b89) & 1) == 0)) &&
+           ((*(int *)((longlong)param_1 + 0x190adc) != 5 &&
+            (*(int *)((longlong)param_1 + 0x190adc) != 3)))) {
+          FUN_18030a150(param_1 + 0x321ad);
+        }
+        else {
+          fVar16 = DAT_1804e462c;
+          if ((*(byte *)(param_1 + 0x32171) & 1) != 0) {
+            auVar3 = vminss_avx(ZEXT416(DAT_1804e4a9c),ZEXT416(*(uint *)(*param_1 + 0x10023c9c)));
+            fVar16 = auVar3._0_4_ * DAT_180505100;
+          }
+          local_118 = 0;
+          fStack_110 = 0.0;
+          local_d0 = 0;
+          local_c8 = 0x40f00000;
+          FUN_180308e00(param_1 + 0x321ad,&local_d0,&local_118,fVar16,1);
+        }
+        if (((param_1[0x32158] == 0) || ((*(byte *)((longlong)param_1 + 0x190b8b) & 1) != 0)) ||
+           (((*(byte *)(param_1 + 0x32171) & 1) != 0 ||
+            ((*(byte *)((longlong)param_1 + 0x190b89) & 1) != 0)))) {
+          FUN_1801b8dd0(param_1 + 0x2590a);
+        }
+        else {
+          plVar14 = (longlong *)param_1[0x32158];
+          if (plVar14 == param_1 + 0x321ad) {
+            local_118 = 0;
+            fStack_110 = 0.0;
+            local_d0 = 0;
+            local_c8 = 0x40f00000;
+            FUN_180308e00(param_1 + 0x321ad,&local_d0,&local_118,DAT_1804e462c,1);
+            plVar14 = (longlong *)param_1[0x32158];
+          }
+          fVar16 = (float)(int)plVar14[0xf] + DAT_1804e4628;
+          fVar21 = (float)*(int *)((longlong)plVar14 + 0x74) * DAT_1804e16e8 +
+                   (float)*(uint *)(param_1 + 0x2590a) * DAT_180509f80;
+          fVar18 = *(float *)(plVar14 + 6);
+          fVar19 = *(float *)((longlong)plVar14 + 0x34);
+          fVar22 = *(float *)(plVar14 + 7);
+          fVar23 = *(float *)((longlong)plVar14 + 0x3c);
+          fVar24 = *(float *)(plVar14 + 8);
+          fVar25 = *(float *)((longlong)plVar14 + 0x44);
+          fVar4 = *(float *)(plVar14 + 9);
+          fVar5 = *(float *)((longlong)plVar14 + 0x4c);
+          fVar6 = *(float *)(plVar14 + 10);
+          fVar7 = *(float *)((longlong)plVar14 + 0x54);
+          fVar8 = *(float *)(plVar14 + 0xb);
+          fVar9 = *(float *)((longlong)plVar14 + 0x5c);
+          fVar34 = *(float *)(plVar14 + 0xc) * 0.0;
+          fVar35 = *(float *)((longlong)plVar14 + 100) * 0.0;
+          fVar36 = *(float *)(plVar14 + 0xd) * 0.0;
+          fVar37 = *(float *)((longlong)plVar14 + 0x6c) * 0.0;
+          fVar26 = fVar34 + fVar6 * 0.0 + fVar18 + fVar24 * 0.0;
+          fVar27 = fVar35 + fVar7 * 0.0 + fVar19 + fVar25 * 0.0;
+          fVar28 = fVar36 + fVar8 * 0.0 + fVar22 + fVar4 * 0.0;
+          fVar29 = fVar37 + fVar9 * 0.0 + fVar23 + fVar5 * 0.0;
+          fVar30 = fVar34 + fVar6 * 0.0 + fVar18 * 0.0 + fVar24;
+          fVar31 = fVar35 + fVar7 * 0.0 + fVar19 * 0.0 + fVar25;
+          fVar32 = fVar36 + fVar8 * 0.0 + fVar22 * 0.0 + fVar4;
+          fVar33 = fVar37 + fVar9 * 0.0 + fVar23 * 0.0 + fVar5;
+          fVar34 = fVar34 + fVar6 + fVar18 * 0.0 + fVar24 * 0.0;
+          fVar35 = fVar35 + fVar7 + fVar19 * 0.0 + fVar25 * 0.0;
+          fVar36 = fVar36 + fVar8 + fVar22 * 0.0 + fVar4 * 0.0;
+          fVar37 = fVar37 + fVar9 + fVar23 * 0.0 + fVar5 * 0.0;
+          local_e8 = *(float *)(plVar14 + 0xc) +
+                     fVar6 * DAT_1804e45d0 + fVar21 * fVar18 + fVar16 * fVar24;
+          fStack_e4 = *(float *)((longlong)plVar14 + 100) +
+                      fVar7 * DAT_1804e45d0 + fVar21 * fVar19 + fVar16 * fVar25;
+          fStack_e0 = *(float *)(plVar14 + 0xd) +
+                      fVar8 * DAT_1804e45d0 + fVar21 * fVar22 + fVar16 * fVar4;
+          fStack_dc = *(float *)((longlong)plVar14 + 0x6c) +
+                      fVar9 * DAT_1804e45d0 + fVar21 * fVar23 + fVar16 * fVar5;
+          fVar16 = fVar30 * 0.0;
+          fVar21 = fVar31 * 0.0;
+          fVar18 = fVar32 * 0.0;
+          fVar19 = fVar33 * 0.0;
+          fVar22 = fVar26 * 0.0 + fVar16;
+          fVar23 = fVar27 * 0.0 + fVar21;
+          fVar24 = fVar28 * 0.0 + fVar18;
+          fVar25 = fVar29 * 0.0 + fVar19;
+          fStack_110 = fStack_e0 * 0.0 +
+                       fVar36 * 0.0 + fVar28 * (float)s_ff__ff__ff__ff___180509fa0._8_4_ + fVar18;
+          fStack_10c = fStack_dc * 0.0 +
+                       fVar37 * 0.0 + fVar29 * (float)s_ff__ff__ff__ff___180509fa0._12_4_ + fVar19;
+          fStack_108 = local_e8 * 0.0 +
+                       fVar34 * 0.0 + fVar26 * ram0x000180509fb0 + fVar30 * DAT_1804e4e98;
+          fStack_104 = fStack_e4 * 0.0 +
+                       fVar35 * 0.0 + fVar27 * _UNK_180509fb4 + fVar31 * DAT_1804e4e98;
+          fStack_100 = fStack_e0 * 0.0 +
+                       fVar36 * 0.0 + fVar28 * _UNK_180509fb8 + fVar32 * DAT_1804e4e98;
+          fStack_fc = fStack_dc * 0.0 +
+                      fVar37 * 0.0 + fVar29 * _UNK_180509fbc + fVar33 * DAT_1804e4e98;
+          local_118 = CONCAT44(fStack_e4 * 0.0 +
+                               fVar35 * 0.0 +
+                               fVar27 * (float)s_ff__ff__ff__ff___180509fa0._4_4_ + fVar21,
+                               local_e8 * 0.0 +
+                               fVar34 * 0.0 +
+                               fVar26 * (float)s_ff__ff__ff__ff___180509fa0._0_4_ + fVar16);
+          local_f8 = local_e8 * 0.0 + fVar22 + DAT_1804e4e98 * fVar34;
+          fStack_f4 = fStack_e4 * 0.0 + fVar23 + DAT_1804e4e98 * fVar35;
+          fStack_f0 = fStack_e0 * 0.0 + fVar24 + DAT_1804e4e98 * fVar36;
+          fStack_ec = fStack_dc * 0.0 + fVar25 + DAT_1804e4e98 * fVar37;
+          local_e8 = local_e8 + fVar22 + fVar34 * 0.0;
+          fStack_e4 = fStack_e4 + fVar23 + fVar35 * 0.0;
+          fStack_e0 = fStack_e0 + fVar24 + fVar36 * 0.0;
+          fStack_dc = fStack_dc + fVar25 + fVar37 * 0.0;
+          FUN_180254c90(param_1 + 0x2590a,&local_118);
+        }
+        if ((*(byte *)(*param_1 + 0x9e4164) & 1) != 0) {
+          FUN_1802fdff0(param_1);
+          if (fStack_110._0_1_ == '\x01') {
+            if ((((*(int *)((longlong)param_1 + 0x190adc) != 0xd) &&
+                 ((*(int *)((longlong)param_1 + 0x190adc) != 0xe || ((int)param_1[0x3215b] != 0))))
+                || ((*(byte *)((longlong)param_1 + 0x190b8b) & 1) != 0)) ||
+               (((*(byte *)(param_1 + 0x32171) & 1) != 0 ||
+                ((*(byte *)((longlong)param_1 + 0x190b89) & 1) != 0)))) {
+              uVar11 = _Query_perf_frequency();
+              uVar12 = _Query_perf_counter();
+              if (uVar11 == 10000000) {
+                lVar13 = uVar12 * 100;
+              }
+              else if (uVar11 == 24000000) {
+                lVar13 = (((longlong)uVar12 % 24000000) * 1000000000) / 24000000 +
+                         ((longlong)uVar12 / 24000000) * 1000000000;
+              }
+              else {
+                if ((uVar12 | uVar11) >> 0x20 == 0) {
+                  uVar15 = (uVar12 & 0xffffffff) / (uVar11 & 0xffffffff);
+                  uVar12 = (uVar12 & 0xffffffff) % (uVar11 & 0xffffffff);
+                }
+                else {
+                  uVar15 = (longlong)uVar12 / (longlong)uVar11;
+                  uVar12 = (longlong)uVar12 % (longlong)uVar11;
+                }
+                uVar12 = uVar12 * 1000000000;
+                if ((uVar11 | uVar12) >> 0x20 == 0) {
+                  uVar12 = (uVar12 & 0xffffffff) / (uVar11 & 0xffffffff);
+                }
+                else {
+                  uVar12 = (longlong)uVar12 / (longlong)uVar11;
+                }
+                lVar13 = uVar12 + uVar15 * 1000000000;
+              }
+              fVar16 = sinf(((float)((int)(lVar13 / 1000000) +
+                                    (int)((ulonglong)(lVar13 / 1000000) / 0x4b0) * -0x4b0) *
+                            DAT_180503a98) / DAT_1804e4b54);
+              local_118 = CONCAT44(fVar16 * DAT_1804e45cc + local_118._4_4_,(undefined4)local_118);
+            }
+            FUN_18017ad00(*param_1,local_118,0,param_2);
+          }
+          else {
+            *(undefined1 *)(*param_1 + 0x10027338) = 0;
+            uVar2 = *(uint *)(*param_1 + 0x1ec7890);
+            uVar12 = (ulonglong)uVar2;
+            if (uVar2 < DAT_1807176e8) {
+              if (((*(ulonglong *)(DAT_18071c628 + (ulonglong)(uVar2 >> 6) * 8) >> (uVar12 & 0x3f) &
+                   1) == 0) && (*(int *)(DAT_18071c2c8 + uVar12 * 4) != -1)) {
+                *(undefined4 *)(DAT_18071c2c8 + uVar12 * 4) = 0xffffffff;
+                LOCK();
+                puVar1 = (ulonglong *)(DAT_18071c628 + (ulonglong)(uVar2 >> 6) * 8);
+                *puVar1 = *puVar1 | 1L << ((byte)uVar2 & 0x3f);
+                UNLOCK();
+              }
+            }
+          }
+        }
+        auVar3 = vmaxss_avx(ZEXT416((uint)((float)DAT_180702988._4_4_ * DAT_1804e4e8c)),
+                            ZEXT416(DAT_1804e8200));
+        auVar17._4_12_ = SUB6012((undefined1  [60])0x0,0);
+        uVar2 = *(uint *)((longlong)param_1 + 0x12c84c);
+        auVar17._0_4_ = (DAT_1804e463c / DAT_1807025fc) / (float)(uVar2 + (uVar2 == 0));
+        fVar21 = ((DAT_1804e1290 - (auVar3._0_4_ + auVar3._0_4_) / (float)DAT_180702988._4_4_) *
+                 DAT_1804e48c0) / DAT_180702610;
+        auVar3 = vminss_avx(auVar17,ZEXT416((uint)DAT_180505100));
+        auVar20 = ZEXT1664(auVar3);
+        fVar16 = (float)uVar2 * DAT_1804e4520 * auVar3._0_4_;
+        for (uVar12 = 0; uVar12 < 3; uVar12 = uVar12 + 1) {
+          plVar14 = param_1 + uVar12 * 0xc84e + 0x1f;
+          if (uVar12 < *(uint *)(param_1 + 0x25909)) {
+            local_118 = 0;
+            fStack_110 = 0.0;
+            local_d0 = CONCAT44(fVar21,fVar16);
+            local_c8 = 0x40f00000;
+            FUN_1801c76e0(plVar14,&local_d0,&local_118,auVar20._0_8_,0);
+            fVar16 = fVar16 + (float)((int)*plVar14 + 0xc) * auVar20._0_4_;
+          }
+          else {
+            FUN_1801b8dd0(plVar14);
+          }
+        }
+      }
+      _Mtx_unlock(local_d8);
+    }
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802feda0 @ 1802feda0  (size 164) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802feda0(undefined8 param_1,longlong param_2)
+
+{
+  _Mtx_unlock(*(undefined8 *)(param_2 + 0x70));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fee50 @ 1802fee50  (size 142) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802fee50(void)
+
+{
+  void *pvVar1;
+  void *_Memory;
+  longlong lVar2;
+  
+  lVar2 = 0x378;
+  do {
+    if (0xf < *(ulonglong *)((longlong)&DAT_180701e28 + lVar2)) {
+      pvVar1 = *(void **)((longlong)&DAT_180701e10 + lVar2);
+      _Memory = pvVar1;
+      if ((0xfff < *(ulonglong *)((longlong)&DAT_180701e28 + lVar2) + 1) &&
+         (_Memory = *(void **)((longlong)pvVar1 + -8),
+         0x1f < (ulonglong)((longlong)pvVar1 + (-8 - (longlong)_Memory)))) {
+                    /* WARNING: Subroutine does not return */
+        _invalid_parameter_noinfo_noreturn();
+      }
+      free(_Memory);
+    }
+    *(undefined8 *)(lVar2 + 0x180701e20) = 0;
+    *(undefined8 *)((longlong)&DAT_180701e28 + lVar2) = 0xf;
+    *(undefined1 *)((longlong)&DAT_180701e10 + lVar2) = 0;
+    lVar2 = lVar2 + -0x28;
+    if (lVar2 == -0x20) {
+      return;
+    }
+  } while( true );
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Unwind@1802feef0 @ 1802feef0  (size 21) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void Unwind_1802feef0(void)
+
+{
+                    /* WARNING: Subroutine does not return */
+  __std_terminate();
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fef10 @ 1802fef10  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802fef10(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_0>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fef30 @ 1802fef30  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802fef30(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_0>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fef50 @ 1802fef50  (size 55) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802fef50(longlong param_1)
+
+{
+  undefined **local_40;
+  longlong local_38;
+  undefined ***local_8;
+  
+  local_38 = *(longlong *)(param_1 + 8);
+  if (*(char *)(local_38 + 0x162d718) == '\x01') {
+    local_40 = std::
+               _Func_impl_no_alloc<`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_0>::operator()(void)const___ptr64'::`1'::<lambda_1>,void>
+               ::vftable;
+    local_8 = &local_40;
+    FUN_180160940();
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fef90 @ 1802fef90  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1802fef90(void)
+
+{
+  return &`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::__l1::<lambda_0>::
+          RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fefa0 @ 1802fefa0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802fefa0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fefb0 @ 1802fefb0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1802fefb0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fefc0 @ 1802fefc0  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802fefc0(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_0>::operator()(void)const___ptr64'::`1'::<lambda_1>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fefe0 @ 1802fefe0  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802fefe0(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_0>::operator()(void)const___ptr64'::`1'::<lambda_1>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff000 @ 1802ff000  (size 184) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff000(longlong param_1)
+
+{
+  undefined1 *puVar1;
+  undefined1 uVar2;
+  undefined8 uVar3;
+  longlong lVar4;
+  longlong lVar5;
+  undefined8 uVar6;
+  
+  if ((*(byte *)(*(longlong *)(param_1 + 8) + 0x101b5c4d) & 1) != 0) {
+    LOCK();
+    puVar1 = (undefined1 *)(*(longlong *)(param_1 + 8) + 0x10027260);
+    uVar2 = *puVar1;
+    *puVar1 = 0;
+    UNLOCK();
+    FUN_1802d36d0(*(longlong *)(param_1 + 8) + 0x1438e98,uVar2);
+    FUN_18016a0e0(*(undefined8 *)(param_1 + 8));
+    uVar3 = *(undefined8 *)(param_1 + 8);
+    uVar6 = FUN_180159540(uVar3,0);
+    FUN_18014fd10(uVar3,uVar6);
+    lVar4 = *(longlong *)(param_1 + 8);
+    uVar3 = vmovlps_avx(ZEXT416(DAT_1804e45f4));
+    *(undefined8 *)(lVar4 + 0x10027310) = uVar3;
+    *(undefined4 *)(lVar4 + 0x10027318) = 0;
+    lVar5 = *(longlong *)(param_1 + 8);
+    *(undefined4 *)(lVar5 + 0x10027304) = *(undefined4 *)(lVar4 + 0x10027318);
+    *(undefined8 *)(lVar5 + 0x100272fc) = *(undefined8 *)(lVar4 + 0x10027310);
+    *(undefined4 *)(*(longlong *)(param_1 + 8) + 0x1002730c) = 0x41200000;
+    *(undefined4 *)(*(longlong *)(param_1 + 8) + 0x10027308) = 0x41200000;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff0c0 @ 1802ff0c0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1802ff0c0(void)
+
+{
+  return &`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_0>::operator()(void)const___ptr64'
+          ::__l1::<lambda_1>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff0d0 @ 1802ff0d0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff0d0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff0e0 @ 1802ff0e0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1802ff0e0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff0f0 @ 1802ff0f0  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff0f0(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_1>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff110 @ 1802ff110  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff110(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_1>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff130 @ 1802ff130  (size 13) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff130(longlong param_1)
+
+{
+  LOCK();
+  *(undefined1 *)(*(longlong *)(param_1 + 8) + 0x10027261) = 1;
+  UNLOCK();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff140 @ 1802ff140  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1802ff140(void)
+
+{
+  return &`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::__l1::<lambda_1>::
+          RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff150 @ 1802ff150  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff150(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff160 @ 1802ff160  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1802ff160(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff170 @ 1802ff170  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff170(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_2>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff190 @ 1802ff190  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff190(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_2>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff1b0 @ 1802ff1b0  (size 9) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff1b0(longlong param_1)
+
+{
+  FUN_180150c20(*(undefined8 *)(param_1 + 8));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff1c0 @ 1802ff1c0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1802ff1c0(void)
+
+{
+  return &`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::__l1::<lambda_2>::
+          RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff1d0 @ 1802ff1d0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff1d0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff1e0 @ 1802ff1e0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1802ff1e0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff1f0 @ 1802ff1f0  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff1f0(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_3>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff210 @ 1802ff210  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff210(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_3>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff230 @ 1802ff230  (size 9) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff230(longlong param_1)
+
+{
+  FUN_180150f70(*(undefined8 *)(param_1 + 8));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff240 @ 1802ff240  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1802ff240(void)
+
+{
+  return &`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::__l1::<lambda_3>::
+          RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff250 @ 1802ff250  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff250(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff260 @ 1802ff260  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1802ff260(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff270 @ 1802ff270  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff270(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_4>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff290 @ 1802ff290  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff290(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_4>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff2b0 @ 1802ff2b0  (size 179) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff2b0(longlong param_1,undefined8 param_2,undefined8 param_3)
+
+{
+  longlong lVar1;
+  undefined8 *puVar2;
+  undefined **local_50;
+  longlong local_48;
+  undefined ***local_18;
+  
+  lVar1 = *(longlong *)(param_1 + 8);
+  LOCK();
+  *(undefined1 *)(lVar1 + 0x190b89) = 1;
+  UNLOCK();
+  puVar2 = (undefined8 *)(lVar1 + 0x190bd0);
+  if (*(ulonglong *)(lVar1 + 0x190be8) < 10) {
+    FUN_1800a78c0(puVar2,10,param_3,"QUIT GAME?");
+  }
+  else {
+    if (0xf < *(ulonglong *)(lVar1 + 0x190be8)) {
+      puVar2 = *(undefined8 **)(lVar1 + 0x190bd0);
+    }
+    *(undefined8 *)(lVar1 + 0x190be0) = 10;
+    *puVar2 = 0x4d41472054495551;
+    *(undefined2 *)(puVar2 + 1) = 0x3f45;
+    *(undefined1 *)((longlong)puVar2 + 10) = 0;
+  }
+  local_50 = std::
+             _Func_impl_no_alloc<`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_4>::operator()(void)const___ptr64'::`1'::<lambda_1>,void>
+             ::vftable;
+  local_48 = lVar1;
+  local_18 = &local_50;
+  FUN_1800a9780(&local_50,lVar1 + 0x190c48);
+  if (local_18 != (undefined ***)0x0) {
+    (*(code *)(*local_18)[4])(local_18,local_18 != &local_50);
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff370 @ 1802ff370  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1802ff370(void)
+
+{
+  return &`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::__l1::<lambda_4>::
+          RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff380 @ 1802ff380  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff380(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff390 @ 1802ff390  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1802ff390(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff3a0 @ 1802ff3a0  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff3a0(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_4>::operator()(void)const___ptr64'::`1'::<lambda_1>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff3c0 @ 1802ff3c0  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff3c0(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_4>::operator()(void)const___ptr64'::`1'::<lambda_1>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff3e0 @ 1802ff3e0  (size 12) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff3e0(longlong param_1)
+
+{
+  FUN_18014fdd0(**(undefined8 **)(param_1 + 8));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff3f0 @ 1802ff3f0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1802ff3f0(void)
+
+{
+  return &`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_4>::operator()(void)const___ptr64'
+          ::__l1::<lambda_1>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff400 @ 1802ff400  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff400(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff410 @ 1802ff410  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1802ff410(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff420 @ 1802ff420  (size 24) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff420(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_5>,void>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff440 @ 1802ff440  (size 24) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff440(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_5>,void>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff460 @ 1802ff460  (size 897) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff460(longlong param_1)
+
+{
+  longlong lVar1;
+  undefined8 *puVar2;
+  byte bVar3;
+  undefined4 uVar4;
+  longlong *plVar5;
+  longlong lVar6;
+  longlong lVar7;
+  longlong *plVar8;
+  char *_Src;
+  size_t _Size;
+  bool bVar9;
+  undefined1 auVar10 [16];
+  undefined1 auVar11 [16];
+  undefined1 local_a8 [16];
+  longlong lStack_98;
+  longlong lStack_90;
+  undefined1 local_88 [32];
+  undefined1 local_68 [32];
+  undefined1 local_48 [32];
+  undefined1 local_28;
+  
+  plVar5 = *(longlong **)(param_1 + 8);
+  lVar6 = *plVar5;
+  FUN_1802d2b20(lVar6 + 0x1370c50);
+  if (9 < *(int *)(param_1 + 0x10) - 1U) {
+    return;
+  }
+  lVar1 = lVar6 + 0x9e4680;
+  switch(*(int *)(param_1 + 0x10)) {
+  case 2:
+    FUN_180160910(lVar6);
+  case 1:
+    FUN_180289c70(lVar1);
+    FUN_180289e80(lVar1);
+    FUN_18028c900(lVar1);
+    return;
+  case 3:
+    FUN_1802626c0(lVar6 + 0xc3e658);
+    FUN_1802df490(lVar6 + 0xe97088);
+    FUN_1802e8700(lVar6 + 0xdcec00);
+    FUN_1802aa460(lVar6 + 0xf5f3f8);
+    return;
+  case 4:
+    local_a8._0_8_ =
+         std::
+         _Func_impl_no_alloc<`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_5>::operator()(void)const___ptr64'::`1'::<lambda_1>,void>
+         ::vftable;
+    break;
+  case 5:
+    FUN_180151190(lVar6);
+    return;
+  case 6:
+    uVar4 = *(undefined4 *)(lVar6 + 0x51cb874);
+    bVar3 = *(byte *)(lVar6 + 0x51cb871);
+    *(undefined4 *)(lVar6 + 0x51cb878 + (ulonglong)bVar3 * 4) = uVar4;
+    if (bVar3 < 4) {
+      *(undefined4 *)(*(longlong *)(lVar6 + 0x51cbd80) + 0x140830 + (ulonglong)bVar3 * 0x1408c8) =
+           uVar4;
+      if (*(char *)(lVar6 + 0x51cb86e) == '\x01') {
+        local_28 = *(undefined1 *)(lVar6 + 0x51dc5f8);
+        _local_a8 = *(undefined1 (*) [32])(lVar6 + 0x51dc578);
+        local_88 = *(undefined1 (*) [32])(lVar6 + 0x51dc598);
+        local_68 = *(undefined1 (*) [32])(lVar6 + 0x51dc5b8);
+        local_48 = *(undefined1 (*) [32])(lVar6 + 0x51dc5d8);
+      }
+      else {
+        auVar10._0_12_ = ZEXT812(0);
+        auVar10._12_4_ = 0;
+        local_68 = ZEXT1632(auVar10);
+        _local_a8 = ZEXT1632(auVar10);
+        local_28 = 0;
+        local_88 = _local_a8;
+        local_48 = local_68;
+      }
+      if ((ulonglong)*(byte *)(lVar6 + 0x51cb871) < 4) {
+        lVar1 = *(longlong *)(lVar6 + 0x51cbd80);
+        lVar7 = (ulonglong)*(byte *)(lVar6 + 0x51cb871) * 0x1408c8;
+        *(undefined1 *)(lVar1 + 0x1408b4 + lVar7) = local_28;
+        puVar2 = (undefined8 *)(lVar1 + 0x140894 + lVar7);
+        *puVar2 = local_48._0_8_;
+        puVar2[1] = local_48._8_8_;
+        puVar2[2] = local_48._16_8_;
+        puVar2[3] = local_48._24_8_;
+        puVar2 = (undefined8 *)(lVar1 + 0x140874 + lVar7);
+        *puVar2 = local_68._0_8_;
+        puVar2[1] = local_68._8_8_;
+        puVar2[2] = local_68._16_8_;
+        puVar2[3] = local_68._24_8_;
+        puVar2 = (undefined8 *)(lVar1 + 0x140854 + lVar7);
+        *puVar2 = local_88._0_8_;
+        puVar2[1] = local_88._8_8_;
+        puVar2[2] = local_88._16_8_;
+        puVar2[3] = local_88._24_8_;
+        plVar5 = (longlong *)(lVar1 + 0x140834 + lVar7);
+        *plVar5 = local_a8._0_8_;
+        plVar5[1] = local_a8._8_8_;
+        plVar5[2] = lStack_98;
+        plVar5[3] = lStack_90;
+      }
+    }
+    *(undefined1 *)(lVar6 + 0x51cbc99) = 0;
+    *(undefined4 *)(lVar6 + 0x51e0180) = 0;
+    *(undefined4 *)(lVar6 + 0x51cb874) = 0;
+    *(longlong *)(lVar6 + 0x51cbd68) = *(longlong *)(lVar6 + 0x51cbd68) + 1;
+    *(undefined4 *)(lVar6 + 0x51cb86e) = 0x7000000;
+    bVar9 = *(char *)(lVar6 + 0x51bd009) != '\0';
+    _Src = "Update the launcher to see realms.";
+    if (bVar9) {
+      _Src = "";
+    }
+    _Size = 0x22;
+    if (bVar9) {
+      _Size = 0;
+    }
+    auVar11._0_12_ = ZEXT812(0);
+    auVar11._12_4_ = 0;
+    *(undefined1 (*) [32])(lVar6 + 0x51dc4f8) = ZEXT1632(auVar11);
+    *(undefined1 (*) [32])(lVar6 + 0x51dc518) = ZEXT1632(auVar11);
+    *(undefined1 (*) [32])(lVar6 + 0x51dc538) = ZEXT1632(auVar11);
+    *(undefined1 (*) [32])(lVar6 + 0x51dc558) = ZEXT1632(auVar11);
+    memcpy((void *)(lVar6 + 0x51dc4f8),_Src,_Size);
+    *(undefined1 *)(lVar6 + 0x51cb86a) = 1;
+    *(undefined1 *)(lVar6 + 0x51cb869) = 1;
+    return;
+  case 7:
+    FUN_180150c20(lVar6);
+    return;
+  case 8:
+    FUN_180150f70(lVar6);
+    return;
+  case 9:
+    local_a8._0_8_ =
+         std::
+         _Func_impl_no_alloc<`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_5>::operator()(void)const___ptr64'::`1'::<lambda_2>,void>
+         ::vftable;
+    break;
+  case 10:
+    LOCK();
+    *(undefined1 *)((longlong)plVar5 + 0x190b89) = 1;
+    UNLOCK();
+    plVar8 = plVar5 + 0x3217a;
+    if ((ulonglong)plVar5[0x3217d] < 10) {
+      FUN_1800a78c0(plVar8,10);
+    }
+    else {
+      if (0xf < (ulonglong)plVar5[0x3217d]) {
+        plVar8 = (longlong *)plVar5[0x3217a];
+      }
+      plVar5[0x3217c] = 10;
+      *plVar8 = 0x4d41472054495551;
+      *(undefined2 *)(plVar8 + 1) = 0x3f45;
+      *(undefined1 *)((longlong)plVar8 + 10) = 0;
+    }
+    local_a8._8_8_ = plVar5;
+    local_a8._0_8_ =
+         std::
+         _Func_impl_no_alloc<`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_5>::operator()(void)const___ptr64'::`1'::<lambda_3>,void>
+         ::vftable;
+    local_88._24_8_ = local_a8;
+    FUN_1800a9780(local_a8,plVar5 + 0x32189);
+    if ((longlong *)local_88._24_8_ == (longlong *)0x0) {
+      return;
+    }
+    (**(code **)(*(longlong *)local_88._24_8_ + 0x20))
+              (local_88._24_8_,(undefined1 *)local_88._24_8_ != local_a8);
+    return;
+  }
+  local_a8._8_8_ = lVar6;
+  local_88._24_8_ = local_a8;
+  FUN_180160940(lVar6);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff7f0 @ 1802ff7f0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1802ff7f0(void)
+
+{
+  return &`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::__l1::<lambda_5>::
+          RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff800 @ 1802ff800  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff800(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff810 @ 1802ff810  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1802ff810(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff820 @ 1802ff820  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff820(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_5>::operator()(void)const___ptr64'::`1'::<lambda_1>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff840 @ 1802ff840  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff840(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_5>::operator()(void)const___ptr64'::`1'::<lambda_1>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff860 @ 1802ff860  (size 373) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff860(longlong param_1)
+
+{
+  ulonglong *puVar1;
+  byte bVar2;
+  uint uVar3;
+  longlong lVar4;
+  undefined8 uVar5;
+  char cVar6;
+  ulonglong uVar7;
+  longlong lVar8;
+  
+  *(undefined1 *)(*(longlong *)(param_1 + 8) + 0x108383e8) = 1;
+  lVar8 = *(longlong *)(param_1 + 8);
+  *(undefined1 *)(lVar8 + 0xea3e338) = 0;
+  *(undefined8 *)(lVar8 + 0xea3e33c) = 0;
+  *(undefined1 *)(lVar8 + 0xea3e34c) = 0;
+  LOCK();
+  bVar2 = *(byte *)(lVar8 + 0xe9d9a98);
+  *(byte *)(lVar8 + 0xe9d9a98) = 0;
+  UNLOCK();
+  if ((bVar2 & 1) != 0) {
+    LOCK();
+    *(longlong *)(lVar8 + 0xe9d9aa0) = *(longlong *)(lVar8 + 0xe9d9aa0) + 1;
+    UNLOCK();
+  }
+  uVar3 = *(uint *)(lVar8 + 0xe9754a8);
+  uVar7 = (ulonglong)uVar3;
+  if (uVar3 < DAT_1807176e8) {
+    if (((*(ulonglong *)(DAT_18071c628 + (ulonglong)(uVar3 >> 6) * 8) >> (uVar7 & 0x3f) & 1) == 0)
+       && (*(int *)(DAT_18071c2c8 + uVar7 * 4) != -1)) {
+      *(undefined4 *)(DAT_18071c2c8 + uVar7 * 4) = 0xffffffff;
+      LOCK();
+      puVar1 = (ulonglong *)(DAT_18071c628 + (ulonglong)(uVar3 >> 6) * 8);
+      *puVar1 = *puVar1 | 1L << ((byte)uVar3 & 0x3f);
+      UNLOCK();
+    }
+  }
+  uVar3 = *(uint *)(lVar8 + 0xe9754ac);
+  uVar7 = (ulonglong)uVar3;
+  if (uVar3 < DAT_180713b28) {
+    if (((*(ulonglong *)(DAT_180717530 + (ulonglong)(uVar3 >> 6) * 8) >> (uVar7 & 0x3f) & 1) == 0)
+       && (*(int *)(DAT_1807171d0 + uVar7 * 4) != -1)) {
+      *(undefined4 *)(DAT_1807171d0 + uVar7 * 4) = 0xffffffff;
+      LOCK();
+      puVar1 = (ulonglong *)(DAT_180717530 + (ulonglong)(uVar3 >> 6) * 8);
+      *puVar1 = *puVar1 | 1L << ((byte)uVar3 & 0x3f);
+      UNLOCK();
+    }
+  }
+  lVar8 = *(longlong *)(param_1 + 8);
+  cVar6 = FUN_180146fb0(lVar8);
+  if (cVar6 == '\0') {
+    lVar8 = FUN_180159540(lVar8,0);
+  }
+  else {
+    lVar8 = lVar8 + 0x443ab8;
+  }
+  uVar7 = *(ulonglong *)(lVar8 + 0x28);
+  lVar8 = *(longlong *)(param_1 + 8);
+  cVar6 = FUN_180146fb0(lVar8);
+  if (cVar6 == '\0') {
+    lVar8 = FUN_180159540(lVar8,0);
+  }
+  else {
+    lVar8 = lVar8 + 0x443ab8;
+  }
+  lVar4 = *(longlong *)(param_1 + 8);
+  *(double *)(lVar4 + 0x10838420) = (double)*(uint *)(lVar8 + 0x24);
+  *(double *)(lVar4 + 0x10838428) = (double)(uVar7 >> 0x20);
+  lVar8 = *(longlong *)(param_1 + 8);
+  uVar5 = *(undefined8 *)(lVar4 + 0x10838428);
+  *(undefined8 *)(lVar8 + 0x10838410) = *(undefined8 *)(lVar4 + 0x10838420);
+  *(undefined8 *)(lVar8 + 0x10838418) = uVar5;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff9e0 @ 1802ff9e0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1802ff9e0(void)
+
+{
+  return &`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_5>::operator()(void)const___ptr64'
+          ::__l1::<lambda_1>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ff9f0 @ 1802ff9f0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ff9f0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffa00 @ 1802ffa00  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1802ffa00(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffa10 @ 1802ffa10  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffa10(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_5>::operator()(void)const___ptr64'::`1'::<lambda_2>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffa30 @ 1802ffa30  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffa30(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_5>::operator()(void)const___ptr64'::`1'::<lambda_2>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffa50 @ 1802ffa50  (size 9) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffa50(longlong param_1)
+
+{
+  FUN_18016a0e0(*(undefined8 *)(param_1 + 8));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffa60 @ 1802ffa60  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1802ffa60(void)
+
+{
+  return &`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_5>::operator()(void)const___ptr64'
+          ::__l1::<lambda_2>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffa70 @ 1802ffa70  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffa70(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffa80 @ 1802ffa80  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1802ffa80(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffa90 @ 1802ffa90  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffa90(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_5>::operator()(void)const___ptr64'::`1'::<lambda_3>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffab0 @ 1802ffab0  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffab0(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_5>::operator()(void)const___ptr64'::`1'::<lambda_3>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffad0 @ 1802ffad0  (size 12) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffad0(longlong param_1)
+
+{
+  FUN_18014fdd0(**(undefined8 **)(param_1 + 8));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffae0 @ 1802ffae0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1802ffae0(void)
+
+{
+  return &`public:_<auto>___cdecl_`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_5>::operator()(void)const___ptr64'
+          ::__l1::<lambda_3>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffaf0 @ 1802ffaf0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffaf0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffb00 @ 1802ffb00  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1802ffb00(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffb10 @ 1802ffb10  (size 24) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffb10(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_6>,void>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffb30 @ 1802ffb30  (size 24) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffb30(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_6>,void>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffb50 @ 1802ffb50  (size 73) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffb50(longlong param_1)
+
+{
+  if (*(int *)(param_1 + 0x10) == 0xd) {
+    *(float *)(*(longlong *)(param_1 + 8) + 0xc82b4) =
+         (float)(((int)*(float *)(*(longlong *)(param_1 + 8) + 0xc82b4) + 1) % 3);
+    FUN_1802dd6a0(*(undefined8 *)(param_1 + 8));
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffba0 @ 1802ffba0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1802ffba0(void)
+
+{
+  return &`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::__l1::<lambda_6>::
+          RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffbb0 @ 1802ffbb0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffbb0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffbc0 @ 1802ffbc0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1802ffbc0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffbd0 @ 1802ffbd0  (size 24) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffbd0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_7>,void>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffbf0 @ 1802ffbf0  (size 24) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffbf0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_7>,void>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffc10 @ 1802ffc10  (size 86) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_1802ffc10(longlong param_1)
+
+{
+  int iVar1;
+  longlong lVar2;
+  undefined4 uVar3;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  undefined8 uVar6;
+  
+  uVar6 = _UNK_1804e9378;
+  uVar5 = _UNK_1804e9370;
+  uVar4 = _UNK_1804e9368;
+  iVar1 = *(int *)(param_1 + 0x10);
+  lVar2 = *(longlong *)(param_1 + 8);
+  if (iVar1 != 0) {
+    FUN_1802dcf70(lVar2,CONCAT31((int3)((uint)iVar1 >> 8),iVar1 == 2));
+    return;
+  }
+  *(undefined8 *)(lVar2 + 0xc8280) = _DAT_1804e9360;
+  *(undefined8 *)(lVar2 + 0xc8288) = uVar4;
+  *(undefined8 *)(lVar2 + 0xc8290) = uVar5;
+  *(undefined8 *)(lVar2 + 0xc8298) = uVar6;
+  uVar3 = DAT_1804e1290;
+  *(undefined4 *)(lVar2 + 0xc82a0) = DAT_1804e1290;
+  *(undefined4 *)(lVar2 + 0xc82a4) = uVar3;
+  *(undefined4 *)(lVar2 + 0xc82a8) = uVar3;
+  *(undefined4 *)(lVar2 + 0xc82ac) = uVar3;
+  *(undefined8 *)(lVar2 + 0xc82b0) = DAT_1804e16a0;
+  FUN_1802dd6a0(*(undefined8 *)(param_1 + 8));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffc70 @ 1802ffc70  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1802ffc70(void)
+
+{
+  return &`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::__l1::<lambda_7>::
+          RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffc80 @ 1802ffc80  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffc80(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffc90 @ 1802ffc90  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1802ffc90(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffca0 @ 1802ffca0  (size 24) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffca0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_8>,void>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffcc0 @ 1802ffcc0  (size 24) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffcc0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_8>,void>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffce0 @ 1802ffce0  (size 128) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffce0(longlong param_1,undefined8 param_2,undefined8 param_3)
+
+{
+  int iVar1;
+  longlong lVar2;
+  char *pcVar3;
+  undefined8 uVar4;
+  
+  lVar2 = *(longlong *)(param_1 + 8);
+  iVar1 = *(int *)(param_1 + 0x10);
+  if ((iVar1 != 0x19) && (iVar1 != 0x17)) {
+    *(int *)(lVar2 + 0x190d20) = iVar1;
+    *(undefined2 *)(lVar2 + 0x190d19) = 1;
+    *(undefined4 *)(lVar2 + 0x190d1c) = 0;
+    return;
+  }
+  if (*(ulonglong *)(lVar2 + 0x190be8) < 0x1c) {
+    FUN_1800a78c0(lVar2 + 0x190bd0,0x1c,param_3,"[VIEW] / [MENU] ARE RESERVED");
+    return;
+  }
+  pcVar3 = *(char **)(lVar2 + 0x190bd0);
+  *(undefined8 *)(lVar2 + 0x190be0) = 0x1c;
+  uVar4 = s__VIEW_____MENU__ARE_RESERVED_180527611._20_8_;
+  *(ulonglong *)(pcVar3 + 0xc) =
+       CONCAT44(s__VIEW_____MENU__ARE_RESERVED_180527611._16_4_,
+                s__VIEW_____MENU__ARE_RESERVED_180527611._12_4_);
+  *(undefined8 *)(pcVar3 + 0x14) = uVar4;
+  uVar4 = CONCAT44(s__VIEW_____MENU__ARE_RESERVED_180527611._12_4_,
+                   s__VIEW_____MENU__ARE_RESERVED_180527611._8_4_);
+  *(undefined8 *)pcVar3 = s__VIEW_____MENU__ARE_RESERVED_180527611._0_8_;
+  *(undefined8 *)(pcVar3 + 8) = uVar4;
+  pcVar3[0x1c] = '\0';
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffd60 @ 1802ffd60  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1802ffd60(void)
+
+{
+  return &`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::__l1::<lambda_8>::
+          RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffd70 @ 1802ffd70  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffd70(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffd80 @ 1802ffd80  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1802ffd80(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffd90 @ 1802ffd90  (size 24) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffd90(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_9>,void>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffdb0 @ 1802ffdb0  (size 24) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffdb0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_9>,void>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffdd0 @ 1802ffdd0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffdd0(longlong param_1)
+
+{
+  FUN_180146fd0(*(undefined8 *)(param_1 + 8),*(undefined4 *)(param_1 + 0x10));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffde0 @ 1802ffde0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1802ffde0(void)
+
+{
+  return &`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::__l1::<lambda_9>::
+          RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffdf0 @ 1802ffdf0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffdf0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffe00 @ 1802ffe00  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1802ffe00(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffe10 @ 1802ffe10  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffe10(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_10>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffe30 @ 1802ffe30  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffe30(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_10>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffe50 @ 1802ffe50  (size 9) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffe50(longlong param_1)
+
+{
+  FUN_18025c020(*(undefined8 *)(param_1 + 8));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffe60 @ 1802ffe60  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1802ffe60(void)
+
+{
+  return &`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::__l1::<lambda_10>::
+          RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffe70 @ 1802ffe70  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffe70(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffe80 @ 1802ffe80  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1802ffe80(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffe90 @ 1802ffe90  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffe90(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_11>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffeb0 @ 1802ffeb0  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffeb0(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_11>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffed0 @ 1802ffed0  (size 9) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffed0(longlong param_1)
+
+{
+  FUN_18025c020(*(undefined8 *)(param_1 + 8));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffee0 @ 1802ffee0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1802ffee0(void)
+
+{
+  return &`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::__l1::<lambda_11>::
+          RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffef0 @ 1802ffef0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffef0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fff00 @ 1802fff00  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1802fff00(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fff10 @ 1802fff10  (size 24) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802fff10(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_12>,void>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fff30 @ 1802fff30  (size 24) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802fff30(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_12>,void>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fff50 @ 1802fff50  (size 36) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802fff50(longlong param_1)
+
+{
+  FUN_18028db70(*(undefined8 *)(param_1 + 8),*(undefined4 *)(param_1 + 0x10),1,0,0);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fff80 @ 1802fff80  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1802fff80(void)
+
+{
+  return &`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::__l1::<lambda_12>::
+          RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fff90 @ 1802fff90  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802fff90(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fffa0 @ 1802fffa0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1802fffa0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fffb0 @ 1802fffb0  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802fffb0(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_14>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802fffd0 @ 1802fffd0  (size 22) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802fffd0(longlong param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_14>,void>
+             ::vftable;
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802ffff0 @ 1802ffff0  (size 9) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802ffff0(longlong param_1)
+
+{
+  FUN_1802e1950(*(undefined8 *)(param_1 + 8));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180300000 @ 180300000  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180300000(void)
+
+{
+  return &`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::__l1::<lambda_14>::
+          RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180300010 @ 180300010  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180300010(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180300020 @ 180300020  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180300020(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180300030 @ 180300030  (size 24) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180300030(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_15>,void>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180300050 @ 180300050  (size 24) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180300050(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_15>,void>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180300070 @ 180300070  (size 46) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180300070(longlong param_1)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  longlong lVar3;
+  
+  lVar3 = *(longlong *)(param_1 + 8);
+  LOCK();
+  puVar1 = (undefined4 *)(*(longlong *)(param_1 + 0x10) + 0xc8314);
+  uVar2 = *puVar1;
+  *puVar1 = 6;
+  UNLOCK();
+  FUN_1802647f0(*(undefined8 *)(param_1 + 0x10),uVar2);
+  *(undefined1 *)(lVar3 + 0x190b22) = 1;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1803000a0 @ 1803000a0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1803000a0(void)
+
+{
+  return &`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::__l1::<lambda_15>::
+          RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1803000b0 @ 1803000b0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1803000b0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1803000c0 @ 1803000c0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1803000c0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1803000d0 @ 1803000d0  (size 24) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1803000d0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_16>,void>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1803000f0 @ 1803000f0  (size 24) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1803000f0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_16>,void>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180300110 @ 180300110  (size 26) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180300110(longlong param_1)
+
+{
+  FUN_1802a4c30(*(undefined8 *)(param_1 + 8),(&DAT_1805044a0)[*(uint *)(param_1 + 0x10)]);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180300130 @ 180300130  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180300130(void)
+
+{
+  return &`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::__l1::<lambda_16>::
+          RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180300140 @ 180300140  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180300140(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180300150 @ 180300150  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180300150(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180300160 @ 180300160  (size 14) === (GhidraScript)  
+INFO  DecompTargets.java> 
+undefined8 * FUN_180300160(undefined8 param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_17>,void>
+             ::vftable;
+  return param_2;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180300170 @ 180300170  (size 14) === (GhidraScript)  
+INFO  DecompTargets.java> 
+undefined8 * FUN_180300170(undefined8 param_1,undefined8 *param_2)
+
+{
+  *param_2 = std::
+             _Func_impl_no_alloc<`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::`1'::<lambda_17>,void>
+             ::vftable;
+  return param_2;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180300180 @ 180300180  (size 1) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180300180(void)
+
+{
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180300190 @ 180300190  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180300190(void)
+
+{
+  return &`private:_void___cdecl_plasma::controller_ui::collect(void)___ptr64'::__l1::<lambda_17>::
+          RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1803001a0 @ 1803001a0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1803001a0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1803001b0 @ 1803001b0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1803001b0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release

@@ -1,0 +1,405 @@
+invoke=145690 size=0  serves ?
+   callee(s): 180145690
+   closure fields read: +0x1c color[0..1] +0x24 scale
+   imms: 0x1c 0x24
+   DAT_04fb290 DAT_05019e0 DAT_05019e4 DAT_0501b10 DAT_0501f30 DAT_050b990 DAT_050b9a0 DAT_050b9b0
+
+invoke=146220 size=0  serves (s0-3,p0) elf/human head
+   callee(s): 180146220 1803c86b0
+   closure fields read: +0x10 body_seed +0x14 detail_seed +0x18 variant
+   imms: 0x10 0x14 0x18 0x96
+   DAT_04fb6e8 DAT_04fb784 DAT_04fbfd0 DAT_05019e0 DAT_05019e4 DAT_05019e8 DAT_05019f0 DAT_050b9c0
+
+invoke=146450 size=0  serves (s0-3,p2/3) elf/human hands
+   callee(s): 180146450 180451a40
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x96
+   DAT_04fb6e8 DAT_04fb784 DAT_04fbfd0 DAT_05019e0 DAT_05019e4 DAT_05019e8 DAT_05019f0 DAT_050b9c0
+
+invoke=146660 size=0  serves (s0-3,p6) elf/human body
+   callee(s): 180146660 180466240
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xea
+
+invoke=1466f0 size=0  serves (s0-3,p8/9) elf/human feet
+   callee(s): 1801466f0 180451b50
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xc823
+
+invoke=146780 size=0  serves (s130/131,p0) mermaid head
+   callee(s): 180146780 1803c86b0
+   closure fields read: +0x10 body_seed +0x14 detail_seed +0x18 variant
+   imms: 0x10 0x14 0x18
+   DAT_050b9d0
+
+invoke=146860 size=0  serves (s6-7,p0) goblin head
+   callee(s): 180146860 1803da010
+   closure fields read: +0x10 body_seed +0x14 detail_seed +0x18 variant
+   imms: 0x10 0x14 0x18
+   DAT_04fb6e8 DAT_04fb784 DAT_04fbfd0 DAT_050b9e0
+
+invoke=146a50 size=0  serves (s6-7,p2/3) goblin hands
+   callee(s): 180146a50 180451a40
+   closure fields read: +0x10 body_seed
+   imms: 0x10
+   DAT_04fb6e8 DAT_04fb784 DAT_04fbfd0 DAT_050b9e0
+
+invoke=146c00 size=0  serves (s6-7,p6) goblin body
+   callee(s): 180146c00 180466240
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xea
+
+invoke=146c90 size=0  serves (s6-7,p8/9) goblin feet
+   callee(s): 180146c90 180451b50
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xc823
+
+invoke=146d20 size=0  serves (s14-15,p0) orc head
+   callee(s): 180146d20 1803ec1b0
+   closure fields read: +0x10 body_seed +0x14 detail_seed +0x18 variant
+   imms: 0x10 0x14 0x18
+   DAT_04fb6e8 DAT_04fb784 DAT_04fbfd0 DAT_050b9e0
+
+invoke=146f10 size=0  serves (s14-15,p2/3) orc hands
+   callee(s): 180146f10 180451a40
+   closure fields read: +0x10 body_seed
+   imms: 0x10
+   DAT_04fb6e8 DAT_04fb784 DAT_04fbfd0 DAT_050b9e0
+
+invoke=1470c0 size=0  serves (s14-15,p6) orc body
+   callee(s): 1801470c0 180466240
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xea
+
+invoke=147150 size=0  serves (s14-15,p8/9) orc feet
+   callee(s): 180147150 180451b50
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xc823
+
+invoke=1471e0 size=0  serves (s4-5,p0) dwarf head
+   callee(s): 1801471e0 180400400
+   closure fields read: +0x10 body_seed +0x14 detail_seed +0x18 variant
+   imms: 0x10 0x14 0x18 0x96
+   DAT_04fb6e8 DAT_04fb784 DAT_04fbfd0 DAT_05019e0 DAT_05019e4 DAT_05019e8 DAT_05019f0 DAT_050b9c0
+
+invoke=147410 size=0  serves (s4-5,p2/3) dwarf hands
+   callee(s): 180147410 180451a40
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x96
+   DAT_04fb6e8 DAT_04fb784 DAT_04fbfd0 DAT_05019e0 DAT_05019e4 DAT_05019e8 DAT_05019f0 DAT_050b9c0
+
+invoke=147620 size=0  serves (s4-5,p6) dwarf body
+   callee(s): 180147620 180466240
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xea
+
+invoke=1476b0 size=0  serves (s4-5,p8/9) dwarf feet
+   callee(s): 1801476b0 180451b50
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xc823
+
+invoke=147740 size=0  serves (s10-11,p0) undead head
+   callee(s): 180147740 1803cdcb0
+   closure fields read: +0x10 body_seed +0x14 detail_seed +0x18 variant
+   imms: 0x10 0x14 0x18 0xdc
+   DAT_04fb6e8 DAT_04fb784 DAT_04fbfd0 DAT_05019e0 DAT_05019e4 DAT_0501a70 DAT_0501a74 DAT_050b9f0
+
+invoke=147970 size=0  serves (s10-11,p2/3) undead hands
+   callee(s): 180147970 180451a40
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xdc
+   DAT_04fb6e8 DAT_04fb784 DAT_04fbfd0 DAT_05019e0 DAT_05019e4 DAT_0501a70 DAT_0501a74 DAT_050b9f0
+
+invoke=147b80 size=0  serves (s10-11,p6) undead body
+   callee(s): 180147b80 180466240
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xea
+
+invoke=147c10 size=0  serves (s10-11,p8/9) undead feet
+   callee(s): 180147c10 180451b50
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xc823
+
+invoke=147ca0 size=0  serves (s12-13,p0) frogman head
+   callee(s): 180147ca0 18040c3b0
+   closure fields read: +0x10 body_seed +0x14 detail_seed +0x18 variant
+   imms: 0x10 0x14 0x18 0x96
+   DAT_04fb6e8 DAT_04fb784 DAT_04fbfd0
+
+invoke=147ed0 size=0  serves (s12-13,p2/3) frogman hands
+   callee(s): 180147ed0 180451a40
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x96
+   DAT_04fb6e8 DAT_04fb784 DAT_04fbfd0
+
+invoke=1480c0 size=0  serves (s12-13,p6) frogman body
+   callee(s): 1801480c0 180466240
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xea
+
+invoke=148150 size=0  serves (s12-13,p8/9) frogman feet
+   callee(s): 180148150 180451b50
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xc823
+
+invoke=1481e0 size=0  serves (s8-9,p0) lizardman head
+   callee(s): 1801481e0 180420870
+   closure fields read: +0x10 body_seed +0x14 detail_seed +0x18 variant
+   imms: 0x10 0x14 0x18 0x96
+   DAT_04fb6e8 DAT_04fb784 DAT_04fbfd0
+
+invoke=148410 size=0  serves (s8-9,p2/3) lizardman hands
+   callee(s): 180148410 180451a40
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x96
+   DAT_04fb6e8 DAT_04fb784 DAT_04fbfd0
+
+invoke=148600 size=0  serves (s8-9,p6) lizardman body
+   callee(s): 180148600 180466240
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xea
+
+invoke=148690 size=0  serves (s8-9,p8/9) lizardman feet
+   callee(s): 180148690 180451b50
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xc823
+
+invoke=148720 size=0  serves (s16,p0) zombie head
+   callee(s): 180148720 180440b40
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x78
+   DAT_04fb6e8 DAT_04fb784 DAT_04fe5a0 DAT_05019e0 DAT_05019e4 DAT_0501a70 DAT_0501a74 DAT_0501f60
+
+invoke=148930 size=0  serves (s16,p2) zombie L hand
+   callee(s): 180148930 1804468e0
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x78
+   DAT_04fb6e8 DAT_04fb784 DAT_04fe5a0 DAT_05019e0 DAT_05019e4 DAT_0501a70 DAT_0501a74 DAT_0501f60
+
+invoke=148b50 size=0  serves (s16,p3) zombie R hand
+   callee(s): 180148b50 1804468e0
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x78
+   DAT_04fb6e8 DAT_04fb784 DAT_04fe5a0 DAT_05019e0 DAT_05019e4 DAT_0501a70 DAT_0501a74 DAT_0501f60
+
+invoke=148d70 size=0  serves (s16,p6) zombie body
+   callee(s): 180148d70 180469b20
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xea
+
+invoke=148e00 size=0  serves (s16,p8/9) zombie feet
+   callee(s): 180148e00 180451b50
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xc823
+
+invoke=148e90 size=0  serves (s26,p0) ogre head
+   callee(s): 180148e90 180448700
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x82
+   DAT_05019e0 DAT_05019e4 DAT_0501a70 DAT_0501a74 DAT_050ba00
+
+invoke=149020 size=0  serves (s26,p2) ogre L hand
+   callee(s): 180149020 180437b30
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x82
+   DAT_05019e0 DAT_05019e4 DAT_0501a70 DAT_0501a74 DAT_050ba00
+
+invoke=1491b0 size=0  serves (s26,p3) ogre R hand
+   callee(s): 1801491b0 180437b30
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x82
+   DAT_05019e0 DAT_05019e4 DAT_0501a70 DAT_0501a74 DAT_050ba00
+
+invoke=149340 size=0  serves (s26,p6) ogre body
+   callee(s): 180149340 18044fe00
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x82
+   DAT_05019e0 DAT_05019e4 DAT_0501a70 DAT_0501a74 DAT_050ba00
+
+invoke=1494d0 size=0  serves (s26,p8/9) ogre feet
+   callee(s): 1801494d0 180450c90
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x82
+   DAT_05019e0 DAT_05019e4 DAT_0501a70 DAT_0501a74 DAT_050ba00
+
+invoke=149640 size=0  serves (s202,p1) dark troll eyes
+   callee(s): 180149640 18042c6a0
+   closure fields read: (none via param_1+imm)
+
+invoke=1496e0 size=0  serves (s25/202,p0) troll head
+   callee(s): 1801496e0 18042c720
+   closure fields read: +0x10 body_seed +0x1c color[0..1] +0x28 dark_troll flag
+   imms: 0x10 0x28
+
+invoke=149770 size=0  serves (s25/202,p2) troll L hand
+   callee(s): 180149770 180437b30
+   closure fields read: (none via param_1+imm)
+
+invoke=149800 size=0  serves (s25/202,p3) troll R hand
+   callee(s): 180149800 180437b30
+   closure fields read: (none via param_1+imm)
+
+invoke=149890 size=0  serves (s25/202,p6) troll body
+   callee(s): 180149890 180438a80
+   closure fields read: +0x10 body_seed +0x1c color[0..1]
+   imms: 0x10 0x1c
+
+invoke=149920 size=0  serves (s25/202,p8/9) troll feet
+   callee(s): 180149920 18043fd90
+   closure fields read: +0x10 body_seed +0x1c color[0..1]
+   imms: 0x10 0x1c
+
+invoke=1499b0 size=0  serves (s25/202,p4/5) troll shoulders
+   callee(s): 1801499b0 1804389c0
+   closure fields read: (none via param_1+imm)
+
+invoke=149a30 size=0  serves (s27,p6) bush body
+   callee(s): 180149a30 180464c10
+   closure fields read: +0x10 body_seed
+   imms: 0x10
+
+invoke=149ac0 size=0  serves (s28,p6) snow bush body
+   callee(s): 180149ac0 180464c10
+   closure fields read: +0x10 body_seed
+   imms: 0x10
+
+invoke=149b50 size=0  serves (s29,p6) iron dep
+   callee(s): 180149b50 180465620
+   closure fields read: +0x10 body_seed
+   imms: 0x10
+
+invoke=149bd0 size=0  serves (s30,p6) silver dep
+   callee(s): 180149bd0 180466060
+   closure fields read: +0x10 body_seed
+   imms: 0x10
+
+invoke=149c50 size=0  serves (s31,p6) gold dep
+   callee(s): 180149c50 180466000
+   closure fields read: +0x10 body_seed
+   imms: 0x10
+
+invoke=149cd0 size=0  serves (s32,p6) emerald dep
+   callee(s): 180149cd0 1804660c0
+   closure fields read: +0x10 body_seed
+   imms: 0x10
+
+invoke=149d50 size=0  serves (s33,p6) sapphire dep
+   callee(s): 180149d50 180466120
+   closure fields read: +0x10 body_seed
+   imms: 0x10
+
+invoke=149dd0 size=0  serves (s34,p6) ruby dep
+   callee(s): 180149dd0 180466180
+   closure fields read: +0x10 body_seed
+   imms: 0x10
+
+invoke=149e50 size=0  serves (s35,p6) diamond dep
+   callee(s): 180149e50 1804661e0
+   closure fields read: +0x10 body_seed
+   imms: 0x10
+
+invoke=14a190 size=0  serves (s24,p10/11) bat wings
+   callee(s): 18014a190 180460a90
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xe6
+   DAT_05019e0 DAT_05019e4 DAT_0501b10 DAT_0501f30 DAT_0502388 DAT_050ba10 DAT_050ba20 DAT_050ba30
+
+invoke=14a450 size=0  serves (s24,p6) bat body
+   callee(s): 18014a450 180460140
+   closure fields read: +0x10 body_seed
+   imms: 0x10
+   DAT_05019e0 DAT_05019e4 DAT_0501b10 DAT_0502388 DAT_050ba30
+
+invoke=14a630 size=0  serves (s24,p8/9) bat feet
+   callee(s): 18014a630 180461400
+   closure fields read: +0x10 body_seed
+   imms: 0x10
+   DAT_05019e0 DAT_05019e4 DAT_0501b10 DAT_0502388 DAT_050ba30
+
+invoke=14a810 size=0  serves (s22,p0) hornet head
+   callee(s): 18014a810 180462bb0
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xe6
+
+invoke=14a9a0 size=0  serves (s22,p10/11) hornet wings
+   callee(s): 18014a9a0 180461b20
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x13af
+
+invoke=14aa30 size=0  serves (s22,p6) hornet body
+   callee(s): 18014aa30 180461670
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0xe6
+
+invoke=14abc0 size=0  serves (s22,p8/9) hornet feet
+   callee(s): 18014abc0 180461e80
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x2668
+
+invoke=14ac50 size=0  serves (s23,p0) crab head
+   callee(s): 18014ac50 180453ef0
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x32 0x50
+
+invoke=14ad90 size=0  serves (s23,p2) crab L hand
+   callee(s): 18014ad90 1804553b0
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x32 0x50
+
+invoke=14aed0 size=0  serves (s23,p3) crab R hand
+   callee(s): 18014aed0 1804553b0
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x32 0x50
+
+invoke=14b010 size=0  serves (s23,p6) crab body
+   callee(s): 18014b010 180453d20
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x32 0x50
+
+invoke=14b150 size=0  serves (s23,p8/9) crab feet
+   callee(s): 18014b150 180456510
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x32 0x50
+
+invoke=14b290 size=0  serves (s21,p2/3/8/9) hedgehog hands+feet
+   callee(s): 18014b290 180450c90
+   closure fields read: +0x10 body_seed
+   imms: 0x10
+   DAT_050ba40
+
+invoke=14b340 size=0  serves (s21,p6) hedgehog body
+   callee(s): 18014b340 180457230
+   closure fields read: +0x10 body_seed
+   imms: 0x10
+
+invoke=14b3c0 size=0  serves (s18,p6) blue slime
+   callee(s): 18014b3c0 1804526d0
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x1e
+
+invoke=14b500 size=0  serves (s17,p6) green slime
+   callee(s): 18014b500 1804526d0
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x1e
+
+invoke=14b640 size=0  serves (s20,p6) yellow slime
+   callee(s): 18014b640 1804526d0
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x1e 0xbe
+
+invoke=14b750 size=0  serves (s19,p6) pink slime
+   callee(s): 18014b750 1804526d0
+   closure fields read: +0x10 body_seed
+   imms: 0x10 0x1e 0x96
+
+invoke=4eff70 size=0  serves ?
+   callee(s): 1804eff70
+   closure fields read: +0xc
+   imms: 0x10 0x14 0x18 0x1c
+   DAT_059b420 DAT_059b424
+
+invoke=4f0270 size=0  serves ?
+   callee(s): 1804f0270
+   closure fields read: (none via param_1+imm)
+   imms: 0x10
+   DAT_059b420 DAT_059b424

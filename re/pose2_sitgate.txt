@@ -1,0 +1,35 @@
+0x1801566c0: 6683ba8800000057       cmp word ptr [rdx + 0x88], 0x57
+0x1801566c8: c5f857c0               vxorps xmm0, xmm0, xmm0
+0x1801566cc: c5f057c9               vxorps xmm1, xmm1, xmm1
+0x1801566d0: 7408                   je 0x1801566da
+0x1801566d2: c5fb100d06b83a00       vmovsd xmm1, qword ptr [rip + 0x3ab806] ; -> 0x180501ee0 f64=1.5
+0x1801566da: 80b9c8902a0100         cmp byte ptr [rcx + 0x12a90c8], 0
+0x1801566e1: 7504                   jne 0x1801566e7
+0x1801566e3: c5f828c1               vmovaps xmm0, xmm1
+0x1801566e7: 488b4230               mov rax, qword ptr [rdx + 0x30]
+0x1801566eb: c4e1f96ec8             vmovq xmm1, rax
+0x1801566f0: c5f1620d78b93a00       vpunpckldq xmm1, xmm1, xmmword ptr [rip + 0x3ab978] ; -> 0x180502070 f64=1.9342818e+25
+0x1801566f8: c5f15c0d80b93a00       vsubpd xmm1, xmm1, xmmword ptr [rip + 0x3ab980] ; -> 0x180502080 f64=4.5035996e+15
+0x180156700: c5f1c6d101             vshufpd xmm2, xmm1, xmm1, 1
+0x180156705: c5eb58c9               vaddsd xmm1, xmm2, xmm1
+0x180156709: c5f3590d7fb93a00       vmulsd xmm1, xmm1, qword ptr [rip + 0x3ab97f] ; -> 0x180502090 f64=2.3283064e-10
+0x180156711: c5fa1092c8000000       vmovss xmm2, dword ptr [rdx + 0xc8]
+0x180156719: c5ea5ad2               vcvtss2sd xmm2, xmm2, xmm2
+0x18015671d: c5f35cca               vsubsd xmm1, xmm1, xmm2
+0x180156721: c5fb58c1               vaddsd xmm0, xmm0, xmm1
+0x180156725: 488981b0080f10         mov qword ptr [rcx + 0x100f08b0], rax
+0x18015672c: c5f8104a20             vmovups xmm1, xmmword ptr [rdx + 0x20]
+0x180156731: c5f81189a0080f10       vmovups xmmword ptr [rcx + 0x100f08a0], xmm1
+0x180156739: c5fb590d6fb83a00       vmulsd xmm1, xmm0, qword ptr [rip + 0x3ab86f] ; -> 0x180501fb0 f64=4.2949673e+09
+0x180156741: c4e1fb2cc1             vcvttsd2si rax, xmm1
+0x180156746: 4889c2                 mov rdx, rax
+0x180156749: 48c1fa3f               sar rdx, 0x3f
+0x18015674d: c5f35c0dfb523a00       vsubsd xmm1, xmm1, qword ptr [rip + 0x3a52fb] ; -> 0x1804fba50 f64=9.223372e+18
+0x180156755: c461fb2cc1             vcvttsd2si r8, xmm1
+0x18015675a: 4921d0                 and r8, rdx
+0x18015675d: 4909c0                 or r8, rax
+0x180156760: 4c8981b0080f10         mov qword ptr [rcx + 0x100f08b0], r8
+0x180156767: c5fb118138090f10       vmovsd qword ptr [rcx + 0x100f0938], xmm0
+0x18015676f: 48c78140090f1000000000 mov qword ptr [rcx + 0x100f0940], 0
+0x18015677a: c78148090f1000000000   mov dword ptr [rcx + 0x100f0948], 0
+0x180156784: c3                     ret 

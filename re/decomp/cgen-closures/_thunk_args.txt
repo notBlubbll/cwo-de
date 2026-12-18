@@ -1,0 +1,224 @@
+invoke 146220:
+   FUN_1803c86b0(param_2,uVar1,*(undefined4 *)(param_1 + 0x14),*(int *)(param_1 + 8),&local_28,                 (*(int *)(param_1 + 8) - 1U & 0xfffffff1) == 0,*(undefined1 *)(param_1 + 0x18));
+
+invoke 146450:
+   FUN_180451a40(param_2,&local_10);
+
+invoke 146660:
+   FUN_180146660(longlong param_1,undefined8 param_2)  {   FUN_180466240(param_2,*(int *)(param_1 + 0x10) + 0xea);
+
+invoke 1466f0:
+   FUN_1801466f0(longlong param_1,undefined8 param_2)  {   FUN_180451b50(param_2,*(int *)(param_1 + 0x10) + 0xc823);
+
+invoke 146780:
+   FUN_1803c86b0(param_2,*(undefined4 *)(param_1 + 0x10),*(undefined4 *)(param_1 + 0x14),bVar1 | 2,                 &local_10,bVar1,*(undefined1 *)(param_1 + 0x18));
+
+invoke 146860:
+   FUN_1803da010(param_2,uVar1,*(undefined4 *)(param_1 + 0x14),&local_10,                 (*(int *)(param_1 + 8) - 1U & 0xfffffff1) == 0,*(undefined1 *)(param_1 + 0x18));
+
+invoke 146a50:
+   FUN_180451a40(param_2,&local_10);
+
+invoke 146c00:
+   FUN_180146c00(longlong param_1,undefined8 param_2)  {   FUN_180466240(param_2,*(int *)(param_1 + 0x10) + 0xea);
+
+invoke 146c90:
+   FUN_180146c90(longlong param_1,undefined8 param_2)  {   FUN_180451b50(param_2,*(int *)(param_1 + 0x10) + 0xc823);
+
+invoke 146d20:
+   FUN_1803ec1b0(param_2,uVar1,*(undefined4 *)(param_1 + 0x14),&local_10,                 (*(int *)(param_1 + 8) - 1U & 0xfffffff1) == 0,*(undefined1 *)(param_1 + 0x18));
+
+invoke 146f10:
+   FUN_180451a40(param_2,&local_10);
+
+invoke 1470c0:
+   FUN_1801470c0(longlong param_1,undefined8 param_2)  {   FUN_180466240(param_2,*(int *)(param_1 + 0x10) + 0xea);
+
+invoke 147150:
+   FUN_180147150(longlong param_1,undefined8 param_2)  {   FUN_180451b50(param_2,*(int *)(param_1 + 0x10) + 0xc823);
+
+invoke 1471e0:
+   FUN_180400400(param_2,uVar1,*(undefined4 *)(param_1 + 0x14),&local_28,                 (*(int *)(param_1 + 8) - 1U & 0xfffffff1) == 0,*(undefined1 *)(param_1 + 0x18));
+
+invoke 147410:
+   FUN_180451a40(param_2,&local_10);
+
+invoke 147620:
+   FUN_180147620(longlong param_1,undefined8 param_2)  {   FUN_180466240(param_2,*(int *)(param_1 + 0x10) + 0xea);
+
+invoke 1476b0:
+   FUN_1801476b0(longlong param_1,undefined8 param_2)  {   FUN_180451b50(param_2,*(int *)(param_1 + 0x10) + 0xc823);
+
+invoke 147740:
+   FUN_1803cdcb0(param_2,uVar1,*(undefined4 *)(param_1 + 0x14),&local_28,                 (*(int *)(param_1 + 8) - 1U & 0xfffffff1) == 0,*(undefined1 *)(param_1 + 0x18));
+
+invoke 147970:
+   FUN_180451a40(param_2,&local_10);
+
+invoke 147b80:
+   FUN_180147b80(longlong param_1,undefined8 param_2)  {   FUN_180466240(param_2,*(int *)(param_1 + 0x10) + 0xea);
+
+invoke 147c10:
+   FUN_180147c10(longlong param_1,undefined8 param_2)  {   FUN_180451b50(param_2,*(int *)(param_1 + 0x10) + 0xc823);
+
+invoke 147ca0:
+   FUN_18040c3b0(param_2,uVar1,*(undefined4 *)(param_1 + 0x14),&local_c,                 (*(int *)(param_1 + 8) - 1U & 0xfffffff1) == 0,*(undefined1 *)(param_1 + 0x18));
+
+invoke 147ed0:
+   FUN_180451a40(param_2,&local_c);
+
+invoke 1480c0:
+   FUN_1801480c0(longlong param_1,undefined8 param_2)  {   FUN_180466240(param_2,*(int *)(param_1 + 0x10) + 0xea);
+
+invoke 148150:
+   FUN_180148150(longlong param_1,undefined8 param_2)  {   FUN_180451b50(param_2,*(int *)(param_1 + 0x10) + 0xc823);
+
+invoke 1481e0:
+   FUN_180420870(param_2,uVar1,*(undefined4 *)(param_1 + 0x14),&local_c,                 (*(int *)(param_1 + 8) - 1U & 0xfffffff1) == 0,*(undefined1 *)(param_1 + 0x18));
+
+invoke 148410:
+   FUN_180451a40(param_2,&local_c);
+
+invoke 148600:
+   FUN_180148600(longlong param_1,undefined8 param_2)  {   FUN_180466240(param_2,*(int *)(param_1 + 0x10) + 0xea);
+
+invoke 148690:
+   FUN_180148690(longlong param_1,undefined8 param_2)  {   FUN_180451b50(param_2,*(int *)(param_1 + 0x10) + 0xc823);
+
+invoke 148720:
+   FUN_180440b40(param_2,uVar1,&local_10);
+
+invoke 148930:
+   FUN_1804468e0(param_2,uVar1 + 0x3d7,&local_10,0);
+
+invoke 148b50:
+   FUN_1804468e0(param_2,uVar1 + 0x3d7,&local_10,1);
+
+invoke 148d70:
+   FUN_180148d70(longlong param_1,undefined8 param_2)  {   FUN_180469b20(param_2,*(int *)(param_1 + 0x10) + 0xea);
+
+invoke 148e00:
+   FUN_180148e00(longlong param_1,undefined8 param_2)  {   FUN_180451b50(param_2,*(int *)(param_1 + 0x10) + 0xc823);
+
+invoke 148e90:
+   FUN_180448700(param_2,uVar1,&local_10);
+
+invoke 149020:
+   FUN_180437b30(param_2,&local_10,0);
+
+invoke 1491b0:
+   FUN_180437b30(param_2,&local_10,1);
+
+invoke 149340:
+   FUN_18044fe00(param_2,uVar1 + 0xea,&local_10);
+
+invoke 1494d0:
+   FUN_180450c90(param_2,uVar1 + 0xc823,&local_10);
+
+invoke 149640:
+   FUN_180149640(undefined8 param_1,undefined8 param_2)  {   FUN_18042c6a0(param_2);
+
+invoke 1496e0:
+   FUN_1801496e0(longlong param_1,undefined8 param_2)  {   FUN_18042c720(param_2,*(undefined4 *)(param_1 + 0x10),param_1 + 0x1c,                 *(undefined1 *)(param_1 + 0x28));
+
+invoke 149770:
+   FUN_180149770(longlong param_1,undefined8 param_2)  {   FUN_180437b30(param_2,param_1 + 8,0);
+
+invoke 149800:
+   FUN_180149800(longlong param_1,undefined8 param_2)  {   FUN_180437b30(param_2,param_1 + 8,1);
+
+invoke 149890:
+   FUN_180149890(longlong param_1,undefined8 param_2)  {   FUN_180438a80(param_2,*(int *)(param_1 + 0x10) + 0xea,param_1 + 0x1c);
+
+invoke 149920:
+   FUN_180149920(longlong param_1,undefined8 param_2)  {   FUN_18043fd90(param_2,*(int *)(param_1 + 0x10) + 0xc823,param_1 + 0x1c);
+
+invoke 1499b0:
+   FUN_1801499b0(longlong param_1,undefined8 param_2)  {   FUN_1804389c0(param_2,param_1 + 8);
+
+invoke 149a30:
+   FUN_180149a30(longlong param_1,undefined8 param_2)  {   FUN_180464c10(param_2,*(undefined4 *)(param_1 + 0x10),0);
+
+invoke 149ac0:
+   FUN_180149ac0(longlong param_1,undefined8 param_2)  {   FUN_180464c10(param_2,*(undefined4 *)(param_1 + 0x10),1);
+
+invoke 149b50:
+   FUN_180149b50(longlong param_1,undefined8 param_2)  {   FUN_180465620(param_2,*(undefined4 *)(param_1 + 0x10));
+
+invoke 149bd0:
+   FUN_180149bd0(longlong param_1,undefined8 param_2)  {   FUN_180466060(param_2,*(undefined4 *)(param_1 + 0x10));
+
+invoke 149c50:
+   FUN_180149c50(longlong param_1,undefined8 param_2)  {   FUN_180466000(param_2,*(undefined4 *)(param_1 + 0x10));
+
+invoke 149cd0:
+   FUN_180149cd0(longlong param_1,undefined8 param_2)  {   FUN_1804660c0(param_2,*(undefined4 *)(param_1 + 0x10));
+
+invoke 149d50:
+   FUN_180149d50(longlong param_1,undefined8 param_2)  {   FUN_180466120(param_2,*(undefined4 *)(param_1 + 0x10));
+
+invoke 149dd0:
+   FUN_180149dd0(longlong param_1,undefined8 param_2)  {   FUN_180466180(param_2,*(undefined4 *)(param_1 + 0x10));
+
+invoke 149e50:
+   FUN_180149e50(longlong param_1,undefined8 param_2)  {   FUN_1804661e0(param_2,*(undefined4 *)(param_1 + 0x10));
+
+invoke 14a190:
+   FUN_180460a90(param_2,iVar1 + 0x13af,&local_30,&local_24);
+
+invoke 14a450:
+   FUN_180460140(param_2,iVar1 + 0xea,&local_10);
+
+invoke 14a630:
+   FUN_180461400(param_2,&local_10);
+
+invoke 14a810:
+   FUN_180462bb0(param_2,uVar1,&local_c);
+
+invoke 14a9a0:
+   FUN_18014a9a0(longlong param_1,undefined8 param_2)  {   FUN_180461b20(param_2,*(int *)(param_1 + 0x10) + 0x13af);
+
+invoke 14aa30:
+   FUN_180461670(param_2,uVar1 + 0xea,&local_c);
+
+invoke 14abc0:
+   FUN_18014abc0(longlong param_1,undefined8 param_2)  {   FUN_180461e80(param_2,*(int *)(param_1 + 0x10) + 0x2668);
+
+invoke 14ac50:
+   FUN_180453ef0(param_2,*(undefined4 *)(param_1 + 0x10),&local_44);
+
+invoke 14ad90:
+   FUN_1804553b0(param_2,*(int *)(param_1 + 0x10) + 0x26d2,&local_44);
+
+invoke 14aed0:
+   FUN_1804553b0(param_2,*(int *)(param_1 + 0x10) + 0x2be3,&local_44);
+
+invoke 14b010:
+   FUN_180453d20(param_2,*(int *)(param_1 + 0x10) + 0x5bca,&local_44);
+
+invoke 14b150:
+   FUN_180456510(param_2,*(int *)(param_1 + 0x10) + 0xc823,&local_44);
+
+invoke 14b290:
+   FUN_180450c90(param_2,*(int *)(param_1 + 0x10) + 0x26d2,&local_10);
+
+invoke 14b340:
+   FUN_18014b340(longlong param_1,undefined8 param_2)  {   FUN_180457230(param_2,*(undefined4 *)(param_1 + 0x10));
+
+invoke 14b3c0:
+   FUN_1804526d0(param_2,*(undefined4 *)(param_1 + 0x10),&local_44);
+
+invoke 14b500:
+   FUN_1804526d0(param_2,*(undefined4 *)(param_1 + 0x10),&local_44);
+
+invoke 14b640:
+   FUN_1804526d0(param_2,*(undefined4 *)(param_1 + 0x10),&local_34);
+
+invoke 14b750:
+   FUN_1804526d0(param_2,*(undefined4 *)(param_1 + 0x10),&local_44);
+
+invoke 4eff70:
+   (no FUN_18xxxxx call -- inline painter)
+
+invoke 4f0270:
+   (no FUN_18xxxxx call -- inline painter)

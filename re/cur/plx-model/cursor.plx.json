@@ -1,0 +1,200 @@
+{
+"nodes": [
+{
+"name": "",
+"shape": -1,
+"transform": 0,
+"display": 0,
+"widget": -1,
+"children": [
+1
+],
+"flags": 8192
+},
+{
+"name": "Mesh",
+"shape": 0,
+"transform": 1,
+"display": 1,
+"widget": -1,
+"children": [
+2
+],
+"flags": 0
+},
+{
+"name": "info",
+"shape": 1,
+"transform": 3,
+"display": 3,
+"widget": -1,
+"children": [
+3
+],
+"flags": 0
+},
+{
+"name": "info",
+"shape": 2,
+"transform": 2,
+"display": 2,
+"widget": -1,
+"children": [],
+"flags": 0
+}
+],
+"shapes": [
+{
+"kind": "mesh",
+"name": "Mesh",
+"faces": 1,
+"verts": 22,
+"attrs": {
+"vertexParameters": 92,
+"vertexPositions": 451,
+"vertexTexCoords": 380,
+"vertexColors": 732,
+"strokeColors": 732,
+"extrusionFrontColors": 732,
+"extrusionBackColors": 732,
+"strokeWidths": 204,
+"texture": 55,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 4778
+},
+{
+"kind": "text",
+"name": "info",
+"string": "",
+"pixelSize": 10.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "info",
+"string": "",
+"pixelSize": 10.0,
+"font": "resource1.dat",
+"color": null
+}
+],
+"transforms": [
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+}
+],
+"displays": [
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+}
+],
+"widgets": [],
+"textures": []
+}

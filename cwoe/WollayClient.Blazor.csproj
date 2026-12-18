@@ -1,0 +1,213 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <CwoeDemo Condition="'$(CwoeDemo)' == '' and '$(CwoeUpdateOnly)' == 'true'">true</CwoeDemo>
+    <!-- CWOE demo build (-p:CwoeDemo=true): the shipped artifact is a real
+         WebView2 launcher window (no console) that also hosts the panel -
+         the same exe runs the shell AND the hidden "panel" host process
+         (started with the panel argument). Dev builds (CWO+) stay plain
+         net11.0 console apps, untouched. -->
+    <TargetFramework Condition="'$(CwoeDemo)' == 'true'">net11.0-windows</TargetFramework>
+    <TargetFramework Condition="'$(CwoeDemo)' != 'true'">net11.0</TargetFramework>
+    <OutputType Condition="'$(CwoeDemo)' == 'true'">WinExe</OutputType>
+    <UseWindowsForms Condition="'$(CwoeDemo)' == 'true'">true</UseWindowsForms>
+    <DefineConstants Condition="'$(CwoeDemo)' == 'true'">$(DefineConstants);CWOE_DEMO</DefineConstants>
+    <DefineConstants Condition="'$(CwoeDemo)' == 'true' and '$(CwoeManagedGuest)' == 'true'">$(DefineConstants);CWOE_MANAGED_GUEST</DefineConstants>
+    <DefineConstants Condition="'$(CwoeDemo)' == 'true' and '$(CwoeUpdateOnly)' == 'true'">$(DefineConstants);CWOE_UPDATE_ONLY</DefineConstants>
+    <DefaultItemExcludes Condition="'$(CwoeDemo)' == 'true'">$(DefaultItemExcludes);panel-publish/**</DefaultItemExcludes>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>WollayClient</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(CwoeDemo)' == 'true'">
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4258.31" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.0.0" />
+  </ItemGroup>
+  <!-- Demo ships the overlay IN-PROCESS: one exe, nothing spawned - link the
+       CWOO overlay assembly straight in and run it via OverlayHost (the demo
+       panel is net11.0-windows, same as the overlay). Dev builds stay plain
+       net11.0 and cannot reference a net11.0-windows WinForms project - they
+       keep spawning CWOO.Overlay.exe exactly as before (CWO+ unchanged).
+       StaticWebAssetsEnabled=false: two Sdk.Web projects in one graph would
+       both emit the shared framework's _framework/blazor.web.js.gz - and the
+       in-process CWOL server never uses the panel's web assets anyway (its
+       css/js/fonts come from its own embedded resources + <exedir>\wwwroot). -->
+  <ItemGroup Condition="'$(CwoeDemo)' == 'true'">
+    <ProjectReference Include="..\..\CWOL.Overlay\CWOL.Overlay.csproj"
+                      StaticWebAssetsEnabled="false" />
+  </ItemGroup>
+  <!-- The protocol / update / pipe logic is shared with the WinForms client: link it straight in
+       rather than duplicating it. -->
+  <ItemGroup>
+    <Compile Include="..\WollayClient\Auth.cs" />
+    <Compile Include="..\WollayClient\CwoPaths.cs" />
+    <Compile Include="..\WollayClient\CwomlApply.cs" />
+    <Compile Include="..\WollayClient\CwomlPe.cs" />
+    <Compile Include="..\WollayClient\CwomlPlan.cs" />
+    <Compile Include="..\WollayClient\GameUpdater.cs" />
+    <Compile Include="..\WollayClient\GameWatcher.cs" />
+    <Compile Include="..\WollayClient\JobLimit.cs" />
+    <Compile Include="..\WollayClient\LauncherDriver.cs" />
+    <Compile Include="..\WollayClient\Protocol.cs" />
+    <Compile Include="..\WollayClient\WspPipe.cs" />
+    <Compile Include="..\WollayClient\WspSession.cs" />
+    <Compile Include="..\Shared\CharacterControlPipe.cs" Link="CharacterControlPipe.cs" />
+    <Compile Include="..\Shared\WorldTypes025.cs" Link="WorldTypes025.cs" />
+    <Compile Include="..\Shared\WorldSelection025.cs" Link="WorldSelection025.cs" Condition="'$(CwoeUpdateOnly)' != 'true'" />
+    <Compile Include="..\Shared\HostedGuestProtocol025.cs" Link="HostedGuestProtocol025.cs" />
+    <Compile Include="..\Shared\EmulatedSocial.cs" Link="EmulatedSocial.cs" />
+    <Compile Include="..\WollayEmu.Game\CharacterPosition025.cs" Link="CharacterPosition025.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CWOL.Core\CWOL.Core.csproj" />
+  </ItemGroup>
+  <!-- The update ships the existing CWOE shell, CWOO and owned guest service.
+       Keep the legacy credential/session tooling out of this public artifact. -->
+  <ItemGroup Condition="'$(CwoeDemo)' == 'true' and '$(CwoeUpdateOnly)' == 'true'">
+    <Compile Remove="Services\WorldMatchClient025.cs" />
+    <Compile Remove="Services\AccountService.cs;Services\CustomCharacterEvents.cs;Services\CwoTpAnalyzer.cs;Services\EmulatedPlatform025.cs;Services\GameService.cs;Services\HostedEmulatorLists025.cs;Services\LoginService.cs;Services\OptionsService.cs;Services\PlatformLists025.cs;Services\PlatformSocialActions025.cs" />
+    <Compile Remove="..\WollayClient\Auth.cs;..\WollayClient\CwomlApply.cs;..\WollayClient\CwomlPe.cs;..\WollayClient\CwomlPlan.cs;..\WollayClient\GameUpdater.cs;..\WollayClient\GameWatcher.cs;..\WollayClient\JobLimit.cs;..\WollayClient\LauncherDriver.cs;..\WollayClient\Protocol.cs;..\WollayClient\WspPipe.cs;..\WollayClient\WspSession.cs" />
+    <Content Remove="Pages\Index.razor" />
+    <RazorComponent Remove="Pages\Index.razor" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(CwoeUpdateOnly)' != 'true'">
+    <Content Remove="UpdateOnlyRoot025.razor" />
+    <RazorComponent Remove="UpdateOnlyRoot025.razor" />
+  </ItemGroup>
+  <!-- Hosted CWOE zip ships the plus DLL too (it carries the wollay.win
+       domain-patch scanner; GameService stages it into run-mitm at boot). -->
+  <ItemGroup Condition="'$(CwoeDemo)' != 'true'">
+    <None Include="plus-x64.dll" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <!-- CWOE integrated demo (publish with -p:CwoeDemo=true): the shipped demo
+       is ONE self-contained single-file exe (cwoe.exe). Everything it needs
+       is embedded into the assembly:
+         - wwwroot assets       (served by Cwoe.WwwrootProvider - no wwwroot folder ships)
+         - hosted.txt           (locks the launcher to the CUSTOM-HOSTED mode)
+         - plus-x64.dll    (plus + wollay.win domain-patch scanner)
+       The game library (installed.json + releases\<build>\) stays on disk
+       next to the exe - the game reads its files directly. -->
+  <PropertyGroup>
+    <CwoeDemo Condition="'$(CwoeDemo)' == ''">false</CwoeDemo>
+    <!-- Wine/Proton support (friend report 2026-10-24: HTTP 500 on BOTH
+         windows under Proton): .NET's ICU interop is the classic per-request
+         landmine on Wine - a culture exception throws on EVERY request,
+         including the /error handler re-execution, which shows up as uniform
+         500s while everything else (sockets, Kestrel, WebView2, WinForms)
+         works. Invariant mode removes the ICU dependency entirely. The demo
+         has no locale-sensitive UI and never requests a specific culture
+         (verified - no GetCultureInfo/new CultureInfo/CurrentCulture uses),
+         so this is a pure win. Dev (CWO+) builds keep full globalization. -->
+    <InvariantGlobalization Condition="'$(CwoeDemo)' == 'true'">true</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(CwoeDemo)' == 'true'">
+    <EmbeddedResource Include="wwwroot\**\*.*" Exclude="wwwroot\**\*.br;wwwroot\**\*.gz;wwwroot\**\*.map;wwwroot\js\peerjs.min.js">
+      <LogicalName>cwoe.wwwroot/%(RecursiveDir)%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <!-- Viewer pages (seed map, voxel world, models) served by the PANEL port
+         too (the overlay keeps its own copy inside cwoe.payload/overlay-wwwroot.zip).
+         Source of truth = the shared viewer\ folder, so panel and overlay can
+         never drift apart. -->
+    <EmbeddedResource Include="..\..\viewer\seedpreview.html">
+      <LogicalName>cwoe.wwwroot/seedpreview.html</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\..\viewer\voxelworld.html">
+      <LogicalName>cwoe.wwwroot/voxelworld.html</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\..\viewer\seedpreview3d.html">
+      <LogicalName>cwoe.wwwroot/seedpreview3d.html</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\..\viewer\models.json">
+      <LogicalName>cwoe.wwwroot/models.json</LogicalName>
+    </EmbeddedResource>
+    <!-- Blazor's circuit script is NOT part of the project wwwroot (the SDK
+         injects it as a static web asset at publish time) - so the packaging
+         step harvests it into demo\framework\ and it is embedded explicitly.
+         It belongs to the same SDK that compiles this exe - no drift. -->
+    <EmbeddedResource Include="demo\framework\blazor.web.js">
+      <LogicalName>cwoe.wwwroot/_framework/blazor.web.js</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="demo\framework\blazor.server.js">
+      <LogicalName>cwoe.wwwroot/_framework/blazor.server.js</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="demo\hosted.txt">
+      <LogicalName>cwoe.payload/hosted.txt</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="$(CwoeHostedPlus)" Condition="'$(CwoeHostedPlus)' != ''">
+      <LogicalName>cwoe.payload/plus-x64.dll</LogicalName>
+    </EmbeddedResource>
+    <!-- The x64 WebView2Loader.dll the .NET wrapper P/Invokes. Windows
+         resolves it via the standard DLL search (app dir -> system -> PATH):
+         a single-file exe does not reliably provide it from the bundle, so
+         machines were loading whatever stray copy their PATH offers (x64 =
+         works by luck, x86/foreign = BadImageFormatException - exactly the
+         wollay.win box failure). Materialized next to the exe at boot by
+         Cwoe.MaterializeWebView2Loader (module initializer, both processes),
+         so the app dir always wins the search. Keep in sync with the
+         Microsoft.Web.WebView2 PackageReference version above. -->
+    <EmbeddedResource Include="payload\WebView2Loader.dll">
+      <LogicalName>cwoe.payload/WebView2Loader.dll</LogicalName>
+    </EmbeddedResource>
+    <!-- The bundled game library (installed.json + releases\<build>\), passed
+         at publish time: -p:CwoeGameLib=<path to game-lib.zip>. Extracted to
+         the exe's directory on first boot by Cwoe.ExtractGameLibrary. -->
+    <EmbeddedResource Include="$(CwoeGameLib)" Condition="'$(CwoeUpdateOnly)' != 'true' and '$(CwoeGameLib)' != ''">
+      <LogicalName>cwoe.payload/game-lib.zip</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\..\game-lib\manifests\c5c08b24fcc63a692445e9623a882440ca13b6da9241eeea74af5aed95f5c8f2.json" LogicalName="cwoe.reference/stock-025.json" Condition="'$(CwoeUpdateOnly)' == 'true'" />
+    <!-- The bundled CWOO overlay wwwroot (css/js/fonts + the blazor framework
+         scripts), passed at publish time: -p:CwoeOverlayWwwroot=<overlay-wwwroot.zip>.
+         The overlay itself now runs IN-PROCESS (ProjectReference above), so
+         there is no overlay EXE payload anymore; its CWOL server still
+         resolves the webroot to <exedir>\wwwroot - extracted right here. -->
+    <EmbeddedResource Include="$(CwoeOverlayWwwroot)" Condition="'$(CwoeOverlayWwwroot)' != ''">
+      <LogicalName>cwoe.payload/overlay-wwwroot.zip</LogicalName>
+    </EmbeddedResource>
+    <!-- Starter warps for the demo (cow/castle/mountain), passed at publish
+         time: -p:CwoeWarps=<warps.json>. Extracted next to the exe ONLY when
+         absent - the user's own warps are never overwritten. -->
+    <EmbeddedResource Include="$(CwoeWarps)" Condition="'$(CwoeWarps)' != ''">
+      <LogicalName>cwoe.payload/warps.json</LogicalName>
+    </EmbeddedResource>
+    <!-- No physical wwwroot folder ships with the demo: it is embedded above. -->
+    <Content Remove="wwwroot\**\*.*" />
+    <None Remove="wwwroot\**\*.*" />
+  </ItemGroup>
+  <!-- libssl-orig.dll is needed in BOTH dev and demo builds because the
+       patched libssl-3-x64.dll in game-lib.zip proxies to libssl-orig.dll. -->
+  <ItemGroup>
+    <EmbeddedResource Include="..\WollayClient\libssl-orig.dll">
+      <LogicalName>cwoe.payload/libssl-orig.dll</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+  <!-- Only the development configuration has custom TLS override payload. -->
+  <ItemGroup Condition="'$(CwoeDemo)' != 'true'">
+    <EmbeddedResource Include="..\WollayClient\libssl-3-x64.dll.custom">
+      <LogicalName>cwoe.payload/libssl-3-x64.dll.custom</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+  <!-- Dev (CWO+) builds: wwwroot assets are plain Content copied to the
+       output dir. `dotnet run` serves them from the source folder via the
+       dev static-web-assets manifest, but running the built exe directly
+       (bin\Debug\net11.0\WollayClient.Blazor.exe) has no manifest - without
+       this the dev panel boots with an EMPTY wwwroot and every style/script
+       404s (observed 2026-10-24). Content UPDATE, not Include: the Web SDK
+       already defines the items; this only pins the copy behavior. -->
+  <ItemGroup Condition="'$(CwoeDemo)' != 'true'">
+    <Content Update="wwwroot\**\*.*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Target Name="RequirePublicUpdateProfile" BeforeTargets="PrepareForBuild" Condition="'$(CwoeUpdateOnly)' == 'true' and '$(CwoeDemo)' != 'true'">
+    <Error Text="CwoeUpdateOnly must use the public CwoeDemo profile." />
+  </Target>
+  <Target Name="VerifyHostedPackageInputs" BeforeTargets="PrepareForPublish" Condition="'$(CwoeDemo)' == 'true'">
+    <Error Condition="'$(CwoeUpdateOnly)' != 'true' and '$(CwoeGameLib)' == ''" Text="Full hosted publish needs a complete verified game library." />
+    <Error Condition="'$(CwoeUpdateOnly)' == 'true' and '$(CwoeGameLib)' != ''" Text="Update-only packages must not contain a game library." />
+    <Error Condition="'$(CwoeOverlayWwwroot)' == '' or '$(CwoeHostedPlus)' == '' or '$(CwoeHostedPlusSha256)' == ''" Text="Hosted publish needs current overlay assets and a separately approved Plus module and SHA-256." />
+    <Error Condition="'$(CwoeWebview2Runtime)' != ''" Text="The hosted client uses system WebView2; do not embed a fixed runtime." />
+    <Exec Condition="'$(CwoeUpdateOnly)' != 'true'" Command="python &quot;$(MSBuildProjectDirectory)\..\tools\stage_hosted_client025_inputs.py&quot; --verify-game &quot;$(CwoeGameLib)&quot; --verify-overlay &quot;$(CwoeOverlayWwwroot)&quot; --plus &quot;$(CwoeHostedPlus)&quot; --plus-sha &quot;$(CwoeHostedPlusSha256)&quot;" />
+    <Exec Condition="'$(CwoeUpdateOnly)' == 'true'" Command="python &quot;$(MSBuildProjectDirectory)\..\tools\stage_hosted_client025_inputs.py&quot; --verify-update --verify-overlay &quot;$(CwoeOverlayWwwroot)&quot; --plus &quot;$(CwoeHostedPlus)&quot; --plus-sha &quot;$(CwoeHostedPlusSha256)&quot;" />
+  </Target>
+</Project>
+

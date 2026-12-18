@@ -1,0 +1,33 @@
+{
+  "client_pid": 3164,
+  "spawn": [
+    2147485264.445587,
+    2147486482.6792297,
+    640.0808868408203
+  ],
+  "landing": [
+    2147485305.27,
+    2147486482.68,
+    601.920369253
+  ],
+  "native_life": 301.631164551,
+  "saved_life": 301.63116,
+  "source": "creatures-1795753055243-3164-322999778-F9.txt",
+  "client_fall_events": [
+    {
+      "client_seq": 134,
+      "ack": 133,
+      "cursor": 1,
+      "row": "0x2494",
+      "height": 37.87223815917969,
+      "downward_speed": 47.54286193847656,
+      "source_line": 153
+    }
+  ],
+  "before_native_life": 545.253845215,
+  "displayed_xp": {
+    "level": 2,
+    "current": 3,
+    "threshold": 71
+  }
+}

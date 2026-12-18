@@ -1,0 +1,40 @@
+The system cannot find the path specified.
+=== CONFIGURE delta ===
+CMake Warning (dev) at C:/Program Files/Microsoft Visual Studio/18/Insiders/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/FetchContent.cmake:1386 (message):
+  The DOWNLOAD_EXTRACT_TIMESTAMP option was not given and policy CMP0135 is
+  not set.  The policy's OLD behavior will be used.  When using a URL
+  download, the timestamps of extracted files should preferably be that of
+  the time of extraction, otherwise code that depends on the extracted
+  contents might not be rebuilt if the URL changes.  The OLD behavior
+  preserves the timestamps from the archive instead, but this is usually not
+  what you want.  Update your project to the NEW behavior or specify the
+  DOWNLOAD_EXTRACT_TIMESTAMP option with a value of true to avoid this
+  robustness issue.
+Call Stack (most recent call first):
+  cmake/FreeImage.cmake:2 (FetchContent_Declare)
+  CMakeLists.txt:132 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at C:/Program Files/Microsoft Visual Studio/18/Insiders/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/FetchContent.cmake:1966 (message):
+  Calling FetchContent_Populate(freeimage_source) is deprecated, call
+  FetchContent_MakeAvailable(freeimage_source) instead.  Policy CMP0169 can
+  be set to OLD to allow FetchContent_Populate(freeimage_source) to be called
+  directly for now, but the ability to call it with declared details will be
+  removed completely in a future version.
+Call Stack (most recent call first):
+  cmake/FreeImage.cmake:7 (FetchContent_Populate)
+  CMakeLists.txt:132 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Configuring done (0.8s)
+-- Generating done (0.5s)
+-- Build files have been written to: C:/Users/User/Desktop/EXPERIMENTS/CWO-BUILD/build/delta
+=== BUILD delta ===
+[0/2] Re-checking globbed directories...
+[1/5] Building CXX object CMakeFiles\FreeImage.dir\C_\Users\User\Desktop\EXPERIMENTS\CWO-BUILD\deps-cache\extracted\freeimage\FreeImage\Source\OpenEXR\IlmImf\ImfAttribute.cpp.obj
+[2/5] Linking CXX shared library FreeImage.dll
+[3/5] Building CXX object CMakeFiles\cubeworld.dir\src\cube\World.cpp.obj
+C:\Users\User\Desktop\EXPERIMENTS\CWO-BUILD\Infinite-Cubes\delta\src\cube\World.cpp(797): warning C4834: discarding return value of function with [[nodiscard]] attribute
+C:\Users\User\Desktop\EXPERIMENTS\CWO-BUILD\Infinite-Cubes\delta\src\cube\World.cpp(10168): warning C4805: '==': unsafe mix of type 'unsigned char' and type 'bool' in operation
+[4/5] Linking CXX executable cubeworld.exe
+=== DELTA OK ===

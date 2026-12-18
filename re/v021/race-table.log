@@ -1,0 +1,1106 @@
+INFO  Using log config file: jar:file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1603 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (4016 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompTargets.java '-timeout' '900' '180208440'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\DecompTargets.java (HeadlessAnalyzer)  
+INFO  DecompTargets.java> bad address -timeout: ghidra.program.model.address.AddressFormatException: -timeout contains invalid address hex offset (GhidraScript)  
+INFO  DecompTargets.java> === no function at 00000900 (analysis may have been cut short) === (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180208440 @ 180208440  (size 3850) === (GhidraScript)  
+INFO  DecompTargets.java> 
+char * FUN_180208440(char param_1,undefined4 param_2)
+
+{
+  char *pcVar1;
+  
+  switch(param_2) {
+  case 0:
+  case 1:
+    return "ELF";
+  case 2:
+  case 3:
+    pcVar1 = "HUMAN";
+    if (param_1 == '\x01') {
+      pcVar1 = "MENSCH";
+    }
+    return pcVar1;
+  case 4:
+  case 5:
+    pcVar1 = "DWARF";
+    if (param_1 == '\x01') {
+      pcVar1 = "ZWERG";
+    }
+    return pcVar1;
+  case 6:
+  case 7:
+    return "GOBLIN";
+  case 8:
+  case 9:
+    pcVar1 = "LIZARDMAN";
+    if (param_1 == '\x01') {
+      pcVar1 = "ECHSENMENSCH";
+    }
+    return pcVar1;
+  case 10:
+  case 0xb:
+    pcVar1 = "UNDEAD";
+    if (param_1 == '\x01') {
+      pcVar1 = "UNTOTER";
+    }
+    return pcVar1;
+  case 0xc:
+  case 0xd:
+    pcVar1 = "FROGMAN";
+    if (param_1 == '\x01') {
+      pcVar1 = "FROSCHMENSCH";
+    }
+    return pcVar1;
+  case 0xe:
+  case 0xf:
+    pcVar1 = "ORC";
+    if (param_1 == '\x01') {
+      pcVar1 = "ORK";
+    }
+    return pcVar1;
+  case 0x10:
+    return "ZOMBIE";
+  case 0x11:
+    pcVar1 = "GREEN SLIME";
+    if (param_1 == '\x01') {
+      pcVar1 = "GRUENER SLIME";
+    }
+    return pcVar1;
+  case 0x12:
+    pcVar1 = "BLUE SLIME";
+    if (param_1 == '\x01') {
+      pcVar1 = "BLAUER SLIME";
+    }
+    return pcVar1;
+  case 0x13:
+    pcVar1 = "PINK SLIME";
+    if (param_1 == '\x01') {
+      pcVar1 = "PINKER SLIME";
+    }
+    return pcVar1;
+  case 0x14:
+    pcVar1 = "YELLOW SLIME";
+    if (param_1 == '\x01') {
+      pcVar1 = "GELBER SLIME";
+    }
+    return pcVar1;
+  case 0x15:
+    pcVar1 = "HEDGEHOG";
+    if (param_1 == '\x01') {
+      pcVar1 = "IGEL";
+    }
+    return pcVar1;
+  case 0x16:
+    return "HORNET";
+  case 0x17:
+    pcVar1 = "CRAB";
+    if (param_1 == '\x01') {
+      pcVar1 = "KRABBE";
+    }
+    return pcVar1;
+  case 0x18:
+    pcVar1 = "BAT";
+    if (param_1 == '\x01') {
+      pcVar1 = "FLEDERMAUS";
+    }
+    return pcVar1;
+  case 0x19:
+    return "TROLL";
+  case 0x1a:
+    pcVar1 = "OGRE";
+    if (param_1 == '\x01') {
+      pcVar1 = "OGER";
+    }
+    return pcVar1;
+  case 0x1b:
+    pcVar1 = "BUSH";
+    if (param_1 == '\x01') {
+      pcVar1 = "BUSCH";
+    }
+    return pcVar1;
+  case 0x1c:
+    pcVar1 = "SNOW BUSH";
+    if (param_1 == '\x01') {
+      pcVar1 = "SCHNEEBUSCH";
+    }
+    return pcVar1;
+  case 0x1d:
+    pcVar1 = "IRON DEPOSIT";
+    if (param_1 == '\x01') {
+      pcVar1 = "EISENVORKOMMEN";
+    }
+    return pcVar1;
+  case 0x1e:
+    pcVar1 = "SILVER DEPOSIT";
+    if (param_1 == '\x01') {
+      pcVar1 = "SILBERVORKOMMEN";
+    }
+    return pcVar1;
+  case 0x1f:
+    pcVar1 = "GOLD DEPOSIT";
+    if (param_1 == '\x01') {
+      pcVar1 = "GOLDVORKOMMEN";
+    }
+    return pcVar1;
+  case 0x20:
+    pcVar1 = "EMERALD DEPOSIT";
+    if (param_1 == '\x01') {
+      pcVar1 = "SMARAGDVORKOMMEN";
+    }
+    return pcVar1;
+  case 0x21:
+    pcVar1 = "SAPPHIRE DEPOSIT";
+    if (param_1 == '\x01') {
+      pcVar1 = "SAPHIRVORKOMMEN";
+    }
+    return pcVar1;
+  case 0x22:
+    pcVar1 = "RUBY DEPOSIT";
+    if (param_1 == '\x01') {
+      pcVar1 = "RUBINVORKOMMEN";
+    }
+    return pcVar1;
+  case 0x23:
+    pcVar1 = "DIAMOND DEPOSIT";
+    if (param_1 == '\x01') {
+      pcVar1 = "DIAMANTVORKOMMEN";
+    }
+    break;
+  case 0x24:
+    pcVar1 = "WATER BUBBLE";
+    if (param_1 == '\x01') {
+      pcVar1 = "WASSERBLASE";
+    }
+    return pcVar1;
+  case 0x25:
+    pcVar1 = "MOLE";
+    if (param_1 == '\x01') {
+      pcVar1 = "MAULWURF";
+    }
+    return pcVar1;
+  case 0x26:
+    pcVar1 = "SKELETON";
+    if (param_1 == '\x01') {
+      pcVar1 = "SKELETT";
+    }
+    return pcVar1;
+  case 0x27:
+    pcVar1 = "OLD MAN";
+    if (param_1 == '\x01') {
+      pcVar1 = "ALTER MANN";
+    }
+    return pcVar1;
+  case 0x28:
+    return "COLLIE";
+  case 0x29:
+    pcVar1 = "SHEPHERD DOG";
+    if (param_1 == '\x01') {
+      pcVar1 = "SCHAEFERHUND";
+    }
+    return pcVar1;
+  case 0x2a:
+    pcVar1 = "SKULL BULL";
+    if (param_1 == '\x01') {
+      pcVar1 = "SCHAEDELBULLE";
+    }
+    return pcVar1;
+  case 0x2b:
+    pcVar1 = "ALPACA";
+    if (param_1 == '\x01') {
+      pcVar1 = "ALPAKA";
+    }
+    return pcVar1;
+  case 0x2c:
+    pcVar1 = "BROWN ALPACA";
+    if (param_1 == '\x01') {
+      pcVar1 = "BRAUNES ALPAKA";
+    }
+    return pcVar1;
+  case 0x2d:
+    pcVar1 = "EGG";
+    if (param_1 == '\x01') {
+      pcVar1 = "EI";
+    }
+    return pcVar1;
+  case 0x2e:
+    pcVar1 = "TURTLE";
+    if (param_1 == '\x01') {
+      pcVar1 = "SCHILDKROETE";
+    }
+    return pcVar1;
+  case 0x2f:
+    return "TERRIER";
+  case 0x30:
+    return "SCOTTISH TERRIER";
+  case 0x31:
+    return "WOLF";
+  case 0x32:
+    return "PANTHER";
+  case 0x33:
+    pcVar1 = "CAT";
+    if (param_1 == '\x01') {
+      pcVar1 = "KATZE";
+    }
+    return pcVar1;
+  case 0x34:
+    pcVar1 = "BROWN CAT";
+    if (param_1 == '\x01') {
+      pcVar1 = "BRAUNE KATZE";
+    }
+    return pcVar1;
+  case 0x35:
+    pcVar1 = "WHITE CAT";
+    if (param_1 == '\x01') {
+      pcVar1 = "WEISSE KATZE";
+    }
+    return pcVar1;
+  case 0x36:
+    pcVar1 = "PIG";
+    if (param_1 == '\x01') {
+      pcVar1 = "SCHWEIN";
+    }
+    return pcVar1;
+  case 0x37:
+    pcVar1 = "SHEEP";
+    if (param_1 == '\x01') {
+      pcVar1 = "SCHAF";
+    }
+    return pcVar1;
+  case 0x38:
+    pcVar1 = "BUNNY";
+    if (param_1 == '\x01') {
+      pcVar1 = "HASE";
+    }
+    return pcVar1;
+  case 0x39:
+    pcVar1 = "PORCUPINE";
+    if (param_1 == '\x01') {
+      pcVar1 = "STACHELSCHWEIN";
+    }
+    return pcVar1;
+  case 0x3a:
+    pcVar1 = "FRIGHTENER";
+    if (param_1 == '\x01') {
+      pcVar1 = "SCHRECKEN";
+    }
+    return pcVar1;
+  case 0x3b:
+    pcVar1 = "SAND HORROR";
+    if (param_1 == '\x01') {
+      pcVar1 = "SANDHORROR";
+    }
+    return pcVar1;
+  case 0x3c:
+    pcVar1 = "WIZARD";
+    if (param_1 == '\x01') {
+      pcVar1 = "ZAUBERER";
+    }
+    return pcVar1;
+  case 0x3d:
+    pcVar1 = "ROCKLING";
+    if (param_1 == '\x01') {
+      pcVar1 = "STEINLING";
+    }
+    return pcVar1;
+  case 0x3e:
+    return "GNOLL";
+  case 0x3f:
+    pcVar1 = "POLAR GNOLL";
+    if (param_1 == '\x01') {
+      pcVar1 = "POLAR-GNOLL";
+    }
+    return pcVar1;
+  case 0x40:
+    pcVar1 = "MONKEY";
+    if (param_1 == '\x01') {
+      pcVar1 = "AFFE";
+    }
+    return pcVar1;
+  case 0x41:
+    return "GNOBOLD";
+  case 0x42:
+    pcVar1 = "INSECTOID";
+    if (param_1 == '\x01') {
+      pcVar1 = "INSEKTOID";
+    }
+    return pcVar1;
+  case 0x43:
+    pcVar1 = "INSECT GUARD";
+    if (param_1 == '\x01') {
+      pcVar1 = "INSEKTENWACHE";
+    }
+    return pcVar1;
+  case 0x44:
+    pcVar1 = "CROW";
+    if (param_1 == '\x01') {
+      pcVar1 = "KRAEHE";
+    }
+    return pcVar1;
+  case 0x45:
+    pcVar1 = "CHICKEN";
+    if (param_1 == '\x01') {
+      pcVar1 = "HUHN";
+    }
+    return pcVar1;
+  case 0x46:
+    pcVar1 = "SEAGULL";
+    if (param_1 == '\x01') {
+      pcVar1 = "MOEWE";
+    }
+    return pcVar1;
+  case 0x47:
+    pcVar1 = "PARROT";
+    if (param_1 == '\x01') {
+      pcVar1 = "PAPAGEI";
+    }
+    return pcVar1;
+  case 0x48:
+    pcVar1 = "FLY";
+    if (param_1 == '\x01') {
+      pcVar1 = "FLIEGE";
+    }
+    return pcVar1;
+  case 0x49:
+    pcVar1 = "MIDGE";
+    if (param_1 == '\x01') {
+      pcVar1 = "MUECKE";
+    }
+    return pcVar1;
+  case 0x4a:
+    pcVar1 = "MOSQUITO";
+    if (param_1 == '\x01') {
+      pcVar1 = "MUECKE";
+    }
+    return pcVar1;
+  case 0x4b:
+    pcVar1 = "PLAIN RUNNER";
+    if (param_1 == '\x01') {
+      pcVar1 = "EBENENLAEUFER";
+    }
+    return pcVar1;
+  case 0x4c:
+    pcVar1 = "LEAF RUNNER";
+    if (param_1 == '\x01') {
+      pcVar1 = "BLATTLAEUFER";
+    }
+    return pcVar1;
+  case 0x4d:
+    pcVar1 = "SNOW RUNNER";
+    if (param_1 == '\x01') {
+      pcVar1 = "SCHNEELAEUFER";
+    }
+    return pcVar1;
+  case 0x4e:
+    pcVar1 = "DESERT RUNNER";
+    if (param_1 == '\x01') {
+      pcVar1 = "WUESTENLAEUFER";
+    }
+    return pcVar1;
+  case 0x4f:
+    pcVar1 = "PEACOCK";
+    if (param_1 == '\x01') {
+      pcVar1 = "PFAU";
+    }
+    return pcVar1;
+  case 0x50:
+    pcVar1 = "FROG";
+    if (param_1 == '\x01') {
+      pcVar1 = "FROSCH";
+    }
+    return pcVar1;
+  case 0x51:
+    pcVar1 = "DUCKBILL";
+    if (param_1 == '\x01') {
+      pcVar1 = "SCHNABELTIER";
+    }
+    return pcVar1;
+  case 0x52:
+    pcVar1 = "CROCODILE";
+    if (param_1 == '\x01') {
+      pcVar1 = "KROKODIL";
+    }
+    return pcVar1;
+  case 0x53:
+    return "ANUBIS";
+  case 0x54:
+    return "HORUS";
+  case 0x55:
+    pcVar1 = "JESTER";
+    if (param_1 == '\x01') {
+      pcVar1 = "GAUKLER";
+    }
+    return pcVar1;
+  case 0x56:
+    return "SPECTRINO";
+  case 0x57:
+    pcVar1 = "DJINN";
+    if (param_1 == '\x01') {
+      pcVar1 = "DSCHINN";
+    }
+    return pcVar1;
+  case 0x58:
+    return "MINOTAUR";
+  case 0x59:
+    pcVar1 = "IMP";
+    if (param_1 == '\x01') {
+      pcVar1 = "KOBOLD";
+    }
+    return pcVar1;
+  case 0x5a:
+    pcVar1 = "SQUID";
+    if (param_1 == '\x01') {
+      pcVar1 = "TINTENFISCH";
+    }
+    return pcVar1;
+  case 0x5b:
+    pcVar1 = "BITER";
+    if (param_1 == '\x01') {
+      pcVar1 = "BEISSER";
+    }
+    return pcVar1;
+  case 0x5c:
+    return "KOALA";
+  case 0x5d:
+    pcVar1 = "SQUIRREL";
+    if (param_1 == '\x01') {
+      pcVar1 = "EICHHORN";
+    }
+    return pcVar1;
+  case 0x5e:
+    pcVar1 = "RACCOON";
+    if (param_1 == '\x01') {
+      pcVar1 = "WASCHBAER";
+    }
+    return pcVar1;
+  case 0x5f:
+    pcVar1 = "OWL";
+    if (param_1 == '\x01') {
+      pcVar1 = "EULE";
+    }
+    return pcVar1;
+  case 0x60:
+    pcVar1 = "PENGUIN";
+    if (param_1 == '\x01') {
+      pcVar1 = "PINGUIN";
+    }
+    return pcVar1;
+  case 0x61:
+    pcVar1 = "WEREWOLF";
+    if (param_1 == '\x01') {
+      pcVar1 = "WERWOLF";
+    }
+    return pcVar1;
+  case 0x62:
+    pcVar1 = "VAMPIRE";
+    if (param_1 == '\x01') {
+      pcVar1 = "VAMPIR";
+    }
+    return pcVar1;
+  case 99:
+    return "PONY";
+  case 100:
+    pcVar1 = "CAMEL";
+    if (param_1 == '\x01') {
+      pcVar1 = "KAMEL";
+    }
+    return pcVar1;
+  case 0x65:
+    pcVar1 = "COW";
+    if (param_1 == '\x01') {
+      pcVar1 = "KUH";
+    }
+    return pcVar1;
+  case 0x66:
+    pcVar1 = "BARK BEETLE";
+    if (param_1 == '\x01') {
+      pcVar1 = "RINDENKAEFER";
+    }
+    return pcVar1;
+  case 0x67:
+    pcVar1 = "FIRE BEETLE";
+    if (param_1 == '\x01') {
+      pcVar1 = "FEUERKAEFER";
+    }
+    return pcVar1;
+  case 0x68:
+    pcVar1 = "SNOUT BEETLE";
+    if (param_1 == '\x01') {
+      pcVar1 = "RUESSELKAEFER";
+    }
+    return pcVar1;
+  case 0x69:
+    pcVar1 = "LEMON BEETLE";
+    if (param_1 == '\x01') {
+      pcVar1 = "ZITRONENKAEFER";
+    }
+    return pcVar1;
+  case 0x6a:
+    pcVar1 = "HELL DEMON";
+    if (param_1 == '\x01') {
+      pcVar1 = "HOELLENDAEMON";
+    }
+    return pcVar1;
+  case 0x6b:
+    return "GOLEM";
+  case 0x6c:
+    pcVar1 = "EMBER GOLEM";
+    if (param_1 == '\x01') {
+      pcVar1 = "GLUTGOLEM";
+    }
+    return pcVar1;
+  case 0x6d:
+    pcVar1 = "SNOW GOLEM";
+    if (param_1 == '\x01') {
+      pcVar1 = "SCHNEEGOLEM";
+    }
+    return pcVar1;
+  case 0x6e:
+    return "YETI";
+  case 0x6f:
+    pcVar1 = "CYCLOPS";
+    if (param_1 == '\x01') {
+      pcVar1 = "ZYKLOP";
+    }
+    return pcVar1;
+  case 0x70:
+    pcVar1 = "MAMMOTH";
+    if (param_1 == '\x01') {
+      pcVar1 = "MAMMUT";
+    }
+    return pcVar1;
+  case 0x71:
+    return "LICH";
+  case 0x72:
+    pcVar1 = "SNOW BERRY BUSH";
+    if (param_1 == '\x01') {
+      pcVar1 = "SCHNEEBEERENBUSCH";
+    }
+    return pcVar1;
+  case 0x73:
+    pcVar1 = "COTTON PLANT";
+    if (param_1 == '\x01') {
+      pcVar1 = "BAUMWOLLPFLANZE";
+    }
+    return pcVar1;
+  case 0x74:
+    pcVar1 = "SCRUB";
+    if (param_1 == '\x01') {
+      pcVar1 = "GESTRUEPP";
+    }
+    return pcVar1;
+  case 0x75:
+    pcVar1 = "COBWEB SCRUB";
+    if (param_1 == '\x01') {
+      pcVar1 = "SPINNWEBENGESTRUEPP";
+    }
+    return pcVar1;
+  case 0x76:
+    pcVar1 = "FIRE SCRUB";
+    if (param_1 == '\x01') {
+      pcVar1 = "FEUERGESTRUEPP";
+    }
+    return pcVar1;
+  case 0x77:
+    return "GINSENG";
+  case 0x78:
+    pcVar1 = "CACTUS";
+    if (param_1 == '\x01') {
+      pcVar1 = "KAKTUS";
+    }
+    return pcVar1;
+  case 0x79:
+    pcVar1 = "THORN TREE";
+    if (param_1 == '\x01') {
+      pcVar1 = "DORNBAUM";
+    }
+    return pcVar1;
+  case 0x7a:
+    pcVar1 = "SCARE CROW";
+    if (param_1 == '\x01') {
+      pcVar1 = "VOGELSCHEUCHE";
+    }
+    return pcVar1;
+  case 0x7b:
+    pcVar1 = "AIM";
+    if (param_1 == '\x01') {
+      pcVar1 = "ZIEL";
+    }
+    return pcVar1;
+  case 0x7c:
+    pcVar1 = "DUMMY";
+    if (param_1 == '\x01') {
+      pcVar1 = "ATTRAPPE";
+    }
+    return pcVar1;
+  case 0x7d:
+    return "VASE";
+  case 0x7e:
+    pcVar1 = "BOMB";
+    if (param_1 == '\x01') {
+      pcVar1 = "BOMBE";
+    }
+    return pcVar1;
+  case 0x7f:
+    pcVar1 = "BLUE FISH";
+    if (param_1 == '\x01') {
+      pcVar1 = "BLAUER FISCH";
+    }
+    return pcVar1;
+  case 0x80:
+    pcVar1 = "YELLOW FISH";
+    if (param_1 == '\x01') {
+      pcVar1 = "GELBER FISCH";
+    }
+    return pcVar1;
+  case 0x81:
+    pcVar1 = "SEAHORSE";
+    if (param_1 == '\x01') {
+      pcVar1 = "SEEPFERDCHEN";
+    }
+    return pcVar1;
+  case 0x82:
+    pcVar1 = "MERMAID";
+    if (param_1 == '\x01') {
+      pcVar1 = "MEERJUNGFRAU";
+    }
+    return pcVar1;
+  case 0x83:
+    pcVar1 = "MERMAN";
+    if (param_1 == '\x01') {
+      pcVar1 = "MEERMANN";
+    }
+    return pcVar1;
+  case 0x84:
+    pcVar1 = "SHARK";
+    if (param_1 == '\x01') {
+      pcVar1 = "HAI";
+    }
+    return pcVar1;
+  case 0x85:
+    pcVar1 = "LANTERN FISH";
+    if (param_1 == '\x01') {
+      pcVar1 = "LATERNENFISCH";
+    }
+    return pcVar1;
+  case 0x86:
+    pcVar1 = "MAW FISH";
+    if (param_1 == '\x01') {
+      pcVar1 = "MAULFISCH";
+    }
+    return pcVar1;
+  case 0x87:
+    return "PIRANHA";
+  case 0x88:
+    pcVar1 = "BLOW FISH";
+    if (param_1 == '\x01') {
+      pcVar1 = "KUGELFISCH";
+    }
+    return pcVar1;
+  case 0x89:
+    pcVar1 = "BEAVER";
+    if (param_1 == '\x01') {
+      pcVar1 = "BIBER";
+    }
+    return pcVar1;
+  case 0x8a:
+    pcVar1 = "MOOSE";
+    if (param_1 == '\x01') {
+      pcVar1 = "ELCH";
+    }
+    return pcVar1;
+  case 0x8b:
+    return "ZEBRA";
+  case 0x8c:
+    pcVar1 = "ELEPHANT";
+    if (param_1 == '\x01') {
+      pcVar1 = "ELEFANT";
+    }
+    return pcVar1;
+  case 0x8d:
+    pcVar1 = "ICELING";
+    if (param_1 == '\x01') {
+      pcVar1 = "EISLING";
+    }
+    return pcVar1;
+  case 0x8e:
+    pcVar1 = "RHINO";
+    if (param_1 == '\x01') {
+      pcVar1 = "NASHORN";
+    }
+    return pcVar1;
+  case 0x8f:
+    pcVar1 = "OSTRICH";
+    if (param_1 == '\x01') {
+      pcVar1 = "STRAUSS";
+    }
+    return pcVar1;
+  case 0x90:
+    pcVar1 = "LION";
+    if (param_1 == '\x01') {
+      pcVar1 = "LOEWE";
+    }
+    return pcVar1;
+  case 0x91:
+    pcVar1 = "LIONESS";
+    if (param_1 == '\x01') {
+      pcVar1 = "LOEWIN";
+    }
+    return pcVar1;
+  case 0x92:
+    pcVar1 = "SKELETON KNIGHT";
+    if (param_1 == '\x01') {
+      pcVar1 = "SKELETTRITTER";
+    }
+    return pcVar1;
+  case 0x93:
+    pcVar1 = "SKELETON HORSE";
+    if (param_1 == '\x01') {
+      pcVar1 = "SKELETTPFERD";
+    }
+    return pcVar1;
+  case 0x94:
+    pcVar1 = "SORCERER";
+    if (param_1 == '\x01') {
+      pcVar1 = "ZAUBERER";
+    }
+    return pcVar1;
+  case 0x95:
+    pcVar1 = "HYENA";
+    if (param_1 == '\x01') {
+      pcVar1 = "HYAENE";
+    }
+    return pcVar1;
+  case 0x96:
+    return "GIRAFFE";
+  case 0x97:
+    pcVar1 = "WARTHOG";
+    if (param_1 == '\x01') {
+      pcVar1 = "WARZENSCHWEIN";
+    }
+    return pcVar1;
+  case 0x98:
+    pcVar1 = "ANTELOPE";
+    if (param_1 == '\x01') {
+      pcVar1 = "ANTILOPE";
+    }
+    return pcVar1;
+  case 0x99:
+    return "MAKAKE";
+  case 0x9a:
+    pcVar1 = "SKELETON DOG";
+    if (param_1 == '\x01') {
+      pcVar1 = "SKELETTHUND";
+    }
+    return pcVar1;
+  case 0x9b:
+    pcVar1 = "LAVA TURTLE";
+    if (param_1 == '\x01') {
+      pcVar1 = "LAVASCHILDKROETE";
+    }
+    return pcVar1;
+  case 0x9c:
+    return "MANTIS";
+  case 0x9d:
+    pcVar1 = "PLANT CREATURE";
+    if (param_1 == '\x01') {
+      pcVar1 = "PFLANZENKREATURE";
+    }
+    return pcVar1;
+  case 0x9e:
+    pcVar1 = "RADISH CREATURE";
+    if (param_1 == '\x01') {
+      pcVar1 = "RETTICHKREATURE";
+    }
+    return pcVar1;
+  case 0x9f:
+    pcVar1 = "RADISH CREATURE SPROUT";
+    if (param_1 == '\x01') {
+      pcVar1 = "RETTICHSPROSS";
+    }
+    return pcVar1;
+  case 0xa0:
+    pcVar1 = "PLANT CREATURE SPROUT";
+    if (param_1 == '\x01') {
+      pcVar1 = "PFLANZENSPROSS";
+    }
+    return pcVar1;
+  case 0xa1:
+    pcVar1 = "DESERT ONIONLING";
+    if (param_1 == '\x01') {
+      pcVar1 = "WUESTENZWIEBELING";
+    }
+    return pcVar1 + 7;
+  case 0xa2:
+    pcVar1 = "DESERT ONIONLING";
+    if (param_1 == '\x01') {
+      pcVar1 = "WUESTENZWIEBELING";
+    }
+    return pcVar1;
+  case 0xa3:
+    pcVar1 = "SEEKER";
+    if (param_1 == '\x01') {
+      pcVar1 = "SUCHER";
+    }
+    return pcVar1;
+  case 0xa4:
+    pcVar1 = "BABY ELEPHANT";
+    if (param_1 == '\x01') {
+      pcVar1 = "BABYELEFANT";
+    }
+    return pcVar1;
+  case 0xa5:
+    pcVar1 = "BABY MAMMOTH";
+    if (param_1 == '\x01') {
+      pcVar1 = "BABYMAMMUT";
+    }
+    return pcVar1;
+  case 0xa6:
+    pcVar1 = "PIRATE";
+    if (param_1 == '\x01') {
+      pcVar1 = "PIRAT";
+    }
+    return pcVar1;
+  case 0xa7:
+    pcVar1 = "PIRATE";
+    if (param_1 == '\x01') {
+      pcVar1 = "PIRATIN";
+    }
+    return pcVar1;
+  case 0xa8:
+    pcVar1 = "PIRATE CAPTAIN";
+    if (param_1 == '\x01') {
+      pcVar1 = "PIRATENKAPITAEN";
+    }
+    return pcVar1;
+  case 0xa9:
+    return "FLAMINGO";
+  case 0xaa:
+    pcVar1 = "TOUCAN";
+    if (param_1 == '\x01') {
+      pcVar1 = "TUKAN";
+    }
+    return pcVar1;
+  case 0xab:
+    pcVar1 = "SILVER LION";
+    if (param_1 == '\x01') {
+      pcVar1 = "SILBERLOEWE";
+    }
+    return pcVar1;
+  case 0xac:
+    pcVar1 = "BLUE TURTLE";
+    if (param_1 == '\x01') {
+      pcVar1 = "BLAUE SCHILDKROETE";
+    }
+    return pcVar1;
+  case 0xad:
+    pcVar1 = "SNOW GNOBOLD";
+    if (param_1 == '\x01') {
+      pcVar1 = "SCHNEE-GNOBOLD";
+    }
+    return pcVar1;
+  case 0xae:
+    pcVar1 = "SAVAGE DOG";
+    if (param_1 == '\x01') {
+      pcVar1 = "WILDER HUND";
+    }
+    return pcVar1;
+  case 0xaf:
+    pcVar1 = "SNOW LION";
+    if (param_1 == '\x01') {
+      pcVar1 = "SCHNEELOEWE";
+    }
+    return pcVar1;
+  case 0xb0:
+    pcVar1 = "SNOW LIONESS";
+    if (param_1 == '\x01') {
+      pcVar1 = "SCHNEELOEWIN";
+    }
+    return pcVar1;
+  case 0xb1:
+    pcVar1 = "SNOW LEOPARD";
+    if (param_1 == '\x01') {
+      pcVar1 = "SCHNEELEOPARD";
+    }
+    return pcVar1;
+  case 0xb2:
+    pcVar1 = "ALPHA DOG";
+    if (param_1 == '\x01') {
+      pcVar1 = "ALPHAHUND";
+    }
+    return pcVar1;
+  case 0xb3:
+    pcVar1 = "FLYING EYE";
+    if (param_1 == '\x01') {
+      pcVar1 = "FLIEGENDES AUGE";
+    }
+    return pcVar1;
+  case 0xb4:
+    pcVar1 = "DEMON MARAUDER";
+    if (param_1 == '\x01') {
+      pcVar1 = "DAEMONENMARODEUR";
+    }
+    return pcVar1;
+  case 0xb5:
+    pcVar1 = "DARK CULTIST";
+    if (param_1 == '\x01') {
+      pcVar1 = "DUNKLER KULTIST";
+    }
+    return pcVar1;
+  case 0xb6:
+    pcVar1 = "DARK CULTIST";
+    if (param_1 == '\x01') {
+      pcVar1 = "DUNKLE KULTISTIN";
+    }
+    return pcVar1;
+  case 0xb7:
+    pcVar1 = "CRAWLER";
+    if (param_1 == '\x01') {
+      pcVar1 = "KRIECHER";
+    }
+    return pcVar1;
+  case 0xb8:
+    pcVar1 = "NECROMANCER";
+    if (param_1 == '\x01') {
+      pcVar1 = "NEKROMANT";
+    }
+    return pcVar1;
+  case 0xb9:
+    pcVar1 = "TREANT";
+    if (param_1 == '\x01') {
+      pcVar1 = "BAUMHIRTE";
+    }
+    return pcVar1;
+  case 0xba:
+    pcVar1 = "WRAITH";
+    if (param_1 == '\x01') {
+      pcVar1 = "GEIST";
+    }
+    return pcVar1;
+  case 0xbb:
+    pcVar1 = "MANA DEER";
+    if (param_1 == '\x01') {
+      pcVar1 = "MANAHIRSCH";
+    }
+    return pcVar1;
+  case 0xbc:
+    return "CHILING";
+  case 0xbd:
+    pcVar1 = "CHILING SPROUT";
+    if (param_1 == '\x01') {
+      pcVar1 = "CHILING SPROSS";
+    }
+    return pcVar1;
+  case 0xbe:
+    return "HABANERO";
+  case 0xbf:
+    pcVar1 = "BLOOMLING";
+    if (param_1 == '\x01') {
+      pcVar1 = "BLUETENLING";
+    }
+    return pcVar1;
+  case 0xc0:
+    pcVar1 = "CATERPILLAR";
+    if (param_1 == '\x01') {
+      pcVar1 = "RAUPE";
+    }
+    return pcVar1;
+  case 0xc1:
+    pcVar1 = "EARTH CATERPILLAR";
+    if (param_1 == '\x01') {
+      pcVar1 = "ERDRAUPE";
+    }
+    return pcVar1;
+  case 0xc2:
+    pcVar1 = "SNAIL";
+    if (param_1 == '\x01') {
+      pcVar1 = "SCHNECKE";
+    }
+    return pcVar1;
+  case 0xc3:
+    pcVar1 = "DARK JESTER";
+    if (param_1 == '\x01') {
+      pcVar1 = "DUNKLER GAUKLER";
+    }
+    return pcVar1;
+  case 0xc4:
+    pcVar1 = "MEAN MUSHROOM";
+    if (param_1 == '\x01') {
+      pcVar1 = "GEMEINER PILZ";
+    }
+    return pcVar1;
+  case 0xc5:
+    pcVar1 = "MONSTROSITY";
+    if (param_1 == '\x01') {
+      pcVar1 = "MONSTROSITAET";
+    }
+    return pcVar1;
+  case 0xc6:
+    pcVar1 = "DEMON PORTAL";
+    if (param_1 == '\x01') {
+      pcVar1 = "DAEMONENPORTAL";
+    }
+    return pcVar1;
+  case 199:
+    pcVar1 = "ANGEL";
+    if (param_1 == '\x01') {
+      pcVar1 = "ENGEL";
+    }
+    return pcVar1;
+  case 200:
+    pcVar1 = "FOREST SPIRIT";
+    if (param_1 == '\x01') {
+      pcVar1 = "WALDGEIST";
+    }
+    return pcVar1;
+  default:
+    return "";
+  }
+  return pcVar1;
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  

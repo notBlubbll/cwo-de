@@ -1,0 +1,1530 @@
+INFO  Using log config file: jar:file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1759 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (4904 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompTargets.java '-timeout' '1500' '1804d9670' '1804d9680' '1804d9690' '1804d96a0' '1804d96b0' '1804d96c0' '1804d96d0' '1804d96e0' '1804d96f0' '1804d9700' '1804d9710' '1804d9720' '1804d9730' '1804d9740' '1804d9750' '1804d9760' '1804d9770' '1804d9780' '1804d9790' '1804d97a0' '1804d97b0' '1804d97c0' '1804d97d0' '1804d97e0' '1804d97f0' '1804d9800' '1804d9810' '1804d9820' '1804d9830' '1804d9840' '1804d9850' '1804d9860' '1804d9870' '1804d9880' '1804d9890' '1804d98a0' '1804d98b0' '1804d98c0' '1804d98d0' '1804d98e0' '1804d98f0' '1804d9900' '1804d9910' '1804d9920' '1804d9930' '1804d9940' '1804d9950' '1804d9960' '1804d9970' '1804d9980' '1804d9990' '1804d99a0' '1804d99b0' '1804d99c0' '1804d99d0' '1804d99e0' '1804d99f0' '1804d9a00' '1804d9a10' '1804d9a20' '1804d9a30' '1804d9a40' '1804d9a50' '1804d9a60' '1804d9a70' '1804d9a80' '1804d9a90' '1804d9aa0' '1804d9ab0' '1804d9ac0' '1804d9ad0' '1804d9ae0' '1804d9af0' '1804d9b00' '1804d9b10' '1804d9b20' '1804d9b30' '1804d9b40' '1804d9b50' '1804d9b60' '1804d9b70' '1804d9b80' '1804d9bc0' '1804d9bd0' '1804d9be0' '1804d9bf0' '1804d9c00' '1804d9c10' '1804d9c20' '1804d9c30' '1804d9c40' '1804d9c50' '1804d9c60' '1804d9c70' '1804d9c80' '1804d9c90' '1804d9ca0' '1804d9cb0' '1804d9cc0' '1804d9cd0' '1804d9ce0' '1804d9cf0' '1804d9d00' '1804d9d10' '1804d9d20' '1804d9d30' '1804d9d40' '1804d9d50' '1804d9d60' '1804d9d70' '1804d9d80' '1804d9d90' '1804d9da0' '1804d9db0' '1804d9dc0' '1804d9dd0' '1804d9de0' '1804d9df0'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\DecompTargets.java (HeadlessAnalyzer)  
+INFO  DecompTargets.java> bad address -timeout: ghidra.program.model.address.AddressFormatException: -timeout contains invalid address hex offset (GhidraScript)  
+INFO  DecompTargets.java> === no function at 00001500 (analysis may have been cut short) === (GhidraScript)  
+INFO  DecompTargets.java> === setbuf @ 1804d9670  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+basic_streambuf<char,struct_std::char_traits<char>_> * __thiscall
+std::basic_streambuf<char,std::char_traits<char>_>::setbuf
+          (basic_streambuf<char,std::char_traits<char>_> *this,char *param_1,__int64 param_2)
+
+{
+  basic_streambuf<char,struct_std::char_traits<char>_> *pbVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9670. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  pbVar1 = setbuf(this,param_1,param_2);
+  return pbVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === setprecision @ 1804d9680  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __cdecl std::setprecision(__int64 param_1)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9680. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  setprecision(param_1);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === showmanyc @ 1804d9690  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+__int64 __thiscall
+std::basic_streambuf<char,std::char_traits<char>_>::showmanyc
+          (basic_streambuf<char,std::char_traits<char>_> *this)
+
+{
+  __int64 _Var1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9690. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _Var1 = showmanyc(this);
+  return _Var1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === sync @ 1804d96a0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+int __thiscall
+std::basic_streambuf<char,std::char_traits<char>_>::sync
+          (basic_streambuf<char,std::char_traits<char>_> *this)
+
+{
+  int iVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d96a0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  iVar1 = sync(this);
+  return iVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === uflow @ 1804d96b0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+int __thiscall
+std::basic_streambuf<char,std::char_traits<char>_>::uflow
+          (basic_streambuf<char,std::char_traits<char>_> *this)
+
+{
+  int iVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d96b0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  iVar1 = uflow(this);
+  return iVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === uncaught_exceptions @ 1804d96c0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+int __cdecl std::uncaught_exceptions(void)
+
+{
+  int iVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d96c0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  iVar1 = uncaught_exceptions();
+  return iVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === xsgetn @ 1804d96d0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+__int64 __thiscall
+std::basic_streambuf<char,std::char_traits<char>_>::xsgetn
+          (basic_streambuf<char,std::char_traits<char>_> *this,char *param_1,__int64 param_2)
+
+{
+  __int64 _Var1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d96d0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _Var1 = xsgetn(this,param_1,param_2);
+  return _Var1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === xsputn @ 1804d96e0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+__int64 __thiscall
+std::basic_streambuf<char,std::char_traits<char>_>::xsputn
+          (basic_streambuf<char,std::char_traits<char>_> *this,char *param_1,__int64 param_2)
+
+{
+  __int64 _Var1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d96e0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _Var1 = xsputn(this,param_1,param_2);
+  return _Var1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Cnd_broadcast @ 1804d96f0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _Cnd_broadcast(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d96f0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _Cnd_broadcast();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Cnd_do_broadcast_at_thread_exit @ 1804d9700  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _Cnd_do_broadcast_at_thread_exit(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9700. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _Cnd_do_broadcast_at_thread_exit();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Cnd_signal @ 1804d9710  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _Cnd_signal(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9710. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _Cnd_signal();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Cnd_wait @ 1804d9720  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _Cnd_wait(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9720. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _Cnd_wait();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Mtx_lock @ 1804d9730  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _Mtx_lock(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9730. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _Mtx_lock();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Mtx_trylock @ 1804d9740  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _Mtx_trylock(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9740. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _Mtx_trylock();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Mtx_unlock @ 1804d9750  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _Mtx_unlock(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9750. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _Mtx_unlock();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Query_perf_counter @ 1804d9760  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _Query_perf_counter(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9760. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _Query_perf_counter();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Query_perf_frequency @ 1804d9770  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _Query_perf_frequency(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9770. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _Query_perf_frequency();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Thrd_hardware_concurrency @ 1804d9780  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _Thrd_hardware_concurrency(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9780. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _Thrd_hardware_concurrency();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Thrd_id @ 1804d9790  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _Thrd_id(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9790. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _Thrd_id();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Thrd_join @ 1804d97a0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _Thrd_join(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d97a0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _Thrd_join();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Xtime_get_ticks @ 1804d97b0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _Xtime_get_ticks(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d97b0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _Xtime_get_ticks();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __std_atomic_notify_all_direct @ 1804d97c0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __std_atomic_notify_all_direct(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d97c0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  __std_atomic_notify_all_direct();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __std_atomic_wait_direct @ 1804d97d0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __std_atomic_wait_direct(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d97d0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  __std_atomic_wait_direct();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === RAND_bytes @ 1804d97e0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void RAND_bytes(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d97e0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  RAND_bytes();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === BIO_ADDR_new @ 1804d97f0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void BIO_ADDR_new(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d97f0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BIO_ADDR_new();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === ERR_clear_error @ 1804d9800  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void ERR_clear_error(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9800. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  ERR_clear_error();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === DTLSv1_listen @ 1804d9810  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void DTLSv1_listen(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9810. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  DTLSv1_listen();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === BIO_ADDR_free @ 1804d9820  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void BIO_ADDR_free(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9820. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BIO_ADDR_free();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_free @ 1804d9830  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_free(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9830. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_free();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_write @ 1804d9840  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_write(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9840. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_write();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_get_error @ 1804d9850  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_get_error(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9850. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_get_error();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_CTX_free @ 1804d9860  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_CTX_free(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9860. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_CTX_free();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_ctrl @ 1804d9870  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_ctrl(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9870. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_ctrl();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === DTLS_server_method @ 1804d9880  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void DTLS_server_method(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9880. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  DTLS_server_method();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === DTLS_client_method @ 1804d9890  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void DTLS_client_method(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9890. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  DTLS_client_method();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_CTX_new @ 1804d98a0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_CTX_new(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d98a0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_CTX_new();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === OpenSSL_version_num @ 1804d98b0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void OpenSSL_version_num(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d98b0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  OpenSSL_version_num();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_CTX_ctrl @ 1804d98c0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_CTX_ctrl(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d98c0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_CTX_ctrl();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_CTX_set_options @ 1804d98d0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_CTX_set_options(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d98d0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_CTX_set_options();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_CTX_set_cipher_list @ 1804d98e0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_CTX_set_cipher_list(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d98e0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_CTX_set_cipher_list();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_CTX_set_ex_data @ 1804d98f0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_CTX_set_ex_data(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d98f0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_CTX_set_ex_data();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_CTX_set_cookie_generate_cb @ 1804d9900  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_CTX_set_cookie_generate_cb(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9900. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_CTX_set_cookie_generate_cb();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_CTX_set_cookie_verify_cb @ 1804d9910  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_CTX_set_cookie_verify_cb(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9910. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_CTX_set_cookie_verify_cb();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_CTX_use_certificate_chain_file @ 1804d9920  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_CTX_use_certificate_chain_file(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9920. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_CTX_use_certificate_chain_file();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_CTX_use_PrivateKey_file @ 1804d9930  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_CTX_use_PrivateKey_file(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9930. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_CTX_use_PrivateKey_file();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_CTX_check_private_key @ 1804d9940  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_CTX_check_private_key(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9940. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_CTX_check_private_key();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_CTX_set_default_verify_paths @ 1804d9950  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_CTX_set_default_verify_paths(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9950. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_CTX_set_default_verify_paths();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === d2i_X509 @ 1804d9960  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void d2i_X509(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9960. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  d2i_X509();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_CTX_get_cert_store @ 1804d9970  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_CTX_get_cert_store(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9970. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_CTX_get_cert_store();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === X509_STORE_add_cert @ 1804d9980  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void X509_STORE_add_cert(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9980. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  X509_STORE_add_cert();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === X509_free @ 1804d9990  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void X509_free(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9990. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  X509_free();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_CTX_load_verify_locations @ 1804d99a0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_CTX_load_verify_locations(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d99a0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_CTX_load_verify_locations();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_CTX_set_verify @ 1804d99b0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_CTX_set_verify(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d99b0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_CTX_set_verify();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_new @ 1804d99c0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_new(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d99c0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_new();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === BIO_new @ 1804d99d0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void BIO_new(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d99d0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BIO_new();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === BIO_set_data @ 1804d99e0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void BIO_set_data(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d99e0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BIO_set_data();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_set_bio @ 1804d99f0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_set_bio(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d99f0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_set_bio();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_set_accept_state @ 1804d9a00  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_set_accept_state(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9a00. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_set_accept_state();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_set_connect_state @ 1804d9a10  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_set_connect_state(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9a10. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_set_connect_state();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_get0_param @ 1804d9a20  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_get0_param(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9a20. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_get0_param();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === X509_VERIFY_PARAM_set_hostflags @ 1804d9a30  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void X509_VERIFY_PARAM_set_hostflags(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9a30. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  X509_VERIFY_PARAM_set_hostflags();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === X509_VERIFY_PARAM_set1_ip_asc @ 1804d9a40  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void X509_VERIFY_PARAM_set1_ip_asc(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9a40. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  X509_VERIFY_PARAM_set1_ip_asc();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_set1_host @ 1804d9a50  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_set1_host(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9a50. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_set1_host();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_do_handshake @ 1804d9a60  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_do_handshake(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9a60. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_do_handshake();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_read @ 1804d9a70  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_read(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9a70. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_read();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_get_rbio @ 1804d9a80  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_get_rbio(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9a80. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_get_rbio();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === BIO_get_data @ 1804d9a90  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void BIO_get_data(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9a90. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BIO_get_data();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_get_SSL_CTX @ 1804d9aa0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_get_SSL_CTX(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9aa0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_get_SSL_CTX();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SSL_CTX_get_ex_data @ 1804d9ab0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SSL_CTX_get_ex_data(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9ab0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SSL_CTX_get_ex_data();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === EVP_sha256 @ 1804d9ac0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void EVP_sha256(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9ac0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  EVP_sha256();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === HMAC @ 1804d9ad0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void HMAC(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9ad0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  HMAC();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === CRYPTO_memcmp @ 1804d9ae0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void CRYPTO_memcmp(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9ae0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  CRYPTO_memcmp();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === BIO_meth_new @ 1804d9af0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void BIO_meth_new(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9af0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BIO_meth_new();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === BIO_meth_set_create @ 1804d9b00  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void BIO_meth_set_create(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9b00. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BIO_meth_set_create();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === BIO_meth_set_destroy @ 1804d9b10  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void BIO_meth_set_destroy(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9b10. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BIO_meth_set_destroy();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === BIO_meth_set_read @ 1804d9b20  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void BIO_meth_set_read(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9b20. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BIO_meth_set_read();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === BIO_meth_set_write @ 1804d9b30  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void BIO_meth_set_write(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9b30. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BIO_meth_set_write();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === BIO_meth_set_ctrl @ 1804d9b40  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void BIO_meth_set_ctrl(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9b40. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BIO_meth_set_ctrl();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === BIO_set_init @ 1804d9b50  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void BIO_set_init(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9b50. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BIO_set_init();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === BIO_clear_flags @ 1804d9b60  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void BIO_clear_flags(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9b60. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BIO_clear_flags();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === BIO_set_flags @ 1804d9b70  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void BIO_set_flags(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9b70. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BIO_set_flags();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _CxxThrowException @ 1804d9b80  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __stdcall _CxxThrowException(void *pExceptionObject,ThrowInfo *pThrowInfo)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9b80. Too many branches */
+                    /* WARNING: Subroutine does not return */
+                    /* WARNING: Treating indirect jump as call */
+  _CxxThrowException(pExceptionObject,pThrowInfo);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __std_exception_copy @ 1804d9bc0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __std_exception_copy(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9bc0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  __std_exception_copy();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __std_exception_destroy @ 1804d9bd0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __std_exception_destroy(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9bd0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  __std_exception_destroy();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __std_terminate @ 1804d9be0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __std_terminate(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9be0. Too many branches */
+                    /* WARNING: Subroutine does not return */
+                    /* WARNING: Treating indirect jump as call */
+  __std_terminate();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __std_type_info_compare @ 1804d9bf0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __std_type_info_compare(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9bf0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  __std_type_info_compare();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __std_type_info_destroy_list @ 1804d9c00  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __std_type_info_destroy_list(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9c00. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  __std_type_info_destroy_list();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === memchr @ 1804d9c10  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void * __cdecl memchr(void *_Buf,int _Val,size_t _MaxCount)
+
+{
+  void *pvVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9c10. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  pvVar1 = memchr(_Buf,_Val,_MaxCount);
+  return pvVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === memcmp @ 1804d9c20  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+int __cdecl memcmp(void *_Buf1,void *_Buf2,size_t _Size)
+
+{
+  int iVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9c20. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  iVar1 = memcmp(_Buf1,_Buf2,_Size);
+  return iVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === memcpy @ 1804d9c30  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void * __cdecl memcpy(void *_Dst,void *_Src,size_t _Size)
+
+{
+  void *pvVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9c30. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  pvVar1 = memcpy(_Dst,_Src,_Size);
+  return pvVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === memmove @ 1804d9c40  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void * __cdecl memmove(void *_Dst,void *_Src,size_t _Size)
+
+{
+  void *pvVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9c40. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  pvVar1 = memmove(_Dst,_Src,_Size);
+  return pvVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === memset @ 1804d9c50  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void * __cdecl memset(void *_Dst,int _Val,size_t _Size)
+
+{
+  void *pvVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9c50. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  pvVar1 = memset(_Dst,_Val,_Size);
+  return pvVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === free @ 1804d9c60  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __cdecl free(void *_Memory)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9c60. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  free(_Memory);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === malloc @ 1804d9c70  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void * __cdecl malloc(size_t _Size)
+
+{
+  void *pvVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9c70. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  pvVar1 = malloc(_Size);
+  return pvVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _aligned_free @ 1804d9c80  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __cdecl _aligned_free(void *_Memory)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9c80. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _aligned_free(_Memory);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _aligned_malloc @ 1804d9c90  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void * __cdecl _aligned_malloc(size_t _Size,size_t _Alignment)
+
+{
+  void *pvVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9c90. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  pvVar1 = _aligned_malloc(_Size,_Alignment);
+  return pvVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _callnewh @ 1804d9ca0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+int __cdecl _callnewh(size_t _Size)
+
+{
+  int iVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9ca0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  iVar1 = _callnewh(_Size);
+  return iVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _cexit @ 1804d9cb0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __cdecl _cexit(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9cb0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _cexit();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _configure_narrow_argv @ 1804d9cc0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _configure_narrow_argv(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9cc0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _configure_narrow_argv();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _crt_atexit @ 1804d9cd0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _crt_atexit(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9cd0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _crt_atexit();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _execute_onexit_table @ 1804d9ce0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _execute_onexit_table(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9ce0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _execute_onexit_table();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _initialize_narrow_environment @ 1804d9cf0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _initialize_narrow_environment(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9cf0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _initialize_narrow_environment();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _initialize_onexit_table @ 1804d9d00  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _initialize_onexit_table(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9d00. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _initialize_onexit_table();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _initterm @ 1804d9d10  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _initterm(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9d10. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _initterm();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _initterm_e @ 1804d9d20  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _initterm_e(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9d20. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _initterm_e();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _register_onexit_function @ 1804d9d30  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _register_onexit_function(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9d30. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _register_onexit_function();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _seh_filter_dll @ 1804d9d40  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _seh_filter_dll(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9d40. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _seh_filter_dll();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === ceilf @ 1804d9d50  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+float __cdecl ceilf(float _X)
+
+{
+  float fVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9d50. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  fVar1 = ceilf(_X);
+  return fVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === cos @ 1804d9d60  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+double __cdecl cos(double _X)
+
+{
+  double dVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9d60. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  dVar1 = cos(_X);
+  return dVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === exp @ 1804d9d70  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+double __cdecl exp(double _X)
+
+{
+  double dVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9d70. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  dVar1 = exp(_X);
+  return dVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === exp2f @ 1804d9d80  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void exp2f(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9d80. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  exp2f();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === fmod @ 1804d9d90  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+double __cdecl fmod(double _X,double _Y)
+
+{
+  double dVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9d90. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  dVar1 = fmod(_X,_Y);
+  return dVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === log @ 1804d9da0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+double __cdecl log(double _X)
+
+{
+  double dVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9da0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  dVar1 = log(_X);
+  return dVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === pow @ 1804d9db0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+double __cdecl pow(double _X,double _Y)
+
+{
+  double dVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9db0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  dVar1 = pow(_X,_Y);
+  return dVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === sin @ 1804d9dc0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+double __cdecl sin(double _X)
+
+{
+  double dVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9dc0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  dVar1 = sin(_X);
+  return dVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === sqrt @ 1804d9dd0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+double __cdecl sqrt(double _X)
+
+{
+  double dVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9dd0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  dVar1 = sqrt(_X);
+  return dVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === strcmp @ 1804d9de0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+int __cdecl strcmp(char *_Str1,char *_Str2)
+
+{
+  int iVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9de0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  iVar1 = strcmp(_Str1,_Str2);
+  return iVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === strlen @ 1804d9df0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+size_t __cdecl strlen(char *_Str)
+
+{
+  size_t sVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9df0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  sVar1 = strlen(_Str);
+  return sVar1;
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release

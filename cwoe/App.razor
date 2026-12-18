@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 2026-10-23 naming: the hosted CWOE emulator client window reads
+         "CubeWorld Omega (Emulator)"; the local full-admin emulation dev
+         environment is "CWO+". -->
+    <title>@(WollayClient.Blazor.Cwoe.HostedUi ? "CubeWorld Omega (Emulator)" : "CWO+")</title>
+    <base href="/" />
+    <link rel="stylesheet" href="css/bootstrap6.min.css" />
+    <link rel="stylesheet" href="@WollayClient.Services.AssetVersion.Css()" />
+    <link rel="stylesheet" href="css/cwo-chat.css" />
+    <HeadOutlet />
+</head>
+<body>
+    @if (WollayClient.Blazor.Cwoe.UpdateOnly)
+    {
+        <StockCheckedGuest025 />
+    }
+    else if (HostedGuestClient025.Enabled)
+    {
+        <HostedGuestPanel025 />
+    }
+    else
+    {
+    <Router AppAssembly="typeof(App).Assembly">
+        <Found Context="routeData">
+            <RouteView RouteData="routeData" DefaultLayout="typeof(Layout.MainLayout)" />
+            <FocusOnNavigate RouteData="routeData" Selector="h1" />
+        </Found>
+        <NotFound>
+            <LayoutView Layout="typeof(Layout.MainLayout)">
+                <h1>404</h1>
+                <p>Nothing here.</p>
+            </LayoutView>
+        </NotFound>
+    </Router>
+    }
+    <script src="js/bootstrap6.bundle.min.js"></script>
+        @* cwo-chat.js (chitchatter/P2P) is superseded: the chat block now embeds the
+        native WS chat served by the CWOO overlay server at :5290/chat. *@
+    <script src="_framework/blazor.web.js" autostart="false"></script>
+    <script>
+        // Server restarts kill every live circuit: a tab left behind shows a
+        // frozen render forever. Reconnect a few times, then reload onto a
+        // fresh circuit automatically (max once a minute, no reload loops).
+        Blazor.start({
+            reconnectionOptions: { maxRetries: 5, retryIntervalMilliseconds: 1500 }
+        });
+        setInterval(function () {
+            try {
+                var failed = document.querySelector(
+                    '#components-reconnect-modal.components-reconnect-failed,' +
+                    '#components-reconnect-modal.components-reconnect-rejected');
+                if (!failed) return;
+                var now = Date.now();
+                var last = parseInt(sessionStorage.getItem('cwo-auto-reload') || '0', 10);
+                if (now - last < 60000) return;
+                sessionStorage.setItem('cwo-auto-reload', String(now));
+                location.reload();
+            } catch (e) { }
+        }, 2000);
+        // Ctrl+A inside a log pane selects only that pane's text (not the page).
+        document.addEventListener('keydown', function (e) {
+            try {
+                if (!e.ctrlKey || e.shiftKey || e.altKey || e.metaKey) return;
+                if ((e.key || '').toLowerCase() !== 'a') return;
+                var pane = e.target && e.target.closest ? e.target.closest('.wollay-log') : null;
+                if (!pane) return;
+                e.preventDefault();
+                var sel = window.getSelection();
+                sel.removeAllRanges();
+                sel.selectAllChildren(pane);
+            } catch (err) { }
+        });
+        // Follow-mode: a log pane sticks to the latest lines while it is at the
+        // bottom (including staying glued when new lines arrive). Scrolled up
+        // = frozen view, never yanked. Tracks the previous height because a
+        // render that appends lines moves the bottom away from under you.
+        var __prevH = [];
+        function __prevHeight(pre) {
+            for (var i = 0; i < __prevH.length; i++)
+                if (__prevH[i][0] === pre) return __prevH[i][1];
+            return 0;
+        }
+        function __setPrevHeight(pre, h) {
+            for (var i = 0; i < __prevH.length; i++)
+                if (__prevH[i][0] === pre) { __prevH[i][1] = h; return; }
+            __prevH.push([pre, h]);
+        }
+        setInterval(function () {
+            try {
+                document.querySelectorAll('.wollay-log').forEach(function (pre) {
+                    var h = pre.scrollHeight;
+                    var prev = __prevHeight(pre);
+                    var atBottom = h - pre.scrollTop - pre.clientHeight < 24;
+                    var wasBottom = prev > 0 && Math.abs(pre.scrollTop + pre.clientHeight - prev) < 48;
+                    if (atBottom || wasBottom) pre.scrollTop = pre.scrollHeight;
+                    __setPrevHeight(pre, pre.scrollHeight);
+                });
+            } catch (err) { }
+        }, 500);
+    </script>
+</body>
+</html>

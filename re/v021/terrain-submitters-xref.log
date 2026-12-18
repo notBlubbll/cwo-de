@@ -1,0 +1,106 @@
+INFO  Using log config file: jar:file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1621 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3873 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ScalarXref.java '9e28f0' '10087ed0' '101cb0d0' '101cb0b0' '443a90' '443a8c'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\ScalarXref.java (HeadlessAnalyzer)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_180147080 @ 180147080 | 1801471b6 | LEA RCX,[RAX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 10087ed0 | FUN_180147080 @ 180147080 | 1801495be | MOV dword ptr [RDI + 0x10087ed0],0x0 (GhidraScript)  
+INFO  ScalarXref.java> ### 101cb0b0 | FUN_180147080 @ 180147080 | 18014c248 | LEA RAX,[RDI + 0x101cb0b0] (GhidraScript)  
+INFO  ScalarXref.java> ### 101cb0d0 | FUN_180147080 @ 180147080 | 18014c256 | LEA RAX,[RDI + 0x101cb0d0] (GhidraScript)  
+INFO  ScalarXref.java> ### 101cb0b0 | FUN_180147080 @ 180147080 | 18014c280 | VMOVUPD ymmword ptr [RDI + 0x101cb0b0],YMM0 (GhidraScript)  
+INFO  ScalarXref.java> ### 101cb0d0 | FUN_180147080 @ 180147080 | 18014c288 | VMOVUPD ymmword ptr [RDI + 0x101cb0d0],YMM0 (GhidraScript)  
+INFO  ScalarXref.java> ### 10087ed0 | Unwind@18014e860 @ 18014e860 | 18014e8e3 | CMP dword ptr [RAX + 0x10087ed0],0x0 (GhidraScript)  
+INFO  ScalarXref.java> ### 10087ed0 | FUN_18014fdd0 @ 18014fdd0 | 18014fdf2 | CMP dword ptr [RCX + 0x10087ed0],0x0 (GhidraScript)  
+INFO  ScalarXref.java> ### 10087ed0 | FUN_18014fdd0 @ 18014fdd0 | 18014fe00 | CMP dword ptr [RSI + 0x10087ed0],EAX (GhidraScript)  
+INFO  ScalarXref.java> ### 10087ed0 | FUN_18014fdd0 @ 18014fdd0 | 18014fea1 | MOV EDI,dword ptr [RSI + 0x10087ed0] (GhidraScript)  
+INFO  ScalarXref.java> ### 10087ed0 | FUN_18014fdd0 @ 18014fdd0 | 18014fee8 | MOV dword ptr [RSI + 0x10087ed0],0x0 (GhidraScript)  
+INFO  ScalarXref.java> ### 443a8c | FUN_18014fdd0 @ 18014fdd0 | 1801505af | MOV EDX,dword ptr [RSI + 0x443a8c] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_18014fdd0 @ 18014fdd0 | 180150666 | ADD RSI,0x9e28f0 (GhidraScript)  
+INFO  ScalarXref.java> ### 101cb0d0 | FUN_180150770 @ 180150770 | 18015078d | CMP qword ptr [RCX + 0x101cb0d0],0x0 (GhidraScript)  
+INFO  ScalarXref.java> ### 101cb0d0 | FUN_180150770 @ 180150770 | 1801507c2 | MOV RSI,qword ptr [RSI + 0x101cb0d0] (GhidraScript)  
+INFO  ScalarXref.java> ### 101cb0b0 | FUN_180150770 @ 180150770 | 180150879 | MOV RDX,qword ptr [RSI + 0x101cb0b0] (GhidraScript)  
+INFO  ScalarXref.java> ### 101cb0d0 | FUN_180150770 @ 180150770 | 1801508e7 | MOV RBX,qword ptr [RSI + 0x101cb0d0] (GhidraScript)  
+INFO  ScalarXref.java> ### 101cb0b0 | FUN_180150770 @ 180150770 | 1801509cc | LEA R12,[RSI + 0x101cb0b0] (GhidraScript)  
+INFO  ScalarXref.java> ### 101cb0b0 | FUN_180150770 @ 180150770 | 180150a11 | MOV RCX,qword ptr [RSI + 0x101cb0b0] (GhidraScript)  
+INFO  ScalarXref.java> ### 10087ed0 | FUN_180151a10 @ 180151a10 | 180151ab1 | MOV EDI,dword ptr [RSI + 0x10087ed0] (GhidraScript)  
+INFO  ScalarXref.java> ### 10087ed0 | FUN_180151a10 @ 180151a10 | 180151af6 | MOV dword ptr [RSI + 0x10087ed0],0x0 (GhidraScript)  
+INFO  ScalarXref.java> ### 101cb0d0 | FUN_180151a10 @ 180151a10 | 180151dfb | MOV RDI,qword ptr [RSI + 0x101cb0d0] (GhidraScript)  
+INFO  ScalarXref.java> ### 101cb0b0 | FUN_180151a10 @ 180151a10 | 180151e1c | MOV RCX,qword ptr [RSI + 0x101cb0b0] (GhidraScript)  
+INFO  ScalarXref.java> ### 101cb0b0 | FUN_180151a10 @ 180151a10 | 180151e57 | LEA RDI,[RSI + 0x101cb0b0] (GhidraScript)  
+INFO  ScalarXref.java> ### 10087ed0 | FUN_180151a10 @ 180151a10 | 1801524ad | CMP dword ptr [RSI + 0x10087ed0],0x0 (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_180151a10 @ 180151a10 | 1801525c2 | LEA RDI,[RSI + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 10087ed0 | FUN_180152b60 @ 180152b60 | 180153050 | CMP dword ptr [RSI + 0x10087ed0],0x0 (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_1801597a0 @ 1801597a0 | 1801597d5 | LEA RAX,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_18015b840 @ 18015b840 | 18015b918 | LEA RAX,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 101cb0b0 | FUN_18016ab30 @ 18016ab30 | 18016ad92 | LEA R12,[RSI + 0x101cb0b0] (GhidraScript)  
+INFO  ScalarXref.java> ### 101cb0b0 | FUN_18016ab30 @ 18016ab30 | 18016adc8 | MOV RCX,qword ptr [RSI + 0x101cb0b0] (GhidraScript)  
+INFO  ScalarXref.java> ### 101cb0d0 | FUN_18016ab30 @ 18016ab30 | 18016b10d | MOV RBX,qword ptr [RSI + 0x101cb0d0] (GhidraScript)  
+INFO  ScalarXref.java> ### 101cb0d0 | FUN_18016ab30 @ 18016ab30 | 18016b118 | MOV qword ptr [RSI + 0x101cb0d0],RAX (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_18016c320 @ 18016c320 | 18016d515 | LEA R8,[RSI + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 443a90 | FUN_18016c320 @ 18016c320 | 18016d51c | MOV EAX,dword ptr [RSI + 0x443a90] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_180185bf0 @ 180185bf0 | 180186273 | LEA R13,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_180186fe0 @ 180186fe0 | 180187b0d | LEA R12,[RSI + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_18018c320 @ 18018c320 | 18018c531 | LEA RAX,[R14 + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_1802539a0 @ 1802539a0 | 180253b1a | LEA R9,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_180257240 @ 180257240 | 18025753e | LEA R9,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_180263cf0 @ 180263cf0 | 180263e85 | LEA R9,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_180272110 @ 180272110 | 18027271a | LEA R9,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_18028c900 @ 18028c900 | 18028ccb5 | LEA R9,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_1802980d0 @ 1802980d0 | 1802981a3 | LEA R9,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_180298e50 @ 180298e50 | 180298f07 | LEA R9,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_180299090 @ 180299090 | 180299153 | LEA R9,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_180299530 @ 180299530 | 180299a6e | LEA R9,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_180299530 @ 180299530 | 180299aaf | LEA R9,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_18029df50 @ 18029df50 | 18029e0fa | LEA R9,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_1802a0a40 @ 1802a0a40 | 1802a0b1e | LEA R9,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_1802a42a0 @ 1802a42a0 | 1802a44ba | LEA R9,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_1802b9df0 @ 1802b9df0 | 1802b9ec3 | LEA R9,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_1802b9df0 @ 1802b9df0 | 1802ba12d | LEA R9,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_1802b9df0 @ 1802b9df0 | 1802ba162 | LEA R9,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_1802b9df0 @ 1802b9df0 | 1802ba1b9 | LEA R9,[R8 + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_1802e1040 @ 1802e1040 | 1802e1205 | LEA R9,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_1802e7b30 @ 1802e7b30 | 1802e7e76 | LEA R9,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### 9e28f0 | FUN_1802e87b0 @ 1802e87b0 | 1802e8921 | LEA R9,[RCX + 0x9e28f0] (GhidraScript)  
+INFO  ScalarXref.java> ### total hits: 58 (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  

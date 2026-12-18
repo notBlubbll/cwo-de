@@ -1,0 +1,78 @@
+INFO  Using log config file: jar:file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1421 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3544 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RefsTo.java '180523b78' '1805270f9' '18052710b' '18051f9a5' '18051f9ba' '18051f8b3' '18052171d' '180521faf' '18051fc7' '18051f734'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\RefsTo.java (HeadlessAnalyzer)  
+INFO  RefsTo.java> ### refs to 180523b78 (GhidraScript)  
+INFO  RefsTo.java>     1804f7310 DATA (GhidraScript)  
+INFO  RefsTo.java>     1804fe748 DATA (GhidraScript)  
+INFO  RefsTo.java> ### refs to 1805270f9 (GhidraScript)  
+INFO  RefsTo.java>     1804f7308 DATA (GhidraScript)  
+INFO  RefsTo.java>     1804fe738 DATA (GhidraScript)  
+INFO  RefsTo.java> ### refs to 18052710b (GhidraScript)  
+INFO  RefsTo.java>     1804f7300 DATA (GhidraScript)  
+INFO  RefsTo.java>     1804fe728 DATA (GhidraScript)  
+INFO  RefsTo.java> ### refs to 18051f9a5 (GhidraScript)  
+INFO  RefsTo.java>     1801d3936 DATA in FUN_1801d2f40 @ 1801d2f40 (GhidraScript)  
+INFO  RefsTo.java>     1801d393d DATA in FUN_1801d2f40 @ 1801d2f40 (GhidraScript)  
+INFO  RefsTo.java> ### refs to 18051f9ba (GhidraScript)  
+INFO  RefsTo.java>     1804f8a60 DATA (GhidraScript)  
+INFO  RefsTo.java> ### refs to 18051f8b3 (GhidraScript)  
+INFO  RefsTo.java>     1804f8a68 DATA (GhidraScript)  
+INFO  RefsTo.java> ### refs to 18052171d (GhidraScript)  
+INFO  RefsTo.java>     1804f8a70 DATA (GhidraScript)  
+INFO  RefsTo.java> ### refs to 180521faf (GhidraScript)  
+INFO  RefsTo.java>     1801d3911 DATA in FUN_1801d2f40 @ 1801d2f40 (GhidraScript)  
+INFO  RefsTo.java>     1801d3918 DATA in FUN_1801d2f40 @ 1801d2f40 (GhidraScript)  
+INFO  RefsTo.java> ### refs to 18051fc7 (GhidraScript)  
+INFO  RefsTo.java> ### refs to 18051f734 (GhidraScript)  
+INFO  RefsTo.java>     1804f8a38 DATA (GhidraScript)  
+INFO  REPORT: Execute script: DecompTargets.java '-timeout' '600' '180396c2b'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\DecompTargets.java (HeadlessAnalyzer)  
+INFO  DecompTargets.java> bad address -timeout: ghidra.program.model.address.AddressFormatException: -timeout contains invalid address hex offset (GhidraScript)  
+INFO  DecompTargets.java> === no function at 00000600 (analysis may have been cut short) === (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1803942f0 @ 1803942f0  (size 60338) === (GhidraScript)  
+INFO  DecompTargets.java> decompile failed: Exception while decompiling 1803942f0: process: timeout
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  

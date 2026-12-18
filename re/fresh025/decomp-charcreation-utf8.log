@@ -1,0 +1,1127 @@
+﻿INFO  Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences (Preferences)  
+INFO  Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (7771 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (16752 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 58 extension points (18 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\cwo025 (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\cwo025 (HeadlessProject)  
+INFO  Removed old presave file: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\cwo025.rep\idata\00\~00000000.db\tmp9739201608333777978.ps (LocalBufferFile)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\ghidra_scripts\DecompTargets.java (HeadlessAnalyzer)  
+INFO  DecompTargets.java> === FUN_1802a89e0 @ 1802a89e0  (size 7156) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: Removing unreachable block (ram,0x0001802a93dc) */
+/* WARNING: Removing unreachable block (ram,0x0001802a93eb) */
+/* WARNING: Removing unreachable block (ram,0x0001802a93fe) */
+/* WARNING: Removing unreachable block (ram,0x0001802a9411) */
+/* WARNING: Removing unreachable block (ram,0x0001802a941e) */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_1802a89e0(longlong param_1,uint param_2,char param_3,int param_4,int param_5,int param_6)
+
+{
+  longlong lVar1;
+  undefined1 auVar2 [16];
+  undefined1 auVar3 [16];
+  undefined1 auVar4 [16];
+  undefined1 auVar5 [16];
+  char cVar6;
+  uint uVar7;
+  undefined4 uVar8;
+  basic_ostream<char,struct_std::char_traits<char>_> *this;
+  size_t sVar9;
+  ulonglong uVar10;
+  ulonglong uVar11;
+  undefined4 uVar12;
+  byte bVar13;
+  size_t sVar14;
+  longlong lVar15;
+  int iVar16;
+  int iVar17;
+  int iVar18;
+  char *pcVar19;
+  char cVar20;
+  ulonglong uVar21;
+  undefined1 auVar22 [16];
+  undefined1 auVar23 [32];
+  undefined1 auVar24 [32];
+  undefined1 auVar25 [32];
+  undefined1 auVar26 [64];
+  undefined1 auVar27 [64];
+  undefined1 auVar28 [64];
+  undefined1 auVar29 [32];
+  undefined1 auVar30 [32];
+  undefined1 auVar31 [32];
+  undefined1 auVar32 [32];
+  undefined1 auVar33 [32];
+  undefined1 auVar34 [32];
+  undefined1 auVar35 [32];
+  undefined1 auVar36 [32];
+  undefined1 auVar37 [32];
+  undefined1 auVar38 [32];
+  undefined1 auVar39 [32];
+  undefined1 auVar40 [32];
+  undefined1 auVar41 [16];
+  undefined1 auVar42 [16];
+  undefined1 auVar44 [16];
+  undefined1 auVar45 [64];
+  undefined1 auVar46 [64];
+  undefined1 *puVar47;
+  undefined8 uVar48;
+  undefined1 local_118 [3];
+  byte abStack_115 [5];
+  undefined1 auStack_110 [24];
+  ulonglong local_f8;
+  char local_e1;
+  ulonglong local_e0;
+  undefined4 local_d8;
+  int local_d4;
+  longlong local_d0;
+  undefined1 auVar43 [64];
+  
+  if ((((param_2 == *(uint *)(param_1 + 0xc8248)) && (param_3 == *(char *)(param_1 + 0xc824c))) &&
+      (param_4 == *(int *)(param_1 + 0xc8250))) &&
+     ((param_5 == *(int *)(param_1 + 0xc8254) && (param_6 == *(int *)(param_1 + 0xc8258))))) {
+    return;
+  }
+  *(uint *)(param_1 + 0xc8248) = param_2;
+  *(char *)(param_1 + 0xc824c) = param_3;
+  *(int *)(param_1 + 0xc8250) = param_4;
+  *(int *)(param_1 + 0xc8254) = param_5;
+  *(int *)(param_1 + 0xc8258) = param_6;
+  local_e1 = param_3;
+  local_d4 = param_4;
+  this = (basic_ostream<char,struct_std::char_traits<char>_> *)
+         FUN_1800a4660(cout_exref,"updating character_creation_widget");
+  cVar6 = std::basic_ios<char,struct_std::char_traits<char>_>::widen
+                    ((basic_ios<char,struct_std::char_traits<char>_> *)
+                     (this + *(int *)(*(longlong *)this + 4)),'\n');
+  std::basic_ostream<char,struct_std::char_traits<char>_>::put(this,cVar6);
+  std::basic_ostream<char,struct_std::char_traits<char>_>::flush(this);
+  lVar1 = param_1 + 0x70;
+  uVar7 = *(int *)(param_1 + 0x78) * *(int *)(param_1 + 0x74) * *(int *)(param_1 + 0x7c);
+  if (0 < (int)uVar7) {
+    memset((void *)(param_1 + 0x80),0,(ulonglong)uVar7 * 3);
+  }
+  memset((void *)(param_1 + 0x60080),0,0x4000);
+  auVar22._4_4_ = DAT_180512e30;
+  auVar22._0_4_ = DAT_180512e30;
+  auVar22._8_4_ = DAT_180512e30;
+  auVar22._12_4_ = DAT_180512e30;
+  _local_118 = vmovlps_avx(auVar22);
+  auStack_110._0_4_ = 0x42fe0000;
+  puVar47 = local_118;
+  FUN_180357dd0(param_1,0,0,0,*(undefined4 *)(param_1 + 0xc8240),*(undefined4 *)(param_1 + 0xc8244),
+                local_118);
+  auVar41._4_4_ = DAT_1804fef74;
+  auVar41._0_4_ = DAT_1804fef74;
+  auVar41._8_4_ = DAT_1804fef74;
+  auVar41._12_4_ = DAT_1804fef74;
+  auVar43 = ZEXT1664(auVar41);
+  _local_118 = vmovlps_avx(auVar41);
+  auStack_110._0_4_ = 0x437f0000;
+  uVar48 = CONCAT44((int)((ulonglong)puVar47 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x52,lVar1,5,5,2,uVar48,local_118);
+  auVar41 = (undefined1  [16])0x0;
+  auVar22 = vpcmpeqd_avx((undefined1  [16])0x0,_DAT_1805dc5dc);
+  iVar17 = DAT_1805dc734 + 5;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) != (undefined1  [16])0x0 ||
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) != (undefined1  [16])0x0) ||
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) != (undefined1  [16])0x0) || auVar22[0xf] < '\0') {
+    iVar17 = 5;
+  }
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x41,lVar1,iVar17,5,2,uVar48,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar16 = 0;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+    iVar16 = DAT_1805dc6f0;
+  }
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x43,lVar1,iVar16 + iVar17,5,2,uVar48,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar18 = 0;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+    iVar18 = DAT_1805dc6f8;
+  }
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x45,lVar1,iVar18 + iVar16 + iVar17,5,2,uVar48,local_118);
+  auVar45 = ZEXT864(DAT_180512b00);
+  local_e0 = DAT_180512b00;
+  local_d8 = 0x437f0000;
+  if (param_2 < 0x10) {
+    pcVar19 = (&PTR_DAT_180517870)[param_2];
+  }
+  else {
+    pcVar19 = "unknown";
+  }
+  auVar22 = _DAT_1805dc5dc;
+  local_d0 = param_1;
+  sVar9 = strlen(pcVar19);
+  uVar8 = (undefined4)((ulonglong)uVar48 >> 0x20);
+  auVar44 = auVar45._0_16_;
+  auVar42 = auVar43._0_16_;
+  _local_118 = ZEXT816(0);
+  _local_118 = ZEXT1632(_local_118);
+  auVar29 = _local_118;
+  auStack_110 = ZEXT824(0);
+  local_f8 = 0;
+  if (sVar9 != 0) {
+    auVar22 = vpcmpeqd_avx(auVar22,auVar41);
+    uVar12 = vmovmskps_avx(auVar22);
+    bVar13 = (byte)uVar12 ^ 0xf;
+    sVar14 = 0;
+    _local_118 = auVar29;
+    do {
+      uVar11 = local_f8;
+      if (local_f8 + 1 < 0x20) {
+        cVar6 = pcVar19[sVar14];
+        cVar20 = cVar6 + -0x20;
+        if (0x19 < (byte)(cVar6 + 0x9fU)) {
+          cVar20 = cVar6;
+        }
+        local_f8 = local_f8 + 1;
+        local_118[uVar11] = cVar20;
+        local_118[uVar11 + 1] = 0;
+      }
+      uVar11 = local_f8;
+      sVar14 = sVar14 + 1;
+    } while (sVar9 != sVar14);
+    if (local_f8 != 0) {
+      iVar17 = 0x50;
+      if ((byte)((((byte)uVar12 ^ 0xf) & 2) >> 1 & bVar13 >> 2 & bVar13 >> 3 & bVar13) != 0) {
+        if (local_f8 < 8) {
+          uVar10 = 0;
+          uVar7 = 0;
+LAB_1802a912c:
+          do {
+            uVar7 = uVar7 + *(int *)(&DAT_1805dc5ec + (ulonglong)(byte)local_118[uVar10] * 4);
+            uVar10 = uVar10 + 1;
+LAB_1802a913c:
+          } while (local_f8 != uVar10);
+        }
+        else {
+          if (local_f8 < 0x20) {
+            uVar7 = 0;
+            uVar21 = 0;
+LAB_1802a905c:
+            uVar10 = local_f8 & 0xfffffffffffffff8;
+            auVar46 = ZEXT464(uVar7);
+            do {
+              auVar22 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                     (ulonglong)abStack_115[uVar21 + 1] * 4)),
+                                    *(undefined4 *)
+                                     (&DAT_1805dc5ec + (ulonglong)abStack_115[uVar21 + 2] * 4),1);
+              auVar22 = vpinsrd_avx(auVar22,*(undefined4 *)
+                                             (&DAT_1805dc5ec +
+                                             (ulonglong)abStack_115[uVar21 + 3] * 4),2);
+              auVar22 = vpinsrd_avx(auVar22,*(undefined4 *)
+                                             (&DAT_1805dc5ec +
+                                             (ulonglong)abStack_115[uVar21 + 4] * 4),3);
+              auVar41 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                     (ulonglong)(byte)local_118[uVar21] * 4)),
+                                    *(undefined4 *)
+                                     (&DAT_1805dc5ec + (ulonglong)(byte)local_118[uVar21 + 1] * 4),1
+                                   );
+              auVar41 = vpinsrd_avx(auVar41,*(undefined4 *)
+                                             (&DAT_1805dc5ec +
+                                             (ulonglong)(byte)local_118[uVar21 + 2] * 4),2);
+              auVar41 = vpinsrd_avx(auVar41,*(undefined4 *)
+                                             (&DAT_1805dc5ec + (ulonglong)abStack_115[uVar21] * 4),3
+                                   );
+              auVar23._0_16_ = ZEXT116(0) * auVar22 + ZEXT116(1) * auVar41;
+              auVar23._16_16_ = ZEXT116(1) * auVar22;
+              auVar29 = vpaddd_avx2(auVar23,auVar46._0_32_);
+              auVar46 = ZEXT3264(auVar29);
+              uVar21 = uVar21 + 8;
+            } while (uVar10 != uVar21);
+            auVar22 = vpaddd_avx(auVar29._0_16_,auVar29._16_16_);
+            auVar41 = vpshufd_avx(auVar22,0xee);
+            auVar22 = vpaddd_avx(auVar22,auVar41);
+            auVar41 = vpshufd_avx(auVar22,0x55);
+            auVar22 = vpaddd_avx(auVar22,auVar41);
+            uVar7 = auVar22._0_4_;
+            goto LAB_1802a913c;
+          }
+          uVar10 = local_f8 & 0xffffffffffffffe0;
+          auVar46 = ZEXT1664((undefined1  [16])0x0);
+          uVar21 = 0;
+          auVar26 = ZEXT1664((undefined1  [16])0x0);
+          auVar28 = ZEXT1664((undefined1  [16])0x0);
+          auVar27 = ZEXT1664((undefined1  [16])0x0);
+          do {
+            auVar22 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                   (ulonglong)abStack_115[uVar21 + 1] * 4)),
+                                  *(undefined4 *)
+                                   (&DAT_1805dc5ec + (ulonglong)abStack_115[uVar21 + 2] * 4),1);
+            auVar22 = vpinsrd_avx(auVar22,*(undefined4 *)
+                                           (&DAT_1805dc5ec + (ulonglong)abStack_115[uVar21 + 3] * 4)
+                                  ,2);
+            auVar22 = vpinsrd_avx(auVar22,*(undefined4 *)
+                                           (&DAT_1805dc5ec + (ulonglong)abStack_115[uVar21 + 4] * 4)
+                                  ,3);
+            auVar41 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                   (ulonglong)(byte)local_118[uVar21] * 4)),
+                                  *(undefined4 *)
+                                   (&DAT_1805dc5ec + (ulonglong)(byte)local_118[uVar21 + 1] * 4),1);
+            auVar41 = vpinsrd_avx(auVar41,*(undefined4 *)
+                                           (&DAT_1805dc5ec +
+                                           (ulonglong)(byte)local_118[uVar21 + 2] * 4),2);
+            auVar41 = vpinsrd_avx(auVar41,*(undefined4 *)
+                                           (&DAT_1805dc5ec + (ulonglong)abStack_115[uVar21] * 4),3);
+            auVar42 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                   (ulonglong)(byte)auStack_110[uVar21 + 4] * 4)),
+                                  *(undefined4 *)
+                                   (&DAT_1805dc5ec + (ulonglong)(byte)auStack_110[uVar21 + 5] * 4),1
+                                 );
+            auVar42 = vpinsrd_avx(auVar42,*(undefined4 *)
+                                           (&DAT_1805dc5ec +
+                                           (ulonglong)(byte)auStack_110[uVar21 + 6] * 4),2);
+            auVar42 = vpinsrd_avx(auVar42,*(undefined4 *)
+                                           (&DAT_1805dc5ec +
+                                           (ulonglong)(byte)auStack_110[uVar21 + 7] * 4),3);
+            auVar44 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                   (ulonglong)(byte)auStack_110[uVar21] * 4)),
+                                  *(undefined4 *)
+                                   (&DAT_1805dc5ec + (ulonglong)(byte)auStack_110[uVar21 + 1] * 4),1
+                                 );
+            auVar44 = vpinsrd_avx(auVar44,*(undefined4 *)
+                                           (&DAT_1805dc5ec +
+                                           (ulonglong)(byte)auStack_110[uVar21 + 2] * 4),2);
+            auVar44 = vpinsrd_avx(auVar44,*(undefined4 *)
+                                           (&DAT_1805dc5ec +
+                                           (ulonglong)(byte)auStack_110[uVar21 + 3] * 4),3);
+            auVar2 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                  (ulonglong)(byte)auStack_110[uVar21 + 0xc] * 4)),
+                                 *(undefined4 *)
+                                  (&DAT_1805dc5ec + (ulonglong)(byte)auStack_110[uVar21 + 0xd] * 4),
+                                 1);
+            auVar2 = vpinsrd_avx(auVar2,*(undefined4 *)
+                                         (&DAT_1805dc5ec +
+                                         (ulonglong)(byte)auStack_110[uVar21 + 0xe] * 4),2);
+            auVar2 = vpinsrd_avx(auVar2,*(undefined4 *)
+                                         (&DAT_1805dc5ec +
+                                         (ulonglong)(byte)auStack_110[uVar21 + 0xf] * 4),3);
+            auVar3 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                  (ulonglong)(byte)auStack_110[uVar21 + 8] * 4)),
+                                 *(undefined4 *)
+                                  (&DAT_1805dc5ec + (ulonglong)(byte)auStack_110[uVar21 + 9] * 4),1)
+            ;
+            auVar3 = vpinsrd_avx(auVar3,*(undefined4 *)
+                                         (&DAT_1805dc5ec +
+                                         (ulonglong)(byte)auStack_110[uVar21 + 10] * 4),2);
+            auVar3 = vpinsrd_avx(auVar3,*(undefined4 *)
+                                         (&DAT_1805dc5ec +
+                                         (ulonglong)(byte)auStack_110[uVar21 + 0xb] * 4),3);
+            auVar4 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                  (ulonglong)(byte)auStack_110[uVar21 + 0x14] * 4)),
+                                 *(undefined4 *)
+                                  (&DAT_1805dc5ec + (ulonglong)(byte)auStack_110[uVar21 + 0x15] * 4)
+                                 ,1);
+            auVar4 = vpinsrd_avx(auVar4,*(undefined4 *)
+                                         (&DAT_1805dc5ec +
+                                         (ulonglong)(byte)auStack_110[uVar21 + 0x16] * 4),2);
+            auVar4 = vpinsrd_avx(auVar4,*(undefined4 *)
+                                         (&DAT_1805dc5ec +
+                                         (ulonglong)(byte)auStack_110[uVar21 + 0x17] * 4),3);
+            auVar5 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                  (ulonglong)(byte)auStack_110[uVar21 + 0x10] * 4)),
+                                 *(undefined4 *)
+                                  (&DAT_1805dc5ec + (ulonglong)(byte)auStack_110[uVar21 + 0x11] * 4)
+                                 ,1);
+            auVar5 = vpinsrd_avx(auVar5,*(undefined4 *)
+                                         (&DAT_1805dc5ec +
+                                         (ulonglong)(byte)auStack_110[uVar21 + 0x12] * 4),2);
+            auVar5 = vpinsrd_avx(auVar5,*(undefined4 *)
+                                         (&DAT_1805dc5ec +
+                                         (ulonglong)(byte)auStack_110[uVar21 + 0x13] * 4),3);
+            auVar29._0_16_ = ZEXT116(0) * auVar22 + ZEXT116(1) * auVar41;
+            auVar29._16_16_ = ZEXT116(1) * auVar22;
+            auVar29 = vpaddd_avx2(auVar29,auVar46._0_32_);
+            auVar46 = ZEXT3264(auVar29);
+            auVar30._0_16_ = ZEXT116(0) * auVar42 + ZEXT116(1) * auVar44;
+            auVar30._16_16_ = ZEXT116(1) * auVar42;
+            auVar30 = vpaddd_avx2(auVar30,auVar26._0_32_);
+            auVar26 = ZEXT3264(auVar30);
+            auVar31._0_16_ = ZEXT116(0) * auVar2 + ZEXT116(1) * auVar3;
+            auVar31._16_16_ = ZEXT116(1) * auVar2;
+            auVar31 = vpaddd_avx2(auVar31,auVar28._0_32_);
+            auVar28 = ZEXT3264(auVar31);
+            auVar32._0_16_ = ZEXT116(0) * auVar4 + ZEXT116(1) * auVar5;
+            auVar32._16_16_ = ZEXT116(1) * auVar4;
+            auVar32 = vpaddd_avx2(auVar32,auVar27._0_32_);
+            auVar27 = ZEXT3264(auVar32);
+            uVar21 = uVar21 + 0x20;
+          } while (uVar10 != uVar21);
+          auVar29 = vpaddd_avx2(auVar30,auVar29);
+          auVar29 = vpaddd_avx2(auVar31,auVar29);
+          auVar29 = vpaddd_avx2(auVar32,auVar29);
+          auVar22 = vpaddd_avx(auVar29._0_16_,auVar29._16_16_);
+          auVar41 = vpshufd_avx(auVar22,0xee);
+          auVar22 = vpaddd_avx(auVar22,auVar41);
+          auVar41 = vpshufd_avx(auVar22,0x55);
+          auVar22 = vpaddd_avx(auVar22,auVar41);
+          uVar7 = auVar22._0_4_;
+          if (local_f8 != uVar10) {
+            uVar21 = uVar10;
+            if ((local_f8 & 0x18) != 0) goto LAB_1802a905c;
+            goto LAB_1802a912c;
+          }
+        }
+        iVar17 = 0x50 - ((int)((uVar7 - ((int)(uVar7 + 1) >> 0x1f)) + 1) >> 1);
+      }
+      uVar21 = 0;
+      auVar46 = ZEXT1664((undefined1  [16])0x0);
+      do {
+        bVar13 = local_118[uVar21];
+        uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+        auVar43 = ZEXT1664(auVar43._0_16_);
+        auVar45 = ZEXT1664(auVar45._0_16_);
+        auVar46 = ZEXT1664(auVar46._0_16_);
+        FUN_1801f4570(&DAT_18059c5dc,(ulonglong)bVar13,lVar1,iVar17,5,2,uVar48,&local_e0);
+        uVar8 = (undefined4)((ulonglong)uVar48 >> 0x20);
+        auVar44 = auVar45._0_16_;
+        auVar42 = auVar43._0_16_;
+        auVar22 = vpcmpeqd_avx(auVar46._0_16_,_DAT_1805dc5dc);
+        iVar16 = 0;
+        if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+             (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+            (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]
+           ) {
+          iVar16 = *(int *)(&DAT_1805dc5ec + (ulonglong)bVar13 * 4);
+        }
+        iVar17 = iVar17 + iVar16;
+        uVar21 = uVar21 + 1;
+      } while (uVar11 != uVar21);
+    }
+  }
+  _local_118 = vmovlps_avx(auVar42);
+  auStack_110._0_4_ = 0x437f0000;
+  uVar48 = CONCAT44(uVar8,3);
+  auVar43 = ZEXT1664(auVar42);
+  auVar45 = ZEXT1664(auVar44);
+  FUN_1801f4570(&DAT_18059c5dc,0x47,lVar1,5,0x14,2,uVar48,local_118);
+  auVar41 = (undefined1  [16])0x0;
+  auVar22 = vpcmpeqd_avx((undefined1  [16])0x0,_DAT_1805dc5dc);
+  iVar17 = DAT_1805dc708 + 5;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) != (undefined1  [16])0x0 ||
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) != (undefined1  [16])0x0) ||
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) != (undefined1  [16])0x0) || auVar22[0xf] < '\0') {
+    iVar17 = 5;
+  }
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x45,lVar1,iVar17,0x14,2,uVar48,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar16 = 0;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+    iVar16 = DAT_1805dc700;
+  }
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x4e,lVar1,iVar16 + iVar17,0x14,2,uVar48,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar18 = 0;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+    iVar18 = DAT_1805dc724;
+  }
+  iVar18 = iVar18 + iVar16 + iVar17;
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x44,lVar1,iVar18,0x14,2,uVar48,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar17 = 0;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+    iVar17 = DAT_1805dc6fc;
+  }
+  iVar17 = iVar17 + iVar18;
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x45,lVar1,iVar17,0x14,2,uVar48,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar16 = 0;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+    iVar16 = DAT_1805dc700;
+  }
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x52,lVar1,iVar16 + iVar17,0x14,2,uVar48,local_118);
+  uVar8 = (undefined4)((ulonglong)uVar48 >> 0x20);
+  uVar11 = auVar45._0_8_;
+  auVar22 = auVar43._0_16_;
+  local_e0 = uVar11;
+  local_d8 = 0x437f0000;
+  param_2 = param_2 - 1;
+  auVar46 = ZEXT1664((undefined1  [16])0x0);
+  local_118[0] = 0x4d;
+  if ((param_2 & 0xfffffff1) == 0) {
+    local_118[0] = 0x46;
+  }
+  local_f8 = 1;
+  stack0xfffffffffffffeea = auVar46._2_30_;
+  local_118[1] = 0;
+  local_f8 = 2;
+  local_f8 = 3;
+                    /* WARNING: Ignoring partial resolution of indirect */
+  local_118[2] = (param_2 & 0xfffffff1) == 0 | 0x4c;
+                    /* WARNING: Ignoring partial resolution of indirect */
+  abStack_115[0] = 0;
+  local_f8 = 4;
+  if ((param_2 & 0xfffffff1) == 0) {
+    local_f8 = 5;
+    local_f8 = 6;
+  }
+  uVar21 = local_f8;
+  if (local_f8 != 0) {
+    auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+    uVar8 = vmovmskps_avx(auVar22);
+    bVar13 = (byte)uVar8 ^ 0xf;
+    iVar17 = 0x50;
+    if ((byte)((((byte)uVar8 ^ 0xf) & 2) >> 1 & bVar13 >> 2 & bVar13 >> 3 & bVar13) != 0) {
+      if (local_f8 < 8) {
+        uVar11 = 0;
+        iVar17 = 0;
+LAB_1802a993c:
+        do {
+          iVar17 = iVar17 + *(int *)(&DAT_1805dc5ec + (ulonglong)(byte)local_118[uVar11] * 4);
+          uVar11 = uVar11 + 1;
+LAB_1802a994c:
+        } while (local_f8 != uVar11);
+      }
+      else {
+        if (local_f8 < 0x20) {
+          lVar15 = 0;
+          uVar11 = 0;
+          auVar46 = ZEXT464(0);
+          do {
+            auVar22 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                   (ulonglong)abStack_115[lVar15 + 1] * 4)),
+                                  *(undefined4 *)
+                                   (&DAT_1805dc5ec + (ulonglong)abStack_115[lVar15 + 2] * 4),1);
+            auVar22 = vpinsrd_avx(auVar22,*(undefined4 *)
+                                           (&DAT_1805dc5ec + (ulonglong)abStack_115[lVar15 + 3] * 4)
+                                  ,2);
+            auVar22 = vpinsrd_avx(auVar22,*(undefined4 *)
+                                           (&DAT_1805dc5ec + (ulonglong)abStack_115[lVar15 + 4] * 4)
+                                  ,3);
+            auVar41 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                   (ulonglong)(byte)local_118[lVar15] * 4)),
+                                  *(undefined4 *)
+                                   (&DAT_1805dc5ec + (ulonglong)(byte)local_118[lVar15 + 1] * 4),1);
+            auVar41 = vpinsrd_avx(auVar41,*(undefined4 *)
+                                           (&DAT_1805dc5ec +
+                                           (ulonglong)(byte)local_118[lVar15 + 2] * 4),2);
+            auVar41 = vpinsrd_avx(auVar41,*(undefined4 *)
+                                           (&DAT_1805dc5ec + (ulonglong)abStack_115[lVar15] * 4),3);
+            auVar24._0_16_ = ZEXT116(0) * auVar22 + ZEXT116(1) * auVar41;
+            auVar24._16_16_ = ZEXT116(1) * auVar22;
+            auVar29 = vpaddd_avx2(auVar24,auVar46._0_32_);
+            auVar46 = ZEXT3264(auVar29);
+            lVar15 = lVar15 + 8;
+          } while (lVar15 != 0);
+          auVar22 = vpaddd_avx(auVar29._0_16_,auVar29._16_16_);
+          auVar41 = vpshufd_avx(auVar22,0xee);
+          auVar22 = vpaddd_avx(auVar22,auVar41);
+          auVar41 = vpshufd_avx(auVar22,0x55);
+          auVar22 = vpaddd_avx(auVar22,auVar41);
+          iVar17 = auVar22._0_4_;
+          goto LAB_1802a994c;
+        }
+        uVar11 = 0;
+        auVar26 = ZEXT1664((undefined1  [16])0x0);
+        lVar15 = 0;
+        auVar28 = ZEXT1664((undefined1  [16])0x0);
+        auVar27 = ZEXT1664((undefined1  [16])0x0);
+        do {
+          auVar22 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                 (ulonglong)abStack_115[lVar15 + 1] * 4)),
+                                *(undefined4 *)
+                                 (&DAT_1805dc5ec + (ulonglong)abStack_115[lVar15 + 2] * 4),1);
+          auVar22 = vpinsrd_avx(auVar22,*(undefined4 *)
+                                         (&DAT_1805dc5ec + (ulonglong)abStack_115[lVar15 + 3] * 4),2
+                               );
+          auVar22 = vpinsrd_avx(auVar22,*(undefined4 *)
+                                         (&DAT_1805dc5ec + (ulonglong)abStack_115[lVar15 + 4] * 4),3
+                               );
+          auVar41 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                 (ulonglong)(byte)local_118[lVar15] * 4)),
+                                *(undefined4 *)
+                                 (&DAT_1805dc5ec + (ulonglong)(byte)local_118[lVar15 + 1] * 4),1);
+          auVar41 = vpinsrd_avx(auVar41,*(undefined4 *)
+                                         (&DAT_1805dc5ec +
+                                         (ulonglong)(byte)local_118[lVar15 + 2] * 4),2);
+          auVar41 = vpinsrd_avx(auVar41,*(undefined4 *)
+                                         (&DAT_1805dc5ec + (ulonglong)abStack_115[lVar15] * 4),3);
+          auVar42 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                 (ulonglong)(byte)auStack_110[lVar15 + 4] * 4)),
+                                *(undefined4 *)
+                                 (&DAT_1805dc5ec + (ulonglong)(byte)auStack_110[lVar15 + 5] * 4),1);
+          auVar42 = vpinsrd_avx(auVar42,*(undefined4 *)
+                                         (&DAT_1805dc5ec +
+                                         (ulonglong)(byte)auStack_110[lVar15 + 6] * 4),2);
+          auVar42 = vpinsrd_avx(auVar42,*(undefined4 *)
+                                         (&DAT_1805dc5ec +
+                                         (ulonglong)(byte)auStack_110[lVar15 + 7] * 4),3);
+          auVar44 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                 (ulonglong)(byte)auStack_110[lVar15] * 4)),
+                                *(undefined4 *)
+                                 (&DAT_1805dc5ec + (ulonglong)(byte)auStack_110[lVar15 + 1] * 4),1);
+          auVar44 = vpinsrd_avx(auVar44,*(undefined4 *)
+                                         (&DAT_1805dc5ec +
+                                         (ulonglong)(byte)auStack_110[lVar15 + 2] * 4),2);
+          auVar44 = vpinsrd_avx(auVar44,*(undefined4 *)
+                                         (&DAT_1805dc5ec +
+                                         (ulonglong)(byte)auStack_110[lVar15 + 3] * 4),3);
+          auVar2 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                (ulonglong)(byte)auStack_110[lVar15 + 0xc] * 4)),
+                               *(undefined4 *)
+                                (&DAT_1805dc5ec + (ulonglong)(byte)auStack_110[lVar15 + 0xd] * 4),1)
+          ;
+          auVar2 = vpinsrd_avx(auVar2,*(undefined4 *)
+                                       (&DAT_1805dc5ec +
+                                       (ulonglong)(byte)auStack_110[lVar15 + 0xe] * 4),2);
+          auVar2 = vpinsrd_avx(auVar2,*(undefined4 *)
+                                       (&DAT_1805dc5ec +
+                                       (ulonglong)(byte)auStack_110[lVar15 + 0xf] * 4),3);
+          auVar3 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                (ulonglong)(byte)auStack_110[lVar15 + 8] * 4)),
+                               *(undefined4 *)
+                                (&DAT_1805dc5ec + (ulonglong)(byte)auStack_110[lVar15 + 9] * 4),1);
+          auVar3 = vpinsrd_avx(auVar3,*(undefined4 *)
+                                       (&DAT_1805dc5ec +
+                                       (ulonglong)(byte)auStack_110[lVar15 + 10] * 4),2);
+          auVar3 = vpinsrd_avx(auVar3,*(undefined4 *)
+                                       (&DAT_1805dc5ec +
+                                       (ulonglong)(byte)auStack_110[lVar15 + 0xb] * 4),3);
+          auVar4 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                (ulonglong)(byte)auStack_110[lVar15 + 0x14] * 4)),
+                               *(undefined4 *)
+                                (&DAT_1805dc5ec + (ulonglong)(byte)auStack_110[lVar15 + 0x15] * 4),1
+                              );
+          auVar4 = vpinsrd_avx(auVar4,*(undefined4 *)
+                                       (&DAT_1805dc5ec +
+                                       (ulonglong)(byte)auStack_110[lVar15 + 0x16] * 4),2);
+          auVar4 = vpinsrd_avx(auVar4,*(undefined4 *)
+                                       (&DAT_1805dc5ec +
+                                       (ulonglong)(byte)auStack_110[lVar15 + 0x17] * 4),3);
+          auVar5 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                (ulonglong)(byte)auStack_110[lVar15 + 0x10] * 4)),
+                               *(undefined4 *)
+                                (&DAT_1805dc5ec + (ulonglong)(byte)auStack_110[lVar15 + 0x11] * 4),1
+                              );
+          auVar5 = vpinsrd_avx(auVar5,*(undefined4 *)
+                                       (&DAT_1805dc5ec +
+                                       (ulonglong)(byte)auStack_110[lVar15 + 0x12] * 4),2);
+          auVar5 = vpinsrd_avx(auVar5,*(undefined4 *)
+                                       (&DAT_1805dc5ec +
+                                       (ulonglong)(byte)auStack_110[lVar15 + 0x13] * 4),3);
+          auVar33._0_16_ = ZEXT116(0) * auVar22 + ZEXT116(1) * auVar41;
+          auVar33._16_16_ = ZEXT116(1) * auVar22;
+          auVar29 = vpaddd_avx2(auVar33,auVar26._0_32_);
+          auVar26 = ZEXT3264(auVar29);
+          auVar34._0_16_ = ZEXT116(0) * auVar42 + ZEXT116(1) * auVar44;
+          auVar34._16_16_ = ZEXT116(1) * auVar42;
+          auVar30 = vpaddd_avx2(auVar34,auVar46._0_32_);
+          auVar46 = ZEXT3264(auVar30);
+          auVar35._0_16_ = ZEXT116(0) * auVar2 + ZEXT116(1) * auVar3;
+          auVar35._16_16_ = ZEXT116(1) * auVar2;
+          auVar31 = vpaddd_avx2(auVar35,auVar28._0_32_);
+          auVar28 = ZEXT3264(auVar31);
+          auVar36._0_16_ = ZEXT116(0) * auVar4 + ZEXT116(1) * auVar5;
+          auVar36._16_16_ = ZEXT116(1) * auVar4;
+          auVar32 = vpaddd_avx2(auVar36,auVar27._0_32_);
+          auVar27 = ZEXT3264(auVar32);
+          lVar15 = lVar15 + 0x20;
+        } while (lVar15 != 0);
+        auVar29 = vpaddd_avx2(auVar30,auVar29);
+        auVar29 = vpaddd_avx2(auVar31,auVar29);
+        auVar29 = vpaddd_avx2(auVar32,auVar29);
+        auVar22 = vpaddd_avx(auVar29._0_16_,auVar29._16_16_);
+        auVar41 = vpshufd_avx(auVar22,0xee);
+        auVar22 = vpaddd_avx(auVar22,auVar41);
+        auVar41 = vpshufd_avx(auVar22,0x55);
+        auVar22 = vpaddd_avx(auVar22,auVar41);
+        iVar17 = auVar22._0_4_;
+        if (local_f8 != 0) goto LAB_1802a993c;
+      }
+      iVar17 = 0x50 - ((iVar17 - (iVar17 + 1 >> 0x1f)) + 1 >> 1);
+    }
+    uVar10 = 0;
+    auVar46 = ZEXT1664((undefined1  [16])0x0);
+    do {
+      bVar13 = local_118[uVar10];
+      uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+      auVar43 = ZEXT1664(auVar43._0_16_);
+      auVar45 = ZEXT1664(auVar45._0_16_);
+      auVar46 = ZEXT1664(auVar46._0_16_);
+      FUN_1801f4570(&DAT_18059c5dc,(ulonglong)bVar13,lVar1,iVar17,0x14,2,uVar48,&local_e0);
+      uVar8 = (undefined4)((ulonglong)uVar48 >> 0x20);
+      uVar11 = auVar45._0_8_;
+      auVar22 = auVar43._0_16_;
+      auVar41 = vpcmpeqd_avx(auVar46._0_16_,_DAT_1805dc5dc);
+      iVar16 = 0;
+      if ((((auVar41 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+           (auVar41 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+          (auVar41 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar41[0xf])
+      {
+        iVar16 = *(int *)(&DAT_1805dc5ec + (ulonglong)bVar13 * 4);
+      }
+      iVar17 = iVar17 + iVar16;
+      uVar10 = uVar10 + 1;
+    } while (uVar21 != uVar10);
+  }
+  _local_118 = vmovlps_avx(auVar22);
+  auStack_110._0_4_ = 0x437f0000;
+  uVar48 = CONCAT44(uVar8,3);
+  auVar43 = ZEXT1664(auVar22);
+  FUN_1801f4570(&DAT_18059c5dc,0x43,lVar1,5,0x23,2,uVar48,local_118);
+  auVar41 = (undefined1  [16])0x0;
+  auVar22 = vpcmpeqd_avx((undefined1  [16])0x0,_DAT_1805dc5dc);
+  iVar17 = DAT_1805dc6f8 + 5;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) != (undefined1  [16])0x0 ||
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) != (undefined1  [16])0x0) ||
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) != (undefined1  [16])0x0) || auVar22[0xf] < '\0') {
+    iVar17 = 5;
+  }
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x4c,lVar1,iVar17,0x23,2,uVar48,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar16 = 0;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+    iVar16 = DAT_1805dc71c;
+  }
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x41,lVar1,iVar16 + iVar17,0x23,2,uVar48,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar18 = 0;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+    iVar18 = DAT_1805dc6f0;
+  }
+  iVar18 = iVar18 + iVar16 + iVar17;
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x53,lVar1,iVar18,0x23,2,uVar48,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar17 = 0;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+    iVar17 = DAT_1805dc738;
+  }
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x53,lVar1,iVar17 + iVar18,0x23,2,uVar48,local_118);
+  local_e0 = uVar11;
+  local_d8 = 0x437f0000;
+  if ((byte)(local_e1 - 1U) < 0x11) {
+    pcVar19 = (&PTR_s_WARRIOR_1805178f0)[(byte)(local_e1 - 1U)];
+  }
+  else {
+    pcVar19 = "unknown";
+  }
+  auVar22 = _DAT_1805dc5dc;
+  sVar9 = strlen(pcVar19);
+  uVar8 = (undefined4)((ulonglong)uVar48 >> 0x20);
+  auVar42 = auVar43._0_16_;
+  _local_118 = ZEXT816(0);
+  _local_118 = ZEXT1632(_local_118);
+  auVar29 = _local_118;
+  auStack_110 = ZEXT824(0);
+  local_f8 = 0;
+  if (sVar9 == 0) goto LAB_1802aa07f;
+  auVar22 = vpcmpeqd_avx(auVar22,auVar41);
+  uVar12 = vmovmskps_avx(auVar22);
+  bVar13 = (byte)uVar12 ^ 0xf;
+  sVar14 = 0;
+  _local_118 = auVar29;
+  do {
+    uVar11 = local_f8;
+    if (local_f8 + 1 < 0x20) {
+      cVar6 = pcVar19[sVar14];
+      cVar20 = cVar6 + -0x20;
+      if (0x19 < (byte)(cVar6 + 0x9fU)) {
+        cVar20 = cVar6;
+      }
+      local_f8 = local_f8 + 1;
+      local_118[uVar11] = cVar20;
+      local_118[uVar11 + 1] = 0;
+    }
+    uVar11 = local_f8;
+    sVar14 = sVar14 + 1;
+  } while (sVar9 != sVar14);
+  if (local_f8 == 0) goto LAB_1802aa07f;
+  iVar17 = 0x50;
+  if ((byte)((((byte)uVar12 ^ 0xf) & 2) >> 1 & bVar13 >> 2 & bVar13 >> 3 & bVar13) != 0) {
+    if (local_f8 < 8) {
+      uVar10 = 0;
+      uVar7 = 0;
+LAB_1802a9fdc:
+      do {
+        uVar7 = uVar7 + *(int *)(&DAT_1805dc5ec + (ulonglong)(byte)local_118[uVar10] * 4);
+        uVar10 = uVar10 + 1;
+LAB_1802a9fec:
+      } while (local_f8 != uVar10);
+    }
+    else {
+      if (local_f8 < 0x20) {
+        uVar7 = 0;
+        uVar21 = 0;
+LAB_1802a9f0c:
+        uVar10 = local_f8 & 0xfffffffffffffff8;
+        auVar45 = ZEXT464(uVar7);
+        do {
+          auVar22 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                 (ulonglong)abStack_115[uVar21 + 1] * 4)),
+                                *(undefined4 *)
+                                 (&DAT_1805dc5ec + (ulonglong)abStack_115[uVar21 + 2] * 4),1);
+          auVar22 = vpinsrd_avx(auVar22,*(undefined4 *)
+                                         (&DAT_1805dc5ec + (ulonglong)abStack_115[uVar21 + 3] * 4),2
+                               );
+          auVar22 = vpinsrd_avx(auVar22,*(undefined4 *)
+                                         (&DAT_1805dc5ec + (ulonglong)abStack_115[uVar21 + 4] * 4),3
+                               );
+          auVar41 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                                 (ulonglong)(byte)local_118[uVar21] * 4)),
+                                *(undefined4 *)
+                                 (&DAT_1805dc5ec + (ulonglong)(byte)local_118[uVar21 + 1] * 4),1);
+          auVar41 = vpinsrd_avx(auVar41,*(undefined4 *)
+                                         (&DAT_1805dc5ec +
+                                         (ulonglong)(byte)local_118[uVar21 + 2] * 4),2);
+          auVar41 = vpinsrd_avx(auVar41,*(undefined4 *)
+                                         (&DAT_1805dc5ec + (ulonglong)abStack_115[uVar21] * 4),3);
+          auVar25._0_16_ = ZEXT116(0) * auVar22 + ZEXT116(1) * auVar41;
+          auVar25._16_16_ = ZEXT116(1) * auVar22;
+          auVar29 = vpaddd_avx2(auVar25,auVar45._0_32_);
+          auVar45 = ZEXT3264(auVar29);
+          uVar21 = uVar21 + 8;
+        } while (uVar10 != uVar21);
+        auVar22 = vpaddd_avx(auVar29._0_16_,auVar29._16_16_);
+        auVar41 = vpshufd_avx(auVar22,0xee);
+        auVar22 = vpaddd_avx(auVar22,auVar41);
+        auVar41 = vpshufd_avx(auVar22,0x55);
+        auVar22 = vpaddd_avx(auVar22,auVar41);
+        uVar7 = auVar22._0_4_;
+        goto LAB_1802a9fec;
+      }
+      uVar10 = local_f8 & 0xffffffffffffffe0;
+      auVar45 = ZEXT1664((undefined1  [16])0x0);
+      uVar21 = 0;
+      auVar46 = ZEXT1664((undefined1  [16])0x0);
+      auVar26 = ZEXT1664((undefined1  [16])0x0);
+      auVar28 = ZEXT1664((undefined1  [16])0x0);
+      do {
+        auVar22 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                               (ulonglong)abStack_115[uVar21 + 1] * 4)),
+                              *(undefined4 *)
+                               (&DAT_1805dc5ec + (ulonglong)abStack_115[uVar21 + 2] * 4),1);
+        auVar22 = vpinsrd_avx(auVar22,*(undefined4 *)
+                                       (&DAT_1805dc5ec + (ulonglong)abStack_115[uVar21 + 3] * 4),2);
+        auVar22 = vpinsrd_avx(auVar22,*(undefined4 *)
+                                       (&DAT_1805dc5ec + (ulonglong)abStack_115[uVar21 + 4] * 4),3);
+        auVar41 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                               (ulonglong)(byte)local_118[uVar21] * 4)),
+                              *(undefined4 *)
+                               (&DAT_1805dc5ec + (ulonglong)(byte)local_118[uVar21 + 1] * 4),1);
+        auVar41 = vpinsrd_avx(auVar41,*(undefined4 *)
+                                       (&DAT_1805dc5ec + (ulonglong)(byte)local_118[uVar21 + 2] * 4)
+                              ,2);
+        auVar41 = vpinsrd_avx(auVar41,*(undefined4 *)
+                                       (&DAT_1805dc5ec + (ulonglong)abStack_115[uVar21] * 4),3);
+        auVar42 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                               (ulonglong)(byte)auStack_110[uVar21 + 4] * 4)),
+                              *(undefined4 *)
+                               (&DAT_1805dc5ec + (ulonglong)(byte)auStack_110[uVar21 + 5] * 4),1);
+        auVar42 = vpinsrd_avx(auVar42,*(undefined4 *)
+                                       (&DAT_1805dc5ec +
+                                       (ulonglong)(byte)auStack_110[uVar21 + 6] * 4),2);
+        auVar42 = vpinsrd_avx(auVar42,*(undefined4 *)
+                                       (&DAT_1805dc5ec +
+                                       (ulonglong)(byte)auStack_110[uVar21 + 7] * 4),3);
+        auVar44 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                               (ulonglong)(byte)auStack_110[uVar21] * 4)),
+                              *(undefined4 *)
+                               (&DAT_1805dc5ec + (ulonglong)(byte)auStack_110[uVar21 + 1] * 4),1);
+        auVar44 = vpinsrd_avx(auVar44,*(undefined4 *)
+                                       (&DAT_1805dc5ec +
+                                       (ulonglong)(byte)auStack_110[uVar21 + 2] * 4),2);
+        auVar44 = vpinsrd_avx(auVar44,*(undefined4 *)
+                                       (&DAT_1805dc5ec +
+                                       (ulonglong)(byte)auStack_110[uVar21 + 3] * 4),3);
+        auVar2 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                              (ulonglong)(byte)auStack_110[uVar21 + 0xc] * 4)),
+                             *(undefined4 *)
+                              (&DAT_1805dc5ec + (ulonglong)(byte)auStack_110[uVar21 + 0xd] * 4),1);
+        auVar2 = vpinsrd_avx(auVar2,*(undefined4 *)
+                                     (&DAT_1805dc5ec +
+                                     (ulonglong)(byte)auStack_110[uVar21 + 0xe] * 4),2);
+        auVar2 = vpinsrd_avx(auVar2,*(undefined4 *)
+                                     (&DAT_1805dc5ec +
+                                     (ulonglong)(byte)auStack_110[uVar21 + 0xf] * 4),3);
+        auVar3 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                              (ulonglong)(byte)auStack_110[uVar21 + 8] * 4)),
+                             *(undefined4 *)
+                              (&DAT_1805dc5ec + (ulonglong)(byte)auStack_110[uVar21 + 9] * 4),1);
+        auVar3 = vpinsrd_avx(auVar3,*(undefined4 *)
+                                     (&DAT_1805dc5ec + (ulonglong)(byte)auStack_110[uVar21 + 10] * 4
+                                     ),2);
+        auVar3 = vpinsrd_avx(auVar3,*(undefined4 *)
+                                     (&DAT_1805dc5ec +
+                                     (ulonglong)(byte)auStack_110[uVar21 + 0xb] * 4),3);
+        auVar4 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                              (ulonglong)(byte)auStack_110[uVar21 + 0x14] * 4)),
+                             *(undefined4 *)
+                              (&DAT_1805dc5ec + (ulonglong)(byte)auStack_110[uVar21 + 0x15] * 4),1);
+        auVar4 = vpinsrd_avx(auVar4,*(undefined4 *)
+                                     (&DAT_1805dc5ec +
+                                     (ulonglong)(byte)auStack_110[uVar21 + 0x16] * 4),2);
+        auVar4 = vpinsrd_avx(auVar4,*(undefined4 *)
+                                     (&DAT_1805dc5ec +
+                                     (ulonglong)(byte)auStack_110[uVar21 + 0x17] * 4),3);
+        auVar5 = vpinsrd_avx(ZEXT416(*(uint *)(&DAT_1805dc5ec +
+                                              (ulonglong)(byte)auStack_110[uVar21 + 0x10] * 4)),
+                             *(undefined4 *)
+                              (&DAT_1805dc5ec + (ulonglong)(byte)auStack_110[uVar21 + 0x11] * 4),1);
+        auVar5 = vpinsrd_avx(auVar5,*(undefined4 *)
+                                     (&DAT_1805dc5ec +
+                                     (ulonglong)(byte)auStack_110[uVar21 + 0x12] * 4),2);
+        auVar5 = vpinsrd_avx(auVar5,*(undefined4 *)
+                                     (&DAT_1805dc5ec +
+                                     (ulonglong)(byte)auStack_110[uVar21 + 0x13] * 4),3);
+        auVar37._0_16_ = ZEXT116(0) * auVar22 + ZEXT116(1) * auVar41;
+        auVar37._16_16_ = ZEXT116(1) * auVar22;
+        auVar29 = vpaddd_avx2(auVar37,auVar45._0_32_);
+        auVar45 = ZEXT3264(auVar29);
+        auVar38._0_16_ = ZEXT116(0) * auVar42 + ZEXT116(1) * auVar44;
+        auVar38._16_16_ = ZEXT116(1) * auVar42;
+        auVar30 = vpaddd_avx2(auVar38,auVar46._0_32_);
+        auVar46 = ZEXT3264(auVar30);
+        auVar39._0_16_ = ZEXT116(0) * auVar2 + ZEXT116(1) * auVar3;
+        auVar39._16_16_ = ZEXT116(1) * auVar2;
+        auVar31 = vpaddd_avx2(auVar39,auVar26._0_32_);
+        auVar26 = ZEXT3264(auVar31);
+        auVar40._0_16_ = ZEXT116(0) * auVar4 + ZEXT116(1) * auVar5;
+        auVar40._16_16_ = ZEXT116(1) * auVar4;
+        auVar32 = vpaddd_avx2(auVar40,auVar28._0_32_);
+        auVar28 = ZEXT3264(auVar32);
+        uVar21 = uVar21 + 0x20;
+      } while (uVar10 != uVar21);
+      auVar29 = vpaddd_avx2(auVar30,auVar29);
+      auVar29 = vpaddd_avx2(auVar31,auVar29);
+      auVar29 = vpaddd_avx2(auVar32,auVar29);
+      auVar22 = vpaddd_avx(auVar29._0_16_,auVar29._16_16_);
+      auVar41 = vpshufd_avx(auVar22,0xee);
+      auVar22 = vpaddd_avx(auVar22,auVar41);
+      auVar41 = vpshufd_avx(auVar22,0x55);
+      auVar22 = vpaddd_avx(auVar22,auVar41);
+      uVar7 = auVar22._0_4_;
+      if (local_f8 != uVar10) {
+        uVar21 = uVar10;
+        if ((local_f8 & 0x18) != 0) goto LAB_1802a9f0c;
+        goto LAB_1802a9fdc;
+      }
+    }
+    iVar17 = 0x50 - ((int)((uVar7 - ((int)(uVar7 + 1) >> 0x1f)) + 1) >> 1);
+  }
+  uVar21 = 0;
+  auVar45 = ZEXT1664((undefined1  [16])0x0);
+  do {
+    bVar13 = local_118[uVar21];
+    uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+    auVar43 = ZEXT1664(auVar43._0_16_);
+    auVar45 = ZEXT1664(auVar45._0_16_);
+    FUN_1801f4570(&DAT_18059c5dc,(ulonglong)bVar13,lVar1,iVar17,0x23,2,uVar48,&local_e0);
+    uVar8 = (undefined4)((ulonglong)uVar48 >> 0x20);
+    auVar42 = auVar43._0_16_;
+    auVar22 = vpcmpeqd_avx(auVar45._0_16_,_DAT_1805dc5dc);
+    iVar16 = 0;
+    if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+         (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+        (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+      iVar16 = *(int *)(&DAT_1805dc5ec + (ulonglong)bVar13 * 4);
+    }
+    iVar17 = iVar17 + iVar16;
+    uVar21 = uVar21 + 1;
+  } while (uVar11 != uVar21);
+LAB_1802aa07f:
+  _local_118 = vmovlps_avx(auVar42);
+  auStack_110._0_4_ = 0x437f0000;
+  uVar48 = CONCAT44(uVar8,3);
+  FUN_1801f4570(&DAT_18059c5dc,0x42,lVar1,5,0x32,2,uVar48,local_118);
+  auVar41 = (undefined1  [16])0x0;
+  auVar22 = vpcmpeqd_avx((undefined1  [16])0x0,_DAT_1805dc5dc);
+  iVar17 = DAT_1805dc6f4 + 5;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) != (undefined1  [16])0x0 ||
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) != (undefined1  [16])0x0) ||
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) != (undefined1  [16])0x0) || auVar22[0xf] < '\0') {
+    iVar17 = 5;
+  }
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x4f,lVar1,iVar17,0x32,2,uVar48,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar16 = 0;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+    iVar16 = DAT_1805dc728;
+  }
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x44,lVar1,iVar16 + iVar17,0x32,2,uVar48,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar18 = 0;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+    iVar18 = DAT_1805dc6fc;
+  }
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x59,lVar1,iVar18 + iVar16 + iVar17,0x32,2,uVar48,local_118);
+  uVar8 = (undefined4)((ulonglong)uVar48 >> 0x20);
+  FUN_1802ab180(local_d4,lVar1,0x35,0x32,7);
+  _local_118 = vmovlps_avx(auVar42);
+  auStack_110._0_4_ = 0x437f0000;
+  uVar48 = CONCAT44(uVar8,3);
+  FUN_1801f4570(&DAT_18059c5dc,0x44,lVar1,5,0x41,2,uVar48,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar17 = DAT_1805dc6fc + 5;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) != (undefined1  [16])0x0 ||
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) != (undefined1  [16])0x0) ||
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) != (undefined1  [16])0x0) || auVar22[0xf] < '\0') {
+    iVar17 = 5;
+  }
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x45,lVar1,iVar17,0x41,2,uVar48,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar16 = 0;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+    iVar16 = DAT_1805dc700;
+  }
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x54,lVar1,iVar16 + iVar17,0x41,2,uVar48,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar18 = 0;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+    iVar18 = DAT_1805dc73c;
+  }
+  iVar18 = iVar18 + iVar16 + iVar17;
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x41,lVar1,iVar18,0x41,2,uVar48,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar17 = 0;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+    iVar17 = DAT_1805dc6f0;
+  }
+  iVar17 = iVar17 + iVar18;
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x49,lVar1,iVar17,0x41,2,uVar48,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar16 = 0;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+    iVar16 = DAT_1805dc710;
+  }
+  uVar48 = CONCAT44((int)((ulonglong)uVar48 >> 0x20),3);
+  FUN_1801f4570(&DAT_18059c5dc,0x4c,lVar1,iVar16 + iVar17,0x41,2,uVar48,local_118);
+  uVar8 = (undefined4)((ulonglong)uVar48 >> 0x20);
+  FUN_1802ab180(param_5,lVar1,0x35,0x41,7);
+  _local_118 = vmovlps_avx(auVar42);
+  auStack_110._0_4_ = 0x437f0000;
+  FUN_1801f4570(&DAT_18059c5dc,0x4f,lVar1,5,0x50,2,CONCAT44(uVar8,3),local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar17 = DAT_1805dc728 + 5;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) != (undefined1  [16])0x0 ||
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) != (undefined1  [16])0x0) ||
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) != (undefined1  [16])0x0) || auVar22[0xf] < '\0') {
+    iVar17 = 5;
+  }
+  FUN_1801f4570(&DAT_18059c5dc,0x52,lVar1,iVar17,0x50,2,3,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar16 = 0;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+    iVar16 = DAT_1805dc734;
+  }
+  FUN_1801f4570(&DAT_18059c5dc,0x49,lVar1,iVar16 + iVar17,0x50,2,3,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar18 = 0;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+    iVar18 = DAT_1805dc710;
+  }
+  iVar18 = iVar18 + iVar16 + iVar17;
+  FUN_1801f4570(&DAT_18059c5dc,0x47,lVar1,iVar18,0x50,2,3,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar17 = 0;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+    iVar17 = DAT_1805dc708;
+  }
+  iVar17 = iVar17 + iVar18;
+  FUN_1801f4570(&DAT_18059c5dc,0x49,lVar1,iVar17,0x50,2,3,local_118);
+  auVar22 = vpcmpeqd_avx(auVar41,_DAT_1805dc5dc);
+  iVar16 = 0;
+  if ((((auVar22 >> 0x1f & (undefined1  [16])0x1) == (undefined1  [16])0x0 &&
+       (auVar22 >> 0x3f & (undefined1  [16])0x1) == (undefined1  [16])0x0) &&
+      (auVar22 >> 0x5f & (undefined1  [16])0x1) == (undefined1  [16])0x0) && -1 < auVar22[0xf]) {
+    iVar16 = DAT_1805dc710;
+  }
+  FUN_1801f4570(&DAT_18059c5dc,0x4e,lVar1,iVar16 + iVar17,0x50,2,3,local_118);
+  FUN_1802ab180(param_6,lVar1,0x35,0x50,7);
+  FUN_1803589c0(local_d0);
+  return;
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  

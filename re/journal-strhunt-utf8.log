@@ -1,0 +1,102 @@
+﻿INFO  Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences (Preferences)  
+INFO  Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (3931 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (10606 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 58 extension points (18 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\cwo025 (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\cwo025 (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+DisasmFunc.java:22: error: cannot find symbol
+            InstructionIterator it = getInstructions(f.getEntryPoint(), true);
+                                     ^
+  symbol:   method getInstructions(ghidra.program.model.address.Address,boolean)
+  location: class DisasmFunc
+skipping C:\Users\User\Desktop\EXPERIMENTS\CWO\re\broken-scripts\DisasmFunc.java
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\StringHunt.java (HeadlessAnalyzer)  
+INFO  StringHunt.java> ### STR @ 18053728c len=13 : Crafting Menu (GhidraScript)  
+INFO  StringHunt.java>     ref from 180325bd5 in FUN_1803258b0 @ 1803258b0 size=7153 (GhidraScript)  
+INFO  StringHunt.java>     ref from 180342221 in FUN_1803402a0 @ 1803402a0 size=19123 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180537741 len=21 : Operation in progress (GhidraScript)  
+INFO  StringHunt.java>     ref from 1800336da in FUN_180033520 @ 180033520 size=562 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180537f59 len=11 : Life Potion (GhidraScript)  
+INFO  StringHunt.java>     ref from 1802d299b in FUN_1802d1b50 @ 1802d1b50 size=4816 (GhidraScript)  
+INFO  StringHunt.java>     ref from 1802d29cd in FUN_1802d1b50 @ 1802d1b50 size=4816 (GhidraScript)  
+INFO  StringHunt.java>     ref from 1802d2a42 in FUN_1802d1b50 @ 1802d1b50 size=4816 (GhidraScript)  
+INFO  StringHunt.java>     ref from 18051bb38 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 18053e921 len=13 : CRAFTING_MENU (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 18053f08f len=15 : NO VILLAGES YET (GhidraScript)  
+INFO  StringHunt.java>     ref from 1802e4518 in FUN_1802e3ee0 @ 1802e3ee0 size=3153 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 18054027d len=11 : LIFE POTION (GhidraScript)  
+INFO  StringHunt.java>     ref from 180518560 (no containing function) (GhidraScript)  
+INFO  StringHunt.java>     ref from 18051a8c0 (no containing function) (GhidraScript)  
+INFO  StringHunt.java>     ref from 18051c520 (no containing function) (GhidraScript)  
+INFO  StringHunt.java>     ref from 18051e8c8 (no containing function) (GhidraScript)  
+INFO  StringHunt.java>     ref from 1805215f0 (no containing function) (GhidraScript)  
+INFO  StringHunt.java>     ref from 1805224b8 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180541812 len=16 : JEWELRY CRAFTING (GhidraScript)  
+INFO  StringHunt.java>     ref from 180511df0 (no containing function) (GhidraScript)  
+INFO  StringHunt.java>     ref from 18051af70 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180541823 len=19 : INGREDIENT CRAFTING (GhidraScript)  
+INFO  StringHunt.java>     ref from 180511e08 (no containing function) (GhidraScript)  
+INFO  StringHunt.java>     ref from 18051af88 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180541837 len=14 : ARMOR CRAFTING (GhidraScript)  
+INFO  StringHunt.java>     ref from 180511de8 (no containing function) (GhidraScript)  
+INFO  StringHunt.java>     ref from 18051af68 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180541846 len=15 : WEAPON CRAFTING (GhidraScript)  
+INFO  StringHunt.java>     ref from 180511de0 (no containing function) (GhidraScript)  
+INFO  StringHunt.java>     ref from 18051af60 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180544fcf len=47 : Refine raw materials into crafting ingredients. (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 18054785e len=45 : SERVER SHUTTING DOWN. SAVING YOUR PROGRESS... (GhidraScript)  
+INFO  StringHunt.java>     ref from 180225943 in FUN_180225840 @ 180225840 size=388 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180593d40 len=95 : .?AV?$_Func_impl_no_alloc@V<lambda_6>@?0??request_open_crafting@game@plasma@@IEAAXXZ@X$$V@std@@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180593db0 len=62 : .?AV<lambda_6>@?0??request_open_crafting@game@plasma@@IEAAXXZ@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180593e00 len=125 : .?AV?$_Func_impl_no_alloc@V<lambda_7>@?0??refresh_crafting_formulas@game@plasma@@IEAAXAEBUcreature_snapshot@4@_N@Z@X$$V@std@@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180593e90 len=92 : .?AV<lambda_7>@?0??refresh_crafting_formulas@game@plasma@@IEAAXAEBUcreature_snapshot@3@_N@Z@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180595330 len=28 : .?AVcrafting_widget@plasma@@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 1805958b0 len=110 : .?AV?$_Func_impl_no_alloc@V<lambda_0>@?0??move_2d@crafting_widget@plasma@@UEAAXAEBU?$vec3@M@w@@0M@Z@X$$V@std@@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180595930 len=77 : .?AV<lambda_0>@?0??move_2d@crafting_widget@plasma@@UEAAXAEBU?$vec3@M@w@@0M@Z@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> # scanned defined data items: 45128  hits: 19 (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  

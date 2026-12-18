@@ -1,0 +1,21 @@
+CORPUS-REPORT.txt - the full-decompile audit, FINAL (rounds 196-197, 2026-11-03)
+=================================================================
+
+Binary: cubeworld-avx2.dll (Cube World Omega 0.2.1, build 3f902e96)
+Manifest: 7167 functions
+
+THE OTHER-DECOMPILER-CORE SHOOTOUT (round 197):
+  Ghidra 12.2  (cwo-v122)  : all 7 asm-only fns still crash (free varnode).
+  Ghidra 11.4.3 (cwo-v1143): ALL 7 DECOMPILE, first style. The pre-regression core
+  wins - the free-varnode error entered the decompiler in 12.0 (upstream #8743).
+  Executed via DecompBig2.py (Jython; the 11.4.3 OSGi Java script provider is
+  broken on this machine regardless of JDK - see PROGRESS round 197).
+
+FINAL ACCOUNTING:
+  manifest functions  : 7167
+  real C bodies       : 7167 (100.00%)
+  asm-only            : 0
+
+CANONICAL CORPUS: 11 files, 844851 lines, 31.8 MB
+
+Every function of the official 0.2.1 client has real decompiled C.

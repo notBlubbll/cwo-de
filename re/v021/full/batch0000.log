@@ -1,0 +1,4350 @@
+INFO  Using log config file: jar:file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1958 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (4762 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompTargets.java '-timeout' '1500' '180033760' '180058b80' '18009e340' '1800a2980' '1800a2990' '18025f9b0' '1804d5330' '1804d5338' '1804d5340' '1804d537c' '1804d5438' '1804d54c0' '1804d5510' '1804d5654' '1804d566c' '1804d5740' '1804d577c' '1804d57dc' '1804d5894' '1804d590c' '1804d5940' '1804d5a04' '1804d5a0c' '1804d5a3c' '1804d5a44' '1804d5a4c' '1804d66d0' '1804d69d0' '1804d6c00' '1804d6f00' '1804d7130' '1804d7250' '1804d7370' '1804d746c' '1804d74c4' '1804d78c8' '1804d7910' '1804d7ba4' '1804d7fcc' '1804d8068' '1804d8340' '1804d849c' '1804d84f8' '1804d8624' '1804d8698' '1804d89dc' '1804d8a1c' '1804d8bd0' '1804d8bf0' '1804d8d00' '1804d8d10' '1804d8d20' '1804d8d30' '1804d8d40' '1804d8d50' '1804d8d60' '1804d8d70' '1804d8d80' '1804d8d90' '1804d8da0' '1804d8db0' '1804d8dc0' '1804d8dd0' '1804d8de0' '1804d8df0' '1804d8e00' '1804d8e10' '1804d8e20' '1804d8e30' '1804d8e40' '1804d8e50' '1804d8e60' '1804d8e70' '1804d8e80' '1804d8e90' '1804d8ea0' '1804d8eb0' '1804d8ec0' '1804d8ed0' '1804d8ee0' '1804d8ef0' '1804d8f00' '1804d8f10' '1804d8f20' '1804d8f30' '1804d8f40' '1804d8f50' '1804d8f60' '1804d8f70' '1804d8f80' '1804d8f90' '1804d8fa0' '1804d8fb0' '1804d8fc0' '1804d8fd0' '1804d8fe0' '1804d8ff0' '1804d9000' '1804d9010' '1804d9020' '1804d9030' '1804d9040' '1804d9050' '1804d9060' '1804d9070' '1804d9080' '1804d9090' '1804d90a0' '1804d90b0' '1804d90c0' '1804d90d0' '1804d90e0' '1804d90f0' '1804d9100' '1804d9110' '1804d9120' '1804d9130' '1804d9140' '1804d9150' '1804d9160' '1804d9170' '1804d9180' '1804d9190' '1804d91a0' '1804d91b0' '1804d91c0' '1804d91d0' '1804d91e0' '1804d91f0' '1804d9200' '1804d9210' '1804d9220' '1804d9230' '1804d9240' '1804d9250' '1804d9260' '1804d9270' '1804d9280' '1804d9290' '1804d92a0' '1804d92b0' '1804d92c0' '1804d92d0' '1804d92e0' '1804d92f0' '1804d9300' '1804d9310' '1804d9320' '1804d9330' '1804d9340' '1804d9350' '1804d9360' '1804d9370' '1804d9380' '1804d9390' '1804d93a0' '1804d93b0' '1804d93c0' '1804d93d0' '1804d93e0' '1804d93f0' '1804d9400' '1804d9410' '1804d9420' '1804d9430' '1804d9440' '1804d9450' '1804d9460' '1804d9470' '1804d9480' '1804d9490' '1804d94a0' '1804d94b0' '1804d94c0' '1804d94d0' '1804d94e0' '1804d94f0' '1804d9500' '1804d9510' '1804d9520' '1804d9530' '1804d9540' '1804d9550' '1804d9560' '1804d9570' '1804d9580' '1804d9590' '1804d95a0' '1804d95b0' '1804d95c0' '1804d95d0' '1804d95e0' '1804d95f0' '1804d9600' '1804d9610' '1804d9620' '1804d9630' '1804d9640' '1804d9650' '1804d9660'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\DecompTargets.java (HeadlessAnalyzer)  
+INFO  DecompTargets.java> bad address -timeout: ghidra.program.model.address.AddressFormatException: -timeout contains invalid address hex offset (GhidraScript)  
+INFO  DecompTargets.java> === no function at 00001500 (analysis may have been cut short) === (GhidraScript)  
+INFO  DecompTargets.java> === malloc @ 180033760  (size 7) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void * __cdecl malloc(size_t _Size)
+
+{
+  void *pvVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x000180033760. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  pvVar1 = malloc(_Size);
+  return pvVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === thunk_FUN_180056310 @ 180058b80  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void thunk_FUN_180056310(longlong param_1,undefined8 *param_2)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  void *_Memory;
+  int iVar3;
+  longlong *plVar4;
+  longlong lVar5;
+  longlong lVar6;
+  int *piVar7;
+  uint uVar8;
+  longlong lVar9;
+  ulonglong uVar10;
+  longlong *plVar11;
+  longlong lVar12;
+  bool bVar13;
+  bool bVar14;
+  
+  if (param_1 != 0) {
+    if (*(int *)(param_1 + 0x14) != 0) {
+      uVar8 = 0;
+      do {
+        FUN_180058130(param_1);
+        uVar8 = uVar8 + 1;
+      } while (uVar8 < *(uint *)(param_1 + 0x14));
+    }
+    if (*(int *)(param_1 + 0x10) != 0) {
+      uVar10 = 0;
+      do {
+        lVar1 = *(longlong *)(param_1 + 0x18);
+        plVar11 = (longlong *)(lVar1 + 0x20 + uVar10 * 0x48);
+        LOCK();
+        plVar4 = (longlong *)*plVar11;
+        bVar13 = plVar4 == (longlong *)0x0;
+        if (bVar13) {
+          *plVar11 = 0;
+          plVar4 = (longlong *)0x0;
+        }
+        UNLOCK();
+        if (!bVar13) {
+          plVar11 = (longlong *)(lVar1 + uVar10 * 0x48 + 0x20);
+          do {
+            lVar1 = *plVar4;
+            if ((lVar1 != 0) && ((uint)*(byte *)(plVar4 + 1) < *(uint *)(lVar1 + 0x14))) {
+              lVar2 = *(longlong *)(lVar1 + 0x20);
+              lVar12 = (ulonglong)*(byte *)(plVar4 + 1) * 0x38;
+              LOCK();
+              piVar7 = (int *)(lVar2 + 0x18 + lVar12);
+              iVar3 = *piVar7;
+              *piVar7 = 1;
+              UNLOCK();
+              if (iVar3 != 0) {
+                piVar7 = (int *)(lVar2 + lVar12 + 0x18);
+                do {
+                  do {
+                    LOCK();
+                    iVar3 = *piVar7;
+                    if (iVar3 == 0) {
+                      *piVar7 = 0;
+                      iVar3 = 0;
+                    }
+                    UNLOCK();
+                  } while (iVar3 == 1);
+                  LOCK();
+                  iVar3 = *piVar7;
+                  *piVar7 = 1;
+                  UNLOCK();
+                } while (iVar3 != 0);
+              }
+              lVar2 = *(longlong *)(*(longlong *)(lVar1 + 0x20) + 0x30 + lVar12);
+              if (lVar2 != 0) {
+                lVar9 = *(longlong *)(lVar1 + 0x20) + lVar12;
+                lVar5 = *(longlong *)(lVar2 + 0x18);
+                lVar2 = lVar5 + (ulonglong)*(byte *)(lVar9 + 10) * 0x48;
+                LOCK();
+                *(undefined4 *)(lVar9 + 0x14) = 0;
+                UNLOCK();
+                LOCK();
+                piVar7 = (int *)(lVar5 + 0x3c + (ulonglong)*(byte *)(lVar9 + 10) * 0x48);
+                iVar3 = *piVar7;
+                *piVar7 = 1;
+                UNLOCK();
+                while (iVar3 != 0) {
+                  do {
+                    LOCK();
+                    iVar3 = *(int *)(lVar2 + 0x3c);
+                    if (iVar3 == 0) {
+                      *(int *)(lVar2 + 0x3c) = 0;
+                      iVar3 = 0;
+                    }
+                    UNLOCK();
+                  } while (iVar3 == 1);
+                  LOCK();
+                  iVar3 = *(int *)(lVar2 + 0x3c);
+                  *(int *)(lVar2 + 0x3c) = 1;
+                  UNLOCK();
+                }
+                LOCK();
+                lVar5 = *(longlong *)(lVar9 + 0x28);
+                bVar13 = lVar5 == 0;
+                if (bVar13) {
+                  *(longlong *)(lVar9 + 0x28) = 0;
+                  lVar5 = 0;
+                }
+                UNLOCK();
+                LOCK();
+                lVar6 = *(longlong *)(lVar9 + 0x20);
+                bVar14 = lVar6 == 0;
+                if (bVar14) {
+                  *(longlong *)(lVar9 + 0x20) = 0;
+                  lVar6 = 0;
+                }
+                UNLOCK();
+                if (!bVar13) {
+                  LOCK();
+                  *(longlong *)(lVar5 + 0x20) = lVar6;
+                  UNLOCK();
+                }
+                if (!bVar14) {
+                  LOCK();
+                  *(longlong *)(lVar6 + 0x28) = lVar5;
+                  UNLOCK();
+                }
+                LOCK();
+                *(undefined4 *)(lVar2 + 0x3c) = 0;
+                UNLOCK();
+                LOCK();
+                *(undefined8 *)(lVar9 + 0x20) = 0;
+                UNLOCK();
+                LOCK();
+                *(undefined8 *)(lVar9 + 0x28) = 0;
+                UNLOCK();
+                *(undefined8 *)(lVar9 + 0x30) = 0;
+                *(undefined1 *)(lVar9 + 10) = 0;
+                LOCK();
+                bVar13 = *(int *)(lVar2 + 0x38) == 0;
+                if (bVar13) {
+                  *(int *)(lVar2 + 0x38) = 0;
+                }
+                UNLOCK();
+                while (!bVar13) {
+                  LOCK();
+                  bVar13 = *(int *)(lVar2 + 0x38) == 0;
+                  if (bVar13) {
+                    *(int *)(lVar2 + 0x38) = 0;
+                  }
+                  UNLOCK();
+                }
+                do {
+                  LOCK();
+                  bVar13 = *(int *)(lVar9 + 0x10) == 0;
+                  if (bVar13) {
+                    *(int *)(lVar9 + 0x10) = 0;
+                  }
+                  UNLOCK();
+                } while (!bVar13);
+              }
+              LOCK();
+              *(undefined4 *)(*(longlong *)(lVar1 + 0x20) + 0x18 + lVar12) = 0;
+              UNLOCK();
+            }
+            LOCK();
+            plVar4 = (longlong *)*plVar11;
+            bVar13 = plVar4 == (longlong *)0x0;
+            if (bVar13) {
+              *plVar11 = 0;
+              plVar4 = (longlong *)0x0;
+            }
+            UNLOCK();
+          } while (!bVar13);
+        }
+        uVar10 = uVar10 + 1;
+      } while (uVar10 < *(uint *)(param_1 + 0x10));
+    }
+    if ((*(int *)(param_1 + 0x160) != 0) &&
+       (_Memory = *(void **)(param_1 + 0x158), _Memory != (void *)0x0)) {
+      if (param_2 == (undefined8 *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x00018005652f. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+        free(_Memory);
+        return;
+      }
+      if ((code *)param_2[3] != (code *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x000180056512. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+        (*(code *)param_2[3])(_Memory,*param_2);
+        return;
+      }
+    }
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === thunk_FUN_180056310 @ 18009e340  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void thunk_FUN_180056310(longlong param_1,undefined8 *param_2)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  void *_Memory;
+  int iVar3;
+  longlong *plVar4;
+  longlong lVar5;
+  longlong lVar6;
+  int *piVar7;
+  uint uVar8;
+  longlong lVar9;
+  ulonglong uVar10;
+  longlong *plVar11;
+  longlong lVar12;
+  bool bVar13;
+  bool bVar14;
+  
+  if (param_1 != 0) {
+    if (*(int *)(param_1 + 0x14) != 0) {
+      uVar8 = 0;
+      do {
+        FUN_180058130(param_1);
+        uVar8 = uVar8 + 1;
+      } while (uVar8 < *(uint *)(param_1 + 0x14));
+    }
+    if (*(int *)(param_1 + 0x10) != 0) {
+      uVar10 = 0;
+      do {
+        lVar1 = *(longlong *)(param_1 + 0x18);
+        plVar11 = (longlong *)(lVar1 + 0x20 + uVar10 * 0x48);
+        LOCK();
+        plVar4 = (longlong *)*plVar11;
+        bVar13 = plVar4 == (longlong *)0x0;
+        if (bVar13) {
+          *plVar11 = 0;
+          plVar4 = (longlong *)0x0;
+        }
+        UNLOCK();
+        if (!bVar13) {
+          plVar11 = (longlong *)(lVar1 + uVar10 * 0x48 + 0x20);
+          do {
+            lVar1 = *plVar4;
+            if ((lVar1 != 0) && ((uint)*(byte *)(plVar4 + 1) < *(uint *)(lVar1 + 0x14))) {
+              lVar2 = *(longlong *)(lVar1 + 0x20);
+              lVar12 = (ulonglong)*(byte *)(plVar4 + 1) * 0x38;
+              LOCK();
+              piVar7 = (int *)(lVar2 + 0x18 + lVar12);
+              iVar3 = *piVar7;
+              *piVar7 = 1;
+              UNLOCK();
+              if (iVar3 != 0) {
+                piVar7 = (int *)(lVar2 + lVar12 + 0x18);
+                do {
+                  do {
+                    LOCK();
+                    iVar3 = *piVar7;
+                    if (iVar3 == 0) {
+                      *piVar7 = 0;
+                      iVar3 = 0;
+                    }
+                    UNLOCK();
+                  } while (iVar3 == 1);
+                  LOCK();
+                  iVar3 = *piVar7;
+                  *piVar7 = 1;
+                  UNLOCK();
+                } while (iVar3 != 0);
+              }
+              lVar2 = *(longlong *)(*(longlong *)(lVar1 + 0x20) + 0x30 + lVar12);
+              if (lVar2 != 0) {
+                lVar9 = *(longlong *)(lVar1 + 0x20) + lVar12;
+                lVar5 = *(longlong *)(lVar2 + 0x18);
+                lVar2 = lVar5 + (ulonglong)*(byte *)(lVar9 + 10) * 0x48;
+                LOCK();
+                *(undefined4 *)(lVar9 + 0x14) = 0;
+                UNLOCK();
+                LOCK();
+                piVar7 = (int *)(lVar5 + 0x3c + (ulonglong)*(byte *)(lVar9 + 10) * 0x48);
+                iVar3 = *piVar7;
+                *piVar7 = 1;
+                UNLOCK();
+                while (iVar3 != 0) {
+                  do {
+                    LOCK();
+                    iVar3 = *(int *)(lVar2 + 0x3c);
+                    if (iVar3 == 0) {
+                      *(int *)(lVar2 + 0x3c) = 0;
+                      iVar3 = 0;
+                    }
+                    UNLOCK();
+                  } while (iVar3 == 1);
+                  LOCK();
+                  iVar3 = *(int *)(lVar2 + 0x3c);
+                  *(int *)(lVar2 + 0x3c) = 1;
+                  UNLOCK();
+                }
+                LOCK();
+                lVar5 = *(longlong *)(lVar9 + 0x28);
+                bVar13 = lVar5 == 0;
+                if (bVar13) {
+                  *(longlong *)(lVar9 + 0x28) = 0;
+                  lVar5 = 0;
+                }
+                UNLOCK();
+                LOCK();
+                lVar6 = *(longlong *)(lVar9 + 0x20);
+                bVar14 = lVar6 == 0;
+                if (bVar14) {
+                  *(longlong *)(lVar9 + 0x20) = 0;
+                  lVar6 = 0;
+                }
+                UNLOCK();
+                if (!bVar13) {
+                  LOCK();
+                  *(longlong *)(lVar5 + 0x20) = lVar6;
+                  UNLOCK();
+                }
+                if (!bVar14) {
+                  LOCK();
+                  *(longlong *)(lVar6 + 0x28) = lVar5;
+                  UNLOCK();
+                }
+                LOCK();
+                *(undefined4 *)(lVar2 + 0x3c) = 0;
+                UNLOCK();
+                LOCK();
+                *(undefined8 *)(lVar9 + 0x20) = 0;
+                UNLOCK();
+                LOCK();
+                *(undefined8 *)(lVar9 + 0x28) = 0;
+                UNLOCK();
+                *(undefined8 *)(lVar9 + 0x30) = 0;
+                *(undefined1 *)(lVar9 + 10) = 0;
+                LOCK();
+                bVar13 = *(int *)(lVar2 + 0x38) == 0;
+                if (bVar13) {
+                  *(int *)(lVar2 + 0x38) = 0;
+                }
+                UNLOCK();
+                while (!bVar13) {
+                  LOCK();
+                  bVar13 = *(int *)(lVar2 + 0x38) == 0;
+                  if (bVar13) {
+                    *(int *)(lVar2 + 0x38) = 0;
+                  }
+                  UNLOCK();
+                }
+                do {
+                  LOCK();
+                  bVar13 = *(int *)(lVar9 + 0x10) == 0;
+                  if (bVar13) {
+                    *(int *)(lVar9 + 0x10) = 0;
+                  }
+                  UNLOCK();
+                } while (!bVar13);
+              }
+              LOCK();
+              *(undefined4 *)(*(longlong *)(lVar1 + 0x20) + 0x18 + lVar12) = 0;
+              UNLOCK();
+            }
+            LOCK();
+            plVar4 = (longlong *)*plVar11;
+            bVar13 = plVar4 == (longlong *)0x0;
+            if (bVar13) {
+              *plVar11 = 0;
+              plVar4 = (longlong *)0x0;
+            }
+            UNLOCK();
+          } while (!bVar13);
+        }
+        uVar10 = uVar10 + 1;
+      } while (uVar10 < *(uint *)(param_1 + 0x10));
+    }
+    if ((*(int *)(param_1 + 0x160) != 0) &&
+       (_Memory = *(void **)(param_1 + 0x158), _Memory != (void *)0x0)) {
+      if (param_2 == (undefined8 *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x00018005652f. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+        free(_Memory);
+        return;
+      }
+      if ((code *)param_2[3] != (code *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x000180056512. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+        (*(code *)param_2[3])(_Memory,*param_2);
+        return;
+      }
+    }
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === omega_client_abi @ 1800a2980  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+undefined8 omega_client_abi(void)
+
+{
+                    /* 0xa2980  1  omega_client_abi */
+  return 1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === omega_client_run @ 1800a2990  (size 54) === (GhidraScript)  
+INFO  DecompTargets.java> 
+undefined8 omega_client_run(undefined8 param_1,undefined8 param_2)
+
+{
+  char *local_38;
+  undefined1 local_30;
+  undefined8 local_28;
+  
+                    /* 0xa2990  2  omega_client_run */
+  local_28 = 0xfffffffffffffffe;
+  local_38 = "Reading launch options";
+  local_30 = 0;
+  FUN_18009e790(param_1,param_2,&local_38);
+  return 0;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === thunk_FUN_18025e440 @ 18025f9b0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void thunk_FUN_18025e440(void)
+
+{
+  FUN_18025e440();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === free @ 1804d5330  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __cdecl free(void *_Memory)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9c60. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  free(_Memory);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _aligned_free @ 1804d5338  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __cdecl _aligned_free(void *_Memory)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9c80. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _aligned_free(_Memory);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === free @ 1804d5340  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __cdecl free(void *_Memory)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9c60. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  free(_Memory);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === thunk_FUN_1804d5294 @ 1804d537c  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void thunk_FUN_1804d5294(size_t param_1)
+
+{
+  int iVar1;
+  void *pvVar2;
+  
+  do {
+    pvVar2 = malloc(param_1);
+    if (pvVar2 != (void *)0x0) {
+      return;
+    }
+    iVar1 = _callnewh(param_1);
+  } while (iVar1 != 0);
+  if (param_1 == 0xffffffffffffffff) {
+                    /* WARNING: Subroutine does not return */
+    FUN_1804d8048();
+  }
+                    /* WARNING: Subroutine does not return */
+  FUN_1804d8028();
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Init_thread_footer @ 1804d5438  (size 105) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    _Init_thread_footer
+   
+   Library: Visual Studio 2019 Release */
+
+void _Init_thread_footer(int *param_1)
+
+{
+  ulonglong uVar1;
+  
+  AcquireSRWLockExclusive((PSRWLOCK)&DAT_18071e0e8);
+  uVar1 = (ulonglong)_tls_index;
+  DAT_18057f008 = DAT_18057f008 + 1;
+  *param_1 = DAT_18057f008;
+  *(int *)(*(longlong *)((longlong)ThreadLocalStoragePointer + uVar1 * 8) + 0x3c) = DAT_18057f008;
+  ReleaseSRWLockExclusive((PSRWLOCK)&DAT_18071e0e8);
+                    /* WARNING: Could not recover jumptable at 0x0001804d549a. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  WakeAllConditionVariable(&DAT_18071e0e0);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __chkstk @ 1804d54c0  (size 78) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: This is an inlined function */
+/* Library Function - Single Match
+    __chkstk
+   
+   Libraries: Visual Studio 2005, Visual Studio 2008, Visual Studio 2010, Visual Studio 2012 */
+
+void __chkstk(void)
+
+{
+  undefined1 *in_RAX;
+  undefined1 *puVar1;
+  undefined1 *puVar2;
+  undefined1 local_res8 [32];
+  
+  puVar1 = local_res8 + -(longlong)in_RAX;
+  if (local_res8 < in_RAX) {
+    puVar1 = (undefined1 *)0x0;
+  }
+  if (puVar1 < StackLimit) {
+    puVar2 = StackLimit;
+    do {
+      puVar2 = puVar2 + -0x1000;
+      *puVar2 = 0;
+    } while ((undefined1 *)((ulonglong)puVar1 & 0xfffffffffffff000) != puVar2);
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === tls_callback_0 @ 1804d5510  (size 165) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void tls_callback_0(undefined8 param_1,int param_2)
+
+{
+  longlong lVar1;
+  int *piVar2;
+  int iVar3;
+  longlong *plVar4;
+  int *_Memory;
+  
+  if ((param_2 == 3) || (param_2 == 0)) {
+    lVar1 = *(longlong *)((longlong)ThreadLocalStoragePointer + (ulonglong)_tls_index * 8);
+    _Memory = *(int **)(lVar1 + 0x40);
+    if (*(int **)(lVar1 + 0x40) != (int *)0x0) {
+      while( true ) {
+        iVar3 = *_Memory + -1;
+        if (-1 < iVar3) {
+          plVar4 = (longlong *)(_Memory + ((longlong)iVar3 + 2) * 2);
+          do {
+            if (*plVar4 != 0) {
+              (*(code *)PTR__guard_dispatch_icall_18052ec20)();
+            }
+            plVar4 = plVar4 + -1;
+            iVar3 = iVar3 + -1;
+          } while (-1 < iVar3);
+        }
+        piVar2 = *(int **)(_Memory + 2);
+        if (piVar2 == (int *)0x0) break;
+        free(_Memory);
+        *(int **)(lVar1 + 0x40) = piVar2;
+        _Memory = piVar2;
+      }
+      *(undefined8 *)(lVar1 + 0x40) = 0;
+    }
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === atexit @ 1804d5654  (size 23) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    atexit
+   
+   Library: Visual Studio 2019 Release */
+
+int __cdecl atexit(_func_5014 *param_1)
+
+{
+  _onexit_t p_Var1;
+  
+  p_Var1 = _onexit((_onexit_t)param_1);
+  return (p_Var1 != (_onexit_t)0x0) - 1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _onexit @ 1804d566c  (size 58) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    _onexit
+   
+   Library: Visual Studio 2019 Release */
+
+_onexit_t __cdecl _onexit(_onexit_t _Func)
+
+{
+  int iVar1;
+  _onexit_t p_Var2;
+  
+  if (DAT_18071e110 == -1) {
+    iVar1 = _crt_atexit();
+  }
+  else {
+    iVar1 = _register_onexit_function(&DAT_18071e110);
+  }
+  p_Var2 = (_onexit_t)0x0;
+  if (iVar1 == 0) {
+    p_Var2 = _Func;
+  }
+  return p_Var2;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __scrt_acquire_startup_lock @ 1804d5740  (size 57) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    __scrt_acquire_startup_lock
+   
+   Libraries: Visual Studio 2015 Release, Visual Studio 2017 Release, Visual Studio 2019 Release */
+
+undefined8 __scrt_acquire_startup_lock(void)
+
+{
+  longlong lVar1;
+  int iVar2;
+  longlong lVar3;
+  undefined8 uVar4;
+  bool bVar5;
+  
+  iVar2 = __scrt_is_ucrt_dll_in_use();
+  if (iVar2 == 0) {
+LAB_1804d576e:
+    uVar4 = 0;
+  }
+  else {
+    do {
+      lVar3 = 0;
+      LOCK();
+      bVar5 = DAT_18071e100 == 0;
+      lVar1 = *(longlong *)((longlong)Self + 8);
+      if (!bVar5) {
+        lVar3 = DAT_18071e100;
+        lVar1 = DAT_18071e100;
+      }
+      DAT_18071e100 = lVar1;
+      UNLOCK();
+      if (bVar5) goto LAB_1804d576e;
+    } while (*(longlong *)((longlong)Self + 8) != lVar3);
+    uVar4 = 1;
+  }
+  return uVar4;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __scrt_release_startup_lock @ 1804d577c  (size 36) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    __scrt_release_startup_lock
+   
+   Libraries: Visual Studio 2015 Release, Visual Studio 2017 Release, Visual Studio 2019 Release */
+
+void __scrt_release_startup_lock(char param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = __scrt_is_ucrt_dll_in_use();
+  if ((iVar1 != 0) && (param_1 == '\0')) {
+    LOCK();
+    DAT_18071e100 = 0;
+    UNLOCK();
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __scrt_uninitialize_crt @ 1804d57dc  (size 41) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    __scrt_uninitialize_crt
+   
+   Library: Visual Studio 2019 Release */
+
+undefined1 __scrt_uninitialize_crt(undefined1 param_1,char param_2)
+
+{
+  if ((DAT_18071e108 == '\0') || (param_2 == '\0')) {
+    FUN_1804d8bac();
+    FUN_1804d8bac(param_1);
+  }
+  return 1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __scrt_dllmain_exception_filter @ 1804d5894  (size 96) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    __scrt_dllmain_exception_filter
+   
+   Libraries: Visual Studio 2017 Release, Visual Studio 2019 Release */
+
+void __scrt_dllmain_exception_filter
+               (undefined8 param_1,int param_2,undefined8 param_3,undefined8 param_4,
+               undefined4 param_5,undefined8 param_6)
+
+{
+  int iVar1;
+  
+  iVar1 = __scrt_is_ucrt_dll_in_use();
+  if ((iVar1 == 0) && (param_2 == 1)) {
+    (*(code *)PTR__guard_dispatch_icall_18052ec20)(param_1,0,param_3);
+  }
+  _seh_filter_dll(param_5,param_6);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __scrt_dllmain_after_initialize_c @ 1804d590c  (size 52) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    __scrt_dllmain_after_initialize_c
+   
+   Libraries: Visual Studio 2015 Release, Visual Studio 2017 Release, Visual Studio 2019 Release */
+
+undefined4 __scrt_dllmain_after_initialize_c(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = __scrt_is_ucrt_dll_in_use();
+  if (iVar1 == 0) {
+    uVar2 = FUN_1804d8338();
+    iVar1 = _configure_narrow_argv(uVar2);
+    if (iVar1 != 0) {
+      return 0;
+    }
+    _initialize_narrow_environment();
+  }
+  else {
+    FUN_1804d806c();
+  }
+  return 1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __scrt_dllmain_uninitialize_c @ 1804d5940  (size 48) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    __scrt_dllmain_uninitialize_c
+   
+   Libraries: Visual Studio 2015 Release, Visual Studio 2017 Release, Visual Studio 2019 Release */
+
+void __scrt_dllmain_uninitialize_c(void)
+
+{
+  int iVar1;
+  
+  iVar1 = __scrt_is_ucrt_dll_in_use();
+  if (iVar1 != 0) {
+    _execute_onexit_table(&DAT_18071e110);
+    return;
+  }
+  iVar1 = FUN_1804d8bb0();
+  if (iVar1 == 0) {
+    _cexit();
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === AcquireSRWLockExclusive @ 1804d5a04  (size 7) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __stdcall AcquireSRWLockExclusive(PSRWLOCK SRWLock)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d5a04. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  AcquireSRWLockExclusive(SRWLock);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === AcquireSRWLockShared @ 1804d5a0c  (size 7) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __stdcall AcquireSRWLockShared(PSRWLOCK SRWLock)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d5a0c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  AcquireSRWLockShared(SRWLock);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === ReleaseSRWLockExclusive @ 1804d5a3c  (size 7) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __stdcall ReleaseSRWLockExclusive(PSRWLOCK SRWLock)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d5a3c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  ReleaseSRWLockExclusive(SRWLock);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === ReleaseSRWLockShared @ 1804d5a44  (size 7) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __stdcall ReleaseSRWLockShared(PSRWLOCK SRWLock)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d5a44. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  ReleaseSRWLockShared(SRWLock);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === Sleep @ 1804d5a4c  (size 7) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __stdcall Sleep(DWORD dwMilliseconds)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d5a4c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  Sleep(dwMilliseconds);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === thunk_FUN_1804d66e0 @ 1804d66d0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+uint thunk_FUN_1804d66e0(undefined1 (*param_1) [32],undefined1 (*param_2) [32])
+
+{
+  undefined1 auVar1 [32];
+  undefined1 auVar2 [32];
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  undefined1 *puVar6;
+  ulonglong uVar7;
+  undefined1 (*pauVar8) [32];
+  ulonglong uVar9;
+  uint uVar15;
+  uint uVar16;
+  undefined1 auVar11 [16];
+  uint uVar17;
+  uint uVar18;
+  uint uVar19;
+  undefined1 auVar12 [64];
+  undefined1 auVar13 [64];
+  uint uVar22;
+  uint uVar23;
+  uint uVar24;
+  undefined1 auVar20 [64];
+  undefined1 auVar21 [64];
+  int iVar10;
+  int iVar14;
+  
+  uVar9 = (longlong)param_2 - (longlong)param_1;
+  if (uVar9 < 0x20) {
+    if (uVar9 < 0x10) goto LAB_1804d6918;
+  }
+  else if ((DAT_18057f024 >> 5 & 1) != 0) {
+    auVar1 = *param_1;
+    puVar6 = *param_1;
+    while (param_1 = param_1 + 1,
+          param_1 != (undefined1 (*) [32])(puVar6 + (uVar9 & 0xffffffffffffffe0))) {
+      auVar1 = vpminsd_avx2(auVar1,*param_1);
+    }
+    auVar2 = vpermq_avx2(auVar1,0x4e);
+    auVar1 = vpminsd_avx2(auVar2,auVar1);
+    auVar2 = vpshufd_avx2(auVar1,0x4e);
+    auVar1 = vpminsd_avx2(auVar2,auVar1);
+    auVar2 = vpshufd_avx2(auVar1,0xb1);
+    auVar1 = vpminsd_avx2(auVar2,auVar1);
+    auVar11._0_4_ = auVar1._0_4_;
+    uVar7 = 0;
+    uVar9 = (ulonglong)((longlong)param_2 + (3 - (longlong)param_1)) >> 2;
+    if (param_2 < param_1) {
+      uVar9 = uVar7;
+    }
+    if (((uVar9 != 0) && (7 < uVar9)) && (1 < DAT_18057f020)) {
+      auVar11._4_4_ = auVar11._0_4_;
+      auVar11._8_4_ = auVar11._0_4_;
+      auVar11._12_4_ = auVar11._0_4_;
+      auVar12 = ZEXT1664(auVar11);
+      auVar20 = ZEXT1664(auVar11);
+      do {
+        iVar14 = *(int *)*param_1;
+        iVar3 = *(int *)(*param_1 + 4);
+        iVar4 = *(int *)(*param_1 + 8);
+        iVar5 = *(int *)(*param_1 + 0xc);
+        uVar7 = uVar7 + 8;
+        iVar10 = auVar12._0_4_;
+        auVar13._0_4_ = (uint)(iVar14 < iVar10) * iVar14 | (uint)(iVar14 >= iVar10) * iVar10;
+        iVar14 = auVar12._4_4_;
+        auVar13._4_4_ = (uint)(iVar3 < iVar14) * iVar3 | (uint)(iVar3 >= iVar14) * iVar14;
+        iVar14 = auVar12._8_4_;
+        auVar13._8_4_ = (uint)(iVar4 < iVar14) * iVar4 | (uint)(iVar4 >= iVar14) * iVar14;
+        iVar14 = auVar12._12_4_;
+        auVar13._16_48_ = auVar12._16_48_;
+        auVar13._12_4_ = (uint)(iVar5 < iVar14) * iVar5 | (uint)(iVar5 >= iVar14) * iVar14;
+        iVar14 = *(int *)(*param_1 + 0x10);
+        iVar3 = *(int *)(*param_1 + 0x14);
+        iVar4 = *(int *)(*param_1 + 0x18);
+        iVar5 = *(int *)(*param_1 + 0x1c);
+        param_1 = param_1 + 1;
+        iVar10 = auVar20._0_4_;
+        auVar21._0_4_ = (uint)(iVar14 < iVar10) * iVar14 | (uint)(iVar14 >= iVar10) * iVar10;
+        iVar14 = auVar20._4_4_;
+        auVar21._4_4_ = (uint)(iVar3 < iVar14) * iVar3 | (uint)(iVar3 >= iVar14) * iVar14;
+        iVar14 = auVar20._8_4_;
+        auVar21._8_4_ = (uint)(iVar4 < iVar14) * iVar4 | (uint)(iVar4 >= iVar14) * iVar14;
+        iVar14 = auVar20._12_4_;
+        auVar21._16_48_ = auVar20._16_48_;
+        auVar21._12_4_ = (uint)(iVar5 < iVar14) * iVar5 | (uint)(iVar5 >= iVar14) * iVar14;
+        auVar12 = auVar13;
+        auVar20 = auVar21;
+      } while (uVar7 != (uVar9 & 0xfffffffffffffff8));
+      auVar11._0_4_ =
+           ((int)auVar21._0_4_ < (int)auVar13._0_4_) * auVar21._0_4_ |
+           ((int)auVar21._0_4_ >= (int)auVar13._0_4_) * auVar13._0_4_;
+      uVar15 = ((int)auVar21._4_4_ < (int)auVar13._4_4_) * auVar21._4_4_ |
+               ((int)auVar21._4_4_ >= (int)auVar13._4_4_) * auVar13._4_4_;
+      uVar16 = ((int)auVar21._8_4_ < (int)auVar13._8_4_) * auVar21._8_4_ |
+               ((int)auVar21._8_4_ >= (int)auVar13._8_4_) * auVar13._8_4_;
+      uVar17 = ((int)auVar21._12_4_ < (int)auVar13._12_4_) * auVar21._12_4_ |
+               ((int)auVar21._12_4_ >= (int)auVar13._12_4_) * auVar13._12_4_;
+      auVar11._0_4_ =
+           ((int)uVar16 < (int)auVar11._0_4_) * uVar16 |
+           ((int)uVar16 >= (int)auVar11._0_4_) * auVar11._0_4_;
+      uVar15 = ((int)uVar17 < (int)uVar15) * uVar17 | ((int)uVar17 >= (int)uVar15) * uVar15;
+      auVar11._0_4_ =
+           ((int)uVar15 < (int)auVar11._0_4_) * uVar15 |
+           ((int)uVar15 >= (int)auVar11._0_4_) * auVar11._0_4_;
+    }
+    if (param_1 == param_2) {
+      return auVar11._0_4_;
+    }
+    do {
+      uVar15 = *(uint *)*param_1;
+      if ((int)auVar11._0_4_ <= (int)*(uint *)*param_1) {
+        uVar15 = auVar11._0_4_;
+      }
+      auVar11._0_4_ = uVar15;
+      param_1 = (undefined1 (*) [32])(*param_1 + 4);
+    } while (param_1 != param_2);
+    return auVar11._0_4_;
+  }
+  if ((DAT_18057f024 >> 2 & 1) != 0) {
+    uVar15 = *(uint *)*param_1;
+    uVar16 = *(uint *)(*param_1 + 4);
+    uVar17 = *(uint *)(*param_1 + 8);
+    uVar18 = *(uint *)(*param_1 + 0xc);
+    puVar6 = *param_1;
+    while (param_1 = (undefined1 (*) [32])(*param_1 + 0x10),
+          param_1 != (undefined1 (*) [32])(puVar6 + (uVar9 & 0xfffffffffffffff0))) {
+      auVar11 = *(undefined1 (*) [16])*param_1;
+      iVar14 = auVar11._0_4_;
+      uVar15 = (uint)(iVar14 < (int)uVar15) * iVar14 | (iVar14 >= (int)uVar15) * uVar15;
+      iVar14 = auVar11._4_4_;
+      uVar16 = (uint)(iVar14 < (int)uVar16) * iVar14 | (iVar14 >= (int)uVar16) * uVar16;
+      iVar14 = auVar11._8_4_;
+      uVar17 = (uint)(iVar14 < (int)uVar17) * iVar14 | (iVar14 >= (int)uVar17) * uVar17;
+      iVar14 = auVar11._12_4_;
+      uVar18 = (uint)(iVar14 < (int)uVar18) * iVar14 | (iVar14 >= (int)uVar18) * uVar18;
+    }
+    uVar7 = 0;
+    auVar11._0_4_ = ((int)uVar17 < (int)uVar15) * uVar17 | ((int)uVar17 >= (int)uVar15) * uVar15;
+    uVar15 = ((int)uVar18 < (int)uVar16) * uVar18 | ((int)uVar18 >= (int)uVar16) * uVar16;
+    auVar11._0_4_ =
+         ((int)uVar15 < (int)auVar11._0_4_) * uVar15 |
+         ((int)uVar15 >= (int)auVar11._0_4_) * auVar11._0_4_;
+    uVar9 = (ulonglong)((longlong)param_2 + (3 - (longlong)param_1)) >> 2;
+    if (param_2 < param_1) {
+      uVar9 = uVar7;
+    }
+    if (((uVar9 != 0) && (7 < uVar9)) && (1 < DAT_18057f020)) {
+      uVar15 = auVar11._0_4_;
+      uVar16 = auVar11._0_4_;
+      uVar17 = auVar11._0_4_;
+      uVar18 = auVar11._0_4_;
+      uVar22 = auVar11._0_4_;
+      uVar23 = auVar11._0_4_;
+      uVar24 = auVar11._0_4_;
+      do {
+        iVar14 = *(int *)*param_1;
+        iVar3 = *(int *)(*param_1 + 4);
+        iVar4 = *(int *)(*param_1 + 8);
+        iVar5 = *(int *)(*param_1 + 0xc);
+        uVar7 = uVar7 + 8;
+        auVar11._0_4_ =
+             (uint)(iVar14 < (int)auVar11._0_4_) * iVar14 |
+             (iVar14 >= (int)auVar11._0_4_) * auVar11._0_4_;
+        uVar15 = (uint)(iVar3 < (int)uVar15) * iVar3 | (iVar3 >= (int)uVar15) * uVar15;
+        uVar16 = (uint)(iVar4 < (int)uVar16) * iVar4 | (iVar4 >= (int)uVar16) * uVar16;
+        uVar17 = (uint)(iVar5 < (int)uVar17) * iVar5 | (iVar5 >= (int)uVar17) * uVar17;
+        iVar14 = *(int *)(*param_1 + 0x10);
+        iVar3 = *(int *)(*param_1 + 0x14);
+        iVar4 = *(int *)(*param_1 + 0x18);
+        iVar5 = *(int *)(*param_1 + 0x1c);
+        param_1 = param_1 + 1;
+        uVar18 = (uint)(iVar14 < (int)uVar18) * iVar14 | (iVar14 >= (int)uVar18) * uVar18;
+        uVar22 = (uint)(iVar3 < (int)uVar22) * iVar3 | (iVar3 >= (int)uVar22) * uVar22;
+        uVar23 = (uint)(iVar4 < (int)uVar23) * iVar4 | (iVar4 >= (int)uVar23) * uVar23;
+        uVar24 = (uint)(iVar5 < (int)uVar24) * iVar5 | (iVar5 >= (int)uVar24) * uVar24;
+      } while (uVar7 != (uVar9 & 0xfffffffffffffff8));
+      auVar11._0_4_ =
+           ((int)uVar18 < (int)auVar11._0_4_) * uVar18 |
+           ((int)uVar18 >= (int)auVar11._0_4_) * auVar11._0_4_;
+      uVar15 = ((int)uVar22 < (int)uVar15) * uVar22 | ((int)uVar22 >= (int)uVar15) * uVar15;
+      uVar16 = ((int)uVar23 < (int)uVar16) * uVar23 | ((int)uVar23 >= (int)uVar16) * uVar16;
+      uVar17 = ((int)uVar24 < (int)uVar17) * uVar24 | ((int)uVar24 >= (int)uVar17) * uVar17;
+      auVar11._0_4_ =
+           ((int)uVar16 < (int)auVar11._0_4_) * uVar16 |
+           ((int)uVar16 >= (int)auVar11._0_4_) * auVar11._0_4_;
+      uVar15 = ((int)uVar17 < (int)uVar15) * uVar17 | ((int)uVar17 >= (int)uVar15) * uVar15;
+      auVar11._0_4_ =
+           ((int)uVar15 < (int)auVar11._0_4_) * uVar15 |
+           ((int)uVar15 >= (int)auVar11._0_4_) * auVar11._0_4_;
+    }
+    if (param_1 == param_2) {
+      return auVar11._0_4_;
+    }
+    do {
+      uVar15 = *(uint *)*param_1;
+      if ((int)auVar11._0_4_ <= (int)*(uint *)*param_1) {
+        uVar15 = auVar11._0_4_;
+      }
+      auVar11._0_4_ = uVar15;
+      param_1 = (undefined1 (*) [32])(*param_1 + 4);
+    } while (param_1 != param_2);
+    return auVar11._0_4_;
+  }
+LAB_1804d6918:
+  uVar15 = *(uint *)*param_1;
+  pauVar8 = (undefined1 (*) [32])(*param_1 + 4);
+  uVar7 = 0;
+  uVar9 = (ulonglong)((longlong)param_2 + (3 - (longlong)pauVar8)) >> 2;
+  if (param_2 < pauVar8) {
+    uVar9 = uVar7;
+  }
+  if (((uVar9 != 0) && (7 < uVar9)) && (1 < DAT_18057f020)) {
+    uVar16 = uVar15;
+    uVar17 = uVar15;
+    uVar18 = uVar15;
+    uVar22 = uVar15;
+    uVar23 = uVar15;
+    uVar24 = uVar15;
+    uVar19 = uVar15;
+    do {
+      iVar14 = *(int *)*pauVar8;
+      iVar3 = *(int *)(*pauVar8 + 4);
+      iVar4 = *(int *)(*pauVar8 + 8);
+      iVar5 = *(int *)(*pauVar8 + 0xc);
+      uVar7 = uVar7 + 8;
+      uVar22 = (uint)(iVar14 < (int)uVar22) * iVar14 | (iVar14 >= (int)uVar22) * uVar22;
+      uVar23 = (uint)(iVar3 < (int)uVar23) * iVar3 | (iVar3 >= (int)uVar23) * uVar23;
+      uVar24 = (uint)(iVar4 < (int)uVar24) * iVar4 | (iVar4 >= (int)uVar24) * uVar24;
+      uVar19 = (uint)(iVar5 < (int)uVar19) * iVar5 | (iVar5 >= (int)uVar19) * uVar19;
+      auVar11 = *(undefined1 (*) [16])(*pauVar8 + 0x10);
+      pauVar8 = pauVar8 + 1;
+      iVar14 = auVar11._0_4_;
+      uVar15 = (uint)(iVar14 < (int)uVar15) * iVar14 | (iVar14 >= (int)uVar15) * uVar15;
+      iVar14 = auVar11._4_4_;
+      uVar16 = (uint)(iVar14 < (int)uVar16) * iVar14 | (iVar14 >= (int)uVar16) * uVar16;
+      iVar14 = auVar11._8_4_;
+      uVar17 = (uint)(iVar14 < (int)uVar17) * iVar14 | (iVar14 >= (int)uVar17) * uVar17;
+      iVar14 = auVar11._12_4_;
+      uVar18 = (uint)(iVar14 < (int)uVar18) * iVar14 | (iVar14 >= (int)uVar18) * uVar18;
+    } while (uVar7 != (uVar9 & 0xfffffffffffffff8));
+    auVar11._0_4_ = ((int)uVar15 < (int)uVar22) * uVar15 | ((int)uVar15 >= (int)uVar22) * uVar22;
+    uVar15 = ((int)uVar16 < (int)uVar23) * uVar16 | ((int)uVar16 >= (int)uVar23) * uVar23;
+    uVar16 = ((int)uVar17 < (int)uVar24) * uVar17 | ((int)uVar17 >= (int)uVar24) * uVar24;
+    uVar17 = ((int)uVar18 < (int)uVar19) * uVar18 | ((int)uVar18 >= (int)uVar19) * uVar19;
+    auVar11._0_4_ =
+         ((int)uVar16 < (int)auVar11._0_4_) * uVar16 |
+         ((int)uVar16 >= (int)auVar11._0_4_) * auVar11._0_4_;
+    uVar15 = ((int)uVar17 < (int)uVar15) * uVar17 | ((int)uVar17 >= (int)uVar15) * uVar15;
+    uVar15 = ((int)uVar15 < (int)auVar11._0_4_) * uVar15 |
+             ((int)uVar15 >= (int)auVar11._0_4_) * auVar11._0_4_;
+  }
+  for (; pauVar8 != param_2; pauVar8 = (undefined1 (*) [32])(*pauVar8 + 4)) {
+    auVar11._0_4_ = *(uint *)*pauVar8;
+    if ((int)uVar15 <= (int)*(uint *)*pauVar8) {
+      auVar11._0_4_ = uVar15;
+    }
+    uVar15 = auVar11._0_4_;
+  }
+  return uVar15;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === thunk_FUN_1804d69e0 @ 1804d69d0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void thunk_FUN_1804d69e0(undefined1 (*param_1) [32],undefined1 (*param_2) [32])
+
+{
+  undefined1 auVar1 [32];
+  undefined1 auVar2 [32];
+  undefined1 *puVar3;
+  longlong lVar4;
+  undefined1 (*pauVar5) [32];
+  longlong lVar6;
+  ulonglong uVar7;
+  ulonglong uVar8;
+  undefined1 auVar9 [16];
+  undefined1 auVar10 [16];
+  undefined1 auVar11 [16];
+  undefined1 in_ZMM1 [64];
+  undefined1 auVar12 [64];
+  undefined1 in_ZMM2 [64];
+  undefined1 auVar13 [64];
+  
+  uVar7 = (longlong)param_2 - (longlong)param_1;
+  auVar13._16_48_ = in_ZMM2._16_48_;
+  if (uVar7 < 0x20) {
+    if (uVar7 < 0x10) goto LAB_1804d6b56;
+  }
+  else if ((DAT_18057f024 >> 5 & 1) != 0) {
+    auVar1 = *param_1;
+    puVar3 = *param_1;
+    while (param_1 = param_1 + 1,
+          param_1 != (undefined1 (*) [32])(puVar3 + (uVar7 & 0xffffffffffffffe0))) {
+      auVar2 = vpcmpgtq_avx2(auVar1,*param_1);
+      auVar1 = vpblendvb_avx2(auVar1,*param_1,auVar2);
+    }
+    auVar10 = vpsrldq_avx(auVar1._0_16_,8);
+    uVar7 = auVar1._0_8_;
+    if ((longlong)auVar10._0_8_ < (longlong)auVar1._0_8_) {
+      uVar7 = auVar10._0_8_;
+    }
+    auVar10 = vpsrldq_avx(auVar1._16_16_,8);
+    if ((longlong)auVar1._16_8_ < (longlong)uVar7) {
+      uVar7 = auVar1._16_8_;
+    }
+    if ((longlong)auVar10._0_8_ < (longlong)uVar7) {
+      uVar7 = auVar10._0_8_;
+    }
+    auVar10._8_8_ = 0;
+    auVar10._0_8_ = uVar7;
+    auVar10 = vpunpcklqdq_avx(auVar10,auVar10);
+    lVar4 = auVar10._0_8_;
+    if (param_1 == param_2) {
+      return;
+    }
+    do {
+      if (*(longlong *)*param_1 < lVar4) {
+        lVar4 = *(longlong *)*param_1;
+      }
+      param_1 = (undefined1 (*) [32])(*param_1 + 8);
+    } while (param_1 != param_2);
+    return;
+  }
+  if ((DAT_18057f024 >> 2 & 1) != 0) {
+    auVar10 = *(undefined1 (*) [16])*param_1;
+    puVar3 = *param_1;
+    while( true ) {
+      param_1 = (undefined1 (*) [32])(*param_1 + 0x10);
+      lVar6 = auVar10._0_8_;
+      lVar4 = auVar10._8_8_;
+      if (param_1 == (undefined1 (*) [32])(puVar3 + (uVar7 & 0xfffffffffffffff0))) break;
+      auVar9 = *(undefined1 (*) [16])*param_1;
+      auVar11._0_8_ = -(ulonglong)(auVar9._0_8_ < lVar6);
+      auVar11._8_8_ = -(ulonglong)(auVar9._8_8_ < lVar4);
+      auVar10 = pblendvb(auVar10,auVar9,auVar11);
+    }
+    if (lVar6 <= lVar4) {
+      lVar4 = lVar6;
+    }
+    if (param_1 == param_2) {
+      return;
+    }
+    do {
+      if (*(longlong *)*param_1 < lVar4) {
+        lVar4 = *(longlong *)*param_1;
+      }
+      param_1 = (undefined1 (*) [32])(*param_1 + 8);
+    } while (param_1 != param_2);
+    return;
+  }
+LAB_1804d6b56:
+  lVar4 = *(longlong *)*param_1;
+  uVar8 = 0;
+  pauVar5 = (undefined1 (*) [32])(*param_1 + 8);
+  uVar7 = (ulonglong)((longlong)param_2 + (7 - (longlong)pauVar5)) >> 3;
+  if (param_2 < pauVar5) {
+    uVar7 = uVar8;
+  }
+  if (((uVar7 != 0) && (3 < uVar7)) && (5 < DAT_18057f020)) {
+    auVar12._16_48_ = in_ZMM1._16_48_;
+    auVar9._8_8_ = lVar4;
+    auVar9._0_8_ = lVar4;
+    auVar12._0_16_ = auVar9;
+    auVar13._0_16_ = auVar9;
+    do {
+      uVar8 = uVar8 + 4;
+      auVar10 = vpminsq_avx512vl(auVar12._0_16_,*(undefined1 (*) [16])*pauVar5);
+      auVar12 = ZEXT1664(auVar10);
+      puVar3 = *pauVar5;
+      pauVar5 = pauVar5 + 1;
+      auVar9 = vpminsq_avx512vl(auVar13._0_16_,*(undefined1 (*) [16])(puVar3 + 0x10));
+      auVar13 = ZEXT1664(auVar9);
+    } while (uVar8 != (uVar7 & 0xfffffffffffffffc));
+    auVar10 = vpminsq_avx512vl(auVar10,auVar9);
+    auVar10 = vpminsq_avx512vl(auVar10,auVar10 >> 0x40);
+    lVar4 = auVar10._0_8_;
+  }
+  for (; pauVar5 != param_2; pauVar5 = (undefined1 (*) [32])(*pauVar5 + 8)) {
+    lVar6 = *(longlong *)*pauVar5;
+    if (lVar4 <= *(longlong *)*pauVar5) {
+      lVar6 = lVar4;
+    }
+    lVar4 = lVar6;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === thunk_FUN_1804d6c10 @ 1804d6c00  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+uint thunk_FUN_1804d6c10(undefined1 (*param_1) [32],undefined1 (*param_2) [32])
+
+{
+  undefined1 auVar1 [32];
+  undefined1 auVar2 [32];
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  undefined1 *puVar6;
+  ulonglong uVar7;
+  undefined1 (*pauVar8) [32];
+  ulonglong uVar9;
+  uint uVar15;
+  uint uVar16;
+  undefined1 auVar11 [16];
+  uint uVar17;
+  uint uVar18;
+  uint uVar19;
+  undefined1 auVar12 [64];
+  undefined1 auVar13 [64];
+  uint uVar22;
+  uint uVar23;
+  uint uVar24;
+  undefined1 auVar20 [64];
+  undefined1 auVar21 [64];
+  int iVar10;
+  int iVar14;
+  
+  uVar9 = (longlong)param_2 - (longlong)param_1;
+  if (uVar9 < 0x20) {
+    if (uVar9 < 0x10) goto LAB_1804d6e48;
+  }
+  else if ((DAT_18057f024 >> 5 & 1) != 0) {
+    auVar1 = *param_1;
+    puVar6 = *param_1;
+    while (param_1 = param_1 + 1,
+          param_1 != (undefined1 (*) [32])(puVar6 + (uVar9 & 0xffffffffffffffe0))) {
+      auVar1 = vpmaxsd_avx2(auVar1,*param_1);
+    }
+    auVar2 = vpermq_avx2(auVar1,0x4e);
+    auVar1 = vpmaxsd_avx2(auVar2,auVar1);
+    auVar2 = vpshufd_avx2(auVar1,0x4e);
+    auVar1 = vpmaxsd_avx2(auVar2,auVar1);
+    auVar2 = vpshufd_avx2(auVar1,0xb1);
+    auVar1 = vpmaxsd_avx2(auVar2,auVar1);
+    auVar11._0_4_ = auVar1._0_4_;
+    uVar7 = 0;
+    uVar9 = (ulonglong)((longlong)param_2 + (3 - (longlong)param_1)) >> 2;
+    if (param_2 < param_1) {
+      uVar9 = uVar7;
+    }
+    if (((uVar9 != 0) && (7 < uVar9)) && (1 < DAT_18057f020)) {
+      auVar11._4_4_ = auVar11._0_4_;
+      auVar11._8_4_ = auVar11._0_4_;
+      auVar11._12_4_ = auVar11._0_4_;
+      auVar12 = ZEXT1664(auVar11);
+      auVar20 = ZEXT1664(auVar11);
+      do {
+        iVar14 = *(int *)*param_1;
+        iVar3 = *(int *)(*param_1 + 4);
+        iVar4 = *(int *)(*param_1 + 8);
+        iVar5 = *(int *)(*param_1 + 0xc);
+        uVar7 = uVar7 + 8;
+        iVar10 = auVar12._0_4_;
+        auVar13._0_4_ = (uint)(iVar10 < iVar14) * iVar14 | (uint)(iVar10 >= iVar14) * iVar10;
+        iVar14 = auVar12._4_4_;
+        auVar13._4_4_ = (uint)(iVar14 < iVar3) * iVar3 | (uint)(iVar14 >= iVar3) * iVar14;
+        iVar14 = auVar12._8_4_;
+        auVar13._8_4_ = (uint)(iVar14 < iVar4) * iVar4 | (uint)(iVar14 >= iVar4) * iVar14;
+        iVar14 = auVar12._12_4_;
+        auVar13._16_48_ = auVar12._16_48_;
+        auVar13._12_4_ = (uint)(iVar14 < iVar5) * iVar5 | (uint)(iVar14 >= iVar5) * iVar14;
+        iVar14 = *(int *)(*param_1 + 0x10);
+        iVar3 = *(int *)(*param_1 + 0x14);
+        iVar4 = *(int *)(*param_1 + 0x18);
+        iVar5 = *(int *)(*param_1 + 0x1c);
+        param_1 = param_1 + 1;
+        iVar10 = auVar20._0_4_;
+        auVar21._0_4_ = (uint)(iVar10 < iVar14) * iVar14 | (uint)(iVar10 >= iVar14) * iVar10;
+        iVar14 = auVar20._4_4_;
+        auVar21._4_4_ = (uint)(iVar14 < iVar3) * iVar3 | (uint)(iVar14 >= iVar3) * iVar14;
+        iVar14 = auVar20._8_4_;
+        auVar21._8_4_ = (uint)(iVar14 < iVar4) * iVar4 | (uint)(iVar14 >= iVar4) * iVar14;
+        iVar14 = auVar20._12_4_;
+        auVar21._16_48_ = auVar20._16_48_;
+        auVar21._12_4_ = (uint)(iVar14 < iVar5) * iVar5 | (uint)(iVar14 >= iVar5) * iVar14;
+        auVar12 = auVar13;
+        auVar20 = auVar21;
+      } while (uVar7 != (uVar9 & 0xfffffffffffffff8));
+      auVar11._0_4_ =
+           ((int)auVar13._0_4_ < (int)auVar21._0_4_) * auVar21._0_4_ |
+           ((int)auVar13._0_4_ >= (int)auVar21._0_4_) * auVar13._0_4_;
+      uVar15 = ((int)auVar13._4_4_ < (int)auVar21._4_4_) * auVar21._4_4_ |
+               ((int)auVar13._4_4_ >= (int)auVar21._4_4_) * auVar13._4_4_;
+      uVar16 = ((int)auVar13._8_4_ < (int)auVar21._8_4_) * auVar21._8_4_ |
+               ((int)auVar13._8_4_ >= (int)auVar21._8_4_) * auVar13._8_4_;
+      uVar17 = ((int)auVar13._12_4_ < (int)auVar21._12_4_) * auVar21._12_4_ |
+               ((int)auVar13._12_4_ >= (int)auVar21._12_4_) * auVar13._12_4_;
+      auVar11._0_4_ =
+           ((int)auVar11._0_4_ < (int)uVar16) * uVar16 |
+           ((int)auVar11._0_4_ >= (int)uVar16) * auVar11._0_4_;
+      uVar15 = ((int)uVar15 < (int)uVar17) * uVar17 | ((int)uVar15 >= (int)uVar17) * uVar15;
+      auVar11._0_4_ =
+           ((int)auVar11._0_4_ < (int)uVar15) * uVar15 |
+           ((int)auVar11._0_4_ >= (int)uVar15) * auVar11._0_4_;
+    }
+    if (param_1 == param_2) {
+      return auVar11._0_4_;
+    }
+    do {
+      uVar15 = *(uint *)*param_1;
+      if ((int)*(uint *)*param_1 <= (int)auVar11._0_4_) {
+        uVar15 = auVar11._0_4_;
+      }
+      auVar11._0_4_ = uVar15;
+      param_1 = (undefined1 (*) [32])(*param_1 + 4);
+    } while (param_1 != param_2);
+    return auVar11._0_4_;
+  }
+  if ((DAT_18057f024 >> 2 & 1) != 0) {
+    uVar15 = *(uint *)*param_1;
+    uVar16 = *(uint *)(*param_1 + 4);
+    uVar17 = *(uint *)(*param_1 + 8);
+    uVar18 = *(uint *)(*param_1 + 0xc);
+    puVar6 = *param_1;
+    while (param_1 = (undefined1 (*) [32])(*param_1 + 0x10),
+          param_1 != (undefined1 (*) [32])(puVar6 + (uVar9 & 0xfffffffffffffff0))) {
+      auVar11 = *(undefined1 (*) [16])*param_1;
+      iVar14 = auVar11._0_4_;
+      uVar15 = (uint)((int)uVar15 < iVar14) * iVar14 | ((int)uVar15 >= iVar14) * uVar15;
+      iVar14 = auVar11._4_4_;
+      uVar16 = (uint)((int)uVar16 < iVar14) * iVar14 | ((int)uVar16 >= iVar14) * uVar16;
+      iVar14 = auVar11._8_4_;
+      uVar17 = (uint)((int)uVar17 < iVar14) * iVar14 | ((int)uVar17 >= iVar14) * uVar17;
+      iVar14 = auVar11._12_4_;
+      uVar18 = (uint)((int)uVar18 < iVar14) * iVar14 | ((int)uVar18 >= iVar14) * uVar18;
+    }
+    uVar7 = 0;
+    auVar11._0_4_ = ((int)uVar15 < (int)uVar17) * uVar17 | ((int)uVar15 >= (int)uVar17) * uVar15;
+    uVar15 = ((int)uVar16 < (int)uVar18) * uVar18 | ((int)uVar16 >= (int)uVar18) * uVar16;
+    auVar11._0_4_ =
+         ((int)auVar11._0_4_ < (int)uVar15) * uVar15 |
+         ((int)auVar11._0_4_ >= (int)uVar15) * auVar11._0_4_;
+    uVar9 = (ulonglong)((longlong)param_2 + (3 - (longlong)param_1)) >> 2;
+    if (param_2 < param_1) {
+      uVar9 = uVar7;
+    }
+    if (((uVar9 != 0) && (7 < uVar9)) && (1 < DAT_18057f020)) {
+      uVar15 = auVar11._0_4_;
+      uVar16 = auVar11._0_4_;
+      uVar17 = auVar11._0_4_;
+      uVar18 = auVar11._0_4_;
+      uVar22 = auVar11._0_4_;
+      uVar23 = auVar11._0_4_;
+      uVar24 = auVar11._0_4_;
+      do {
+        iVar14 = *(int *)*param_1;
+        iVar3 = *(int *)(*param_1 + 4);
+        iVar4 = *(int *)(*param_1 + 8);
+        iVar5 = *(int *)(*param_1 + 0xc);
+        uVar7 = uVar7 + 8;
+        auVar11._0_4_ =
+             (uint)((int)auVar11._0_4_ < iVar14) * iVar14 |
+             ((int)auVar11._0_4_ >= iVar14) * auVar11._0_4_;
+        uVar15 = (uint)((int)uVar15 < iVar3) * iVar3 | ((int)uVar15 >= iVar3) * uVar15;
+        uVar16 = (uint)((int)uVar16 < iVar4) * iVar4 | ((int)uVar16 >= iVar4) * uVar16;
+        uVar17 = (uint)((int)uVar17 < iVar5) * iVar5 | ((int)uVar17 >= iVar5) * uVar17;
+        iVar14 = *(int *)(*param_1 + 0x10);
+        iVar3 = *(int *)(*param_1 + 0x14);
+        iVar4 = *(int *)(*param_1 + 0x18);
+        iVar5 = *(int *)(*param_1 + 0x1c);
+        param_1 = param_1 + 1;
+        uVar18 = (uint)((int)uVar18 < iVar14) * iVar14 | ((int)uVar18 >= iVar14) * uVar18;
+        uVar22 = (uint)((int)uVar22 < iVar3) * iVar3 | ((int)uVar22 >= iVar3) * uVar22;
+        uVar23 = (uint)((int)uVar23 < iVar4) * iVar4 | ((int)uVar23 >= iVar4) * uVar23;
+        uVar24 = (uint)((int)uVar24 < iVar5) * iVar5 | ((int)uVar24 >= iVar5) * uVar24;
+      } while (uVar7 != (uVar9 & 0xfffffffffffffff8));
+      auVar11._0_4_ =
+           ((int)auVar11._0_4_ < (int)uVar18) * uVar18 |
+           ((int)auVar11._0_4_ >= (int)uVar18) * auVar11._0_4_;
+      uVar15 = ((int)uVar15 < (int)uVar22) * uVar22 | ((int)uVar15 >= (int)uVar22) * uVar15;
+      uVar16 = ((int)uVar16 < (int)uVar23) * uVar23 | ((int)uVar16 >= (int)uVar23) * uVar16;
+      uVar17 = ((int)uVar17 < (int)uVar24) * uVar24 | ((int)uVar17 >= (int)uVar24) * uVar17;
+      auVar11._0_4_ =
+           ((int)auVar11._0_4_ < (int)uVar16) * uVar16 |
+           ((int)auVar11._0_4_ >= (int)uVar16) * auVar11._0_4_;
+      uVar15 = ((int)uVar15 < (int)uVar17) * uVar17 | ((int)uVar15 >= (int)uVar17) * uVar15;
+      auVar11._0_4_ =
+           ((int)auVar11._0_4_ < (int)uVar15) * uVar15 |
+           ((int)auVar11._0_4_ >= (int)uVar15) * auVar11._0_4_;
+    }
+    if (param_1 == param_2) {
+      return auVar11._0_4_;
+    }
+    do {
+      uVar15 = *(uint *)*param_1;
+      if ((int)*(uint *)*param_1 <= (int)auVar11._0_4_) {
+        uVar15 = auVar11._0_4_;
+      }
+      auVar11._0_4_ = uVar15;
+      param_1 = (undefined1 (*) [32])(*param_1 + 4);
+    } while (param_1 != param_2);
+    return auVar11._0_4_;
+  }
+LAB_1804d6e48:
+  uVar15 = *(uint *)*param_1;
+  pauVar8 = (undefined1 (*) [32])(*param_1 + 4);
+  uVar7 = 0;
+  uVar9 = (ulonglong)((longlong)param_2 + (3 - (longlong)pauVar8)) >> 2;
+  if (param_2 < pauVar8) {
+    uVar9 = uVar7;
+  }
+  if (((uVar9 != 0) && (7 < uVar9)) && (1 < DAT_18057f020)) {
+    uVar16 = uVar15;
+    uVar17 = uVar15;
+    uVar18 = uVar15;
+    uVar22 = uVar15;
+    uVar23 = uVar15;
+    uVar24 = uVar15;
+    uVar19 = uVar15;
+    do {
+      iVar14 = *(int *)*pauVar8;
+      iVar3 = *(int *)(*pauVar8 + 4);
+      iVar4 = *(int *)(*pauVar8 + 8);
+      iVar5 = *(int *)(*pauVar8 + 0xc);
+      uVar7 = uVar7 + 8;
+      uVar22 = (uint)((int)uVar22 < iVar14) * iVar14 | ((int)uVar22 >= iVar14) * uVar22;
+      uVar23 = (uint)((int)uVar23 < iVar3) * iVar3 | ((int)uVar23 >= iVar3) * uVar23;
+      uVar24 = (uint)((int)uVar24 < iVar4) * iVar4 | ((int)uVar24 >= iVar4) * uVar24;
+      uVar19 = (uint)((int)uVar19 < iVar5) * iVar5 | ((int)uVar19 >= iVar5) * uVar19;
+      auVar11 = *(undefined1 (*) [16])(*pauVar8 + 0x10);
+      pauVar8 = pauVar8 + 1;
+      iVar14 = auVar11._0_4_;
+      uVar15 = (uint)((int)uVar15 < iVar14) * iVar14 | ((int)uVar15 >= iVar14) * uVar15;
+      iVar14 = auVar11._4_4_;
+      uVar16 = (uint)((int)uVar16 < iVar14) * iVar14 | ((int)uVar16 >= iVar14) * uVar16;
+      iVar14 = auVar11._8_4_;
+      uVar17 = (uint)((int)uVar17 < iVar14) * iVar14 | ((int)uVar17 >= iVar14) * uVar17;
+      iVar14 = auVar11._12_4_;
+      uVar18 = (uint)((int)uVar18 < iVar14) * iVar14 | ((int)uVar18 >= iVar14) * uVar18;
+    } while (uVar7 != (uVar9 & 0xfffffffffffffff8));
+    auVar11._0_4_ = ((int)uVar22 < (int)uVar15) * uVar15 | ((int)uVar22 >= (int)uVar15) * uVar22;
+    uVar15 = ((int)uVar23 < (int)uVar16) * uVar16 | ((int)uVar23 >= (int)uVar16) * uVar23;
+    uVar16 = ((int)uVar24 < (int)uVar17) * uVar17 | ((int)uVar24 >= (int)uVar17) * uVar24;
+    uVar17 = ((int)uVar19 < (int)uVar18) * uVar18 | ((int)uVar19 >= (int)uVar18) * uVar19;
+    auVar11._0_4_ =
+         ((int)auVar11._0_4_ < (int)uVar16) * uVar16 |
+         ((int)auVar11._0_4_ >= (int)uVar16) * auVar11._0_4_;
+    uVar15 = ((int)uVar15 < (int)uVar17) * uVar17 | ((int)uVar15 >= (int)uVar17) * uVar15;
+    uVar15 = ((int)auVar11._0_4_ < (int)uVar15) * uVar15 |
+             ((int)auVar11._0_4_ >= (int)uVar15) * auVar11._0_4_;
+  }
+  for (; pauVar8 != param_2; pauVar8 = (undefined1 (*) [32])(*pauVar8 + 4)) {
+    auVar11._0_4_ = *(uint *)*pauVar8;
+    if ((int)*(uint *)*pauVar8 <= (int)uVar15) {
+      auVar11._0_4_ = uVar15;
+    }
+    uVar15 = auVar11._0_4_;
+  }
+  return uVar15;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === thunk_FUN_1804d6f10 @ 1804d6f00  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void thunk_FUN_1804d6f10(undefined1 (*param_1) [32],undefined1 (*param_2) [32])
+
+{
+  undefined1 auVar1 [32];
+  undefined1 auVar2 [32];
+  undefined1 *puVar3;
+  longlong lVar4;
+  undefined1 (*pauVar5) [32];
+  longlong lVar6;
+  ulonglong uVar7;
+  ulonglong uVar8;
+  undefined1 auVar9 [16];
+  undefined1 auVar10 [16];
+  undefined1 auVar11 [16];
+  undefined1 in_ZMM1 [64];
+  undefined1 auVar12 [64];
+  undefined1 in_ZMM2 [64];
+  undefined1 auVar13 [64];
+  undefined1 auVar14 [64];
+  undefined1 auVar15 [64];
+  
+  uVar7 = (longlong)param_2 - (longlong)param_1;
+  auVar13._16_48_ = in_ZMM2._16_48_;
+  if (uVar7 < 0x20) {
+    if (uVar7 < 0x10) goto LAB_1804d7086;
+  }
+  else if ((DAT_18057f024 >> 5 & 1) != 0) {
+    auVar1 = *param_1;
+    puVar3 = *param_1;
+    while (param_1 = param_1 + 1,
+          param_1 != (undefined1 (*) [32])(puVar3 + (uVar7 & 0xffffffffffffffe0))) {
+      auVar2 = vpcmpgtq_avx2(*param_1,auVar1);
+      auVar1 = vpblendvb_avx2(auVar1,*param_1,auVar2);
+    }
+    auVar9 = vpsrldq_avx(auVar1._0_16_,8);
+    uVar7 = auVar1._0_8_;
+    if ((longlong)auVar1._0_8_ < (longlong)auVar9._0_8_) {
+      uVar7 = auVar9._0_8_;
+    }
+    auVar9 = vpsrldq_avx(auVar1._16_16_,8);
+    if ((longlong)uVar7 < (longlong)auVar1._16_8_) {
+      uVar7 = auVar1._16_8_;
+    }
+    if ((longlong)uVar7 < (longlong)auVar9._0_8_) {
+      uVar7 = auVar9._0_8_;
+    }
+    auVar9._8_8_ = 0;
+    auVar9._0_8_ = uVar7;
+    auVar9 = vpunpcklqdq_avx(auVar9,auVar9);
+    lVar4 = auVar9._0_8_;
+    if (param_1 == param_2) {
+      return;
+    }
+    do {
+      if (lVar4 < *(longlong *)*param_1) {
+        lVar4 = *(longlong *)*param_1;
+      }
+      param_1 = (undefined1 (*) [32])(*param_1 + 8);
+    } while (param_1 != param_2);
+    return;
+  }
+  if ((DAT_18057f024 >> 2 & 1) != 0) {
+    auVar14._0_16_ = *(undefined1 (*) [16])*param_1;
+    auVar13._0_16_ = auVar14._0_16_;
+    puVar3 = *param_1;
+    while (param_1 = (undefined1 (*) [32])(*param_1 + 0x10),
+          param_1 != (undefined1 (*) [32])(puVar3 + (uVar7 & 0xfffffffffffffff0))) {
+      auVar9 = *(undefined1 (*) [16])*param_1;
+      auVar10._0_8_ = -(ulonglong)(auVar13._0_8_ < auVar9._0_8_);
+      auVar10._8_8_ = -(ulonglong)(auVar13._8_8_ < auVar9._8_8_);
+      auVar14._16_48_ = auVar13._16_48_;
+      auVar14._0_16_ = pblendvb(auVar13._0_16_,auVar9,auVar10);
+      auVar13 = auVar14;
+    }
+    lVar4 = auVar14._8_8_;
+    if (auVar14._8_8_ <= auVar14._0_8_) {
+      lVar4 = auVar14._0_8_;
+    }
+    if (param_1 == param_2) {
+      return;
+    }
+    do {
+      if (lVar4 < *(longlong *)*param_1) {
+        lVar4 = *(longlong *)*param_1;
+      }
+      param_1 = (undefined1 (*) [32])(*param_1 + 8);
+    } while (param_1 != param_2);
+    return;
+  }
+LAB_1804d7086:
+  lVar4 = *(longlong *)*param_1;
+  uVar8 = 0;
+  pauVar5 = (undefined1 (*) [32])(*param_1 + 8);
+  uVar7 = (ulonglong)((longlong)param_2 + (7 - (longlong)pauVar5)) >> 3;
+  if (param_2 < pauVar5) {
+    uVar7 = uVar8;
+  }
+  if (((uVar7 != 0) && (3 < uVar7)) && (5 < DAT_18057f020)) {
+    auVar12._16_48_ = in_ZMM1._16_48_;
+    auVar11._8_8_ = lVar4;
+    auVar11._0_8_ = lVar4;
+    auVar12._0_16_ = auVar11;
+    auVar15._16_48_ = auVar13._16_48_;
+    auVar15._0_16_ = auVar11;
+    do {
+      uVar8 = uVar8 + 4;
+      auVar9 = vpmaxsq_avx512vl(auVar12._0_16_,*(undefined1 (*) [16])*pauVar5);
+      auVar12 = ZEXT1664(auVar9);
+      puVar3 = *pauVar5;
+      pauVar5 = pauVar5 + 1;
+      auVar14._0_16_ = vpmaxsq_avx512vl(auVar15._0_16_,*(undefined1 (*) [16])(puVar3 + 0x10));
+      auVar15 = ZEXT1664(auVar14._0_16_);
+    } while (uVar8 != (uVar7 & 0xfffffffffffffffc));
+    auVar9 = vpmaxsq_avx512vl(auVar9,auVar14._0_16_);
+    auVar9 = vpmaxsq_avx512vl(auVar9,auVar9 >> 0x40);
+    lVar4 = auVar9._0_8_;
+  }
+  for (; pauVar5 != param_2; pauVar5 = (undefined1 (*) [32])(*pauVar5 + 8)) {
+    lVar6 = *(longlong *)*pauVar5;
+    if (*(longlong *)*pauVar5 <= lVar4) {
+      lVar6 = lVar4;
+    }
+    lVar4 = lVar6;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === thunk_FUN_1804d7140 @ 1804d7130  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+undefined1 (*) [32]
+thunk_FUN_1804d7140(undefined1 (*param_1) [32],undefined1 (*param_2) [32],byte param_3)
+
+{
+  ushort uVar1;
+  undefined1 auVar2 [32];
+  undefined1 *puVar3;
+  uint uVar4;
+  uint uVar5;
+  ulonglong uVar6;
+  undefined1 auVar7 [16];
+  undefined1 auVar8 [16];
+  undefined1 auVar9 [32];
+  
+  uVar6 = (longlong)param_2 - (longlong)param_1;
+  if (((uVar6 & 0xffffffffffffffe0) == 0) || ((DAT_18057f024 >> 5 & 1) == 0)) {
+    if (((uVar6 & 0xfffffffffffffff0) != 0) && ((DAT_18057f024 >> 2 & 1) != 0)) {
+      puVar3 = *param_1;
+      auVar8 = pshufb(ZEXT116(param_3),ZEXT816(0));
+      do {
+        auVar7[0] = -((*param_1)[0] == auVar8[0]);
+        auVar7[1] = -((*param_1)[1] == auVar8[1]);
+        auVar7[2] = -((*param_1)[2] == auVar8[2]);
+        auVar7[3] = -((*param_1)[3] == auVar8[3]);
+        auVar7[4] = -((*param_1)[4] == auVar8[4]);
+        auVar7[5] = -((*param_1)[5] == auVar8[5]);
+        auVar7[6] = -((*param_1)[6] == auVar8[6]);
+        auVar7[7] = -((*param_1)[7] == auVar8[7]);
+        auVar7[8] = -((*param_1)[8] == auVar8[8]);
+        auVar7[9] = -((*param_1)[9] == auVar8[9]);
+        auVar7[10] = -((*param_1)[10] == auVar8[10]);
+        auVar7[0xb] = -((*param_1)[0xb] == auVar8[0xb]);
+        auVar7[0xc] = -((*param_1)[0xc] == auVar8[0xc]);
+        auVar7[0xd] = -((*param_1)[0xd] == auVar8[0xd]);
+        auVar7[0xe] = -((*param_1)[0xe] == auVar8[0xe]);
+        auVar7[0xf] = -((*param_1)[0xf] == auVar8[0xf]);
+        uVar1 = (ushort)(SUB161(auVar7 >> 7,0) & 1) | (ushort)(SUB161(auVar7 >> 0xf,0) & 1) << 1 |
+                (ushort)(SUB161(auVar7 >> 0x17,0) & 1) << 2 |
+                (ushort)(SUB161(auVar7 >> 0x1f,0) & 1) << 3 |
+                (ushort)(SUB161(auVar7 >> 0x27,0) & 1) << 4 |
+                (ushort)(SUB161(auVar7 >> 0x2f,0) & 1) << 5 |
+                (ushort)(SUB161(auVar7 >> 0x37,0) & 1) << 6 |
+                (ushort)(SUB161(auVar7 >> 0x3f,0) & 1) << 7 |
+                (ushort)(SUB161(auVar7 >> 0x47,0) & 1) << 8 |
+                (ushort)(SUB161(auVar7 >> 0x4f,0) & 1) << 9 |
+                (ushort)(SUB161(auVar7 >> 0x57,0) & 1) << 10 |
+                (ushort)(SUB161(auVar7 >> 0x5f,0) & 1) << 0xb |
+                (ushort)(SUB161(auVar7 >> 0x67,0) & 1) << 0xc |
+                (ushort)(SUB161(auVar7 >> 0x6f,0) & 1) << 0xd |
+                (ushort)(SUB161(auVar7 >> 0x77,0) & 1) << 0xe | (ushort)(auVar7[0xf] >> 7) << 0xf;
+        if (uVar1 != 0) {
+          uVar4 = 0;
+          if (uVar1 != 0) {
+            for (; (uVar1 >> uVar4 & 1) == 0; uVar4 = uVar4 + 1) {
+            }
+          }
+          return (undefined1 (*) [32])(*param_1 + uVar4);
+        }
+        param_1 = (undefined1 (*) [32])(*param_1 + 0x10);
+      } while (param_1 != (undefined1 (*) [32])(puVar3 + (uVar6 & 0xfffffffffffffff0)));
+    }
+  }
+  else {
+    puVar3 = *param_1;
+    auVar8 = vpshufb_avx(ZEXT416((uint)(int)(char)param_3),(undefined1  [16])0x0);
+    auVar9._16_16_ = auVar8;
+    auVar9._0_16_ = auVar8;
+    do {
+      auVar2 = vpcmpeqb_avx2(auVar9,*param_1);
+      uVar4 = (uint)(SUB321(auVar2 >> 7,0) & 1) | (uint)(SUB321(auVar2 >> 0xf,0) & 1) << 1 |
+              (uint)(SUB321(auVar2 >> 0x17,0) & 1) << 2 | (uint)(SUB321(auVar2 >> 0x1f,0) & 1) << 3
+              | (uint)(SUB321(auVar2 >> 0x27,0) & 1) << 4 |
+              (uint)(SUB321(auVar2 >> 0x2f,0) & 1) << 5 | (uint)(SUB321(auVar2 >> 0x37,0) & 1) << 6
+              | (uint)(SUB321(auVar2 >> 0x3f,0) & 1) << 7 |
+              (uint)(SUB321(auVar2 >> 0x47,0) & 1) << 8 | (uint)(SUB321(auVar2 >> 0x4f,0) & 1) << 9
+              | (uint)(SUB321(auVar2 >> 0x57,0) & 1) << 10 |
+              (uint)(SUB321(auVar2 >> 0x5f,0) & 1) << 0xb |
+              (uint)(SUB321(auVar2 >> 0x67,0) & 1) << 0xc |
+              (uint)(SUB321(auVar2 >> 0x6f,0) & 1) << 0xd |
+              (uint)(SUB321(auVar2 >> 0x77,0) & 1) << 0xe | (uint)SUB321(auVar2 >> 0x7f,0) << 0xf |
+              (uint)(SUB321(auVar2 >> 0x87,0) & 1) << 0x10 |
+              (uint)(SUB321(auVar2 >> 0x8f,0) & 1) << 0x11 |
+              (uint)(SUB321(auVar2 >> 0x97,0) & 1) << 0x12 |
+              (uint)(SUB321(auVar2 >> 0x9f,0) & 1) << 0x13 |
+              (uint)(SUB321(auVar2 >> 0xa7,0) & 1) << 0x14 |
+              (uint)(SUB321(auVar2 >> 0xaf,0) & 1) << 0x15 |
+              (uint)(SUB321(auVar2 >> 0xb7,0) & 1) << 0x16 | (uint)SUB321(auVar2 >> 0xbf,0) << 0x17
+              | (uint)(SUB321(auVar2 >> 199,0) & 1) << 0x18 |
+              (uint)(SUB321(auVar2 >> 0xcf,0) & 1) << 0x19 |
+              (uint)(SUB321(auVar2 >> 0xd7,0) & 1) << 0x1a |
+              (uint)(SUB321(auVar2 >> 0xdf,0) & 1) << 0x1b |
+              (uint)(SUB321(auVar2 >> 0xe7,0) & 1) << 0x1c |
+              (uint)(SUB321(auVar2 >> 0xef,0) & 1) << 0x1d |
+              (uint)(SUB321(auVar2 >> 0xf7,0) & 1) << 0x1e | (uint)(byte)(auVar2[0x1f] >> 7) << 0x1f
+      ;
+      if (uVar4 != 0) goto LAB_1804d71e5;
+      param_1 = param_1 + 1;
+    } while (param_1 != (undefined1 (*) [32])(puVar3 + (uVar6 & 0xffffffffffffffe0)));
+    uVar5 = (uint)uVar6 & 0x1c;
+    if ((uVar6 & 0x1c) != 0) {
+      auVar2 = vpmaskmovd_avx2(*(undefined1 (*) [32])(&DAT_180518cb0 + -(ulonglong)uVar5),*param_1);
+      auVar9 = vpcmpeqb_avx2(auVar2,auVar9);
+      auVar9 = vpand_avx2(auVar9,*(undefined1 (*) [32])(&DAT_180518cb0 + -(ulonglong)uVar5));
+      uVar4 = (uint)(SUB321(auVar9 >> 7,0) & 1) | (uint)(SUB321(auVar9 >> 0xf,0) & 1) << 1 |
+              (uint)(SUB321(auVar9 >> 0x17,0) & 1) << 2 | (uint)(SUB321(auVar9 >> 0x1f,0) & 1) << 3
+              | (uint)(SUB321(auVar9 >> 0x27,0) & 1) << 4 |
+              (uint)(SUB321(auVar9 >> 0x2f,0) & 1) << 5 | (uint)(SUB321(auVar9 >> 0x37,0) & 1) << 6
+              | (uint)(SUB321(auVar9 >> 0x3f,0) & 1) << 7 |
+              (uint)(SUB321(auVar9 >> 0x47,0) & 1) << 8 | (uint)(SUB321(auVar9 >> 0x4f,0) & 1) << 9
+              | (uint)(SUB321(auVar9 >> 0x57,0) & 1) << 10 |
+              (uint)(SUB321(auVar9 >> 0x5f,0) & 1) << 0xb |
+              (uint)(SUB321(auVar9 >> 0x67,0) & 1) << 0xc |
+              (uint)(SUB321(auVar9 >> 0x6f,0) & 1) << 0xd |
+              (uint)(SUB321(auVar9 >> 0x77,0) & 1) << 0xe | (uint)SUB321(auVar9 >> 0x7f,0) << 0xf |
+              (uint)(SUB321(auVar9 >> 0x87,0) & 1) << 0x10 |
+              (uint)(SUB321(auVar9 >> 0x8f,0) & 1) << 0x11 |
+              (uint)(SUB321(auVar9 >> 0x97,0) & 1) << 0x12 |
+              (uint)(SUB321(auVar9 >> 0x9f,0) & 1) << 0x13 |
+              (uint)(SUB321(auVar9 >> 0xa7,0) & 1) << 0x14 |
+              (uint)(SUB321(auVar9 >> 0xaf,0) & 1) << 0x15 |
+              (uint)(SUB321(auVar9 >> 0xb7,0) & 1) << 0x16 | (uint)SUB321(auVar9 >> 0xbf,0) << 0x17
+              | (uint)(SUB321(auVar9 >> 199,0) & 1) << 0x18 |
+              (uint)(SUB321(auVar9 >> 0xcf,0) & 1) << 0x19 |
+              (uint)(SUB321(auVar9 >> 0xd7,0) & 1) << 0x1a |
+              (uint)(SUB321(auVar9 >> 0xdf,0) & 1) << 0x1b |
+              (uint)(SUB321(auVar9 >> 0xe7,0) & 1) << 0x1c |
+              (uint)(SUB321(auVar9 >> 0xef,0) & 1) << 0x1d |
+              (uint)(SUB321(auVar9 >> 0xf7,0) & 1) << 0x1e | (uint)(byte)(auVar9[0x1f] >> 7) << 0x1f
+      ;
+      if (uVar4 != 0) {
+LAB_1804d71e5:
+        uVar5 = 0;
+        for (; (uVar4 & 1) == 0; uVar4 = uVar4 >> 1 | 0x80000000) {
+          uVar5 = uVar5 + 1;
+        }
+        return (undefined1 (*) [32])(*param_1 + uVar5);
+      }
+      param_1 = (undefined1 (*) [32])(*param_1 + uVar5);
+    }
+  }
+  for (; (param_1 != param_2 && ((*param_1)[0] != param_3));
+      param_1 = (undefined1 (*) [32])(*param_1 + 1)) {
+  }
+  return param_1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === thunk_FUN_1804d7260 @ 1804d7250  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+undefined1 (*) [32]
+thunk_FUN_1804d7260(undefined1 (*param_1) [32],undefined1 (*param_2) [32],short param_3)
+
+{
+  ushort uVar1;
+  undefined1 auVar2 [32];
+  undefined1 *puVar3;
+  uint uVar4;
+  uint uVar5;
+  ulonglong uVar6;
+  undefined1 auVar7 [16];
+  undefined1 auVar8 [32];
+  
+  uVar6 = (longlong)param_2 - (longlong)param_1;
+  if (((uVar6 & 0xffffffffffffffe0) == 0) || ((DAT_18057f024 >> 5 & 1) == 0)) {
+    if (((uVar6 & 0xfffffffffffffff0) != 0) && ((DAT_18057f024 >> 2 & 1) != 0)) {
+      puVar3 = *param_1;
+      do {
+        auVar7._0_2_ = -(ushort)(*(short *)*param_1 == param_3);
+        auVar7._2_2_ = -(ushort)(*(short *)(*param_1 + 2) == param_3);
+        auVar7._4_2_ = -(ushort)(*(short *)(*param_1 + 4) == param_3);
+        auVar7._6_2_ = -(ushort)(*(short *)(*param_1 + 6) == param_3);
+        auVar7._8_2_ = -(ushort)(*(short *)(*param_1 + 8) == param_3);
+        auVar7._10_2_ = -(ushort)(*(short *)(*param_1 + 10) == param_3);
+        auVar7._12_2_ = -(ushort)(*(short *)(*param_1 + 0xc) == param_3);
+        auVar7._14_2_ = -(ushort)(*(short *)(*param_1 + 0xe) == param_3);
+        uVar1 = (ushort)(SUB161(auVar7 >> 7,0) & 1) | (ushort)(SUB161(auVar7 >> 0xf,0) & 1) << 1 |
+                (ushort)(SUB161(auVar7 >> 0x17,0) & 1) << 2 |
+                (ushort)(SUB161(auVar7 >> 0x1f,0) & 1) << 3 |
+                (ushort)(SUB161(auVar7 >> 0x27,0) & 1) << 4 |
+                (ushort)(SUB161(auVar7 >> 0x2f,0) & 1) << 5 |
+                (ushort)(SUB161(auVar7 >> 0x37,0) & 1) << 6 |
+                (ushort)(SUB161(auVar7 >> 0x3f,0) & 1) << 7 |
+                (ushort)(SUB161(auVar7 >> 0x47,0) & 1) << 8 |
+                (ushort)(SUB161(auVar7 >> 0x4f,0) & 1) << 9 |
+                (ushort)(SUB161(auVar7 >> 0x57,0) & 1) << 10 |
+                (ushort)(SUB161(auVar7 >> 0x5f,0) & 1) << 0xb |
+                (ushort)(SUB161(auVar7 >> 0x67,0) & 1) << 0xc |
+                (ushort)(SUB161(auVar7 >> 0x6f,0) & 1) << 0xd |
+                (ushort)((byte)(auVar7._14_2_ >> 7) & 1) << 0xe | auVar7._14_2_ & 0x8000;
+        if (uVar1 != 0) {
+          uVar4 = 0;
+          if (uVar1 != 0) {
+            for (; (uVar1 >> uVar4 & 1) == 0; uVar4 = uVar4 + 1) {
+            }
+          }
+          return (undefined1 (*) [32])(*param_1 + uVar4);
+        }
+        param_1 = (undefined1 (*) [32])(*param_1 + 0x10);
+      } while (param_1 != (undefined1 (*) [32])(puVar3 + (uVar6 & 0xfffffffffffffff0)));
+    }
+  }
+  else {
+    puVar3 = *param_1;
+    auVar7 = vpunpcklwd_avx(ZEXT416((uint)(int)param_3),ZEXT416((uint)(int)param_3));
+    auVar7 = vpshufd_avx(auVar7,0);
+    auVar8._16_16_ = auVar7;
+    auVar8._0_16_ = auVar7;
+    do {
+      auVar2 = vpcmpeqw_avx2(auVar8,*param_1);
+      uVar4 = (uint)(SUB321(auVar2 >> 7,0) & 1) | (uint)(SUB321(auVar2 >> 0xf,0) & 1) << 1 |
+              (uint)(SUB321(auVar2 >> 0x17,0) & 1) << 2 | (uint)(SUB321(auVar2 >> 0x1f,0) & 1) << 3
+              | (uint)(SUB321(auVar2 >> 0x27,0) & 1) << 4 |
+              (uint)(SUB321(auVar2 >> 0x2f,0) & 1) << 5 | (uint)(SUB321(auVar2 >> 0x37,0) & 1) << 6
+              | (uint)(SUB321(auVar2 >> 0x3f,0) & 1) << 7 |
+              (uint)(SUB321(auVar2 >> 0x47,0) & 1) << 8 | (uint)(SUB321(auVar2 >> 0x4f,0) & 1) << 9
+              | (uint)(SUB321(auVar2 >> 0x57,0) & 1) << 10 |
+              (uint)(SUB321(auVar2 >> 0x5f,0) & 1) << 0xb |
+              (uint)(SUB321(auVar2 >> 0x67,0) & 1) << 0xc |
+              (uint)(SUB321(auVar2 >> 0x6f,0) & 1) << 0xd |
+              (uint)(SUB321(auVar2 >> 0x77,0) & 1) << 0xe | (uint)SUB321(auVar2 >> 0x7f,0) << 0xf |
+              (uint)(SUB321(auVar2 >> 0x87,0) & 1) << 0x10 |
+              (uint)(SUB321(auVar2 >> 0x8f,0) & 1) << 0x11 |
+              (uint)(SUB321(auVar2 >> 0x97,0) & 1) << 0x12 |
+              (uint)(SUB321(auVar2 >> 0x9f,0) & 1) << 0x13 |
+              (uint)(SUB321(auVar2 >> 0xa7,0) & 1) << 0x14 |
+              (uint)(SUB321(auVar2 >> 0xaf,0) & 1) << 0x15 |
+              (uint)(SUB321(auVar2 >> 0xb7,0) & 1) << 0x16 | (uint)SUB321(auVar2 >> 0xbf,0) << 0x17
+              | (uint)(SUB321(auVar2 >> 199,0) & 1) << 0x18 |
+              (uint)(SUB321(auVar2 >> 0xcf,0) & 1) << 0x19 |
+              (uint)(SUB321(auVar2 >> 0xd7,0) & 1) << 0x1a |
+              (uint)(SUB321(auVar2 >> 0xdf,0) & 1) << 0x1b |
+              (uint)(SUB321(auVar2 >> 0xe7,0) & 1) << 0x1c |
+              (uint)(SUB321(auVar2 >> 0xef,0) & 1) << 0x1d |
+              (uint)(SUB321(auVar2 >> 0xf7,0) & 1) << 0x1e | (uint)(byte)(auVar2[0x1f] >> 7) << 0x1f
+      ;
+      if (uVar4 != 0) goto LAB_1804d7307;
+      param_1 = param_1 + 1;
+    } while (param_1 != (undefined1 (*) [32])(puVar3 + (uVar6 & 0xffffffffffffffe0)));
+    uVar5 = (uint)uVar6 & 0x1c;
+    if ((uVar6 & 0x1c) != 0) {
+      auVar2 = vpmaskmovd_avx2(*(undefined1 (*) [32])(&DAT_180518cb0 + -(ulonglong)uVar5),*param_1);
+      auVar8 = vpcmpeqw_avx2(auVar2,auVar8);
+      auVar8 = vpand_avx2(auVar8,*(undefined1 (*) [32])(&DAT_180518cb0 + -(ulonglong)uVar5));
+      uVar4 = (uint)(SUB321(auVar8 >> 7,0) & 1) | (uint)(SUB321(auVar8 >> 0xf,0) & 1) << 1 |
+              (uint)(SUB321(auVar8 >> 0x17,0) & 1) << 2 | (uint)(SUB321(auVar8 >> 0x1f,0) & 1) << 3
+              | (uint)(SUB321(auVar8 >> 0x27,0) & 1) << 4 |
+              (uint)(SUB321(auVar8 >> 0x2f,0) & 1) << 5 | (uint)(SUB321(auVar8 >> 0x37,0) & 1) << 6
+              | (uint)(SUB321(auVar8 >> 0x3f,0) & 1) << 7 |
+              (uint)(SUB321(auVar8 >> 0x47,0) & 1) << 8 | (uint)(SUB321(auVar8 >> 0x4f,0) & 1) << 9
+              | (uint)(SUB321(auVar8 >> 0x57,0) & 1) << 10 |
+              (uint)(SUB321(auVar8 >> 0x5f,0) & 1) << 0xb |
+              (uint)(SUB321(auVar8 >> 0x67,0) & 1) << 0xc |
+              (uint)(SUB321(auVar8 >> 0x6f,0) & 1) << 0xd |
+              (uint)(SUB321(auVar8 >> 0x77,0) & 1) << 0xe | (uint)SUB321(auVar8 >> 0x7f,0) << 0xf |
+              (uint)(SUB321(auVar8 >> 0x87,0) & 1) << 0x10 |
+              (uint)(SUB321(auVar8 >> 0x8f,0) & 1) << 0x11 |
+              (uint)(SUB321(auVar8 >> 0x97,0) & 1) << 0x12 |
+              (uint)(SUB321(auVar8 >> 0x9f,0) & 1) << 0x13 |
+              (uint)(SUB321(auVar8 >> 0xa7,0) & 1) << 0x14 |
+              (uint)(SUB321(auVar8 >> 0xaf,0) & 1) << 0x15 |
+              (uint)(SUB321(auVar8 >> 0xb7,0) & 1) << 0x16 | (uint)SUB321(auVar8 >> 0xbf,0) << 0x17
+              | (uint)(SUB321(auVar8 >> 199,0) & 1) << 0x18 |
+              (uint)(SUB321(auVar8 >> 0xcf,0) & 1) << 0x19 |
+              (uint)(SUB321(auVar8 >> 0xd7,0) & 1) << 0x1a |
+              (uint)(SUB321(auVar8 >> 0xdf,0) & 1) << 0x1b |
+              (uint)(SUB321(auVar8 >> 0xe7,0) & 1) << 0x1c |
+              (uint)(SUB321(auVar8 >> 0xef,0) & 1) << 0x1d |
+              (uint)(SUB321(auVar8 >> 0xf7,0) & 1) << 0x1e | (uint)(byte)(auVar8[0x1f] >> 7) << 0x1f
+      ;
+      if (uVar4 != 0) {
+LAB_1804d7307:
+        uVar5 = 0;
+        for (; (uVar4 & 1) == 0; uVar4 = uVar4 >> 1 | 0x80000000) {
+          uVar5 = uVar5 + 1;
+        }
+        return (undefined1 (*) [32])(*param_1 + uVar5);
+      }
+      param_1 = (undefined1 (*) [32])(*param_1 + uVar5);
+    }
+  }
+  for (; (param_1 != param_2 && (*(short *)*param_1 != param_3));
+      param_1 = (undefined1 (*) [32])(*param_1 + 2)) {
+  }
+  return param_1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === thunk_FUN_1804d7380 @ 1804d7370  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+undefined1 (*) [32]
+thunk_FUN_1804d7380(undefined1 (*param_1) [32],undefined1 (*param_2) [32],ulonglong param_3)
+
+{
+  ushort uVar1;
+  undefined1 *puVar2;
+  uint uVar3;
+  uint uVar4;
+  ulonglong uVar5;
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [32];
+  undefined1 auVar8 [32];
+  longlong lVar9;
+  undefined1 auVar10 [16];
+  longlong lVar11;
+  
+  uVar5 = (longlong)param_2 - (longlong)param_1;
+  if (((uVar5 & 0xffffffffffffffe0) == 0) || ((DAT_18057f024 >> 5 & 1) == 0)) {
+    if (((uVar5 & 0xfffffffffffffff0) != 0) && ((DAT_18057f024 >> 2 & 1) != 0)) {
+      puVar2 = *param_1;
+      do {
+        auVar6._0_8_ = -(ulonglong)(*(ulonglong *)*param_1 == param_3);
+        auVar6._8_8_ = -(ulonglong)(*(ulonglong *)(*param_1 + 8) == param_3);
+        uVar1 = (ushort)(SUB161(auVar6 >> 7,0) & 1) | (ushort)(SUB161(auVar6 >> 0xf,0) & 1) << 1 |
+                (ushort)(SUB161(auVar6 >> 0x17,0) & 1) << 2 |
+                (ushort)(SUB161(auVar6 >> 0x1f,0) & 1) << 3 |
+                (ushort)(SUB161(auVar6 >> 0x27,0) & 1) << 4 |
+                (ushort)(SUB161(auVar6 >> 0x2f,0) & 1) << 5 |
+                (ushort)(SUB161(auVar6 >> 0x37,0) & 1) << 6 |
+                (ushort)(SUB161(auVar6 >> 0x3f,0) & 1) << 7 |
+                (ushort)((byte)(auVar6._8_8_ >> 7) & 1) << 8 |
+                (ushort)((byte)(auVar6._8_8_ >> 0xf) & 1) << 9 |
+                (ushort)((byte)(auVar6._8_8_ >> 0x17) & 1) << 10 |
+                (ushort)((byte)(auVar6._8_8_ >> 0x1f) & 1) << 0xb |
+                (ushort)((byte)(auVar6._8_8_ >> 0x27) & 1) << 0xc |
+                (ushort)((byte)(auVar6._8_8_ >> 0x2f) & 1) << 0xd |
+                (ushort)((byte)(auVar6._8_8_ >> 0x37) & 1) << 0xe |
+                (ushort)(byte)(auVar6._8_8_ >> 0x3f) << 0xf;
+        if (uVar1 != 0) {
+          uVar3 = 0;
+          if (uVar1 != 0) {
+            for (; (uVar1 >> uVar3 & 1) == 0; uVar3 = uVar3 + 1) {
+            }
+          }
+          return (undefined1 (*) [32])(*param_1 + uVar3);
+        }
+        param_1 = (undefined1 (*) [32])(*param_1 + 0x10);
+      } while (param_1 != (undefined1 (*) [32])(puVar2 + (uVar5 & 0xfffffffffffffff0)));
+    }
+    for (; (param_1 != param_2 && (*(ulonglong *)*param_1 != param_3));
+        param_1 = (undefined1 (*) [32])(*param_1 + 8)) {
+    }
+    return param_1;
+  }
+  auVar10._8_8_ = 0;
+  auVar10._0_8_ = param_3;
+  auVar6 = vpunpcklqdq_avx(auVar10,auVar10);
+  puVar2 = *param_1;
+  do {
+    lVar9 = auVar6._0_8_;
+    auVar7._0_8_ = -(ulonglong)(lVar9 == *(longlong *)*param_1);
+    lVar11 = auVar6._8_8_;
+    auVar7._8_8_ = -(ulonglong)(lVar11 == *(longlong *)(*param_1 + 8));
+    auVar7._16_8_ = -(ulonglong)(lVar9 == SUB248(*(undefined1 (*) [24])*param_1,0x10));
+    auVar7._24_8_ = -(ulonglong)(lVar11 == *(longlong *)(*param_1 + 0x18));
+    uVar3 = (uint)(SUB321(auVar7 >> 7,0) & 1) | (uint)(SUB321(auVar7 >> 0xf,0) & 1) << 1 |
+            (uint)(SUB321(auVar7 >> 0x17,0) & 1) << 2 | (uint)(SUB321(auVar7 >> 0x1f,0) & 1) << 3 |
+            (uint)(SUB321(auVar7 >> 0x27,0) & 1) << 4 | (uint)(SUB321(auVar7 >> 0x2f,0) & 1) << 5 |
+            (uint)(SUB321(auVar7 >> 0x37,0) & 1) << 6 | (uint)(SUB321(auVar7 >> 0x3f,0) & 1) << 7 |
+            (uint)(SUB321(auVar7 >> 0x47,0) & 1) << 8 | (uint)(SUB321(auVar7 >> 0x4f,0) & 1) << 9 |
+            (uint)(SUB321(auVar7 >> 0x57,0) & 1) << 10 | (uint)(SUB321(auVar7 >> 0x5f,0) & 1) << 0xb
+            | (uint)(SUB321(auVar7 >> 0x67,0) & 1) << 0xc |
+            (uint)(SUB321(auVar7 >> 0x6f,0) & 1) << 0xd |
+            (uint)(SUB321(auVar7 >> 0x77,0) & 1) << 0xe | (uint)SUB321(auVar7 >> 0x7f,0) << 0xf |
+            (uint)(SUB321(auVar7 >> 0x87,0) & 1) << 0x10 |
+            (uint)(SUB321(auVar7 >> 0x8f,0) & 1) << 0x11 |
+            (uint)(SUB321(auVar7 >> 0x97,0) & 1) << 0x12 |
+            (uint)(SUB321(auVar7 >> 0x9f,0) & 1) << 0x13 |
+            (uint)(SUB321(auVar7 >> 0xa7,0) & 1) << 0x14 |
+            (uint)(SUB321(auVar7 >> 0xaf,0) & 1) << 0x15 |
+            (uint)(SUB321(auVar7 >> 0xb7,0) & 1) << 0x16 | (uint)SUB321(auVar7 >> 0xbf,0) << 0x17 |
+            (uint)((byte)(auVar7._24_8_ >> 7) & 1) << 0x18 |
+            (uint)((byte)(auVar7._24_8_ >> 0xf) & 1) << 0x19 |
+            (uint)((byte)(auVar7._24_8_ >> 0x17) & 1) << 0x1a |
+            (uint)((byte)(auVar7._24_8_ >> 0x1f) & 1) << 0x1b |
+            (uint)((byte)(auVar7._24_8_ >> 0x27) & 1) << 0x1c |
+            (uint)((byte)(auVar7._24_8_ >> 0x2f) & 1) << 0x1d |
+            (uint)((byte)(auVar7._24_8_ >> 0x37) & 1) << 0x1e |
+            (uint)(byte)(auVar7._24_8_ >> 0x3f) << 0x1f;
+    if (uVar3 != 0) goto LAB_1804d7404;
+    param_1 = param_1 + 1;
+  } while (param_1 != (undefined1 (*) [32])(puVar2 + (uVar5 & 0xffffffffffffffe0)));
+  uVar4 = (uint)uVar5 & 0x1c;
+  if ((uVar5 & 0x1c) != 0) {
+    auVar7 = vpmaskmovd_avx2(*(undefined1 (*) [32])(&DAT_180518cb0 + -(ulonglong)uVar4),*param_1);
+    auVar8._0_8_ = -(ulonglong)(auVar7._0_8_ == lVar9);
+    auVar8._8_8_ = -(ulonglong)(auVar7._8_8_ == lVar11);
+    auVar8._16_8_ = -(ulonglong)(auVar7._16_8_ == lVar9);
+    auVar8._24_8_ = -(ulonglong)(auVar7._24_8_ == lVar11);
+    auVar7 = vpand_avx2(auVar8,*(undefined1 (*) [32])(&DAT_180518cb0 + -(ulonglong)uVar4));
+    uVar3 = (uint)(SUB321(auVar7 >> 7,0) & 1) | (uint)(SUB321(auVar7 >> 0xf,0) & 1) << 1 |
+            (uint)(SUB321(auVar7 >> 0x17,0) & 1) << 2 | (uint)(SUB321(auVar7 >> 0x1f,0) & 1) << 3 |
+            (uint)(SUB321(auVar7 >> 0x27,0) & 1) << 4 | (uint)(SUB321(auVar7 >> 0x2f,0) & 1) << 5 |
+            (uint)(SUB321(auVar7 >> 0x37,0) & 1) << 6 | (uint)(SUB321(auVar7 >> 0x3f,0) & 1) << 7 |
+            (uint)(SUB321(auVar7 >> 0x47,0) & 1) << 8 | (uint)(SUB321(auVar7 >> 0x4f,0) & 1) << 9 |
+            (uint)(SUB321(auVar7 >> 0x57,0) & 1) << 10 | (uint)(SUB321(auVar7 >> 0x5f,0) & 1) << 0xb
+            | (uint)(SUB321(auVar7 >> 0x67,0) & 1) << 0xc |
+            (uint)(SUB321(auVar7 >> 0x6f,0) & 1) << 0xd |
+            (uint)(SUB321(auVar7 >> 0x77,0) & 1) << 0xe | (uint)SUB321(auVar7 >> 0x7f,0) << 0xf |
+            (uint)(SUB321(auVar7 >> 0x87,0) & 1) << 0x10 |
+            (uint)(SUB321(auVar7 >> 0x8f,0) & 1) << 0x11 |
+            (uint)(SUB321(auVar7 >> 0x97,0) & 1) << 0x12 |
+            (uint)(SUB321(auVar7 >> 0x9f,0) & 1) << 0x13 |
+            (uint)(SUB321(auVar7 >> 0xa7,0) & 1) << 0x14 |
+            (uint)(SUB321(auVar7 >> 0xaf,0) & 1) << 0x15 |
+            (uint)(SUB321(auVar7 >> 0xb7,0) & 1) << 0x16 | (uint)SUB321(auVar7 >> 0xbf,0) << 0x17 |
+            (uint)(SUB321(auVar7 >> 199,0) & 1) << 0x18 |
+            (uint)(SUB321(auVar7 >> 0xcf,0) & 1) << 0x19 |
+            (uint)(SUB321(auVar7 >> 0xd7,0) & 1) << 0x1a |
+            (uint)(SUB321(auVar7 >> 0xdf,0) & 1) << 0x1b |
+            (uint)(SUB321(auVar7 >> 0xe7,0) & 1) << 0x1c |
+            (uint)(SUB321(auVar7 >> 0xef,0) & 1) << 0x1d |
+            (uint)(SUB321(auVar7 >> 0xf7,0) & 1) << 0x1e | (uint)(byte)(auVar7[0x1f] >> 7) << 0x1f;
+    if (uVar3 != 0) {
+LAB_1804d7404:
+      uVar4 = 0;
+      for (; (uVar3 & 1) == 0; uVar3 = uVar3 >> 1 | 0x80000000) {
+        uVar4 = uVar4 + 1;
+      }
+      return (undefined1 (*) [32])(*param_1 + uVar4);
+    }
+    param_1 = (undefined1 (*) [32])(*param_1 + uVar4);
+  }
+  return param_1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __std_fs_open_handle @ 1804d746c  (size 87) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    __std_fs_open_handle
+   
+   Libraries: Visual Studio 2017 Release, Visual Studio 2019 Release */
+
+DWORD __std_fs_open_handle(undefined8 *param_1,LPCWSTR param_2,DWORD param_3,DWORD param_4)
+
+{
+  DWORD DVar1;
+  undefined1 *puVar2;
+  
+  DVar1 = 0;
+  puVar2 = CreateFileW(param_2,param_3,7,(LPSECURITY_ATTRIBUTES)0x0,3,param_4,(HANDLE)0x0);
+  *param_1 = puVar2;
+  if (puVar2 == &DAT_ffffffffffffffff) {
+    DVar1 = GetLastError();
+  }
+  return DVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __std_fs_directory_iterator_open @ 1804d74c4  (size 114) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    __std_fs_directory_iterator_open
+   
+   Libraries: Visual Studio 2017 Release, Visual Studio 2019 Release */
+
+DWORD __std_fs_directory_iterator_open(LPCWSTR param_1,longlong *param_2,LPVOID param_3)
+
+{
+  BOOL BVar1;
+  DWORD DVar2;
+  undefined1 *puVar3;
+  
+  if (*param_2 != -1) {
+    BVar1 = FindClose((HANDLE)*param_2);
+    if (BVar1 == 0) {
+                    /* WARNING: Subroutine does not return */
+      abort();
+    }
+  }
+  puVar3 = FindFirstFileExW(param_1,FindExInfoBasic,param_3,FindExSearchNameMatch,(LPVOID)0x0,0);
+  *param_2 = (longlong)puVar3;
+  if (puVar3 == &DAT_ffffffffffffffff) {
+    DVar2 = GetLastError();
+  }
+  else {
+    DVar2 = 0;
+  }
+  return DVar2;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __std_fs_convert_narrow_to_wide @ 1804d78c8  (size 69) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    __std_fs_convert_narrow_to_wide
+   
+   Libraries: Visual Studio 2017 Release, Visual Studio 2019 Release */
+
+undefined8
+__std_fs_convert_narrow_to_wide(UINT param_1,LPCSTR param_2,int param_3,LPWSTR param_4,int param_5)
+
+{
+  int iVar1;
+  undefined4 uStack_14;
+  
+  iVar1 = MultiByteToWideChar(param_1,8,param_2,param_3,param_4,param_5);
+  if (iVar1 == 0) {
+    uStack_14 = GetLastError();
+  }
+  else {
+    uStack_14 = 0;
+  }
+  return CONCAT44(uStack_14,iVar1);
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __std_fs_convert_wide_to_narrow @ 1804d7910  (size 289) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    __std_fs_convert_wide_to_narrow
+   
+   Libraries: Visual Studio 2017 Release, Visual Studio 2019 Release */
+
+undefined8
+__std_fs_convert_wide_to_narrow(UINT param_1,LPCWSTR param_2,int param_3,LPSTR param_4,int param_5)
+
+{
+  BOOL local_res8 [2];
+  int local_28;
+  DWORD DStack_24;
+  
+  if ((param_1 == 0xfde9) || (param_1 == 0xd698)) {
+    local_28 = WideCharToMultiByte(param_1,0x80,param_2,param_3,param_4,param_5,(LPCSTR)0x0,
+                                   (LPBOOL)0x0);
+  }
+  else {
+    local_res8[0] = 0;
+    local_28 = WideCharToMultiByte(param_1,0x400,param_2,param_3,param_4,param_5,(LPCSTR)0x0,
+                                   local_res8);
+    if (local_res8[0] != 0) {
+      local_28 = 0;
+      DStack_24 = 0x459;
+      goto LAB_1804d7a16;
+    }
+  }
+  if (local_28 == 0) {
+    DStack_24 = GetLastError();
+  }
+  else {
+    DStack_24 = 0;
+  }
+  if (DStack_24 == 0x3ec) {
+    local_28 = WideCharToMultiByte(param_1,0,param_2,param_3,param_4,param_5,(LPCSTR)0x0,(LPBOOL)0x0
+                                  );
+    if (local_28 == 0) {
+      DStack_24 = GetLastError();
+    }
+    else {
+      DStack_24 = 0;
+    }
+  }
+LAB_1804d7a16:
+  return CONCAT44(DStack_24,local_28);
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __std_fs_create_directory @ 1804d7ba4  (size 120) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    __std_fs_create_directory
+   
+   Library: Visual Studio 2019 Release */
+
+undefined8 __std_fs_create_directory(LPCWSTR param_1)
+
+{
+  BOOL BVar1;
+  uint local_res10;
+  DWORD DStackX_14;
+  undefined1 local_28 [16];
+  uint local_18;
+  
+  BVar1 = CreateDirectoryW(param_1,(LPSECURITY_ATTRIBUTES)0x0);
+  if (BVar1 == 0) {
+    DStackX_14 = GetLastError();
+    if (DStackX_14 == 0xb7) {
+      DStackX_14 = FUN_1804d7558(param_1,local_28,3,0xffffffff);
+      if ((DStackX_14 == 0) && ((local_18 >> 4 & 1) == 0)) {
+        DStackX_14 = 0xb7;
+      }
+    }
+    local_res10 = local_res10 & 0xffffff00;
+  }
+  else {
+    DStackX_14 = 0;
+    local_res10 = CONCAT31(local_res10._1_3_,1);
+  }
+  return CONCAT44(DStackX_14,local_res10);
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === LocalFree @ 1804d7fcc  (size 7) === (GhidraScript)  
+INFO  DecompTargets.java> 
+HLOCAL __stdcall LocalFree(HLOCAL hMem)
+
+{
+  HLOCAL pvVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d7fcc. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  pvVar1 = LocalFree(hMem);
+  return pvVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _guard_check_icall @ 1804d8068  (size 3) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void _guard_check_icall(void)
+
+{
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __scrt_is_ucrt_dll_in_use @ 1804d8340  (size 12) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    __scrt_is_ucrt_dll_in_use
+   
+   Libraries: Visual Studio 2017 Release, Visual Studio 2019 Release */
+
+bool __scrt_is_ucrt_dll_in_use(void)
+
+{
+  return DAT_18057f090 != 0;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __GSHandlerCheckCommon @ 1804d849c  (size 91) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    __GSHandlerCheckCommon
+   
+   Libraries: Visual Studio 2017 Release, Visual Studio 2019 Release */
+
+void __GSHandlerCheckCommon(ulonglong param_1,longlong param_2,uint *param_3)
+
+{
+  ulonglong uVar1;
+  ulonglong uVar2;
+  
+  uVar2 = param_1;
+  if ((*param_3 & 4) != 0) {
+    uVar2 = (longlong)(int)param_3[1] + param_1 & (longlong)(int)-param_3[2];
+  }
+  uVar1 = (ulonglong)*(uint *)(*(longlong *)(param_2 + 0x10) + 8);
+  if ((*(byte *)(uVar1 + 3 + *(longlong *)(param_2 + 8)) & 0xf) != 0) {
+    param_1 = param_1 + (*(byte *)(uVar1 + 3 + *(longlong *)(param_2 + 8)) & 0xfffffff0);
+  }
+  FUN_1804d8530(param_1 ^ *(ulonglong *)((longlong)(int)(*param_3 & 0xfffffff8) + uVar2));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __GSHandlerCheck @ 1804d84f8  (size 29) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    __GSHandlerCheck
+   
+   Libraries: Visual Studio 2017 Release, Visual Studio 2019 Release */
+
+undefined8
+__GSHandlerCheck(undefined8 param_1,undefined8 param_2,undefined8 param_3,longlong param_4)
+
+{
+  __GSHandlerCheckCommon(param_2,param_4,*(undefined8 *)(param_4 + 0x38));
+  return 1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === capture_previous_context @ 1804d8624  (size 113) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    capture_previous_context
+   
+   Libraries: Visual Studio 2015 Release, Visual Studio 2017 Release, Visual Studio 2019 Release */
+
+void capture_previous_context(PCONTEXT param_1)
+
+{
+  DWORD64 ControlPc;
+  PRUNTIME_FUNCTION FunctionEntry;
+  int iVar1;
+  DWORD64 local_res8;
+  ulonglong local_res10;
+  PVOID local_res18 [2];
+  
+  RtlCaptureContext();
+  ControlPc = param_1->Rip;
+  iVar1 = 0;
+  do {
+    FunctionEntry = RtlLookupFunctionEntry(ControlPc,&local_res8,(PUNWIND_HISTORY_TABLE)0x0);
+    if (FunctionEntry == (PRUNTIME_FUNCTION)0x0) {
+      return;
+    }
+    RtlVirtualUnwind(0,local_res8,ControlPc,FunctionEntry,param_1,local_res18,&local_res10,
+                     (PKNONVOLATILE_CONTEXT_POINTERS)0x0);
+    iVar1 = iVar1 + 1;
+  } while (iVar1 < 2);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __raise_securityfailure @ 1804d8698  (size 52) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    __raise_securityfailure
+   
+   Libraries: Visual Studio 2015 Release, Visual Studio 2017 Release, Visual Studio 2019 Release */
+
+void __raise_securityfailure(_EXCEPTION_POINTERS *param_1)
+
+{
+  HANDLE pvVar1;
+  
+  SetUnhandledExceptionFilter((LPTOP_LEVEL_EXCEPTION_FILTER)0x0);
+  UnhandledExceptionFilter(param_1);
+  pvVar1 = GetCurrentProcess();
+                    /* WARNING: Could not recover jumptable at 0x0001804d86c5. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  TerminateProcess(pvVar1,0xc0000409);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === entry @ 1804d89dc  (size 61) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void entry(undefined8 param_1,int param_2,undefined8 param_3)
+
+{
+  if (param_2 == 1) {
+    __security_init_cookie();
+  }
+  FUN_1804d88b4(param_1,param_2,param_3);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === __security_init_cookie @ 1804d8a1c  (size 172) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* Library Function - Single Match
+    __security_init_cookie
+   
+   Libraries: Visual Studio 2017 Release, Visual Studio 2019 Release */
+
+void __cdecl __security_init_cookie(void)
+
+{
+  DWORD DVar1;
+  _FILETIME local_res8;
+  LARGE_INTEGER local_res10;
+  _FILETIME local_18 [2];
+  
+  if (DAT_18057f040 == 0x2b992ddfa232) {
+    local_res8.dwLowDateTime = 0;
+    local_res8.dwHighDateTime = 0;
+    GetSystemTimeAsFileTime(&local_res8);
+    local_18[0] = local_res8;
+    DVar1 = GetCurrentThreadId();
+    local_18[0] = (_FILETIME)((ulonglong)local_18[0] ^ (ulonglong)DVar1);
+    DVar1 = GetCurrentProcessId();
+    local_18[0] = (_FILETIME)((ulonglong)local_18[0] ^ (ulonglong)DVar1);
+    QueryPerformanceCounter(&local_res10);
+    DAT_18057f040 =
+         ((ulonglong)local_res10.s.LowPart << 0x20 ^
+          CONCAT44(local_res10.s.HighPart,local_res10.s.LowPart) ^ (ulonglong)local_18[0] ^
+         (ulonglong)local_18) & 0xffffffffffff;
+    if (DAT_18057f040 == 0x2b992ddfa232) {
+      DAT_18057f040 = 0x2b992ddfa233;
+    }
+  }
+  DAT_18057f080 = ~DAT_18057f040;
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _guard_dispatch_icall @ 1804d8bd0  (size 2) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: This is an inlined function */
+
+void _guard_dispatch_icall(void)
+
+{
+  code *UNRECOVERED_JUMPTABLE;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d8bd0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*UNRECOVERED_JUMPTABLE)();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _guard_dispatch_icall @ 1804d8bf0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: This is an inlined function */
+/* WARNING: Switch with 1 destination removed at 0x0001804d8bf0 */
+
+void _guard_dispatch_icall(void)
+
+{
+  code *UNRECOVERED_JUMPTABLE;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d8bd0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*UNRECOVERED_JUMPTABLE)();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_CreateWindow @ 1804d8d00  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_CreateWindow(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8d00. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_CreateWindow();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_Delay @ 1804d8d10  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_Delay(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8d10. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_Delay();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_DestroyWindow @ 1804d8d20  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_DestroyWindow(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8d20. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_DestroyWindow();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GameControllerClose @ 1804d8d30  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GameControllerClose(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8d30. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GameControllerClose();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GameControllerGetAttached @ 1804d8d40  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GameControllerGetAttached(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8d40. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GameControllerGetAttached();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GameControllerGetAxis @ 1804d8d50  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GameControllerGetAxis(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8d50. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GameControllerGetAxis();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GameControllerGetButton @ 1804d8d60  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GameControllerGetButton(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8d60. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GameControllerGetButton();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GameControllerGetJoystick @ 1804d8d70  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GameControllerGetJoystick(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8d70. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GameControllerGetJoystick();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GameControllerName @ 1804d8d80  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GameControllerName(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8d80. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GameControllerName();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GameControllerOpen @ 1804d8d90  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GameControllerOpen(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8d90. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GameControllerOpen();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GameControllerUpdate @ 1804d8da0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GameControllerUpdate(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8da0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GameControllerUpdate();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GetCurrentVideoDriver @ 1804d8db0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GetCurrentVideoDriver(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8db0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GetCurrentVideoDriver();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GetDisplayBounds @ 1804d8dc0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GetDisplayBounds(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8dc0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GetDisplayBounds();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GetDisplayName @ 1804d8dd0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GetDisplayName(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8dd0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GetDisplayName();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GetDisplayUsableBounds @ 1804d8de0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GetDisplayUsableBounds(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8de0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GetDisplayUsableBounds();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GetError @ 1804d8df0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GetError(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8df0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GetError();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GetKeyboardState @ 1804d8e00  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GetKeyboardState(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8e00. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GetKeyboardState();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GetMouseFocus @ 1804d8e10  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GetMouseFocus(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8e10. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GetMouseFocus();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GetMouseState @ 1804d8e20  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GetMouseState(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8e20. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GetMouseState();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GetNumVideoDisplays @ 1804d8e30  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GetNumVideoDisplays(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8e30. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GetNumVideoDisplays();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GetRelativeMouseMode @ 1804d8e40  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GetRelativeMouseMode(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8e40. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GetRelativeMouseMode();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GetWindowFlags @ 1804d8e50  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GetWindowFlags(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8e50. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GetWindowFlags();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GetWindowID @ 1804d8e60  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GetWindowID(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8e60. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GetWindowID();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GetWindowSize @ 1804d8e70  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GetWindowSize(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8e70. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GetWindowSize();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_GetWindowWMInfo @ 1804d8e80  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_GetWindowWMInfo(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8e80. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_GetWindowWMInfo();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_Init @ 1804d8e90  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_Init(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8e90. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_Init();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_IsGameController @ 1804d8ea0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_IsGameController(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8ea0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_IsGameController();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_JoystickInstanceID @ 1804d8eb0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_JoystickInstanceID(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8eb0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_JoystickInstanceID();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_MaximizeWindow @ 1804d8ec0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_MaximizeWindow(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8ec0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_MaximizeWindow();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_NumJoysticks @ 1804d8ed0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_NumJoysticks(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8ed0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_NumJoysticks();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_PollEvent @ 1804d8ee0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_PollEvent(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8ee0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_PollEvent();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_Quit @ 1804d8ef0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_Quit(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8ef0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_Quit();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_RaiseWindow @ 1804d8f00  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_RaiseWindow(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8f00. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_RaiseWindow();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_RestoreWindow @ 1804d8f10  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_RestoreWindow(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8f10. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_RestoreWindow();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_SetHint @ 1804d8f20  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_SetHint(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8f20. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_SetHint();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_SetMainReady @ 1804d8f30  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_SetMainReady(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8f30. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_SetMainReady();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_SetRelativeMouseMode @ 1804d8f40  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_SetRelativeMouseMode(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8f40. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_SetRelativeMouseMode();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_SetWindowAlwaysOnTop @ 1804d8f50  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_SetWindowAlwaysOnTop(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8f50. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_SetWindowAlwaysOnTop();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_SetWindowFullscreen @ 1804d8f60  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_SetWindowFullscreen(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8f60. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_SetWindowFullscreen();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_SetWindowMouseGrab @ 1804d8f70  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_SetWindowMouseGrab(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8f70. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_SetWindowMouseGrab();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_ShowCursor @ 1804d8f80  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_ShowCursor(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8f80. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_ShowCursor();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_StartTextInput @ 1804d8f90  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_StartTextInput(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8f90. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_StartTextInput();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_Vulkan_CreateSurface @ 1804d8fa0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_Vulkan_CreateSurface(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8fa0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_Vulkan_CreateSurface();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_Vulkan_GetDrawableSize @ 1804d8fb0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_Vulkan_GetDrawableSize(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8fb0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_Vulkan_GetDrawableSize();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_Vulkan_GetInstanceExtensions @ 1804d8fc0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_Vulkan_GetInstanceExtensions(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8fc0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_Vulkan_GetInstanceExtensions();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === SDL_WarpMouseInWindow @ 1804d8fd0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void SDL_WarpMouseInWindow(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8fd0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SDL_WarpMouseInWindow();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkAcquireNextImageKHR @ 1804d8fe0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkAcquireNextImageKHR(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8fe0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkAcquireNextImageKHR();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkAllocateCommandBuffers @ 1804d8ff0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkAllocateCommandBuffers(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d8ff0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkAllocateCommandBuffers();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkAllocateDescriptorSets @ 1804d9000  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkAllocateDescriptorSets(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9000. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkAllocateDescriptorSets();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkAllocateMemory @ 1804d9010  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkAllocateMemory(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9010. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkAllocateMemory();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkBeginCommandBuffer @ 1804d9020  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkBeginCommandBuffer(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9020. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkBeginCommandBuffer();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkBindBufferMemory @ 1804d9030  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkBindBufferMemory(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9030. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkBindBufferMemory();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkBindImageMemory @ 1804d9040  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkBindImageMemory(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9040. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkBindImageMemory();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCmdBeginRendering @ 1804d9050  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCmdBeginRendering(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9050. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCmdBeginRendering();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCmdBindDescriptorSets @ 1804d9060  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCmdBindDescriptorSets(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9060. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCmdBindDescriptorSets();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCmdBindIndexBuffer @ 1804d9070  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCmdBindIndexBuffer(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9070. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCmdBindIndexBuffer();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCmdBindPipeline @ 1804d9080  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCmdBindPipeline(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9080. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCmdBindPipeline();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCmdBindVertexBuffers @ 1804d9090  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCmdBindVertexBuffers(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9090. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCmdBindVertexBuffers();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCmdCopyBuffer @ 1804d90a0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCmdCopyBuffer(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d90a0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCmdCopyBuffer();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCmdCopyImage @ 1804d90b0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCmdCopyImage(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d90b0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCmdCopyImage();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCmdDispatch @ 1804d90c0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCmdDispatch(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d90c0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCmdDispatch();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCmdDraw @ 1804d90d0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCmdDraw(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d90d0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCmdDraw();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCmdDrawIndexedIndirectCount @ 1804d90e0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCmdDrawIndexedIndirectCount(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d90e0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCmdDrawIndexedIndirectCount();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCmdEndRendering @ 1804d90f0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCmdEndRendering(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d90f0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCmdEndRendering();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCmdFillBuffer @ 1804d9100  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCmdFillBuffer(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9100. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCmdFillBuffer();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCmdPipelineBarrier @ 1804d9110  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCmdPipelineBarrier(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9110. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCmdPipelineBarrier();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCmdPipelineBarrier2 @ 1804d9120  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCmdPipelineBarrier2(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9120. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCmdPipelineBarrier2();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCmdPushConstants @ 1804d9130  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCmdPushConstants(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9130. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCmdPushConstants();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCmdSetScissor @ 1804d9140  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCmdSetScissor(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9140. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCmdSetScissor();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCmdSetViewport @ 1804d9150  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCmdSetViewport(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9150. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCmdSetViewport();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCreateBuffer @ 1804d9160  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCreateBuffer(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9160. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCreateBuffer();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCreateCommandPool @ 1804d9170  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCreateCommandPool(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9170. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCreateCommandPool();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCreateComputePipelines @ 1804d9180  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCreateComputePipelines(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9180. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCreateComputePipelines();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCreateDescriptorPool @ 1804d9190  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCreateDescriptorPool(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9190. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCreateDescriptorPool();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCreateDescriptorSetLayout @ 1804d91a0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCreateDescriptorSetLayout(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d91a0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCreateDescriptorSetLayout();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCreateDevice @ 1804d91b0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCreateDevice(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d91b0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCreateDevice();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCreateFence @ 1804d91c0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCreateFence(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d91c0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCreateFence();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCreateGraphicsPipelines @ 1804d91d0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCreateGraphicsPipelines(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d91d0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCreateGraphicsPipelines();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCreateImage @ 1804d91e0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCreateImage(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d91e0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCreateImage();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCreateImageView @ 1804d91f0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCreateImageView(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d91f0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCreateImageView();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCreateInstance @ 1804d9200  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCreateInstance(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9200. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCreateInstance();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCreatePipelineLayout @ 1804d9210  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCreatePipelineLayout(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9210. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCreatePipelineLayout();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCreateSampler @ 1804d9220  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCreateSampler(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9220. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCreateSampler();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCreateSemaphore @ 1804d9230  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCreateSemaphore(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9230. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCreateSemaphore();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCreateShaderModule @ 1804d9240  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCreateShaderModule(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9240. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCreateShaderModule();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkCreateSwapchainKHR @ 1804d9250  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkCreateSwapchainKHR(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9250. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkCreateSwapchainKHR();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkDestroyBuffer @ 1804d9260  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkDestroyBuffer(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9260. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkDestroyBuffer();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkDestroyCommandPool @ 1804d9270  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkDestroyCommandPool(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9270. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkDestroyCommandPool();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkDestroyDescriptorPool @ 1804d9280  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkDestroyDescriptorPool(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9280. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkDestroyDescriptorPool();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkDestroyDescriptorSetLayout @ 1804d9290  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkDestroyDescriptorSetLayout(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9290. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkDestroyDescriptorSetLayout();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkDestroyDevice @ 1804d92a0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkDestroyDevice(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d92a0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkDestroyDevice();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkDestroyFence @ 1804d92b0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkDestroyFence(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d92b0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkDestroyFence();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkDestroyImage @ 1804d92c0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkDestroyImage(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d92c0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkDestroyImage();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkDestroyImageView @ 1804d92d0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkDestroyImageView(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d92d0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkDestroyImageView();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkDestroyInstance @ 1804d92e0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkDestroyInstance(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d92e0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkDestroyInstance();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkDestroyPipeline @ 1804d92f0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkDestroyPipeline(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d92f0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkDestroyPipeline();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkDestroyPipelineLayout @ 1804d9300  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkDestroyPipelineLayout(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9300. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkDestroyPipelineLayout();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkDestroySampler @ 1804d9310  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkDestroySampler(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9310. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkDestroySampler();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkDestroySemaphore @ 1804d9320  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkDestroySemaphore(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9320. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkDestroySemaphore();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkDestroyShaderModule @ 1804d9330  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkDestroyShaderModule(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9330. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkDestroyShaderModule();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkDestroySurfaceKHR @ 1804d9340  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkDestroySurfaceKHR(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9340. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkDestroySurfaceKHR();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkDestroySwapchainKHR @ 1804d9350  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkDestroySwapchainKHR(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9350. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkDestroySwapchainKHR();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkDeviceWaitIdle @ 1804d9360  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkDeviceWaitIdle(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9360. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkDeviceWaitIdle();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkEndCommandBuffer @ 1804d9370  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkEndCommandBuffer(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9370. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkEndCommandBuffer();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkEnumerateDeviceExtensionProperties @ 1804d9380  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkEnumerateDeviceExtensionProperties(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9380. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkEnumerateDeviceExtensionProperties();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkEnumerateInstanceLayerProperties @ 1804d9390  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkEnumerateInstanceLayerProperties(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9390. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkEnumerateInstanceLayerProperties();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkEnumeratePhysicalDevices @ 1804d93a0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkEnumeratePhysicalDevices(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d93a0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkEnumeratePhysicalDevices();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkFreeCommandBuffers @ 1804d93b0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkFreeCommandBuffers(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d93b0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkFreeCommandBuffers();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkFreeMemory @ 1804d93c0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkFreeMemory(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d93c0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkFreeMemory();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkGetBufferMemoryRequirements @ 1804d93d0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkGetBufferMemoryRequirements(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d93d0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkGetBufferMemoryRequirements();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkGetDeviceProcAddr @ 1804d93e0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkGetDeviceProcAddr(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d93e0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkGetDeviceProcAddr();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkGetDeviceQueue @ 1804d93f0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkGetDeviceQueue(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d93f0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkGetDeviceQueue();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkGetImageMemoryRequirements @ 1804d9400  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkGetImageMemoryRequirements(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9400. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkGetImageMemoryRequirements();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkGetInstanceProcAddr @ 1804d9410  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkGetInstanceProcAddr(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9410. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkGetInstanceProcAddr();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkGetPhysicalDeviceFeatures2 @ 1804d9420  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkGetPhysicalDeviceFeatures2(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9420. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkGetPhysicalDeviceFeatures2();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkGetPhysicalDeviceMemoryProperties @ 1804d9430  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkGetPhysicalDeviceMemoryProperties(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9430. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkGetPhysicalDeviceMemoryProperties();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkGetPhysicalDeviceMemoryProperties2 @ 1804d9440  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkGetPhysicalDeviceMemoryProperties2(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9440. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkGetPhysicalDeviceMemoryProperties2();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkGetPhysicalDeviceProperties @ 1804d9450  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkGetPhysicalDeviceProperties(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9450. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkGetPhysicalDeviceProperties();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkGetPhysicalDeviceProperties2 @ 1804d9460  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkGetPhysicalDeviceProperties2(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9460. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkGetPhysicalDeviceProperties2();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkGetPhysicalDeviceQueueFamilyProperties @ 1804d9470  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkGetPhysicalDeviceQueueFamilyProperties(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9470. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkGetPhysicalDeviceQueueFamilyProperties();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkGetPhysicalDeviceSurfaceCapabilitiesKHR @ 1804d9480  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkGetPhysicalDeviceSurfaceCapabilitiesKHR(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9480. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkGetPhysicalDeviceSurfaceCapabilitiesKHR();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkGetPhysicalDeviceSurfaceFormatsKHR @ 1804d9490  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkGetPhysicalDeviceSurfaceFormatsKHR(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9490. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkGetPhysicalDeviceSurfaceFormatsKHR();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkGetPhysicalDeviceSurfacePresentModesKHR @ 1804d94a0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkGetPhysicalDeviceSurfacePresentModesKHR(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d94a0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkGetPhysicalDeviceSurfacePresentModesKHR();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkGetPhysicalDeviceSurfaceSupportKHR @ 1804d94b0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkGetPhysicalDeviceSurfaceSupportKHR(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d94b0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkGetPhysicalDeviceSurfaceSupportKHR();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkGetSwapchainImagesKHR @ 1804d94c0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkGetSwapchainImagesKHR(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d94c0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkGetSwapchainImagesKHR();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkMapMemory @ 1804d94d0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkMapMemory(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d94d0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkMapMemory();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkQueuePresentKHR @ 1804d94e0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkQueuePresentKHR(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d94e0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkQueuePresentKHR();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkQueueSubmit @ 1804d94f0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkQueueSubmit(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d94f0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkQueueSubmit();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkQueueWaitIdle @ 1804d9500  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkQueueWaitIdle(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9500. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkQueueWaitIdle();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkResetCommandBuffer @ 1804d9510  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkResetCommandBuffer(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9510. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkResetCommandBuffer();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkResetFences @ 1804d9520  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkResetFences(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9520. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkResetFences();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkUnmapMemory @ 1804d9530  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkUnmapMemory(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9530. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkUnmapMemory();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkUpdateDescriptorSets @ 1804d9540  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkUpdateDescriptorSets(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9540. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkUpdateDescriptorSets();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === vkWaitForFences @ 1804d9550  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void vkWaitForFences(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9550. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  vkWaitForFences();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === MiniDumpWriteDump @ 1804d9560  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void MiniDumpWriteDump(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9560. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  MiniDumpWriteDump();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === inet_ntop @ 1804d9570  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void inet_ntop(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9570. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  inet_ntop();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === BCryptGenRandom @ 1804d9580  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+NTSTATUS __stdcall
+BCryptGenRandom(BCRYPT_ALG_HANDLE hAlgorithm,PUCHAR pbBuffer,ULONG cbBuffer,ULONG dwFlags)
+
+{
+  NTSTATUS NVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9580. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  NVar1 = BCryptGenRandom(hAlgorithm,pbBuffer,cbBuffer,dwFlags);
+  return NVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Fiopen @ 1804d9590  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+_iobuf * __cdecl std::_Fiopen(char *param_1,int param_2,int param_3)
+
+{
+  _iobuf *p_Var1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9590. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  p_Var1 = _Fiopen(param_1,param_2,param_3);
+  return p_Var1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Fiopen @ 1804d95a0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+_iobuf * __cdecl std::_Fiopen(wchar_t *param_1,int param_2,int param_3)
+
+{
+  _iobuf *p_Var1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d95a0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  p_Var1 = _Fiopen(param_1,param_2,param_3);
+  return p_Var1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Getgloballocale @ 1804d95b0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+_Locimp * __cdecl std::locale::_Getgloballocale(void)
+
+{
+  _Locimp *p_Var1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d95b0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  p_Var1 = _Getgloballocale();
+  return p_Var1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Lock @ 1804d95c0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __thiscall
+std::basic_streambuf<char,std::char_traits<char>_>::_Lock
+          (basic_streambuf<char,std::char_traits<char>_> *this)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d95c0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _Lock(this);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Syserror_map @ 1804d95d0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+char * __cdecl std::_Syserror_map(int param_1)
+
+{
+  char *pcVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d95d0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  pcVar1 = _Syserror_map(param_1);
+  return pcVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Throw_Cpp_error @ 1804d95e0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __cdecl std::_Throw_Cpp_error(int param_1)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d95e0. Too many branches */
+                    /* WARNING: Subroutine does not return */
+                    /* WARNING: Treating indirect jump as call */
+  _Throw_Cpp_error(param_1);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Unlock @ 1804d95f0  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __thiscall
+std::basic_streambuf<char,std::char_traits<char>_>::_Unlock
+          (basic_streambuf<char,std::char_traits<char>_> *this)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d95f0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  _Unlock(this);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Winerror_map @ 1804d9600  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+int __cdecl std::_Winerror_map(int param_1)
+
+{
+  int iVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9600. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  iVar1 = _Winerror_map(param_1);
+  return iVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Xbad_alloc @ 1804d9610  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __cdecl std::_Xbad_alloc(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9610. Too many branches */
+                    /* WARNING: Subroutine does not return */
+                    /* WARNING: Treating indirect jump as call */
+  _Xbad_alloc();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Xbad_function_call @ 1804d9620  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __cdecl std::_Xbad_function_call(void)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9620. Too many branches */
+                    /* WARNING: Subroutine does not return */
+                    /* WARNING: Treating indirect jump as call */
+  _Xbad_function_call();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Xlength_error @ 1804d9630  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __cdecl std::_Xlength_error(char *param_1)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9630. Too many branches */
+                    /* WARNING: Subroutine does not return */
+                    /* WARNING: Treating indirect jump as call */
+  _Xlength_error(param_1);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === _Xout_of_range @ 1804d9640  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __cdecl std::_Xout_of_range(char *param_1)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9640. Too many branches */
+                    /* WARNING: Subroutine does not return */
+                    /* WARNING: Treating indirect jump as call */
+  _Xout_of_range(param_1);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === classic @ 1804d9650  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+locale * __cdecl std::locale::classic(void)
+
+{
+  locale *plVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0001804d9650. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  plVar1 = classic();
+  return plVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === imbue @ 1804d9660  (size 6) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __thiscall
+std::basic_streambuf<char,std::char_traits<char>_>::imbue
+          (basic_streambuf<char,std::char_traits<char>_> *this,locale *param_1)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9660. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  imbue(this,param_1);
+  return;
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release

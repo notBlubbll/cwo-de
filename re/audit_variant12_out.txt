@@ -1,0 +1,27 @@
+--- goblin painter: ALL refs to [rsp+0x380]/[rsp+0x388] (arg5/arg6) ---
+0x3da08e: movzx ebp, byte ptr [rsp + 0x380]
+0x3db651: movzx ecx, byte ptr [rsp + 0x388]
+0x3db661: cmp byte ptr [rsp + 0x380], 0
+0x3dbef9: movzx ecx, byte ptr [rsp + 0x388]
+0x3dcfe1: cmp byte ptr [rsp + 0x388], 5
+0x3dd3b1: cmp byte ptr [rsp + 0x388], 4
+0x3de521: cmp byte ptr [rsp + 0x388], 3
+0x3ded52: cmp byte ptr [rsp + 0x388], 2
+0x3df4e2: cmp byte ptr [rsp + 0x380], 0
+0x3e64ce: cmp byte ptr [rsp + 0x380], 0
+0x3e654d: cmp byte ptr [rsp + 0x388], 2
+0x3e89d4: cmp byte ptr [rsp + 0x380], 0
+0x3e9022: cmp byte ptr [rsp + 0x388], 2
+0x3e9064: cmp byte ptr [rsp + 0x380], 0
+0x3e9aa0: cmp byte ptr [rsp + 0x380], 0
+0x3ea039: movzx eax, byte ptr [rsp + 0x380]
+0x3eb4b3: cmp byte ptr [rsp + 0x380], 0
+--- first 8 writes to [rsp+0x50] ---
+0x3da74a: mov qword ptr [rsp + 0x50], r10
+0x3db1e9: mov qword ptr [rsp + 0x50], rcx
+0x3dbf24: mov r8, qword ptr [rsp + 0x50]
+0x3dc05e: mov rcx, qword ptr [rsp + 0x50]
+0x3ddc9c: mov rcx, qword ptr [rsp + 0x50]
+0x3de983: mov rcx, qword ptr [rsp + 0x50]
+0x3df360: mov rcx, qword ptr [rsp + 0x50]
+0x3df562: mov rcx, qword ptr [rsp + 0x50]

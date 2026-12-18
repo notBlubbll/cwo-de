@@ -1,0 +1,89 @@
+INFO  Using log config file: jar:file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1464 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3565 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: VtableXref.java '1804f95b8' '1804f9688' '1804f9758' '1804f97e8' '1804f9878' '1804f9908' '1804f9998' '1804f9a28' '1804f9b48' '1804f9bd8' '1804f9c68' '1804fba58' '1804fc238' '1804fc478' '1804fc728' '1804fc808'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\VtableXref.java (HeadlessAnalyzer)  
+INFO  VtableXref.java> ### vtable 1804f95b8 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1801ace70  (size 5093)  FUN_1801ace70 (GhidraScript)  
+INFO  VtableXref.java> ### vtable 1804f9688 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1802ee170  (size 1043)  FUN_1802ee170 (GhidraScript)  
+INFO  VtableXref.java> ### vtable 1804f9758 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1801ace70  (size 5093)  FUN_1801ace70 (GhidraScript)  
+INFO  VtableXref.java> ### vtable 1804f97e8 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1801ace70  (size 5093)  FUN_1801ace70 (GhidraScript)  
+INFO  VtableXref.java> ### vtable 1804f9878 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1801d0f20  (size 3595)  FUN_1801d0f20 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1801d4c90  (size 349)  FUN_1801d4c90 (GhidraScript)  
+INFO  VtableXref.java> ### vtable 1804f9908 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1801b2440  (size 863)  FUN_1801b2440 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1801d4410  (size 685)  FUN_1801d4410 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1801d46f0  (size 139)  FUN_1801d46f0 (GhidraScript)  
+INFO  VtableXref.java> ### vtable 1804f9998 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1801ae3f0  (size 102)  Unwind@1801ae3f0 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1801b2440  (size 863)  FUN_1801b2440 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 18029dad0  (size 1076)  FUN_18029dad0 (GhidraScript)  
+INFO  VtableXref.java> ### vtable 1804f9a28 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1801d4910  (size 771)  FUN_1801d4910 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1802a2470  (size 906)  FUN_1802a2470 (GhidraScript)  
+INFO  VtableXref.java> ### vtable 1804f9b48 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1801d4e30  (size 243)  FUN_1801d4e30 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1802d2ee0  (size 1408)  FUN_1802d2ee0 (GhidraScript)  
+INFO  VtableXref.java> ### vtable 1804f9bd8 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1801d4f70  (size 1570)  FUN_1801d4f70 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1802af920  (size 1999)  FUN_1802af920 (GhidraScript)  
+INFO  VtableXref.java> ### vtable 1804f9c68 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1801b2440  (size 863)  FUN_1801b2440 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1801d5700  (size 151)  FUN_1801d5700 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 1802a3a20  (size 1999)  FUN_1802a3a20 (GhidraScript)  
+INFO  VtableXref.java> ### vtable 1804fba58 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 180252b20  (size 606)  FUN_180252b20 (GhidraScript)  
+INFO  VtableXref.java> ### vtable 1804fc238 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 180259410  (size 458)  FUN_180259410 (GhidraScript)  
+INFO  VtableXref.java> ### vtable 1804fc478 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 180259cd0  (size 522)  FUN_180259cd0 (GhidraScript)  
+INFO  VtableXref.java> ### vtable 1804fc728 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 18025c940  (size 2180)  FUN_18025c940 (GhidraScript)  
+INFO  VtableXref.java> ### vtable 1804fc808 (GhidraScript)  
+INFO  VtableXref.java>    ctor/user 18025fd90  (size 651)  FUN_18025fd90 (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  

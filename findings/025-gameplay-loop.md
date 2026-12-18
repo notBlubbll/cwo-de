@@ -1,0 +1,45 @@
+# 0.2.5 CUSTOM gameplay: practice, falling, doors and unarmed PvE
+
+**Deployed locally** to `run-emu/WollayEmu.Game.dll`, SHA-256 `4aa3ddfa0b427f8666fe105fd9d6a6f61b1cc49c7d3385c18d482ff28a9cccf1`. The local launcher restored Blubbll, slot 0, on CUSTOM seed 2027. The ordinary local client and server were both running after verification. The gameplay tests used disposable character stores, not the user's roster. No official session was started for this change.
+
+## What the native client actually did
+
+- **Climbing:** The ordinary W and left-Ctrl controls on a generated wall changed a disposable card from climbing rank **1, 17/18 XP** to **2, 2/36 XP**. The game printed **“YOU REACHED CLIMBING LV 2”**. Across 15 uploads the client sent skill `0x7a` and wall contact; measured Z moved from 639.91 to 644.67. The card's separate character bar stayed **level 2, 3/71 XP**. [Screenshot](025-gameplay-live-climb.png) · [Measured inputs and saved rank](025-gameplay-live-climb.json).
+- **Fall damage:** The generated welcome deck prevents a fall simply by spawning above the terrain. Starting on the deck and walking off it produced a real stock report at client seq 134: **37.8722 units**, downward speed **47.5429**. Level-2 health went from **545.25385 to 301.63116**, the same HP in the client's F9 report and the saved card. [Before](025-gameplay-before-landing.png) · [After](025-gameplay-after-landing.png) · [Measurements](025-gameplay-live-landing.json).
+- **Swimming:** Replaying the archived controller's positions, steering, swimming flags and skill reproduced the three observed XP increments at S2C seq **913740, 913770, 913803**. A separate private running server awarded one point for six units of swimming; climbing thereafter reached rank 2. Both survived a real network disconnect and re-entry. Gliding, sailing and riding were exercised through the protocol fixture, not individually driven in the graphical client.
+- **Doors:** A private, running two-client realm saw one ordinary door open and one close, **10.53 s** apart. Retrying the command did not toggle it or prolong it. Existing archival examples: native request→reply seq **826623→796056** and **890610→858627**; first request at `run-mitm/dtls-plain.jsonl` byte **5192215736**, response at byte **5192221840**. No new graphical door animation was recorded.
+- **Unarmed PvE:** On a private running emulator a warrior hit a level-6 mole using native skill 20; both peers saw its **518.9793 HP** reach zero after **95 confirmed contacts**. One 8-XP defeat award took the character from **level 1, 49/50** to **level 2, 7/71**. The victim's controller was a different peer. This was a local wire test, not an official kill or an assertion about official rewards.
+
+## Packet contract (protocol 27)
+
+These are **replicated word addresses**, not standalone datagram opcodes. Normal type-`03` messages can deliver sparse pieces in different frames; a receipt for one revision is not permission to apply a second award. C2S = client to server; S2C = server to client.
+
+| Action | C2S input | S2C output |
+|---|---|---|
+| Move / use a skill | Local packed 32.16 XYZ begins at `0x10`; velocity shares the end of Z; steering starts at `0x16`. Flags `0x1e`, skill `0x1f`, elapsed milliseconds `0x20`. | Peers receive the remote row `0x0800+0x1b8*i`: XYZ begins two bytes into `+0x19`, flags at `+0x28`, skill/elapsed at `+0x29/+0x2a`. Recorded C2S `rx-session.jsonl:9647` supplies the native values used in the regression. |
+| Traversal practice | The native mode, actual displacement and activity are the inputs. Climb: `skill=0x7a`, wall flag `0x10` and steering; swim: water flag `0x04` and swimming intent. Gliding/sailing/riding use skills `0x78/0x79/0x76` with their mode checks. No independent practice counter changed between the sampled swim awards. | Adjacent `(rank, in-rank XP)` words: climb `0x148/149`, glide `0x14a/14b`, swim `0x14c/14d`, sail `0x14e/14f`, pet taming `0x150/151`, ride `0x152/153`. The stock receiver supplies its own rank-up notification. |
+| Fall / respawn | 64-slot C2S impact ring: `0x2494+5*i` = actor ID (3 words), drop height, downward speed (floats); cursor `0x25d4..25d5`. Report corroborated by a continuous dry descent. Respawn: command `0x0b` at `0x10e` and a new serial at `0x13c`. | Own HP is float32 `0x17`; observers use remote `+0x15`. Respawn restores HP and corrects position with word `5` revision and XYZ at `0x1b`. Zero HP persists across reconnects. |
+| Ordinary doors | `0x10e=0x1d`, `0x10f..0x111` = 16-voxel cell X, cell Y, door type; serial at `0x13c`. Types **1, 2 and 0x1e** share the ordinary path. | 32-entry notification ring `0x49a6+40*i`, cursor `0x4ea6`. Kind `0x0c` opens, `0x0d` closes. The next three words are cell X/Y and fixture type; `+16` supplies remaining lifetime for late arrivals. Native client animates the swing (500 ms) and handles collision; default open lifetime 10,500 ms. |
+| Supported PvE / character XP | Contact ring `0x2210+16*i` (32), cursor `0x2410..2411`. The server checks the attacker's own action, elapsed time, serial, acknowledged target binding, range, class, equipped hand, and living target; a client does not set damage or XP. | Result ring `0x45e4+15*i` (64), cursor `0x49a4..49a5`. Target HP is a separate actor-row change. Character level `0x15`, in-level XP `0x16`; a completed defeat commits its award and seeded cooldown in the same roster transaction. |
+
+## Native thresholds versus CUSTOM policy
+
+| Skill | Stock XP to next rank | Stock cap | CUSTOM units per XP |
+|---|---:|---:|---:|
+| Climbing | `18 × rank` | 21 | 1.5 |
+| Swimming | `18 × rank` | 21 | 6 |
+| Hang gliding | `30 × rank` | 16 | 8 |
+| Sailing | `18 × rank` | 21 | 8 |
+| Riding | `34 × rank` | 15 | 8 |
+
+The stock movement/table readers are at AVX2 RVAs `0x1A8B0A`, `0x2FBC44..0x2FBCDF`, and the rank notifications at `0x1A91C5..0x1A9218`. Gliding needs climbing rank 10, sailing needs swimming rank 10, riding needs pet-taming rank 10. Pet taming itself is not trained by locomotion or implemented as a new earning mechanic here. Captured swim awards were 6.00, 6.01 and 6.43 units apart at roughly one second each; the captured climbing award followed about 1.69 units. **Time versus distance is not distinguishable in those samples.** CUSTOM uses distance plus elapsed-time plausibility limits, carries fractional practice and rank overflow, and excludes idle, duplicates, warps, and non-practice motion.
+
+The stock character XP threshold, distinct from skill ranks, is `ceil((10 + 240*(level-1)/59) * max(1, lroundf(5*exp2f((level-1)/8))))` using single precision. Levels 1–4 require 50, 71, 109, 134 points. AVX2 HUD `0x2A5D47..0x2A5DBF`, baseline `0x27E7A2..0x27E822`. Base HP for a normal CUSTOM player without HP gear is `500*exp2f((level-1)/8)`; AVX2 `0x15BD26` calls `0x1FBFA0`. Ordinary practice advances its own rank, not general character XP.
+
+The **native fall reporting gate** is a dry impact greater than 20 voxels with downward speed greater than 5. Native immunity checks and a matching report are required. The exact official HP deduction is not established: CUSTOM uses `maxHP * clamp(0.5 * (corroboratedDrop/20 - 1), 0, 1)`. `[0x0b]` respawn is verified; respawning at the saved Origin is CUSTOM policy. See the [landing/respawn trace](025-native-fall-report-and-respawn.md).
+
+For PvE, only the captured **unarmed warrior skills 6, 7 and 20** against type-1 mobs are adjudicated. Nonlethal hits award no character XP. Damage is calibrated to archived samples; the per-defeat amount, three-second corpse and five-minute respawn are CUSTOM rules, not the recovered official formula. A respawn uses the original seed/home with a new binding and a terrain solve. Player/distant/neutral targets do not award XP; neither a retransmission nor a failed save publishes a duplicate defeat. General weapon/ranged/PvP combat and enemy-to-player contact adjudication are not covered. Locked quest doors, linked gates, chest keys, vendor transactions, crafting, and unrelated class talents remain separate game systems. The server validates ordinary door reach against the cell/door footprint; only the stock client's terrain geometry confirms the exact door and floor.
+
+## Reproduction
+
+`dotnet run --project CWO/WollayEmu.Game.Tests -c Release --no-restore` → **39 passed, 0 failed**, including the 27-step creation replay and 36,697 archived codec round trips. `TraversalTests.cs`, `FallTests.cs`, `DoorTests.cs`, `CombatTests.cs` and `GameplayPersistenceTests.cs` in `CWO/WollayEmu.Game.Tests/` exercise the normal session entry point, split and repeated words, elapsed-time validation, snapshots, stable character IDs, storage failure/re-entry, caps, world handoff, first-death reward and cooldown after restart. The private two-client socket and graphical observations above are independent of the unit runner.

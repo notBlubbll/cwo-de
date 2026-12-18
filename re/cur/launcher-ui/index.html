@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en" data-theme="copper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Wollay Launcher</title>
+    <script type="module" crossorigin src="./assets/index-CJKkBml_.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C9iaAnRl.css">
+  </head>
+  <body>
+    <div class="launcher">
+      <header class="masthead">
+        <div class="brand">
+          <img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='128'%20height='128'%20viewBox='0%200%20128%20128'%3e%3crect%20width='128'%20height='128'%20rx='26'%20fill='%2318251c'/%3e%3cpath%20d='M64%2021%20103%2043%2064%2066%2025%2043Z'%20fill='%23d2e6b1'/%3e%3cpath%20d='M25%2049%2061%2070V108L25%2087Z'%20fill='%2389aa70'/%3e%3cpath%20d='M67%2070%20103%2049V87L67%20108Z'%20fill='%23b3cf8c'/%3e%3c/svg%3e" alt="" width="22" height="22" />
+          WOLLAY
+        </div>
+        <div class="drag-space" data-tauri-drag-region aria-hidden="true"></div>
+        <span class="edition" id="edition">BETA</span>
+        <span class="game-version" id="game-version" title="Cube World Omega version" hidden></span>
+        <div class="account-control" id="account-control">
+          <button
+            type="button"
+            id="account-button"
+            class="account-button"
+            aria-label="Sign in"
+            aria-haspopup="menu"
+            aria-expanded="false"
+            aria-controls="account-menu"
+            disabled
+          >
+            Sign in
+          </button>
+          <div
+            id="account-menu"
+            class="account-menu"
+            role="menu"
+            aria-label="Accounts"
+            hidden
+          >
+            <div class="account-summary">
+              <strong id="account-name">Wollay account</strong
+              ><span id="account-state">Signed out</span>
+            </div>
+            <div id="account-actions"></div>
+          </div>
+        </div>
+        <div class="window-controls" aria-label="Window controls">
+          <button id="window-minimize" type="button" aria-label="Minimize">
+            −</button
+          ><button id="window-maximize" type="button" aria-label="Maximize">
+            □</button
+          ><button id="window-close" type="button" aria-label="Close">×</button>
+        </div>
+      </header>
+      <nav class="game-rail" aria-label="Games">
+        <button
+          type="button"
+          class="game-icon selected"
+          data-page="overview"
+          aria-label="Cube World Omega"
+          title="Cube World Omega"
+        >
+          <img
+            src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='128'%20height='128'%20viewBox='0%200%20128%20128'%3e%3crect%20width='128'%20height='128'%20rx='26'%20fill='%2318251c'/%3e%3cpath%20d='M64%2021%20103%2043%2064%2066%2025%2043Z'%20fill='%23d2e6b1'/%3e%3cpath%20d='M25%2049%2061%2070V108L25%2087Z'%20fill='%2389aa70'/%3e%3cpath%20d='M67%2070%20103%2049V87L67%20108Z'%20fill='%23b3cf8c'/%3e%3c/svg%3e"
+            width="26"
+            height="26"
+            alt=""
+          /></button
+        ><button
+          type="button"
+          class="rail-button"
+          data-page="library"
+          aria-label="Game library"
+          title="Game library"
+        >
+          ▦</button
+        ><button
+          type="button"
+          class="rail-button rail-bottom"
+          data-dialog="launcher-dialog"
+          aria-label="Launcher settings"
+          title="Launcher settings"
+        >
+          ⚙
+        </button>
+      </nav>
+      <main class="workspace">
+        <div id="launcher-update-banner" class="launcher-update-banner" role="status" hidden>
+          <div><strong id="launcher-update-message"></strong><p id="launcher-update-detail" class="hint" hidden></p></div>
+          <button id="launcher-update-action" type="button" class="primary-button">Update and restart</button>
+        </div>
+        <div id="auth-notice" class="auth-notice" role="status" hidden>
+          <span id="auth-message"></span
+          ><button id="cancel-sign-in" type="button" class="text-button" hidden>
+            Cancel
+          </button>
+        </div>
+        <nav class="content-tabs" aria-label="Cube World Omega">
+          <button
+            type="button"
+            class="selected"
+            data-page="overview"
+            aria-pressed="true"
+          >
+            Overview</button
+          ><button type="button" data-page="patches" aria-pressed="false">
+            Patch notes</button
+          ><button type="button" data-page="blog" aria-pressed="false">
+              Development blog
+            </button>
+            <button type="button" data-page="feedback" aria-pressed="false">Feedback</button>
+            <div class="news-refresh-control">
+              <span id="news-status" class="hint" role="status"></span>
+              <button id="news-refresh" type="button" class="text-button" aria-label="Refresh news" title="Refresh patch notes and blog posts">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5"/><path d="M20 12a8 8 0 1 0-2.2 5.5M20 7l-2.3-2.3"/></svg>
+                <span>Refresh news</span>
+              </button>
+            </div>
+        </nav>
+          <div class="content-scroll" id="content-scroll">
+            <section id="feedback-page" hidden><div id="launcher-feedback-root" class="feedback-root"></div></section>
+          <section id="overview-page">
+            <div class="game-hero">
+              <div class="hero-tag">CUBE WORLD OMEGA · MULTIPLAYER</div>
+              <div class="hero-copy">
+                <h1>Cube World <span>Omega</span></h1>
+              </div>
+            </div>
+            <section class="news-section" aria-labelledby="news-heading">
+              <h2 id="news-heading">What's new</h2>
+              <div id="news-cards" class="news-grid">
+                <p class="hint">Loading news…</p>
+              </div>
+            </section>
+          </section>
+          <section id="articles-page" class="articles-page" hidden>
+            <h2 id="articles-heading">Patch notes</h2>
+            <div id="articles-list"></div>
+          </section>
+          <article id="article-page" class="article-page" hidden>
+            <button type="button" id="article-back" class="text-button">
+              ← Back
+            </button>
+            <p id="article-meta" class="eyebrow"></p>
+            <h2 id="article-title"></h2>
+            <div id="article-body"></div>
+            <button id="article-website" type="button" class="text-button">
+              Read on website ↗
+            </button>
+          </article>
+          <section id="library-page" class="articles-page" hidden>
+            <h2>Your games</h2>
+            <button type="button" class="library-game" data-page="overview">
+              <img
+                src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='128'%20height='128'%20viewBox='0%200%20128%20128'%3e%3crect%20width='128'%20height='128'%20rx='26'%20fill='%2318251c'/%3e%3cpath%20d='M64%2021%20103%2043%2064%2066%2025%2043Z'%20fill='%23d2e6b1'/%3e%3cpath%20d='M25%2049%2061%2070V108L25%2087Z'%20fill='%2389aa70'/%3e%3cpath%20d='M67%2070%20103%2049V87L67%20108Z'%20fill='%23b3cf8c'/%3e%3c/svg%3e"
+                width="32"
+                height="32"
+                alt=""
+              /><span>Cube World Omega<small>Multiplayer</small></span>
+            </button>
+          </section>
+        </div>
+        <form id="launch-form" class="launch-dock">
+          <p id="notice" class="notice" role="alert" hidden></p>
+          <section id="updates" class="update-panel" aria-label="Game updates">
+            <div class="update-heading">
+              <strong id="update-title">Beta build</strong
+              ><button
+                id="update-check"
+                type="button"
+                class="text-button"
+                disabled
+              >
+                Check for updates
+              </button>
+            </div>
+            <p id="update-version" class="hint">No beta build installed</p>
+            <p id="update-message" role="status">
+              Sign in to install the game.
+            </p>
+            <progress
+              id="update-progress"
+              max="1"
+              value="0"
+              aria-label="Update progress"
+              hidden
+            ></progress
+            ><button id="update-pause" type="button" class="text-button" hidden>
+              Pause download
+            </button>
+          </section>
+          <div class="dock-row">
+            <div class="field realm-field">
+              <label for="realm">REALM</label
+              ><select id="realm" name="realm" disabled>
+                <option value="unavailable">
+                  Sign in to choose a realm
+                </option></select
+              ><button
+                id="realm-retry"
+                type="button"
+                class="text-button"
+                hidden
+              >
+                Retry realms
+              </button>
+            </div>
+            <div class="field" id="channel-field">
+              <label for="client-channel">VERSION</label
+              ><select id="client-channel" disabled>
+                <option value="beta">Beta</option>
+                <option value="dev" hidden>Development</option>
+              </select>
+            </div>
+            <button
+              type="button"
+              class="game-settings-button"
+              data-dialog="game-dialog"
+              aria-label="Game settings"
+              title="Graphics and installation"
+            >
+              ☷
+            </button>
+            <div class="play-area">
+              <div class="status-line" role="status" aria-live="polite">
+                <span id="status-dot" class="status-dot"></span
+                ><span id="status">Loading settings…</span>
+              </div>
+              <button id="play" class="play-button" type="submit" disabled>
+                <span id="play-label">Play</span
+                ><span aria-hidden="true">▷</span>
+              </button>
+            </div>
+          </div>
+          <p id="realm-help" class="hint">
+            Available realms for your signed-in account.
+          </p>
+        </form>
+      </main>
+    </div>
+    <dialog
+      id="game-dialog"
+      class="settings-dialog"
+      aria-labelledby="game-settings-title"
+    >
+      <header>
+        <h2 id="game-settings-title">Game settings</h2>
+        <button type="button" data-close-dialog aria-label="Close">×</button>
+      </header>
+      <fieldset id="settings-fields" disabled>
+        <div class="graphics-grid">
+          <div class="field">
+            <label for="view-range">View distance</label
+            ><select id="view-range">
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+              <option value="ultra">Ultra</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="shadows">Shadow quality</label
+            ><select id="shadows">
+              <option value="off">Off</option>
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+              <option value="ultra">Ultra</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="display-mode">Display mode</label
+            ><select id="display-mode">
+              <option value="fullscreen" selected>Fullscreen</option>
+              <option value="windowed">Windowed</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="game-monitor">Monitor</label>
+            <select id="game-monitor" aria-describedby="monitor-help">
+              <option value="">Primary monitor</option>
+            </select>
+            <small id="monitor-help">Applies to fullscreen and windowed mode.</small>
+          </div>
+          <div class="field">
+            <label for="vsync">VSync</label
+            ><select id="vsync">
+              <option value="on" selected>On</option>
+              <option value="off">Off</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="bloom">Bloom</label
+            ><select id="bloom">
+              <option value="on" selected>On</option>
+              <option value="off">Off</option>
+            </select>
+          </div>
+        </div>
+        <details id="installation" data-dev-only hidden>
+          <summary>
+            Development installation
+            <span id="client-label">Automatic updates</span>
+          </summary>
+          <div class="installation-content">
+            <div class="field">
+              <label for="client-source">Game source</label
+              ><select id="client-source">
+                <option value="managed">Automatic updates</option>
+                <option value="local">Local build</option>
+              </select>
+            </div>
+            <div id="local-installation" hidden>
+              <label for="client-path">Cube World Omega client</label
+              ><input
+                id="client-path"
+                type="text"
+                readonly
+                placeholder="Choose cubeworld.exe"
+              />
+              <div class="installation-actions">
+                <button id="browse" type="button" class="small-button">
+                  Choose client…</button
+                ><button id="find-client" type="button" class="text-button">
+                  Find automatically
+                </button>
+              </div>
+            </div>
+            <div class="field server-field" hidden>
+              <label for="server">Custom server address</label
+              ><input
+                id="server"
+                name="server"
+                type="text"
+                value="localhost"
+                placeholder="localhost:1235"
+                autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false"
+                maxlength="260"
+              />
+              <p class="hint">Hostname or IPv4 address. Default port: 1235.</p>
+            </div>
+          </div>
+        </details>
+      </fieldset>
+      <footer>
+        <button type="button" data-close-dialog>Cancel</button
+        ><button id="save" class="primary-button" type="button" disabled>
+          Save settings
+        </button>
+      </footer>
+    </dialog>
+    <dialog
+      id="launcher-dialog"
+      class="settings-dialog"
+      aria-labelledby="launcher-settings-title"
+    >
+      <header>
+        <h2 id="launcher-settings-title">Launcher settings</h2>
+        <button type="button" data-close-dialog aria-label="Close">×</button>
+      </header>
+      <div class="dialog-body">
+        <h3>Theme</h3>
+        <div id="theme-options" class="theme-options"></div>
+        <p class="hint">
+          Your choice stays on this computer, including after launcher updates.
+        </p>
+        <h3>Appearance</h3>
+        <select id="appearance" aria-label="Appearance">
+          <option value="system">Follow Windows</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+        <p class="hint">
+          Interface updates are checked at startup and applied on the next
+          launch.
+        </p>
+        <p id="ui-update-status" class="hint" role="status"></p>
+        <h3>Launcher updates</h3>
+        <p id="binary-update-status" class="hint" role="status">Sign in to check for launcher updates.</p>
+        <button type="button" id="binary-update-check">Check for launcher updates</button>
+        <button type="button" id="binary-update-install" hidden>Install update and restart</button>
+        <p class="hint">Updates download in the background. Finish your game and feedback before installing.</p>
+      </div>
+      <footer><button type="button" data-close-dialog>Done</button></footer>
+    </dialog>
+  </body>
+</html>

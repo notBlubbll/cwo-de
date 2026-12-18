@@ -1,0 +1,5716 @@
+{
+"nodes": [
+{
+"name": "",
+"shape": -1,
+"transform": 0,
+"display": 0,
+"widget": -1,
+"children": [
+1,
+10,
+21,
+36,
+49,
+60,
+71,
+82
+],
+"flags": 8192
+},
+{
+"name": "questtag",
+"shape": 37,
+"transform": 46,
+"display": 46,
+"widget": -1,
+"children": [
+2,
+7,
+8,
+9
+],
+"flags": 2048
+},
+{
+"name": "Shape",
+"shape": 38,
+"transform": 38,
+"display": 38,
+"widget": -1,
+"children": [
+3,
+4,
+5,
+6
+],
+"flags": 0
+},
+{
+"name": "Text",
+"shape": 39,
+"transform": 39,
+"display": 39,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Text",
+"shape": 40,
+"transform": 40,
+"display": 40,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Text",
+"shape": 41,
+"transform": 41,
+"display": 41,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 42,
+"transform": 42,
+"display": 42,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 43,
+"transform": 43,
+"display": 43,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 44,
+"transform": 44,
+"display": 44,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 45,
+"transform": 45,
+"display": 45,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "missiontag-white",
+"shape": 6,
+"transform": 7,
+"display": 7,
+"widget": -1,
+"children": [
+11,
+18,
+19,
+20
+],
+"flags": 2048
+},
+{
+"name": "Shape",
+"shape": 0,
+"transform": 1,
+"display": 1,
+"widget": -1,
+"children": [
+12,
+13,
+14,
+15,
+16,
+17
+],
+"flags": 0
+},
+{
+"name": "xp",
+"shape": 90,
+"transform": 91,
+"display": 91,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "xp",
+"shape": 91,
+"transform": 92,
+"display": 92,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "info",
+"shape": 8,
+"transform": 9,
+"display": 9,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "info",
+"shape": 3,
+"transform": 4,
+"display": 4,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "info",
+"shape": 4,
+"transform": 5,
+"display": 5,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 5,
+"transform": 6,
+"display": 6,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 1,
+"transform": 2,
+"display": 2,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 2,
+"transform": 3,
+"display": 3,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 7,
+"transform": 8,
+"display": 8,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "smallquesttag",
+"shape": 9,
+"transform": 17,
+"display": 17,
+"widget": -1,
+"children": [
+22,
+24,
+25,
+26,
+27,
+28,
+29,
+30,
+31
+],
+"flags": 2048
+},
+{
+"name": "Shape",
+"shape": 10,
+"transform": 10,
+"display": 10,
+"widget": -1,
+"children": [
+23
+],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 11,
+"transform": 11,
+"display": 11,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "info",
+"shape": 22,
+"transform": 23,
+"display": 23,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "info",
+"shape": 23,
+"transform": 24,
+"display": 24,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 14,
+"transform": 14,
+"display": 14,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 15,
+"transform": 15,
+"display": 15,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 16,
+"transform": 16,
+"display": 16,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "objective",
+"shape": 12,
+"transform": 12,
+"display": 12,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "objective",
+"shape": 13,
+"transform": 13,
+"display": 13,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "questbar",
+"shape": 17,
+"transform": 22,
+"display": 22,
+"widget": -1,
+"children": [
+32,
+33,
+34
+],
+"flags": 0
+},
+{
+"name": "bar",
+"shape": 18,
+"transform": 18,
+"display": 18,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 19,
+"transform": 19,
+"display": 19,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "frame",
+"shape": 20,
+"transform": 20,
+"display": 20,
+"widget": -1,
+"children": [
+35
+],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 21,
+"transform": 21,
+"display": 21,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "smallmissiontag",
+"shape": 24,
+"transform": 37,
+"display": 37,
+"widget": -1,
+"children": [
+37,
+39,
+40,
+41,
+42,
+43,
+44
+],
+"flags": 2048
+},
+{
+"name": "Shape",
+"shape": 25,
+"transform": 25,
+"display": 25,
+"widget": -1,
+"children": [
+38
+],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 26,
+"transform": 26,
+"display": 26,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 27,
+"transform": 27,
+"display": 27,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 28,
+"transform": 28,
+"display": 28,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 29,
+"transform": 29,
+"display": 29,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "objective",
+"shape": 30,
+"transform": 30,
+"display": 30,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "objective",
+"shape": 31,
+"transform": 31,
+"display": 31,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "questbar",
+"shape": 32,
+"transform": 32,
+"display": 32,
+"widget": -1,
+"children": [
+45,
+46,
+47
+],
+"flags": 0
+},
+{
+"name": "bar",
+"shape": 33,
+"transform": 33,
+"display": 33,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 34,
+"transform": 34,
+"display": 34,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "frame",
+"shape": 35,
+"transform": 35,
+"display": 35,
+"widget": -1,
+"children": [
+48
+],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 36,
+"transform": 36,
+"display": 36,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "missiontag-green",
+"shape": 46,
+"transform": 55,
+"display": 55,
+"widget": -1,
+"children": [
+50,
+57,
+58,
+59
+],
+"flags": 2048
+},
+{
+"name": "Shape",
+"shape": 47,
+"transform": 47,
+"display": 47,
+"widget": -1,
+"children": [
+51,
+52,
+53,
+54,
+55,
+56
+],
+"flags": 0
+},
+{
+"name": "xp",
+"shape": 88,
+"transform": 89,
+"display": 89,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "xp",
+"shape": 89,
+"transform": 90,
+"display": 90,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "info",
+"shape": 48,
+"transform": 48,
+"display": 48,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "info",
+"shape": 49,
+"transform": 49,
+"display": 49,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "info",
+"shape": 50,
+"transform": 50,
+"display": 50,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 51,
+"transform": 51,
+"display": 51,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 52,
+"transform": 52,
+"display": 52,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 53,
+"transform": 53,
+"display": 53,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 54,
+"transform": 54,
+"display": 54,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "missiontag-blue",
+"shape": 55,
+"transform": 64,
+"display": 64,
+"widget": -1,
+"children": [
+61,
+68,
+69,
+70
+],
+"flags": 2048
+},
+{
+"name": "Shape",
+"shape": 56,
+"transform": 56,
+"display": 56,
+"widget": -1,
+"children": [
+62,
+63,
+64,
+65,
+66,
+67
+],
+"flags": 0
+},
+{
+"name": "xp",
+"shape": 86,
+"transform": 87,
+"display": 87,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "xp",
+"shape": 87,
+"transform": 88,
+"display": 88,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "info",
+"shape": 57,
+"transform": 57,
+"display": 57,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "info",
+"shape": 58,
+"transform": 58,
+"display": 58,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "info",
+"shape": 59,
+"transform": 59,
+"display": 59,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 60,
+"transform": 60,
+"display": 60,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 61,
+"transform": 61,
+"display": 61,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 62,
+"transform": 62,
+"display": 62,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 63,
+"transform": 63,
+"display": 63,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "missiontag-purple",
+"shape": 64,
+"transform": 73,
+"display": 73,
+"widget": -1,
+"children": [
+72,
+79,
+80,
+81
+],
+"flags": 2048
+},
+{
+"name": "Shape",
+"shape": 65,
+"transform": 65,
+"display": 65,
+"widget": -1,
+"children": [
+73,
+74,
+75,
+76,
+77,
+78
+],
+"flags": 0
+},
+{
+"name": "xp",
+"shape": 84,
+"transform": 85,
+"display": 85,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "xp",
+"shape": 85,
+"transform": 86,
+"display": 86,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "info",
+"shape": 66,
+"transform": 66,
+"display": 66,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "info",
+"shape": 67,
+"transform": 67,
+"display": 67,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "info",
+"shape": 68,
+"transform": 68,
+"display": 68,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 69,
+"transform": 69,
+"display": 69,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 70,
+"transform": 70,
+"display": 70,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 71,
+"transform": 71,
+"display": 71,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 72,
+"transform": 72,
+"display": 72,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "missiontag-yellow",
+"shape": 73,
+"transform": 82,
+"display": 82,
+"widget": -1,
+"children": [
+83,
+90,
+91,
+92
+],
+"flags": 2048
+},
+{
+"name": "Shape",
+"shape": 74,
+"transform": 74,
+"display": 74,
+"widget": -1,
+"children": [
+84,
+85,
+86,
+87,
+88,
+89
+],
+"flags": 0
+},
+{
+"name": "xp",
+"shape": 82,
+"transform": 83,
+"display": 83,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "xp",
+"shape": 83,
+"transform": 84,
+"display": 84,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "info",
+"shape": 75,
+"transform": 75,
+"display": 75,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "info",
+"shape": 76,
+"transform": 76,
+"display": 76,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "info",
+"shape": 77,
+"transform": 77,
+"display": 77,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 78,
+"transform": 78,
+"display": 78,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 79,
+"transform": 79,
+"display": 79,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 80,
+"transform": 80,
+"display": 80,
+"widget": -1,
+"children": [],
+"flags": 0
+},
+{
+"name": "Shape",
+"shape": 81,
+"transform": 81,
+"display": 81,
+"widget": -1,
+"children": [],
+"flags": 0
+}
+],
+"shapes": [
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 291,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 412,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 55,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 3058
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 412,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 2956
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 932,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 3476
+},
+{
+"kind": "text",
+"name": "info",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "info",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 156,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 1580
+},
+{
+"kind": "mesh",
+"name": "missiontag-white",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 766,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 2190
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 6,
+"verts": 10,
+"attrs": {
+"vertexParameters": 44,
+"vertexPositions": 188,
+"vertexTexCoords": 188,
+"vertexColors": 1226,
+"strokeColors": 348,
+"extrusionFrontColors": 348,
+"extrusionBackColors": 348,
+"strokeWidths": 108,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 3490
+},
+{
+"kind": "text",
+"name": "info",
+"string": "",
+"pixelSize": 12.00000286102295,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "mesh",
+"name": "smallquesttag",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 1520,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 2944
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 1446,
+"strokeColors": 412,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 3990
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 156,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 1580
+},
+{
+"kind": "text",
+"name": "objective",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "objective",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 958,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 3502
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 958,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 3502
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 6,
+"verts": 10,
+"attrs": {
+"vertexParameters": 44,
+"vertexPositions": 188,
+"vertexTexCoords": 188,
+"vertexColors": 2102,
+"strokeColors": 348,
+"extrusionFrontColors": 348,
+"extrusionBackColors": 348,
+"strokeWidths": 108,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 4366
+},
+{
+"kind": "mesh",
+"name": "questbar",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 156,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 1580
+},
+{
+"kind": "mesh",
+"name": "bar",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 156,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 1580
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 156,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 1580
+},
+{
+"kind": "mesh",
+"name": "frame",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 156,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 1580
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 156,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 1580
+},
+{
+"kind": "text",
+"name": "info",
+"string": "",
+"pixelSize": 10.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "info",
+"string": "",
+"pixelSize": 10.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "mesh",
+"name": "smallmissiontag",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 1520,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 2944
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 1446,
+"strokeColors": 412,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 3990
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 156,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 1580
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 958,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 3502
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 958,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 3502
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 6,
+"verts": 10,
+"attrs": {
+"vertexParameters": 44,
+"vertexPositions": 188,
+"vertexTexCoords": 188,
+"vertexColors": 2102,
+"strokeColors": 348,
+"extrusionFrontColors": 348,
+"extrusionBackColors": 348,
+"strokeWidths": 108,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 4366
+},
+{
+"kind": "text",
+"name": "objective",
+"string": "",
+"pixelSize": 12.000001907348633,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "objective",
+"string": "",
+"pixelSize": 12.000001907348633,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "mesh",
+"name": "questbar",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 156,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 1580
+},
+{
+"kind": "mesh",
+"name": "bar",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 156,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 1580
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 156,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 1580
+},
+{
+"kind": "mesh",
+"name": "frame",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 156,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 1580
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 156,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 1580
+},
+{
+"kind": "mesh",
+"name": "questtag",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 766,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 2190
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 412,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 2956
+},
+{
+"kind": "text",
+"name": "Text",
+"string": "",
+"pixelSize": 20.000001907348633,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "Text",
+"string": "",
+"pixelSize": 20.000001907348633,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "Text",
+"string": "",
+"pixelSize": 20.000001907348633,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 156,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 1580
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 412,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 2956
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 684,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 3228
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 6,
+"verts": 10,
+"attrs": {
+"vertexParameters": 44,
+"vertexPositions": 188,
+"vertexTexCoords": 188,
+"vertexColors": 1226,
+"strokeColors": 348,
+"extrusionFrontColors": 348,
+"extrusionBackColors": 348,
+"strokeWidths": 108,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 3490
+},
+{
+"kind": "mesh",
+"name": "missiontag-green",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 766,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 2190
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 412,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 2956
+},
+{
+"kind": "text",
+"name": "info",
+"string": "",
+"pixelSize": 12.00000286102295,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "info",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "info",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 156,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 1580
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 412,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 2956
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 684,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 3228
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 6,
+"verts": 10,
+"attrs": {
+"vertexParameters": 44,
+"vertexPositions": 188,
+"vertexTexCoords": 188,
+"vertexColors": 1226,
+"strokeColors": 348,
+"extrusionFrontColors": 348,
+"extrusionBackColors": 348,
+"strokeWidths": 108,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 3490
+},
+{
+"kind": "mesh",
+"name": "missiontag-blue",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 766,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 2190
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 412,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 2956
+},
+{
+"kind": "text",
+"name": "info",
+"string": "",
+"pixelSize": 12.00000286102295,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "info",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "info",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 156,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 1580
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 412,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 2956
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 684,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 3228
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 6,
+"verts": 10,
+"attrs": {
+"vertexParameters": 44,
+"vertexPositions": 188,
+"vertexTexCoords": 188,
+"vertexColors": 1226,
+"strokeColors": 348,
+"extrusionFrontColors": 348,
+"extrusionBackColors": 348,
+"strokeWidths": 108,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 3490
+},
+{
+"kind": "mesh",
+"name": "missiontag-purple",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 766,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 2190
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 412,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 2956
+},
+{
+"kind": "text",
+"name": "info",
+"string": "",
+"pixelSize": 12.00000286102295,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "info",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "info",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 156,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 1580
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 412,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 2956
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 684,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 3228
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 6,
+"verts": 10,
+"attrs": {
+"vertexParameters": 44,
+"vertexPositions": 188,
+"vertexTexCoords": 188,
+"vertexColors": 1226,
+"strokeColors": 348,
+"extrusionFrontColors": 348,
+"extrusionBackColors": 348,
+"strokeWidths": 108,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 3490
+},
+{
+"kind": "mesh",
+"name": "missiontag-yellow",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 766,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 2190
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 412,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 2956
+},
+{
+"kind": "text",
+"name": "info",
+"string": "",
+"pixelSize": 12.00000286102295,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "info",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "info",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 4,
+"attrs": {
+"vertexParameters": 20,
+"vertexPositions": 92,
+"vertexTexCoords": 92,
+"vertexColors": 156,
+"strokeColors": 156,
+"extrusionFrontColors": 156,
+"extrusionBackColors": 156,
+"strokeWidths": 60,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 1580
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 412,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 2956
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 1,
+"verts": 12,
+"attrs": {
+"vertexParameters": 52,
+"vertexPositions": 220,
+"vertexTexCoords": 220,
+"vertexColors": 412,
+"strokeColors": 684,
+"extrusionFrontColors": 412,
+"extrusionBackColors": 412,
+"strokeWidths": 124,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 3228
+},
+{
+"kind": "mesh",
+"name": "procedural:preview",
+"faces": 6,
+"verts": 10,
+"attrs": {
+"vertexParameters": 44,
+"vertexPositions": 188,
+"vertexTexCoords": 188,
+"vertexColors": 1226,
+"strokeColors": 348,
+"extrusionFrontColors": 348,
+"extrusionBackColors": 348,
+"strokeWidths": 108,
+"texture": 24,
+"strokeTexture": 24,
+"textureTranslation": 32,
+"textureRotation": 40,
+"textureDeformation": 144,
+"texturePivot": 32,
+"textureOpacity": 24,
+"textureBrightness": 24,
+"textureContrast": 24,
+"textureSaturation": 24,
+"strokeTextureOpacity": 24,
+"strokeTextureBrightness": 24,
+"strokeTextureContrast": 24,
+"strokeTextureSaturation": 24,
+"strokeTextureStretch": 24,
+"extrusionMatrix": 144,
+"subdivisions": 4,
+"flags": 4,
+"strokeJointType": 4,
+"strokeCapType": 4,
+"strokeAlignment": 4,
+"strokePattern": 4,
+"strokeDash": 4,
+"strokeGap": 4,
+"smoothWeight": 4
+},
+"data": 3490
+},
+{
+"kind": "text",
+"name": "xp",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "xp",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "xp",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "xp",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "xp",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "xp",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "xp",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "xp",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "xp",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+},
+{
+"kind": "text",
+"name": "xp",
+"string": "",
+"pixelSize": 12.0,
+"font": "resource1.dat",
+"color": null
+}
+],
+"transforms": [
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 362,
+"rotation": 70,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 62,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 326,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 510,
+"rotation": 70,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 482,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 62,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 510,
+"rotation": 70,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 482,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 62,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 362,
+"rotation": 70,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 326,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 62,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 362,
+"rotation": 70,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 326,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 62,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 362,
+"rotation": 70,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 326,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 62,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 362,
+"rotation": 70,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 326,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 62,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 362,
+"rotation": 70,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 326,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 62,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+},
+{
+"kind": "transform",
+"attrs": {
+"wname": 4,
+"translation": 32,
+"rotation": 40,
+"pivot": 32,
+"deformation": 144
+}
+}
+],
+"displays": [
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 54,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 2
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 82,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 112,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 112,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 54,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 2
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 82,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 112,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 112,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 54,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 2
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 54,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 2
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 54,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 2
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 54,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 2
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 54,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 2
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 54,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 2
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+},
+{
+"kind": "display",
+"attrs": {
+"wname": 4,
+"visibility": 24,
+"clipping": 24,
+"fillColor": 48,
+"strokeColor": 48,
+"blurRadius": 24
+},
+"flags": 0
+}
+],
+"widgets": [],
+"textures": []
+}

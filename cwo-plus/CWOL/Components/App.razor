@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CWOO</title>
+    <base href="/" />
+    <link rel="stylesheet" href="css/cwol.css" />
+    <script>try{var t=localStorage.getItem("cwol-theme");if(["nightblue","copper","amber","olive","petrol","denim"].indexOf(t)>=0)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+    <HeadOutlet />
+</head>
+<body>
+    <Routes />
+    <script src="_framework/blazor.web.js" autostart="false"></script>
+    <script src="js/cwol-theme.js"></script>
+    <script>
+        Blazor.start({ reconnectionOptions: { maxRetries: 5, retryIntervalMilliseconds: 1500 } });
+        setInterval(function () {
+            try {
+                var failed = document.querySelector(
+                    '#components-reconnect-modal.components-reconnect-failed,' +
+                    '#components-reconnect-modal.components-reconnect-rejected');
+                if (!failed) return;
+                var now = Date.now();
+                var last = parseInt(sessionStorage.getItem('cwol-auto-reload') || '0', 10);
+                if (now - last < 60000) return;
+                sessionStorage.setItem('cwol-auto-reload', String(now));
+                location.reload();
+            } catch (e) { }
+        }, 2000);
+    </script>
+</body>
+</html>

@@ -1,0 +1,368 @@
+﻿INFO  Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences (Preferences)  
+INFO  Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1741 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (4473 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 58 extension points (18 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025 (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025 (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\ghidra_scripts\DecompTargets.java (HeadlessAnalyzer)  
+INFO  DecompTargets.java> === FUN_1801557d0 @ 1801557d0  (size 3647) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_1801557d0(longlong param_1)
+
+{
+  undefined8 uVar1;
+  char cVar2;
+  int iVar3;
+  basic_ostream<char,struct_std::char_traits<char>_> *pbVar4;
+  undefined8 uVar5;
+  longlong lVar6;
+  longlong lVar7;
+  longlong lVar8;
+  undefined1 *puVar9;
+  undefined8 local_1d8;
+  undefined8 uStack_1d0;
+  undefined8 uStack_1c8;
+  undefined8 uStack_1c0;
+  undefined8 local_1b8;
+  undefined8 uStack_1b0;
+  undefined8 uStack_1a8;
+  undefined8 uStack_1a0;
+  undefined8 local_198;
+  undefined8 uStack_190;
+  undefined8 uStack_188;
+  undefined8 uStack_180;
+  undefined8 local_178;
+  undefined8 uStack_170;
+  undefined8 uStack_168;
+  undefined8 uStack_160;
+  undefined8 local_158;
+  undefined8 uStack_150;
+  undefined8 uStack_148;
+  undefined8 uStack_140;
+  undefined8 local_138;
+  undefined8 uStack_130;
+  undefined8 uStack_128;
+  undefined8 uStack_120;
+  undefined8 local_118;
+  undefined8 uStack_110;
+  undefined8 uStack_108;
+  undefined8 uStack_100;
+  undefined8 local_f8;
+  undefined8 uStack_f0;
+  undefined6 uStack_e8;
+  undefined2 uStack_e2;
+  undefined8 uStack_e0;
+  undefined8 local_d8;
+  undefined8 uStack_d0;
+  undefined4 local_c8;
+  undefined2 local_c4;
+  undefined *local_b8;
+  undefined *puStack_b0;
+  undefined *puStack_a8;
+  undefined *puStack_a0;
+  undefined *local_98;
+  undefined *puStack_90;
+  undefined *puStack_88;
+  undefined *puStack_80;
+  undefined *puStack_78;
+  undefined *puStack_70;
+  undefined *local_68;
+  undefined *puStack_60;
+  undefined *puStack_58;
+  undefined *puStack_50;
+  
+  pbVar4 = (basic_ostream<char,struct_std::char_traits<char>_> *)
+           FUN_1800a4660(cout_exref,"loading sounds...");
+  cVar2 = std::basic_ios<char,struct_std::char_traits<char>_>::widen
+                    ((basic_ios<char,struct_std::char_traits<char>_> *)
+                     (pbVar4 + *(int *)(*(longlong *)pbVar4 + 4)),'\n');
+  std::basic_ostream<char,struct_std::char_traits<char>_>::put(pbVar4,cVar2);
+  std::basic_ostream<char,struct_std::char_traits<char>_>::flush(pbVar4);
+  lVar6 = param_1 + 0x1082f3c8;
+  cVar2 = FUN_1801266a0(param_1 + 0x1082f8e8,lVar6,"sounds/music/omega.mp3");
+  if (cVar2 == '\0') {
+    FUN_1800a4660(cout_exref,"could not load menu music sounds/music/omega.mp3\n");
+  }
+  puStack_58 = PTR_s_sounds_music_dungeon_flute_mp3_18050d280;
+  puStack_50 = PTR_s_sounds_music_dungeon_pad_mp3_18050d288;
+  puStack_78 = PTR_s_sounds_music_greenlands_harp_mp3_18050d260;
+  puStack_70 = PTR_s_sounds_music_dungeon_ambient_mp3_18050d268;
+  local_68 = PTR_s_sounds_music_dungeon_background__18050d270;
+  puStack_60 = PTR_s_sounds_music_dungeon_danger_mp3_18050d278;
+  local_98 = PTR_s_sounds_music_greenlands_backgrou_18050d240;
+  puStack_90 = PTR_s_sounds_music_greenlands_flute_mp_18050d248;
+  puStack_88 = PTR_s_sounds_music_greenlands_danger_m_18050d250;
+  puStack_80 = PTR_s_sounds_music_greenlands_guitar_m_18050d258;
+  local_b8 = PTR_s_sounds_music_greenlands_ambient__18050d220;
+  puStack_b0 = PTR_s_sounds_music_greenlands_piano_mp_18050d228;
+  puStack_a8 = PTR_s_sounds_music_greenlands_beat_mp3_18050d230;
+  puStack_a0 = PTR_s_sounds_music_greenlands_fanfare__18050d238;
+  cVar2 = FUN_180126a40(param_1 + 0x1082fca8,lVar6,&local_b8,32000);
+  if (cVar2 == '\0') {
+    FUN_1800a4660(cout_exref,"could not load synchronized Greenlands music stems\n");
+  }
+  cVar2 = FUN_180126c90(param_1 + 0x1082fca8,lVar6,"sounds/music/boss.mp3");
+  if (cVar2 == '\0') {
+    FUN_1800a4660(cout_exref,"could not load boss music sounds/music/boss.mp3\n");
+  }
+  lVar7 = param_1 + 0x108f7bb0;
+  puVar9 = (undefined1 *)(param_1 + 0x108fb730);
+  lVar8 = 0;
+  do {
+    uVar1 = *(undefined8 *)((longlong)&PTR_s_sounds_ambient_day_grasslands_mp_18050d290 + lVar8);
+    iVar3 = FUN_18005c4a0(lVar6,uVar1,0x4001,0,0,lVar7);
+    if (iVar3 == 0) {
+      FUN_18005e190(lVar7,1);
+      FUN_18005d4f0(lVar7,0);
+      *puVar9 = 1;
+    }
+    else {
+      uVar5 = FUN_1800a4660(cout_exref,"could not load ambient loop ");
+      pbVar4 = (basic_ostream<char,struct_std::char_traits<char>_> *)FUN_1800a4660(uVar5,uVar1);
+      cVar2 = std::basic_ios<char,struct_std::char_traits<char>_>::widen
+                        ((basic_ios<char,struct_std::char_traits<char>_> *)
+                         (pbVar4 + *(int *)(*(longlong *)pbVar4 + 4)),'\n');
+      std::basic_ostream<char,struct_std::char_traits<char>_>::put(pbVar4,cVar2);
+      std::basic_ostream<char,struct_std::char_traits<char>_>::flush(pbVar4);
+    }
+    lVar8 = lVar8 + 8;
+    lVar7 = lVar7 + 0x3b8;
+    puVar9 = puVar9 + 1;
+  } while (lVar8 != 0x80);
+  *(undefined1 *)(param_1 + 0x108fb740) = 1;
+  uStack_1d0 = _UNK_180512088;
+  local_1d8 = _DAT_180512080;
+  uStack_1c8 = _DAT_180512090;
+  uStack_1c0 = _UNK_180512098;
+  uStack_1b0 = _UNK_1805120a8;
+  local_1b8 = _DAT_1805120a0;
+  uStack_1a8 = _DAT_1805120b0;
+  uStack_1a0 = _UNK_1805120b8;
+  uStack_190 = _UNK_1805120c8;
+  local_198 = _DAT_1805120c0;
+  uStack_188 = _DAT_1805120d0;
+  uStack_180 = _UNK_1805120d8;
+  uStack_170 = _UNK_1805120e8;
+  local_178 = _DAT_1805120e0;
+  uStack_168 = _DAT_1805120f0;
+  uStack_160 = _UNK_1805120f8;
+  uStack_150 = _UNK_180512108;
+  local_158 = _DAT_180512100;
+  uStack_148 = _DAT_180512110;
+  uStack_140 = _UNK_180512118;
+  uStack_130 = _UNK_180512128;
+  local_138 = _DAT_180512120;
+  uStack_128 = _DAT_180512130;
+  uStack_120 = _UNK_180512138;
+  uStack_110 = _UNK_180512148;
+  local_118 = _DAT_180512140;
+  uStack_108 = _DAT_180512150;
+  uStack_100 = _UNK_180512158;
+  local_f8 = _DAT_180512160;
+  uStack_f0 = _UNK_180512168;
+  uStack_e8 = (undefined6)_DAT_180512170;
+  uStack_e2 = (undefined2)((ulonglong)_DAT_180512170 >> 0x30);
+  uStack_e0 = _UNK_180512178;
+  local_d8 = _DAT_180512180;
+  uStack_d0 = _UNK_180512188;
+  local_c8 = 0x890088;
+  local_c4 = 0x8a;
+  lVar6 = 6;
+  while( true ) {
+    *(undefined4 *)
+     (param_1 + 0x1082eed0 + (ulonglong)*(ushort *)(&stack0xfffffffffffffe22 + lVar6) * 4) = 0;
+    *(undefined4 *)
+     (param_1 + 0x1082eed0 + (ulonglong)*(ushort *)(&stack0xfffffffffffffe24 + lVar6) * 4) = 0;
+    *(undefined4 *)
+     (param_1 + 0x1082eed0 + (ulonglong)*(ushort *)(&stack0xfffffffffffffe26 + lVar6) * 4) = 0;
+    if (lVar6 == 0x116) break;
+    *(undefined4 *)(param_1 + 0x1082eed0 + (ulonglong)*(ushort *)((longlong)&local_1d8 + lVar6) * 4)
+         = 0;
+    lVar6 = lVar6 + 8;
+  }
+  FUN_180194960(param_1,0,"sounds/hit.wav");
+  FUN_180194960(param_1,1,"sounds/blade1.wav");
+  FUN_180194960(param_1,2,"sounds/blade2.wav");
+  FUN_180194960(param_1,9,"sounds/hit-arrow.wav");
+  FUN_180194960(param_1,10,"sounds/hit-arrow-critical.wav");
+  FUN_180194960(param_1,3,"sounds/long-blade1.wav");
+  FUN_180194960(param_1,4,"sounds/long-blade2.wav");
+  FUN_180194960(param_1,0xb,"sounds/smash1.wav");
+  FUN_180194960(param_1,5,"sounds/hit1.wav");
+  FUN_180194960(param_1,6,"sounds/hit2.wav");
+  FUN_180194960(param_1,7,"sounds/punch1.wav");
+  FUN_180194960(param_1,8,"sounds/punch2.wav");
+  FUN_180194960(param_1,0x62,"sounds/punch2.wav");
+  FUN_180194960(param_1,0xc,"sounds/slam-ground.wav");
+  FUN_180194960(param_1,0xd,"sounds/smash-hit2.wav");
+  FUN_180194960(param_1,0xe,"sounds/smash-jump.wav");
+  FUN_180194960(param_1,0x17,"sounds/sword-hit03.wav");
+  FUN_180194960(param_1,0x18,"sounds/block.wav");
+  FUN_180194960(param_1,0x19,"sounds/shield-slam.wav");
+  FUN_180194960(param_1,0xf,"sounds/swing.wav");
+  FUN_180194960(param_1,0x10,"sounds/shield-swing.wav");
+  FUN_180194960(param_1,0x11,"sounds/swing-slow.wav");
+  FUN_180194960(param_1,0x12,"sounds/swing-slow2.wav");
+  FUN_180194960(param_1,0x40,"sounds/swirl.wav");
+  FUN_180194960(param_1,0x16,"sounds/salvo2.wav");
+  FUN_180194960(param_1,0x1a,"sounds/roll.wav");
+  FUN_180194960(param_1,0x1b,"sounds/destroy2.wav");
+  FUN_180194960(param_1,0x13,"sounds/arrow-destroy.wav");
+  FUN_180194960(param_1,0x14,"sounds/blade1.wav");
+  FUN_180194960(param_1,0x15,"sounds/punch2.wav");
+  FUN_180194960(param_1,0x1e,"sounds/skill-up.wav");
+  FUN_180194960(param_1,0x1d,"sounds/quest-complete.wav");
+  FUN_180194960(param_1,0x1f,"sounds/water-splash01.wav");
+  FUN_180194960(param_1,0x20,"sounds/step2.wav");
+  FUN_180194960(param_1,0x21,"sounds/step-grass1.wav");
+  FUN_180194960(param_1,0x22,"sounds/step-grass2.wav");
+  FUN_180194960(param_1,0x23,"sounds/step-grass3.wav");
+  FUN_180194960(param_1,0x24,"sounds/step-grass4.wav");
+  FUN_180194960(param_1,0x25,"sounds/step-gravel1.wav");
+  FUN_180194960(param_1,0x26,"sounds/step-gravel2.wav");
+  FUN_180194960(param_1,0x27,"sounds/step-gravel3.wav");
+  FUN_180194960(param_1,0x28,"sounds/step-gravel4.wav");
+  FUN_180194960(param_1,0x29,"sounds/step-snow1.wav");
+  FUN_180194960(param_1,0x2a,"sounds/step-snow2.wav");
+  FUN_180194960(param_1,0x2b,"sounds/step-snow3.wav");
+  FUN_180194960(param_1,0x2c,"sounds/step-snow4.wav");
+  FUN_180194960(param_1,0x2d,"sounds/step-stone1.wav");
+  FUN_180194960(param_1,0x2e,"sounds/step-stone2.wav");
+  FUN_180194960(param_1,0x2f,"sounds/step-stone3.wav");
+  FUN_180194960(param_1,0x30,"sounds/step-stone4.wav");
+  FUN_180194960(param_1,0x31,"sounds/step-water.wav");
+  FUN_180194960(param_1,0x32,"sounds/step-water2.wav");
+  FUN_180194960(param_1,0x33,"sounds/step-water3.wav");
+  FUN_180194960(param_1,0x34,"sounds/channel2.wav");
+  FUN_180194960(param_1,0x35,"sounds/channel-hit.wav");
+  FUN_180194960(param_1,0x36,"sounds/fireball.wav");
+  FUN_180194960(param_1,0x37,"sounds/fire-hit.wav");
+  FUN_180194960(param_1,0x6b,"sounds/absorb.wav");
+  FUN_180194960(param_1,0x6c,"sounds/manashield.wav");
+  FUN_180194960(param_1,0x6d,"sounds/bulwark.wav");
+  FUN_180194960(param_1,0x38,"sounds/magic02.wav");
+  FUN_180194960(param_1,0x39,"sounds/watersplash.wav");
+  FUN_180194960(param_1,0x3a,"sounds/watersplash-hit.wav");
+  FUN_180194960(param_1,0x61,"sounds/Explosion.wav");
+  FUN_180194960(param_1,0x3b,"sounds/lich-scream.wav");
+  FUN_180194960(param_1,0x3c,"sounds/drink2.wav");
+  FUN_180194960(param_1,0x3d,"sounds/pickup.wav");
+  FUN_180194960(param_1,0x3e,"sounds/disenchant2.wav");
+  FUN_180194960(param_1,0x3f,"sounds/upgrade2.wav");
+  FUN_180194960(param_1,0x41,"sounds/human-voice01.wav");
+  FUN_180194960(param_1,0x42,"sounds/human-voice02.wav");
+  FUN_180194960(param_1,0x43,"sounds/gate.wav");
+  FUN_180194960(param_1,0x46,"sounds/lever.wav");
+  FUN_180194960(param_1,0x44,"sounds/spike-trap.wav");
+  FUN_180194960(param_1,0x45,"sounds/fire-trap.wav");
+  FUN_180194960(param_1,0x48,"sounds/magic02.wav");
+  FUN_180194960(param_1,0x47,"sounds/charge2.wav");
+  FUN_180194960(param_1,0x49,"sounds/drop.wav");
+  FUN_180194960(param_1,0x4a,"sounds/drop-coin.wav");
+  FUN_180194960(param_1,0x4b,"sounds/drop-item.wav");
+  FUN_180194960(param_1,0x4c,"sounds/male-groan.wav");
+  FUN_180194960(param_1,0x4d,"sounds/female-groan.wav");
+  FUN_180194960(param_1,0x4e,"sounds/male-groan.wav");
+  FUN_180194960(param_1,0x4f,"sounds/female-groan.wav");
+  FUN_180194960(param_1,0x50,"sounds/goblin-male-groan.wav");
+  FUN_180194960(param_1,0x51,"sounds/goblin-female-groan.wav");
+  FUN_180194960(param_1,0x52,"sounds/lizard-male-groan.wav");
+  FUN_180194960(param_1,0x53,"sounds/lizard-female-groan.wav");
+  FUN_180194960(param_1,0x54,"sounds/dwarf-male-groan.wav");
+  FUN_180194960(param_1,0x55,"sounds/dwarf-female-groan.wav");
+  FUN_180194960(param_1,0x56,"sounds/orc-male-groan.wav");
+  FUN_180194960(param_1,0x57,"sounds/orc-female-groan.wav");
+  FUN_180194960(param_1,0x58,"sounds/undead-male-groan.wav");
+  FUN_180194960(param_1,0x59,"sounds/undead-female-groan.wav");
+  FUN_180194960(param_1,0x5a,"sounds/frogman-male-groan.wav");
+  FUN_180194960(param_1,0x5b,"sounds/frogman-female-groan.wav");
+  FUN_180194960(param_1,0x5c,"sounds/monster-groan.wav");
+  FUN_180194960(param_1,0x5d,"sounds/troll-groan.wav");
+  FUN_180194960(param_1,0x60,"sounds/zombie-groan.wav");
+  FUN_180194960(param_1,0x5f,"sounds/slime-groan.wav");
+  FUN_180194960(param_1,0x5e,"sounds/mole-groan.wav");
+  FUN_180194960(param_1,0x8a,"sounds/write.wav");
+  FUN_180194960(param_1,99,"sounds/menu-open2.wav");
+  FUN_180194960(param_1,100,"sounds/menu-close2.wav");
+  FUN_180194960(param_1,0x65,"sounds/menu-select.wav");
+  FUN_180194960(param_1,0x66,"sounds/menu-tab.wav");
+  FUN_180194960(param_1,0x67,"sounds/menu-grab-item.wav");
+  FUN_180194960(param_1,0x68,"sounds/menu-drop-item.wav");
+  FUN_180194960(param_1,0x69,"sounds/craft.wav");
+  FUN_180194960(param_1,0x6a,"sounds/craft-proc.wav");
+  FUN_180194960(param_1,0x6e,"sounds/bird1.wav");
+  FUN_180194960(param_1,0x6f,"sounds/bird2.wav");
+  FUN_180194960(param_1,0x72,"sounds/owl1.wav");
+  FUN_180194960(param_1,0x73,"sounds/owl2.wav");
+  FUN_180194960(param_1,0x70,"sounds/cricket1.wav");
+  FUN_180194960(param_1,0x71,"sounds/cricket2.wav");
+  FUN_180194960(param_1,0x74,"sounds/river1.wav");
+  FUN_180194960(param_1,0x75,"sounds/river2.wav");
+  FUN_180194960(param_1,0x76,"sounds/river3.wav");
+  FUN_180194960(param_1,0x77,"sounds/heroic-shout.wav");
+  FUN_180194960(param_1,0x78,"sounds/machine.wav");
+  FUN_180194960(param_1,0x79,"sounds/flute1.wav");
+  FUN_180194960(param_1,0x7a,"sounds/flute2.wav");
+  FUN_180194960(param_1,0x7b,"sounds/harp1.wav");
+  FUN_180194960(param_1,0x7c,"sounds/harp2.wav");
+  FUN_180194960(param_1,0x7d,"sounds/fiddle1.wav");
+  FUN_180194960(param_1,0x7e,"sounds/whistle1.wav");
+  FUN_180194960(param_1,0x7f,"sounds/whistle2.wav");
+  FUN_180194960(param_1,0x80,"sounds/bell1.wav");
+  FUN_180194960(param_1,0x81,"sounds/bell2.wav");
+  FUN_180194960(param_1,0x82,"sounds/lute1.wav");
+  FUN_180194960(param_1,0x83,"sounds/nightingale1.wav");
+  FUN_180194960(param_1,0x84,"sounds/wind.wav");
+  FUN_180194960(param_1,0x85,"sounds/eagle.wav");
+  FUN_180194960(param_1,0x86,"sounds/speech-end.wav");
+  FUN_180194960(param_1,0x87,"sounds/speech-next.wav");
+  FUN_180194960(param_1,0x88,"sounds/tamers-whistle.wav");
+  pbVar4 = (basic_ostream<char,struct_std::char_traits<char>_> *)FUN_1800a4660(cout_exref,"done.");
+  cVar2 = std::basic_ios<char,struct_std::char_traits<char>_>::widen
+                    ((basic_ios<char,struct_std::char_traits<char>_> *)
+                     (pbVar4 + *(int *)(*(longlong *)pbVar4 + 4)),'\n');
+  std::basic_ostream<char,struct_std::char_traits<char>_>::put(pbVar4,cVar2);
+  std::basic_ostream<char,struct_std::char_traits<char>_>::flush(pbVar4);
+  return;
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  

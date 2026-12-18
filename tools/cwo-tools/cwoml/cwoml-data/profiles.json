@@ -1,0 +1,30 @@
+{
+  "active": "Default",
+  "profiles": [
+    {
+      "name": "Default",
+      "mods": [
+        {
+          "id": "rupees",
+          "enabled": true
+        },
+        {
+          "id": "pet-food-labels",
+          "enabled": true
+        },
+        {
+          "id": "no-menu-music",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "inGame": {
+    "profile": "Default",
+    "mods": [
+      "rupees 0.2.0",
+      "pet-food-labels 0.1.0",
+      "no-menu-music 1.0.0"
+    ]
+  }
+}

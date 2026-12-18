@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../WollayEmu.Game/WollayEmu.Game.csproj" />
+    <Compile Include="../../../WollayClient.Blazor/Services/HostedGuestClient025.cs" Link="HostedGuestClient025.cs" />
+    <Compile Include="../../../WollayClient.Blazor/Services/WorldMatchClient025.cs" Link="WorldMatchClient025.cs" />
+  </ItemGroup>
+</Project>

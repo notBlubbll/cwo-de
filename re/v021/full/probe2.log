@@ -1,0 +1,477 @@
+INFO  Using log config file: jar:file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (2743 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (5648 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompTargets.java '180033760' '180058b80' '18009e340' '18025f9b0' '1804d5330'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\DecompTargets.java (HeadlessAnalyzer)  
+INFO  DecompTargets.java> === malloc @ 180033760  (size 7) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void * __cdecl malloc(size_t _Size)
+
+{
+  void *pvVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x000180033760. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  pvVar1 = malloc(_Size);
+  return pvVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === thunk_FUN_180056310 @ 180058b80  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void thunk_FUN_180056310(longlong param_1,undefined8 *param_2)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  void *_Memory;
+  int iVar3;
+  longlong *plVar4;
+  longlong lVar5;
+  longlong lVar6;
+  int *piVar7;
+  uint uVar8;
+  longlong lVar9;
+  ulonglong uVar10;
+  longlong *plVar11;
+  longlong lVar12;
+  bool bVar13;
+  bool bVar14;
+  
+  if (param_1 != 0) {
+    if (*(int *)(param_1 + 0x14) != 0) {
+      uVar8 = 0;
+      do {
+        FUN_180058130(param_1);
+        uVar8 = uVar8 + 1;
+      } while (uVar8 < *(uint *)(param_1 + 0x14));
+    }
+    if (*(int *)(param_1 + 0x10) != 0) {
+      uVar10 = 0;
+      do {
+        lVar1 = *(longlong *)(param_1 + 0x18);
+        plVar11 = (longlong *)(lVar1 + 0x20 + uVar10 * 0x48);
+        LOCK();
+        plVar4 = (longlong *)*plVar11;
+        bVar13 = plVar4 == (longlong *)0x0;
+        if (bVar13) {
+          *plVar11 = 0;
+          plVar4 = (longlong *)0x0;
+        }
+        UNLOCK();
+        if (!bVar13) {
+          plVar11 = (longlong *)(lVar1 + uVar10 * 0x48 + 0x20);
+          do {
+            lVar1 = *plVar4;
+            if ((lVar1 != 0) && ((uint)*(byte *)(plVar4 + 1) < *(uint *)(lVar1 + 0x14))) {
+              lVar2 = *(longlong *)(lVar1 + 0x20);
+              lVar12 = (ulonglong)*(byte *)(plVar4 + 1) * 0x38;
+              LOCK();
+              piVar7 = (int *)(lVar2 + 0x18 + lVar12);
+              iVar3 = *piVar7;
+              *piVar7 = 1;
+              UNLOCK();
+              if (iVar3 != 0) {
+                piVar7 = (int *)(lVar2 + lVar12 + 0x18);
+                do {
+                  do {
+                    LOCK();
+                    iVar3 = *piVar7;
+                    if (iVar3 == 0) {
+                      *piVar7 = 0;
+                      iVar3 = 0;
+                    }
+                    UNLOCK();
+                  } while (iVar3 == 1);
+                  LOCK();
+                  iVar3 = *piVar7;
+                  *piVar7 = 1;
+                  UNLOCK();
+                } while (iVar3 != 0);
+              }
+              lVar2 = *(longlong *)(*(longlong *)(lVar1 + 0x20) + 0x30 + lVar12);
+              if (lVar2 != 0) {
+                lVar9 = *(longlong *)(lVar1 + 0x20) + lVar12;
+                lVar5 = *(longlong *)(lVar2 + 0x18);
+                lVar2 = lVar5 + (ulonglong)*(byte *)(lVar9 + 10) * 0x48;
+                LOCK();
+                *(undefined4 *)(lVar9 + 0x14) = 0;
+                UNLOCK();
+                LOCK();
+                piVar7 = (int *)(lVar5 + 0x3c + (ulonglong)*(byte *)(lVar9 + 10) * 0x48);
+                iVar3 = *piVar7;
+                *piVar7 = 1;
+                UNLOCK();
+                while (iVar3 != 0) {
+                  do {
+                    LOCK();
+                    iVar3 = *(int *)(lVar2 + 0x3c);
+                    if (iVar3 == 0) {
+                      *(int *)(lVar2 + 0x3c) = 0;
+                      iVar3 = 0;
+                    }
+                    UNLOCK();
+                  } while (iVar3 == 1);
+                  LOCK();
+                  iVar3 = *(int *)(lVar2 + 0x3c);
+                  *(int *)(lVar2 + 0x3c) = 1;
+                  UNLOCK();
+                }
+                LOCK();
+                lVar5 = *(longlong *)(lVar9 + 0x28);
+                bVar13 = lVar5 == 0;
+                if (bVar13) {
+                  *(longlong *)(lVar9 + 0x28) = 0;
+                  lVar5 = 0;
+                }
+                UNLOCK();
+                LOCK();
+                lVar6 = *(longlong *)(lVar9 + 0x20);
+                bVar14 = lVar6 == 0;
+                if (bVar14) {
+                  *(longlong *)(lVar9 + 0x20) = 0;
+                  lVar6 = 0;
+                }
+                UNLOCK();
+                if (!bVar13) {
+                  LOCK();
+                  *(longlong *)(lVar5 + 0x20) = lVar6;
+                  UNLOCK();
+                }
+                if (!bVar14) {
+                  LOCK();
+                  *(longlong *)(lVar6 + 0x28) = lVar5;
+                  UNLOCK();
+                }
+                LOCK();
+                *(undefined4 *)(lVar2 + 0x3c) = 0;
+                UNLOCK();
+                LOCK();
+                *(undefined8 *)(lVar9 + 0x20) = 0;
+                UNLOCK();
+                LOCK();
+                *(undefined8 *)(lVar9 + 0x28) = 0;
+                UNLOCK();
+                *(undefined8 *)(lVar9 + 0x30) = 0;
+                *(undefined1 *)(lVar9 + 10) = 0;
+                LOCK();
+                bVar13 = *(int *)(lVar2 + 0x38) == 0;
+                if (bVar13) {
+                  *(int *)(lVar2 + 0x38) = 0;
+                }
+                UNLOCK();
+                while (!bVar13) {
+                  LOCK();
+                  bVar13 = *(int *)(lVar2 + 0x38) == 0;
+                  if (bVar13) {
+                    *(int *)(lVar2 + 0x38) = 0;
+                  }
+                  UNLOCK();
+                }
+                do {
+                  LOCK();
+                  bVar13 = *(int *)(lVar9 + 0x10) == 0;
+                  if (bVar13) {
+                    *(int *)(lVar9 + 0x10) = 0;
+                  }
+                  UNLOCK();
+                } while (!bVar13);
+              }
+              LOCK();
+              *(undefined4 *)(*(longlong *)(lVar1 + 0x20) + 0x18 + lVar12) = 0;
+              UNLOCK();
+            }
+            LOCK();
+            plVar4 = (longlong *)*plVar11;
+            bVar13 = plVar4 == (longlong *)0x0;
+            if (bVar13) {
+              *plVar11 = 0;
+              plVar4 = (longlong *)0x0;
+            }
+            UNLOCK();
+          } while (!bVar13);
+        }
+        uVar10 = uVar10 + 1;
+      } while (uVar10 < *(uint *)(param_1 + 0x10));
+    }
+    if ((*(int *)(param_1 + 0x160) != 0) &&
+       (_Memory = *(void **)(param_1 + 0x158), _Memory != (void *)0x0)) {
+      if (param_2 == (undefined8 *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x00018005652f. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+        free(_Memory);
+        return;
+      }
+      if ((code *)param_2[3] != (code *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x000180056512. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+        (*(code *)param_2[3])(_Memory,*param_2);
+        return;
+      }
+    }
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === thunk_FUN_180056310 @ 18009e340  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void thunk_FUN_180056310(longlong param_1,undefined8 *param_2)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  void *_Memory;
+  int iVar3;
+  longlong *plVar4;
+  longlong lVar5;
+  longlong lVar6;
+  int *piVar7;
+  uint uVar8;
+  longlong lVar9;
+  ulonglong uVar10;
+  longlong *plVar11;
+  longlong lVar12;
+  bool bVar13;
+  bool bVar14;
+  
+  if (param_1 != 0) {
+    if (*(int *)(param_1 + 0x14) != 0) {
+      uVar8 = 0;
+      do {
+        FUN_180058130(param_1);
+        uVar8 = uVar8 + 1;
+      } while (uVar8 < *(uint *)(param_1 + 0x14));
+    }
+    if (*(int *)(param_1 + 0x10) != 0) {
+      uVar10 = 0;
+      do {
+        lVar1 = *(longlong *)(param_1 + 0x18);
+        plVar11 = (longlong *)(lVar1 + 0x20 + uVar10 * 0x48);
+        LOCK();
+        plVar4 = (longlong *)*plVar11;
+        bVar13 = plVar4 == (longlong *)0x0;
+        if (bVar13) {
+          *plVar11 = 0;
+          plVar4 = (longlong *)0x0;
+        }
+        UNLOCK();
+        if (!bVar13) {
+          plVar11 = (longlong *)(lVar1 + uVar10 * 0x48 + 0x20);
+          do {
+            lVar1 = *plVar4;
+            if ((lVar1 != 0) && ((uint)*(byte *)(plVar4 + 1) < *(uint *)(lVar1 + 0x14))) {
+              lVar2 = *(longlong *)(lVar1 + 0x20);
+              lVar12 = (ulonglong)*(byte *)(plVar4 + 1) * 0x38;
+              LOCK();
+              piVar7 = (int *)(lVar2 + 0x18 + lVar12);
+              iVar3 = *piVar7;
+              *piVar7 = 1;
+              UNLOCK();
+              if (iVar3 != 0) {
+                piVar7 = (int *)(lVar2 + lVar12 + 0x18);
+                do {
+                  do {
+                    LOCK();
+                    iVar3 = *piVar7;
+                    if (iVar3 == 0) {
+                      *piVar7 = 0;
+                      iVar3 = 0;
+                    }
+                    UNLOCK();
+                  } while (iVar3 == 1);
+                  LOCK();
+                  iVar3 = *piVar7;
+                  *piVar7 = 1;
+                  UNLOCK();
+                } while (iVar3 != 0);
+              }
+              lVar2 = *(longlong *)(*(longlong *)(lVar1 + 0x20) + 0x30 + lVar12);
+              if (lVar2 != 0) {
+                lVar9 = *(longlong *)(lVar1 + 0x20) + lVar12;
+                lVar5 = *(longlong *)(lVar2 + 0x18);
+                lVar2 = lVar5 + (ulonglong)*(byte *)(lVar9 + 10) * 0x48;
+                LOCK();
+                *(undefined4 *)(lVar9 + 0x14) = 0;
+                UNLOCK();
+                LOCK();
+                piVar7 = (int *)(lVar5 + 0x3c + (ulonglong)*(byte *)(lVar9 + 10) * 0x48);
+                iVar3 = *piVar7;
+                *piVar7 = 1;
+                UNLOCK();
+                while (iVar3 != 0) {
+                  do {
+                    LOCK();
+                    iVar3 = *(int *)(lVar2 + 0x3c);
+                    if (iVar3 == 0) {
+                      *(int *)(lVar2 + 0x3c) = 0;
+                      iVar3 = 0;
+                    }
+                    UNLOCK();
+                  } while (iVar3 == 1);
+                  LOCK();
+                  iVar3 = *(int *)(lVar2 + 0x3c);
+                  *(int *)(lVar2 + 0x3c) = 1;
+                  UNLOCK();
+                }
+                LOCK();
+                lVar5 = *(longlong *)(lVar9 + 0x28);
+                bVar13 = lVar5 == 0;
+                if (bVar13) {
+                  *(longlong *)(lVar9 + 0x28) = 0;
+                  lVar5 = 0;
+                }
+                UNLOCK();
+                LOCK();
+                lVar6 = *(longlong *)(lVar9 + 0x20);
+                bVar14 = lVar6 == 0;
+                if (bVar14) {
+                  *(longlong *)(lVar9 + 0x20) = 0;
+                  lVar6 = 0;
+                }
+                UNLOCK();
+                if (!bVar13) {
+                  LOCK();
+                  *(longlong *)(lVar5 + 0x20) = lVar6;
+                  UNLOCK();
+                }
+                if (!bVar14) {
+                  LOCK();
+                  *(longlong *)(lVar6 + 0x28) = lVar5;
+                  UNLOCK();
+                }
+                LOCK();
+                *(undefined4 *)(lVar2 + 0x3c) = 0;
+                UNLOCK();
+                LOCK();
+                *(undefined8 *)(lVar9 + 0x20) = 0;
+                UNLOCK();
+                LOCK();
+                *(undefined8 *)(lVar9 + 0x28) = 0;
+                UNLOCK();
+                *(undefined8 *)(lVar9 + 0x30) = 0;
+                *(undefined1 *)(lVar9 + 10) = 0;
+                LOCK();
+                bVar13 = *(int *)(lVar2 + 0x38) == 0;
+                if (bVar13) {
+                  *(int *)(lVar2 + 0x38) = 0;
+                }
+                UNLOCK();
+                while (!bVar13) {
+                  LOCK();
+                  bVar13 = *(int *)(lVar2 + 0x38) == 0;
+                  if (bVar13) {
+                    *(int *)(lVar2 + 0x38) = 0;
+                  }
+                  UNLOCK();
+                }
+                do {
+                  LOCK();
+                  bVar13 = *(int *)(lVar9 + 0x10) == 0;
+                  if (bVar13) {
+                    *(int *)(lVar9 + 0x10) = 0;
+                  }
+                  UNLOCK();
+                } while (!bVar13);
+              }
+              LOCK();
+              *(undefined4 *)(*(longlong *)(lVar1 + 0x20) + 0x18 + lVar12) = 0;
+              UNLOCK();
+            }
+            LOCK();
+            plVar4 = (longlong *)*plVar11;
+            bVar13 = plVar4 == (longlong *)0x0;
+            if (bVar13) {
+              *plVar11 = 0;
+              plVar4 = (longlong *)0x0;
+            }
+            UNLOCK();
+          } while (!bVar13);
+        }
+        uVar10 = uVar10 + 1;
+      } while (uVar10 < *(uint *)(param_1 + 0x10));
+    }
+    if ((*(int *)(param_1 + 0x160) != 0) &&
+       (_Memory = *(void **)(param_1 + 0x158), _Memory != (void *)0x0)) {
+      if (param_2 == (undefined8 *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x00018005652f. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+        free(_Memory);
+        return;
+      }
+      if ((code *)param_2[3] != (code *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x000180056512. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+        (*(code *)param_2[3])(_Memory,*param_2);
+        return;
+      }
+    }
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === thunk_FUN_18025e440 @ 18025f9b0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void thunk_FUN_18025e440(void)
+
+{
+  FUN_18025e440();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === free @ 1804d5330  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void __cdecl free(void *_Memory)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0001804d9c60. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  free(_Memory);
+  return;
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  

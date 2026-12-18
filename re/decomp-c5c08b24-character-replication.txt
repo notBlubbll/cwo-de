@@ -1,0 +1,822 @@
+﻿INFO  Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences (Preferences)  
+INFO  Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1755 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Starting cache cleanup: C:\Users\User\AppData\Local\ghidra\fscache2 (FileCacheMaintenanceDaemon)  
+INFO  Finished cache cleanup, estimated storage used: 0 (FileCacheMaintenanceDaemon)  
+INFO  Headless startup complete (4857 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 58 extension points (18 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\ghidra-proj\cwo025 (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\ghidra-proj\cwo025 (HeadlessProject)  
+INFO  REPORT: Processing read-only project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\ghidra_scripts\DecompTargets.java (HeadlessAnalyzer)  
+INFO  DecompTargets.java> === FUN_18022aaf0 @ 18022aaf0  (size 321) === (GhidraScript)  
+INFO  DecompTargets.java> 
+ulonglong FUN_18022aaf0(longlong param_1,int param_2,ushort *param_3,ulonglong param_4)
+
+{
+  void *_Dst;
+  ushort *puVar1;
+  ulonglong *puVar2;
+  int iVar3;
+  ushort uVar4;
+  ushort uVar5;
+  ulonglong uVar6;
+  uint uVar7;
+  uint uVar8;
+  ulonglong uVar9;
+  ushort *_Src;
+  undefined8 unaff_RBP;
+  ushort *puVar10;
+  bool bVar11;
+  
+  iVar3 = *(int *)(param_1 + 0x34a90);
+  bVar11 = -1 < param_2 - iVar3;
+  if (bVar11 && param_2 != iVar3) {
+    *(int *)(param_1 + 0x34a90) = param_2;
+    _Dst = (void *)(param_1 + 0x34a98);
+    memset(_Dst,0,3000);
+    if (3 < param_4) {
+      _Src = param_3 + 2;
+      puVar10 = param_3;
+      do {
+        uVar4 = puVar10[1];
+        puVar1 = (ushort *)((longlong)_Src + (ulonglong)((uint)uVar4 * 4));
+        if ((ushort *)(param_4 + (longlong)param_3) < puVar1) break;
+        uVar5 = *puVar10;
+        memcpy((void *)(param_1 + 0x98c0 + (ulonglong)uVar5 * 4),_Src,(ulonglong)((uint)uVar4 * 4));
+        if (uVar4 != 0) {
+          if (uVar4 == 1) {
+            uVar6 = 0;
+          }
+          else {
+            uVar6 = 0;
+            uVar7 = (uint)uVar5;
+            do {
+              uVar9 = (ulonglong)uVar7 & 0xffff;
+              if ((uint)uVar9 < 0x5db0) {
+                puVar2 = (ulonglong *)((longlong)_Dst + (uVar9 >> 6) * 8);
+                *puVar2 = *puVar2 | 1L << ((byte)uVar9 & 0x3f);
+              }
+              uVar8 = uVar7 + 1 & 0xffff;
+              if (uVar8 < 0x5db0) {
+                puVar2 = (ulonglong *)((longlong)_Dst + (ulonglong)(uVar8 >> 6) * 8);
+                *puVar2 = *puVar2 | 1L << ((byte)uVar8 & 0x3f);
+              }
+              uVar6 = uVar6 + 2;
+              uVar7 = uVar7 + 2;
+            } while ((uVar4 & 0xfffffffe) != uVar6);
+          }
+          if (((uVar4 & 1) != 0) && (uVar7 = (uint)uVar5 + (int)uVar6 & 0xffff, uVar7 < 0x5db0)) {
+            puVar2 = (ulonglong *)((longlong)_Dst + (ulonglong)(uVar7 >> 6) * 8);
+            *puVar2 = *puVar2 | 1L << ((byte)uVar7 & 0x3f);
+          }
+        }
+        _Src = puVar1 + 2;
+        puVar10 = puVar1;
+      } while (_Src <= (ushort *)(param_4 + (longlong)param_3));
+    }
+    *(int *)(param_1 + 0x34a94) = param_2;
+  }
+  return CONCAT71((int7)((ulonglong)unaff_RBP >> 8),bVar11 && param_2 != iVar3) & 0xffffffff;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_18022ac50 @ 18022ac50  (size 125) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_18022ac50(longlong param_1,int param_2,ushort *param_3,ulonglong param_4)
+
+{
+  ulonglong uVar1;
+  ushort *puVar2;
+  uint uVar3;
+  ushort *puVar4;
+  ushort *puVar5;
+  ulonglong uVar6;
+  
+  if (3 < param_4) {
+    puVar2 = param_3 + 2;
+    puVar5 = param_3;
+    do {
+      puVar4 = puVar2;
+      uVar6 = (ulonglong)puVar5[1];
+      if (uVar6 != 0) {
+        uVar3 = (uint)*puVar5;
+        do {
+          uVar3 = uVar3 & 0xffff;
+          if (uVar3 < 0x2630) {
+            uVar1 = *(ulonglong *)(param_1 + 0x2ad08 + (ulonglong)(uVar3 >> 6) * 8);
+            if (((uVar1 >> ((ulonglong)uVar3 & 0x3f) & 1) != 0) &&
+               (-1 < param_2 - *(int *)(param_1 + 0x2b1d0 + (ulonglong)uVar3 * 4))) {
+              *(ulonglong *)(param_1 + 0x2ad08 + (ulonglong)(uVar3 >> 6) * 8) =
+                   uVar1 & ~(1L << ((byte)uVar3 & 0x3f));
+            }
+          }
+          uVar3 = uVar3 + 1;
+          uVar6 = uVar6 - 1;
+        } while (uVar6 != 0);
+      }
+      puVar2 = puVar4 + 2;
+      puVar5 = puVar4;
+    } while (puVar2 <= (ushort *)(param_4 + (longlong)param_3));
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180225c00 @ 180225c00  (size 1675) === (GhidraScript)  
+INFO  DecompTargets.java> 
+int * FUN_180225c00(int *param_1,int param_2,undefined2 param_3)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  
+  lVar2 = 0x38549;
+  lVar1 = 0;
+  while( true ) {
+    if ((*(char *)((longlong)param_1 + lVar2 + -0x384fc) == '\x01') &&
+       (*(int *)((longlong)param_1 + lVar2 + -0x38549) == param_2)) {
+      return (int *)((longlong)param_1 - lVar1);
+    }
+    if ((*(char *)((longlong)param_1 + lVar2 + -0x258a8) == '\x01') &&
+       (*(int *)((longlong)param_1 + lVar2 + -0x258f5) == param_2)) {
+      return (int *)((longlong)param_1 + (0x12c54 - lVar1));
+    }
+    if ((*(char *)((longlong)param_1 + lVar2 + -0x12c54) == '\x01') &&
+       (*(int *)((longlong)param_1 + lVar2 + -0x12ca1) == param_2)) {
+      return (int *)((longlong)param_1 + (0x258a8 - lVar1));
+    }
+    if ((*(char *)((longlong)param_1 + lVar2) == '\x01') &&
+       (*(int *)((longlong)param_1 + lVar2 + -0x4d) == param_2)) break;
+    lVar1 = lVar1 + -0x4b150;
+    lVar2 = lVar2 + 0x4b150;
+    if (lVar1 == -0x4b1500) {
+      if (*(char *)((longlong)param_1 + 0x4d) == '\x01') {
+        if (*(char *)((longlong)param_1 + 0x12ca1) == '\x01') {
+          if (*(char *)((longlong)param_1 + 0x258f5) == '\x01') {
+            if (*(char *)((longlong)param_1 + 0x38549) == '\x01') {
+              if (*(char *)((longlong)param_1 + 0x4b19d) == '\x01') {
+                if (*(char *)((longlong)param_1 + 0x5ddf1) == '\x01') {
+                  if (*(char *)((longlong)param_1 + 0x70a45) == '\x01') {
+                    if (*(char *)((longlong)param_1 + 0x83699) == '\x01') {
+                      if (*(char *)((longlong)param_1 + 0x962ed) == '\x01') {
+                        if (*(char *)((longlong)param_1 + 0xa8f41) == '\x01') {
+                          if (*(char *)((longlong)param_1 + 0xbbb95) == '\x01') {
+                            if (*(char *)((longlong)param_1 + 0xce7e9) == '\x01') {
+                              if (*(char *)((longlong)param_1 + 0xe143d) == '\x01') {
+                                if (*(char *)((longlong)param_1 + 0xf4091) == '\x01') {
+                                  if (*(char *)((longlong)param_1 + 0x106ce5) == '\x01') {
+                                    if (*(char *)((longlong)param_1 + 0x119939) == '\x01') {
+                                      if (*(char *)((longlong)param_1 + 0x12c58d) == '\x01') {
+                                        if (*(char *)((longlong)param_1 + 0x13f1e1) == '\x01') {
+                                          if (*(char *)((longlong)param_1 + 0x151e35) == '\x01') {
+                                            if (*(char *)((longlong)param_1 + 0x164a89) == '\x01') {
+                                              if (*(char *)((longlong)param_1 + 0x1776dd) == '\x01')
+                                              {
+                                                if (*(char *)((longlong)param_1 + 0x18a331) ==
+                                                    '\x01') {
+                                                  if (*(char *)((longlong)param_1 + 0x19cf85) ==
+                                                      '\x01') {
+                                                    if (*(char *)((longlong)param_1 + 0x1afbd9) ==
+                                                        '\x01') {
+                                                      if (*(char *)((longlong)param_1 + 0x1c282d) ==
+                                                          '\x01') {
+                                                        if (*(char *)((longlong)param_1 + 0x1d5481)
+                                                            == '\x01') {
+                                                          if (*(char *)((longlong)param_1 + 0x1e80d5
+                                                                       ) == '\x01') {
+                                                            if (*(char *)((longlong)param_1 +
+                                                                         0x1fad29) == '\x01') {
+                                                              if (*(char *)((longlong)param_1 +
+                                                                           0x20d97d) == '\x01') {
+                                                                if (*(char *)((longlong)param_1 +
+                                                                             0x2205d1) == '\x01') {
+                                                                  if (*(char *)((longlong)param_1 +
+                                                                               0x233225) == '\x01')
+                                                                  {
+                                                                    if (*(char *)((longlong)param_1
+                                                                                 + 0x245e79) ==
+                                                                        '\x01') {
+                                                                      if (*(char *)((longlong)
+                                                                                    param_1 +
+                                                                                   0x258acd) ==
+                                                                          '\x01') {
+                                                                        if (*(char *)((longlong)
+                                                                                      param_1 +
+                                                                                     0x26b721) ==
+                                                                            '\x01') {
+                                                                          if (*(char *)((longlong)
+                                                                                        param_1 +
+                                                                                       0x27e375) ==
+                                                                              '\x01') {
+                                                                            if (*(char *)((longlong)
+                                                                                          param_1 +
+                                                                                         0x290fc9)
+                                                                                == '\x01') {
+                                                                              if (*(char *)((
+                                                  longlong)param_1 + 0x2a3c1d) == '\x01') {
+                                                    if (*(char *)((longlong)param_1 + 0x2b6871) ==
+                                                        '\x01') {
+                                                      if (*(char *)((longlong)param_1 + 0x2c94c5) ==
+                                                          '\x01') {
+                                                        if (*(char *)((longlong)param_1 + 0x2dc119)
+                                                            == '\x01') {
+                                                          if (*(char *)((longlong)param_1 + 0x2eed6d
+                                                                       ) == '\x01') {
+                                                            if (*(char *)((longlong)param_1 +
+                                                                         0x3019c1) == '\x01') {
+                                                              if (*(char *)((longlong)param_1 +
+                                                                           0x314615) == '\x01') {
+                                                                if (*(char *)((longlong)param_1 +
+                                                                             0x327269) == '\x01') {
+                                                                  if (*(char *)((longlong)param_1 +
+                                                                               0x339ebd) == '\x01')
+                                                                  {
+                                                                    if (*(char *)((longlong)param_1
+                                                                                 + 0x34cb11) ==
+                                                                        '\x01') {
+                                                                      if (*(char *)((longlong)
+                                                                                    param_1 +
+                                                                                   0x35f765) ==
+                                                                          '\x01') {
+                                                                        if (*(char *)((longlong)
+                                                                                      param_1 +
+                                                                                     0x3723b9) ==
+                                                                            '\x01') {
+                                                                          if (*(char *)((longlong)
+                                                                                        param_1 +
+                                                                                       0x38500d) ==
+                                                                              '\x01') {
+                                                                            if (*(char *)((longlong)
+                                                                                          param_1 +
+                                                                                         0x397c61)
+                                                                                == '\x01') {
+                                                                              if (*(char *)((
+                                                  longlong)param_1 + 0x3aa8b5) == '\x01') {
+                                                    if (*(char *)((longlong)param_1 + 0x3bd509) ==
+                                                        '\x01') {
+                                                      if (*(char *)((longlong)param_1 + 0x3d015d) ==
+                                                          '\x01') {
+                                                        if (*(char *)((longlong)param_1 + 0x3e2db1)
+                                                            == '\x01') {
+                                                          if (*(char *)((longlong)param_1 + 0x3f5a05
+                                                                       ) == '\x01') {
+                                                            if (*(char *)((longlong)param_1 +
+                                                                         0x408659) == '\x01') {
+                                                              if (*(char *)((longlong)param_1 +
+                                                                           0x41b2ad) == '\x01') {
+                                                                if (*(char *)((longlong)param_1 +
+                                                                             0x42df01) == '\x01') {
+                                                                  if (*(char *)((longlong)param_1 +
+                                                                               0x440b55) == '\x01')
+                                                                  {
+                                                                    if (*(char *)((longlong)param_1
+                                                                                 + 0x4537a9) ==
+                                                                        '\x01') {
+                                                                      if (*(char *)((longlong)
+                                                                                    param_1 +
+                                                                                   0x4663fd) ==
+                                                                          '\x01') {
+                                                                        if (*(char *)((longlong)
+                                                                                      param_1 +
+                                                                                     0x479051) ==
+                                                                            '\x01') {
+                                                                          if (*(char *)((longlong)
+                                                                                        param_1 +
+                                                                                       0x48bca5) ==
+                                                                              '\x01') {
+                                                                            if (*(char *)((longlong)
+                                                                                          param_1 +
+                                                                                         0x49e8f9)
+                                                                                != '\0') {
+                                                                              return (int *)0x0;
+                                                                            }
+                                                                            param_1 = param_1 + 
+                                                  0x127a2b;
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x122f16;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x11e401;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x1198ec;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x114dd7;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x1102c2;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x10b7ad;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x106c98;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x102183;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xfd66e;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xf8b59;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xf4044;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xef52f;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xeaa1a;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xe5f05;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xe13f0;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xdc8db;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xd7dc6;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xd32b1;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xce79c;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xc9c87;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xc5172;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xc065d;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xbbb48;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xb7033;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xb251e;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xada09;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xa8ef4;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0xa43df;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x9f8ca;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x9adb5;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x962a0;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x9178b;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x8cc76;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x88161;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x8364c;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x7eb37;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x7a022;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x7550d;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x709f8;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x6bee3;
+                                                  }
+                                                  }
+                                                  else {
+                                                    param_1 = param_1 + 0x673ce;
+                                                  }
+                                                }
+                                                else {
+                                                  param_1 = param_1 + 0x628b9;
+                                                }
+                                              }
+                                              else {
+                                                param_1 = param_1 + 0x5dda4;
+                                              }
+                                            }
+                                            else {
+                                              param_1 = param_1 + 0x5928f;
+                                            }
+                                          }
+                                          else {
+                                            param_1 = param_1 + 0x5477a;
+                                          }
+                                        }
+                                        else {
+                                          param_1 = param_1 + 0x4fc65;
+                                        }
+                                      }
+                                      else {
+                                        param_1 = param_1 + 0x4b150;
+                                      }
+                                    }
+                                    else {
+                                      param_1 = param_1 + 0x4663b;
+                                    }
+                                  }
+                                  else {
+                                    param_1 = param_1 + 0x41b26;
+                                  }
+                                }
+                                else {
+                                  param_1 = param_1 + 0x3d011;
+                                }
+                              }
+                              else {
+                                param_1 = param_1 + 0x384fc;
+                              }
+                            }
+                            else {
+                              param_1 = param_1 + 0x339e7;
+                            }
+                          }
+                          else {
+                            param_1 = param_1 + 0x2eed2;
+                          }
+                        }
+                        else {
+                          param_1 = param_1 + 0x2a3bd;
+                        }
+                      }
+                      else {
+                        param_1 = param_1 + 0x258a8;
+                      }
+                    }
+                    else {
+                      param_1 = param_1 + 0x20d93;
+                    }
+                  }
+                  else {
+                    param_1 = param_1 + 0x1c27e;
+                  }
+                }
+                else {
+                  param_1 = param_1 + 0x17769;
+                }
+              }
+              else {
+                param_1 = param_1 + 0x12c54;
+              }
+            }
+            else {
+              param_1 = param_1 + 0xe13f;
+            }
+          }
+          else {
+            param_1 = param_1 + 0x962a;
+          }
+        }
+        else {
+          param_1 = param_1 + 0x4b15;
+        }
+      }
+      *(undefined1 *)((longlong)param_1 + 0x4d) = 1;
+      *param_1 = param_2;
+      *(undefined2 *)(param_1 + 1) = param_3;
+      param_1[0x14] = 0;
+      *(undefined8 *)((longlong)param_1 + 6) = 0;
+      *(undefined8 *)((longlong)param_1 + 0xe) = 0;
+      *(undefined8 *)((longlong)param_1 + 0x16) = 0;
+      *(undefined8 *)((longlong)param_1 + 0x1e) = 0;
+      *(undefined8 *)((longlong)param_1 + 0x26) = 0;
+      *(undefined8 *)((longlong)param_1 + 0x2e) = 0;
+      *(undefined8 *)((longlong)param_1 + 0x36) = 0;
+      *(undefined8 *)((longlong)param_1 + 0x3e) = 0;
+      *(undefined8 *)((longlong)param_1 + 0x45) = 0;
+      return param_1;
+    }
+  }
+  return (int *)((longlong)param_1 + (0x384fc - lVar1));
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802aae50 @ 1802aae50  (size 816) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802aae50(longlong param_1)
+
+{
+  code *pcVar1;
+  longlong lVar2;
+  char cVar3;
+  int iVar4;
+  byte bVar5;
+  uint uVar6;
+  uint uVar7;
+  float local_30;
+  float local_2c;
+  
+  cVar3 = FUN_18035b2d0();
+  if (cVar3 == '\0') {
+    return;
+  }
+  FUN_180358dd0(param_1,&local_30);
+  lVar2 = DAT_18061d600;
+  if (local_30 <= DAT_1804fe6a4) {
+    return;
+  }
+  if (DAT_1804fe750 <= local_30) {
+    return;
+  }
+  switch((int)((((float)(*(int *)(param_1 + 0xc8244) - 1) - local_2c) + DAT_1804fbef8) /
+              DAT_1804fe654)) {
+  case 0:
+    iVar4 = _Mtx_lock(DAT_18061d600 + 0x101518a0);
+    if (iVar4 != 0) {
+LAB_1802ab161:
+      std::_Throw_Cpp_error(5);
+LAB_1802ab16b:
+      *(undefined4 *)(lVar2 + 0x101518ec) = 0x7ffffffe;
+      std::_Throw_Cpp_error(6);
+      pcVar1 = (code *)swi(3);
+      (*pcVar1)();
+      return;
+    }
+    if (*(int *)(lVar2 + 0x101518ec) == 0x7fffffff) goto LAB_1802ab16b;
+    *(uint *)(lVar2 + 0x10294e6c) = *(int *)(lVar2 + 0x10294e6c) + 0xeU & 0xf;
+    break;
+  case 1:
+    iVar4 = _Mtx_lock(DAT_18061d600 + 0x101518a0);
+    if (iVar4 != 0) goto LAB_1802ab161;
+    if (*(int *)(lVar2 + 0x101518ec) == 0x7fffffff) goto LAB_1802ab16b;
+    uVar6 = *(uint *)(lVar2 + 0x10294e6c);
+    uVar7 = uVar6 | 1;
+    if ((uVar6 & 1) != 0) {
+      uVar7 = uVar6 - 1;
+    }
+    *(uint *)(lVar2 + 0x10294e6c) = uVar7;
+    break;
+  case 2:
+    iVar4 = _Mtx_lock(DAT_18061d600 + 0x101518a0);
+    if (iVar4 != 0) goto LAB_1802ab161;
+    if (*(int *)(lVar2 + 0x101518ec) == 0x7fffffff) goto LAB_1802ab16b;
+    *(byte *)(lVar2 + 0x10294e70) = (*(byte *)(lVar2 + 0x10294e70) & 3 ^ 2) + 1;
+    break;
+  case 3:
+    iVar4 = _Mtx_lock(DAT_18061d600 + 0x101518a0);
+    if (iVar4 != 0) goto LAB_1802ab161;
+    if (*(int *)(lVar2 + 0x101518ec) == 0x7fffffff) goto LAB_1802ab16b;
+    iVar4 = (int)((ulonglong)((longlong)((int)local_30 + -0x35) * -0x6db6db6d) >> 0x20) +
+            (int)local_30 + -0x35;
+    uVar6 = (iVar4 >> 2) - (iVar4 >> 0x1f);
+    if (uVar6 < 8) {
+      bVar5 = (char)uVar6 * '\x04';
+      *(uint *)(lVar2 + 0x10294e74) =
+           ((*(uint *)(lVar2 + 0x10294e74) >> (bVar5 & 0x1f)) - 1 & 0xf) << (bVar5 & 0x1f) |
+           ~(0xf << (bVar5 & 0x1f)) & *(uint *)(lVar2 + 0x10294e74);
+    }
+    break;
+  case 4:
+    iVar4 = _Mtx_lock(DAT_18061d600 + 0x101518a0);
+    if (iVar4 != 0) goto LAB_1802ab161;
+    if (*(int *)(lVar2 + 0x101518ec) == 0x7fffffff) goto LAB_1802ab16b;
+    iVar4 = (int)((ulonglong)((longlong)((int)local_30 + -0x35) * -0x6db6db6d) >> 0x20) +
+            (int)local_30 + -0x35;
+    uVar6 = (iVar4 >> 2) - (iVar4 >> 0x1f);
+    if (uVar6 < 8) {
+      bVar5 = (char)uVar6 * '\x04';
+      *(uint *)(lVar2 + 0x10294e78) =
+           ((*(uint *)(lVar2 + 0x10294e78) >> (bVar5 & 0x1f)) - 1 & 0xf) << (bVar5 & 0x1f) |
+           ~(0xf << (bVar5 & 0x1f)) & *(uint *)(lVar2 + 0x10294e78);
+    }
+    break;
+  case 5:
+    iVar4 = _Mtx_lock(DAT_18061d600 + 0x101518a0);
+    if (iVar4 != 0) goto LAB_1802ab161;
+    if (*(int *)(lVar2 + 0x101518ec) == 0x7fffffff) goto LAB_1802ab16b;
+    iVar4 = (int)((ulonglong)((longlong)((int)local_30 + -0x35) * -0x6db6db6d) >> 0x20) +
+            (int)local_30 + -0x35;
+    uVar6 = (iVar4 >> 2) - (iVar4 >> 0x1f);
+    if (uVar6 < 8) {
+      bVar5 = (char)uVar6 * '\x04';
+      *(uint *)(lVar2 + 0x10294e7c) =
+           ((*(uint *)(lVar2 + 0x10294e7c) >> (bVar5 & 0x1f)) - 1 & 0xf) << (bVar5 & 0x1f) |
+           ~(0xf << (bVar5 & 0x1f)) & *(uint *)(lVar2 + 0x10294e7c);
+    }
+    break;
+  default:
+    goto switchD_1802aaedd_default;
+  }
+  _Mtx_unlock(lVar2 + 0x101518a0);
+switchD_1802aaedd_default:
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1802aab20 @ 1802aab20  (size 814) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1802aab20(longlong param_1)
+
+{
+  code *pcVar1;
+  longlong lVar2;
+  char cVar3;
+  int iVar4;
+  byte bVar5;
+  uint uVar6;
+  uint uVar7;
+  float local_30;
+  float local_2c;
+  
+  cVar3 = FUN_18035b2d0();
+  if (cVar3 == '\0') {
+    return;
+  }
+  FUN_180358dd0(param_1,&local_30);
+  lVar2 = DAT_18061d600;
+  if (local_30 <= DAT_1804fe6a4) {
+    return;
+  }
+  if (DAT_1804fe750 <= local_30) {
+    return;
+  }
+  switch((int)((((float)(*(int *)(param_1 + 0xc8244) - 1) - local_2c) + DAT_1804fbef8) /
+              DAT_1804fe654)) {
+  case 0:
+    iVar4 = _Mtx_lock(DAT_18061d600 + 0x101518a0);
+    if (iVar4 != 0) {
+LAB_1802aae2f:
+      std::_Throw_Cpp_error(5);
+LAB_1802aae39:
+      *(undefined4 *)(lVar2 + 0x101518ec) = 0x7ffffffe;
+      std::_Throw_Cpp_error(6);
+      pcVar1 = (code *)swi(3);
+      (*pcVar1)();
+      return;
+    }
+    if (*(int *)(lVar2 + 0x101518ec) == 0x7fffffff) goto LAB_1802aae39;
+    *(uint *)(lVar2 + 0x10294e6c) = *(int *)(lVar2 + 0x10294e6c) + 2U & 0xf;
+    break;
+  case 1:
+    iVar4 = _Mtx_lock(DAT_18061d600 + 0x101518a0);
+    if (iVar4 != 0) goto LAB_1802aae2f;
+    if (*(int *)(lVar2 + 0x101518ec) == 0x7fffffff) goto LAB_1802aae39;
+    uVar6 = *(uint *)(lVar2 + 0x10294e6c);
+    uVar7 = uVar6 | 1;
+    if ((uVar6 & 1) != 0) {
+      uVar7 = uVar6 - 1;
+    }
+    *(uint *)(lVar2 + 0x10294e6c) = uVar7;
+    break;
+  case 2:
+    iVar4 = _Mtx_lock(DAT_18061d600 + 0x101518a0);
+    if (iVar4 != 0) goto LAB_1802aae2f;
+    if (*(int *)(lVar2 + 0x101518ec) == 0x7fffffff) goto LAB_1802aae39;
+    *(byte *)(lVar2 + 0x10294e70) = (*(byte *)(lVar2 + 0x10294e70) & 3) + 1;
+    break;
+  case 3:
+    iVar4 = _Mtx_lock(DAT_18061d600 + 0x101518a0);
+    if (iVar4 != 0) goto LAB_1802aae2f;
+    if (*(int *)(lVar2 + 0x101518ec) == 0x7fffffff) goto LAB_1802aae39;
+    iVar4 = (int)((ulonglong)((longlong)((int)local_30 + -0x35) * -0x6db6db6d) >> 0x20) +
+            (int)local_30 + -0x35;
+    uVar6 = (iVar4 >> 2) - (iVar4 >> 0x1f);
+    if (uVar6 < 8) {
+      bVar5 = (char)uVar6 * '\x04';
+      *(uint *)(lVar2 + 0x10294e74) =
+           ((*(uint *)(lVar2 + 0x10294e74) >> (bVar5 & 0x1f)) + 1 & 0xf) << (bVar5 & 0x1f) |
+           ~(0xf << (bVar5 & 0x1f)) & *(uint *)(lVar2 + 0x10294e74);
+    }
+    break;
+  case 4:
+    iVar4 = _Mtx_lock(DAT_18061d600 + 0x101518a0);
+    if (iVar4 != 0) goto LAB_1802aae2f;
+    if (*(int *)(lVar2 + 0x101518ec) == 0x7fffffff) goto LAB_1802aae39;
+    iVar4 = (int)((ulonglong)((longlong)((int)local_30 + -0x35) * -0x6db6db6d) >> 0x20) +
+            (int)local_30 + -0x35;
+    uVar6 = (iVar4 >> 2) - (iVar4 >> 0x1f);
+    if (uVar6 < 8) {
+      bVar5 = (char)uVar6 * '\x04';
+      *(uint *)(lVar2 + 0x10294e78) =
+           ((*(uint *)(lVar2 + 0x10294e78) >> (bVar5 & 0x1f)) + 1 & 0xf) << (bVar5 & 0x1f) |
+           ~(0xf << (bVar5 & 0x1f)) & *(uint *)(lVar2 + 0x10294e78);
+    }
+    break;
+  case 5:
+    iVar4 = _Mtx_lock(DAT_18061d600 + 0x101518a0);
+    if (iVar4 != 0) goto LAB_1802aae2f;
+    if (*(int *)(lVar2 + 0x101518ec) == 0x7fffffff) goto LAB_1802aae39;
+    iVar4 = (int)((ulonglong)((longlong)((int)local_30 + -0x35) * -0x6db6db6d) >> 0x20) +
+            (int)local_30 + -0x35;
+    uVar6 = (iVar4 >> 2) - (iVar4 >> 0x1f);
+    if (uVar6 < 8) {
+      bVar5 = (char)uVar6 * '\x04';
+      *(uint *)(lVar2 + 0x10294e7c) =
+           ((*(uint *)(lVar2 + 0x10294e7c) >> (bVar5 & 0x1f)) + 1 & 0xf) << (bVar5 & 0x1f) |
+           ~(0xf << (bVar5 & 0x1f)) & *(uint *)(lVar2 + 0x10294e7c);
+    }
+    break;
+  default:
+    goto switchD_1802aabad_default;
+  }
+  _Mtx_unlock(lVar2 + 0x101518a0);
+switchD_1802aabad_default:
+  return;
+}
+
+ (GhidraScript)  

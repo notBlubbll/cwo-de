@@ -1,0 +1,2723 @@
+INFO  Using log config file: jar:file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1717 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (4821 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompTargets.java '-timeout' '1500' '18012fa40'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\DecompTargets.java (HeadlessAnalyzer)  
+INFO  DecompTargets.java> bad address -timeout: ghidra.program.model.address.AddressFormatException: -timeout contains invalid address hex offset (GhidraScript)  
+INFO  DecompTargets.java> === no function at 00001500 (analysis may have been cut short) === (GhidraScript)  
+INFO  DecompTargets.java> === FUN_18012fa40 @ 18012fa40  (size 18340) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_18012fa40(byte *param_1)
+
+{
+  byte *_Dst;
+  byte bVar1;
+  ulonglong uVar2;
+  longlong lVar3;
+  undefined1 auVar4 [16];
+  undefined1 auVar5 [16];
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [16];
+  undefined1 auVar8 [16];
+  undefined1 auVar9 [16];
+  undefined1 auVar10 [16];
+  undefined1 auVar11 [16];
+  undefined1 auVar12 [16];
+  undefined1 auVar13 [16];
+  undefined1 auVar14 [16];
+  undefined1 auVar15 [16];
+  undefined1 auVar16 [16];
+  undefined1 auVar17 [16];
+  undefined1 auVar18 [16];
+  undefined1 auVar19 [16];
+  undefined1 auVar20 [16];
+  undefined1 auVar21 [16];
+  undefined1 auVar22 [16];
+  undefined1 auVar23 [16];
+  undefined1 auVar24 [16];
+  undefined1 auVar25 [16];
+  undefined1 auVar26 [16];
+  undefined1 auVar27 [16];
+  undefined1 auVar28 [16];
+  undefined1 auVar29 [16];
+  undefined1 auVar30 [16];
+  undefined1 auVar31 [16];
+  undefined1 auVar32 [16];
+  undefined1 auVar33 [16];
+  undefined1 auVar34 [16];
+  undefined1 auVar35 [16];
+  undefined1 auVar36 [16];
+  undefined1 auVar37 [16];
+  undefined1 auVar38 [16];
+  undefined1 auVar39 [16];
+  undefined1 auVar40 [16];
+  undefined1 auVar41 [16];
+  undefined1 auVar42 [16];
+  undefined1 auVar43 [16];
+  undefined1 auVar44 [16];
+  undefined1 auVar45 [16];
+  undefined1 auVar46 [16];
+  undefined1 auVar47 [16];
+  undefined1 auVar48 [16];
+  undefined1 auVar49 [16];
+  undefined1 auVar50 [16];
+  undefined1 auVar51 [16];
+  undefined1 auVar52 [16];
+  undefined1 auVar53 [16];
+  undefined1 auVar54 [16];
+  undefined1 auVar55 [16];
+  undefined1 auVar56 [16];
+  undefined1 auVar57 [16];
+  undefined1 auVar58 [16];
+  undefined1 auVar59 [16];
+  int iVar60;
+  int iVar61;
+  int iVar62;
+  int iVar63;
+  int iVar64;
+  int iVar65;
+  int iVar66;
+  int iVar67;
+  int iVar68;
+  int iVar69;
+  int iVar70;
+  int iVar71;
+  int iVar72;
+  int iVar73;
+  int iVar74;
+  int iVar75;
+  undefined1 auVar76 [16];
+  uint uVar77;
+  longlong lVar78;
+  float fVar79;
+  float fVar80;
+  byte bVar81;
+  uint uVar82;
+  int iVar83;
+  int iVar84;
+  int iVar85;
+  uint uVar86;
+  int iVar87;
+  uint uVar88;
+  ulonglong uVar89;
+  ulonglong uVar90;
+  longlong lVar91;
+  int iVar92;
+  uint uVar93;
+  longlong lVar94;
+  uint uVar95;
+  uint uVar96;
+  uint uVar97;
+  uint uVar98;
+  byte bVar99;
+  uint uVar100;
+  uint uVar101;
+  uint uVar102;
+  byte bVar103;
+  uint uVar104;
+  int iVar105;
+  int iVar106;
+  int iVar107;
+  int iVar108;
+  int iVar109;
+  int iVar110;
+  int iVar111;
+  int iVar112;
+  int iVar113;
+  int iVar114;
+  int iVar115;
+  int iVar116;
+  float fVar117;
+  undefined1 auVar118 [64];
+  float fVar119;
+  undefined1 auVar120 [64];
+  float fVar121;
+  undefined1 local_c0 [128];
+  
+  if (param_1[0x850] != 1) {
+    return;
+  }
+  auVar59._4_4_ = DAT_1806009f0;
+  auVar59._0_4_ = DAT_1806009ec;
+  auVar59._8_4_ = DAT_1806009f4;
+  auVar59._12_4_ = DAT_1806009f8;
+  auVar59 = vpcmpeqd_avx((undefined1  [16])0x0,auVar59);
+  bVar1 = *param_1;
+  if ((((SUB161(auVar59 >> 0x1f,0) & 1) != 0 || (SUB161(auVar59 >> 0x3f,0) & 1) != 0) ||
+      (SUB161(auVar59 >> 0x5f,0) & 1) != 0) || auVar59[0xf] < '\0') {
+    bVar81 = param_1[0x4c0] + param_1[0x5f0] +
+             param_1[0x260] + param_1[0x390] + bVar1 + param_1[0x130];
+    uVar82 = (uint)bVar81;
+    if (param_1[0x720] == 0) {
+      uVar104 = ((byte)(param_1[0x130] | bVar1 |
+                       param_1[0x390] | param_1[0x260] | param_1[0x5f0] | param_1[0x4c0]) & 1) + 1;
+joined_r0x000180130d13:
+      if (uVar82 == 0) goto LAB_1801341ce;
+    }
+    else {
+      uVar82 = bVar81 + 1;
+      uVar104 = 2;
+    }
+LAB_180130d19:
+    uVar96 = uVar82 * 0xd + 1;
+    if ((uVar96 < 0x20001) && (uVar104 < 0x20000)) {
+      uVar98 = uVar104 + 1;
+      if ((-1 < (int)(uVar96 | uVar98)) && ((ulonglong)uVar98 * (ulonglong)uVar96 < 0x20001)) {
+        param_1[0x8a0] = 0;
+        param_1[0x8a1] = 0;
+        param_1[0x8a2] = 0;
+        param_1[0x8a3] = 0;
+        *(uint *)(param_1 + 0x8a4) = uVar98;
+        *(uint *)(param_1 + 0x8a8) = uVar96;
+        param_1[0x8ac] = 1;
+        param_1[0x8ad] = 0;
+        param_1[0x8ae] = 0;
+        param_1[0x8af] = 0;
+        _Dst = param_1 + 0x608b0;
+        if (uVar96 != 0) {
+          memset(param_1 + 0x8b0,0,(ulonglong)(uVar96 * uVar98) * 3);
+        }
+        lVar94 = 0;
+        memset(_Dst,0,0x4000);
+        fVar80 = DAT_1804e4f54;
+        fVar79 = DAT_1804e16e8;
+        iVar83 = uVar82 * 0xd + -1;
+        iVar84 = 0;
+        do {
+          if (param_1[lVar94] == 1) {
+            lVar3 = *(longlong *)(param_1 + lVar94 + 0x88);
+            if (lVar3 == 0) {
+              iVar92 = 0;
+            }
+            else {
+              uVar97 = iVar84 * -0xd + iVar83;
+              iVar92 = 0;
+              lVar91 = 0;
+              uVar82 = DAT_1806009f4;
+              uVar88 = DAT_1806009f8;
+              uVar101 = DAT_1806009ec;
+              iVar85 = DAT_1806009f0;
+              do {
+                bVar1 = param_1[lVar91 + lVar94 + 8];
+                if ((iVar85 != 0 && uVar101 != 0) && (uVar88 != 0 && uVar82 != 0)) {
+                  uVar86 = *(uint *)(&DAT_180600dfc + (ulonglong)bVar1 * 4) * uVar82;
+                  uVar77 = uVar86 % uVar101;
+                  uVar100 = 0;
+                  iVar87 = (uVar86 / uVar101) * uVar88;
+                  fVar121 = fVar79;
+                  fVar119 = fVar79;
+                  fVar117 = fVar79;
+                  if (*(uint *)(&DAT_180600dfc + (ulonglong)bVar1 * 4) == (uint)bVar1) {
+                    fVar121 = (*(float *)(param_1 + lVar94 + 0x120) / fVar80) * fVar79;
+                    fVar119 = (*(float *)(param_1 + lVar94 + 0x11c) / fVar80) * fVar79;
+                    fVar117 = (*(float *)(param_1 + lVar94 + 0x118) / fVar80) * fVar79;
+                  }
+                  uVar95 = uVar98 * uVar97 + iVar92;
+                  uVar86 = 1;
+                  do {
+                    if (uVar86 == 0) {
+                      uVar86 = 0;
+                    }
+                    else {
+                      uVar86 = uVar88;
+                      if ((int)(uVar100 + iVar92) <= (int)uVar104) {
+                        uVar93 = 0;
+                        uVar102 = uVar97;
+                        uVar101 = uVar95;
+                        do {
+                          uVar82 = *(uint *)(&DAT_1805c09ec +
+                                            (ulonglong)
+                                            ((uVar93 + iVar87) * DAT_1806009ec + uVar100 + uVar77) *
+                                            4);
+                          if (0xffffff < uVar82) {
+                            bVar103 = (byte)(int)(fVar119 * (float)(uVar82 >> 8 & 0xff));
+                            bVar99 = (byte)(int)(fVar121 * (float)(uVar82 >> 0x10 & 0xff));
+                            bVar81 = (byte)(int)(fVar117 * (float)(uVar82 & 0xff));
+                            if (bVar81 < 3) {
+                              bVar81 = 2;
+                            }
+                            if (bVar103 < 3) {
+                              bVar103 = 2;
+                            }
+                            if (bVar99 < 3) {
+                              bVar99 = 2;
+                            }
+                            if (((int)uVar102 < (int)uVar96) &&
+                               (uVar88 = DAT_1806009f8, -1 < (int)(uVar102 | uVar100 + iVar92))) {
+                              lVar78 = (ulonglong)uVar101 * 3;
+                              param_1[lVar78 + 0x8b0] = bVar81;
+                              param_1[lVar78 + 0x8b1] = bVar103;
+                              param_1[lVar78 + 0x8b2] = bVar99;
+                              if (0x1ffff < uVar101) goto LAB_180134236;
+                              bVar81 = (byte)uVar101 & 0x3f;
+                              *(ulonglong *)(_Dst + (ulonglong)(uVar101 >> 6) * 8) =
+                                   *(ulonglong *)(_Dst + (ulonglong)(uVar101 >> 6) * 8) &
+                                   (-2L << bVar81 | 0xfffffffffffffffeU >> 0x40 - bVar81);
+                              uVar88 = DAT_1806009f8;
+                            }
+                          }
+                          uVar93 = uVar93 + 1;
+                          uVar101 = uVar101 + ~uVar104;
+                          uVar102 = uVar102 - 1;
+                          uVar82 = DAT_1806009f4;
+                          uVar86 = uVar88;
+                        } while (uVar93 < uVar88);
+                      }
+                    }
+                    uVar100 = uVar100 + 1;
+                    uVar95 = uVar95 + 1;
+                    uVar101 = DAT_1806009ec;
+                    iVar85 = DAT_1806009f0;
+                  } while (uVar100 < uVar82);
+                }
+                iVar87 = 0;
+                if ((iVar85 != 0 && uVar101 != 0) && (uVar88 != 0 && uVar82 != 0)) {
+                  iVar87 = *(int *)(&DAT_1806009fc + (ulonglong)bVar1 * 4);
+                }
+                iVar92 = iVar87 + iVar92;
+                lVar91 = lVar91 + 1;
+              } while (lVar91 != lVar3);
+            }
+            lVar3 = *(longlong *)(param_1 + lVar94 + 0x110);
+            if (lVar3 != 0) {
+              uVar97 = iVar84 * -0xd + iVar83;
+              lVar91 = 0;
+              uVar82 = DAT_1806009f4;
+              uVar88 = DAT_1806009f8;
+              uVar101 = DAT_1806009ec;
+              iVar85 = DAT_1806009f0;
+              do {
+                bVar1 = param_1[lVar91 + lVar94 + 0x90];
+                if ((iVar85 != 0 && uVar101 != 0) && (uVar88 != 0 && uVar82 != 0)) {
+                  uVar86 = *(uint *)(&DAT_180600dfc + (ulonglong)bVar1 * 4) * uVar82;
+                  uVar77 = uVar86 % uVar101;
+                  uVar100 = 0;
+                  iVar87 = (uVar86 / uVar101) * uVar88;
+                  fVar121 = fVar79;
+                  fVar119 = fVar79;
+                  fVar117 = fVar79;
+                  if (*(uint *)(&DAT_180600dfc + (ulonglong)bVar1 * 4) == (uint)bVar1) {
+                    fVar121 = (*(float *)(param_1 + lVar94 + 300) / fVar80) * fVar79;
+                    fVar119 = (*(float *)(param_1 + lVar94 + 0x128) / fVar80) * fVar79;
+                    fVar117 = (*(float *)(param_1 + lVar94 + 0x124) / fVar80) * fVar79;
+                  }
+                  uVar95 = uVar98 * uVar97 + iVar92;
+                  uVar86 = 1;
+                  do {
+                    if (uVar86 == 0) {
+                      uVar86 = 0;
+                    }
+                    else {
+                      uVar86 = uVar88;
+                      if ((int)(iVar92 + uVar100) <= (int)uVar104) {
+                        uVar93 = 0;
+                        uVar101 = uVar95;
+                        uVar102 = uVar97;
+                        do {
+                          uVar82 = *(uint *)(&DAT_1805c09ec +
+                                            (ulonglong)
+                                            ((iVar87 + uVar93) * DAT_1806009ec + uVar77 + uVar100) *
+                                            4);
+                          if (0xffffff < uVar82) {
+                            bVar103 = (byte)(int)(fVar119 * (float)(uVar82 >> 8 & 0xff));
+                            bVar99 = (byte)(int)(fVar121 * (float)(uVar82 >> 0x10 & 0xff));
+                            bVar81 = (byte)(int)(fVar117 * (float)(uVar82 & 0xff));
+                            if (bVar81 < 3) {
+                              bVar81 = 2;
+                            }
+                            if (bVar103 < 3) {
+                              bVar103 = 2;
+                            }
+                            if (bVar99 < 3) {
+                              bVar99 = 2;
+                            }
+                            if (((int)uVar102 < (int)uVar96) &&
+                               (uVar88 = DAT_1806009f8, -1 < (int)(uVar102 | iVar92 + uVar100))) {
+                              lVar78 = (ulonglong)uVar101 * 3;
+                              param_1[lVar78 + 0x8b0] = bVar81;
+                              param_1[lVar78 + 0x8b1] = bVar103;
+                              param_1[lVar78 + 0x8b2] = bVar99;
+                              if (0x1ffff < uVar101) {
+LAB_180134236:
+                    /* WARNING: Subroutine does not return */
+                                FUN_1801345c0();
+                              }
+                              bVar81 = (byte)uVar101 & 0x3f;
+                              *(ulonglong *)(_Dst + (ulonglong)(uVar101 >> 6) * 8) =
+                                   *(ulonglong *)(_Dst + (ulonglong)(uVar101 >> 6) * 8) &
+                                   (-2L << bVar81 | 0xfffffffffffffffeU >> 0x40 - bVar81);
+                              uVar88 = DAT_1806009f8;
+                            }
+                          }
+                          uVar93 = uVar93 + 1;
+                          uVar101 = uVar101 + ~uVar104;
+                          uVar102 = uVar102 - 1;
+                          uVar82 = DAT_1806009f4;
+                          uVar86 = uVar88;
+                        } while (uVar93 < uVar88);
+                      }
+                    }
+                    uVar100 = uVar100 + 1;
+                    uVar95 = uVar95 + 1;
+                    uVar101 = DAT_1806009ec;
+                    iVar85 = DAT_1806009f0;
+                  } while (uVar100 < uVar82);
+                }
+                iVar87 = 0;
+                if ((iVar85 != 0 && uVar101 != 0) && (uVar88 != 0 && uVar82 != 0)) {
+                  iVar87 = *(int *)(&DAT_1806009fc + (ulonglong)bVar1 * 4);
+                }
+                iVar92 = iVar87 + iVar92;
+                lVar91 = lVar91 + 1;
+              } while (lVar91 != lVar3);
+            }
+            iVar84 = iVar84 + 1;
+          }
+          lVar94 = lVar94 + 0x130;
+        } while (lVar94 != 0x850);
+        FUN_1803908d0(param_1 + 0x8a0,1);
+        FUN_180134270(param_1);
+        goto LAB_1801341e0;
+      }
+    }
+    FUN_180134460(local_c0,"Sprite dimensions exceed fixed voxel capacity");
+                    /* WARNING: Subroutine does not return */
+    _CxxThrowException(local_c0,(ThrowInfo *)&DAT_18053fc90);
+  }
+  if (bVar1 == 0) {
+    uVar82 = 0;
+    uVar104 = 1;
+    bVar1 = param_1[0x130];
+  }
+  else {
+    uVar2 = *(ulonglong *)(param_1 + 0x88);
+    iVar84 = 1;
+    iVar83 = 1;
+    if (uVar2 != 0) {
+      if (uVar2 < 8) {
+        uVar90 = 0;
+        iVar83 = 0;
+LAB_18012ff20:
+        do {
+          iVar83 = iVar83 + *(int *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 8] * 4);
+          uVar90 = uVar90 + 1;
+joined_r0x00018012ff0f:
+        } while (uVar2 != uVar90);
+      }
+      else {
+        if (uVar2 < 0x20) {
+          uVar90 = 0;
+          iVar83 = 0;
+LAB_18012fe3b:
+          iVar92 = 0;
+          iVar85 = 0;
+          iVar87 = 0;
+          iVar105 = 0;
+          iVar109 = 0;
+          iVar106 = 0;
+          iVar112 = 0;
+          do {
+            auVar76 = ZEXT116(0) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0xc] * 4)) |
+                      ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 8] * 4));
+            auVar59 = ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0xc] * 4));
+            iVar83 = auVar76._0_4_ + iVar83;
+            iVar92 = auVar76._4_4_ + iVar92;
+            iVar85 = auVar76._8_4_ + iVar85;
+            iVar87 = auVar76._12_4_ + iVar87;
+            iVar105 = auVar59._0_4_ + iVar105;
+            iVar109 = auVar59._4_4_ + iVar109;
+            iVar106 = auVar59._8_4_ + iVar106;
+            iVar112 = auVar59._12_4_ + iVar112;
+            uVar90 = uVar90 + 8;
+          } while ((uVar2 & 0xfffffffffffffff8) != uVar90);
+          auVar5._0_4_ = iVar83 + iVar105;
+          auVar5._4_4_ = iVar92 + iVar109;
+          auVar5._8_4_ = iVar85 + iVar106;
+          auVar5._12_4_ = iVar87 + iVar112;
+          auVar59 = vpshufd_avx(auVar5,0xee);
+          auVar6._0_4_ = auVar5._0_4_ + auVar59._0_4_;
+          auVar6._4_4_ = auVar5._4_4_ + auVar59._4_4_;
+          auVar6._8_4_ = auVar5._8_4_ + auVar59._8_4_;
+          auVar6._12_4_ = auVar5._12_4_ + auVar59._12_4_;
+          auVar59 = vpshufd_avx(auVar6,0x55);
+          iVar83 = auVar6._0_4_ + auVar59._0_4_;
+          uVar90 = uVar2 & 0xfffffffffffffff8;
+          goto joined_r0x00018012ff0f;
+        }
+        uVar90 = uVar2 & 0xffffffffffffffe0;
+        iVar83 = 0;
+        iVar85 = 0;
+        iVar105 = 0;
+        iVar106 = 0;
+        iVar107 = 0;
+        iVar108 = 0;
+        iVar110 = 0;
+        iVar111 = 0;
+        uVar89 = 0;
+        iVar92 = 0;
+        iVar87 = 0;
+        iVar109 = 0;
+        iVar112 = 0;
+        iVar113 = 0;
+        iVar114 = 0;
+        iVar115 = 0;
+        iVar116 = 0;
+        auVar118 = ZEXT1664((undefined1  [16])0x0);
+        auVar120 = ZEXT1664((undefined1  [16])0x0);
+        do {
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0xc] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 8] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0xc] * 4));
+          iVar83 = auVar76._0_4_ + iVar83;
+          iVar85 = auVar76._4_4_ + iVar85;
+          iVar105 = auVar76._8_4_ + iVar105;
+          iVar106 = auVar76._12_4_ + iVar106;
+          iVar107 = auVar59._0_4_ + iVar107;
+          iVar108 = auVar59._4_4_ + iVar108;
+          iVar110 = auVar59._8_4_ + iVar110;
+          iVar111 = auVar59._12_4_ + iVar111;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x14] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x10] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x14] * 4));
+          iVar92 = auVar76._0_4_ + iVar92;
+          iVar87 = auVar76._4_4_ + iVar87;
+          iVar109 = auVar76._8_4_ + iVar109;
+          iVar112 = auVar76._12_4_ + iVar112;
+          iVar113 = auVar59._0_4_ + iVar113;
+          iVar114 = auVar59._4_4_ + iVar114;
+          iVar115 = auVar59._8_4_ + iVar115;
+          iVar116 = auVar59._12_4_ + iVar116;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x1c] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x18] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x1c] * 4));
+          iVar60 = auVar76._0_4_ + auVar118._0_4_;
+          iVar62 = auVar76._4_4_ + auVar118._4_4_;
+          iVar64 = auVar76._8_4_ + auVar118._8_4_;
+          iVar66 = auVar76._12_4_ + auVar118._12_4_;
+          iVar68 = auVar59._0_4_ + auVar118._16_4_;
+          iVar70 = auVar59._4_4_ + auVar118._20_4_;
+          iVar72 = auVar59._8_4_ + auVar118._24_4_;
+          iVar74 = auVar59._12_4_ + auVar118._28_4_;
+          auVar118 = ZEXT3264(CONCAT428(iVar74,CONCAT424(iVar72,CONCAT420(iVar70,CONCAT416(iVar68,
+                                                  CONCAT412(iVar66,CONCAT48(iVar64,CONCAT44(iVar62,
+                                                  iVar60))))))));
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x24] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x20] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x24] * 4));
+          iVar61 = auVar76._0_4_ + auVar120._0_4_;
+          iVar63 = auVar76._4_4_ + auVar120._4_4_;
+          iVar65 = auVar76._8_4_ + auVar120._8_4_;
+          iVar67 = auVar76._12_4_ + auVar120._12_4_;
+          iVar69 = auVar59._0_4_ + auVar120._16_4_;
+          iVar71 = auVar59._4_4_ + auVar120._20_4_;
+          iVar73 = auVar59._8_4_ + auVar120._24_4_;
+          iVar75 = auVar59._12_4_ + auVar120._28_4_;
+          auVar120 = ZEXT3264(CONCAT428(iVar75,CONCAT424(iVar73,CONCAT420(iVar71,CONCAT416(iVar69,
+                                                  CONCAT412(iVar67,CONCAT48(iVar65,CONCAT44(iVar63,
+                                                  iVar61))))))));
+          uVar89 = uVar89 + 0x20;
+        } while (uVar90 != uVar89);
+        auVar76._0_4_ = iVar61 + iVar60 + iVar92 + iVar83 + iVar69 + iVar68 + iVar113 + iVar107;
+        auVar76._4_4_ = iVar63 + iVar62 + iVar87 + iVar85 + iVar71 + iVar70 + iVar114 + iVar108;
+        auVar76._8_4_ = iVar65 + iVar64 + iVar109 + iVar105 + iVar73 + iVar72 + iVar115 + iVar110;
+        auVar76._12_4_ = iVar67 + iVar66 + iVar112 + iVar106 + iVar75 + iVar74 + iVar116 + iVar111;
+        auVar59 = vpshufd_avx(auVar76,0xee);
+        auVar4._0_4_ = auVar76._0_4_ + auVar59._0_4_;
+        auVar4._4_4_ = auVar76._4_4_ + auVar59._4_4_;
+        auVar4._8_4_ = auVar76._8_4_ + auVar59._8_4_;
+        auVar4._12_4_ = auVar76._12_4_ + auVar59._12_4_;
+        auVar59 = vpshufd_avx(auVar4,0x55);
+        iVar83 = auVar4._0_4_ + auVar59._0_4_;
+        if (uVar2 != uVar90) {
+          if ((uVar2 & 0x18) != 0) goto LAB_18012fe3b;
+          goto LAB_18012ff20;
+        }
+      }
+      iVar83 = iVar83 + 1;
+    }
+    uVar2 = *(ulonglong *)(param_1 + 0x110);
+    if (uVar2 != 0) {
+      if (uVar2 < 8) {
+        uVar90 = 0;
+        iVar84 = 0;
+LAB_180130390:
+        do {
+          iVar84 = iVar84 + *(int *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x90] * 4);
+          uVar90 = uVar90 + 1;
+joined_r0x000180130379:
+        } while (uVar2 != uVar90);
+      }
+      else {
+        if (uVar2 < 0x20) {
+          uVar90 = 0;
+          iVar84 = 0;
+LAB_18013027c:
+          iVar92 = 0;
+          iVar85 = 0;
+          iVar87 = 0;
+          iVar105 = 0;
+          iVar109 = 0;
+          iVar106 = 0;
+          iVar112 = 0;
+          do {
+            auVar76 = ZEXT116(0) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x94] * 4)) |
+                      ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x90] * 4));
+            auVar59 = ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x94] * 4));
+            iVar84 = auVar76._0_4_ + iVar84;
+            iVar92 = auVar76._4_4_ + iVar92;
+            iVar85 = auVar76._8_4_ + iVar85;
+            iVar87 = auVar76._12_4_ + iVar87;
+            iVar105 = auVar59._0_4_ + iVar105;
+            iVar109 = auVar59._4_4_ + iVar109;
+            iVar106 = auVar59._8_4_ + iVar106;
+            iVar112 = auVar59._12_4_ + iVar112;
+            uVar90 = uVar90 + 8;
+          } while ((uVar2 & 0xfffffffffffffff8) != uVar90);
+          auVar9._0_4_ = iVar84 + iVar105;
+          auVar9._4_4_ = iVar92 + iVar109;
+          auVar9._8_4_ = iVar85 + iVar106;
+          auVar9._12_4_ = iVar87 + iVar112;
+          auVar59 = vpshufd_avx(auVar9,0xee);
+          auVar10._0_4_ = auVar9._0_4_ + auVar59._0_4_;
+          auVar10._4_4_ = auVar9._4_4_ + auVar59._4_4_;
+          auVar10._8_4_ = auVar9._8_4_ + auVar59._8_4_;
+          auVar10._12_4_ = auVar9._12_4_ + auVar59._12_4_;
+          auVar59 = vpshufd_avx(auVar10,0x55);
+          iVar84 = auVar10._0_4_ + auVar59._0_4_;
+          uVar90 = uVar2 & 0xfffffffffffffff8;
+          goto joined_r0x000180130379;
+        }
+        uVar90 = uVar2 & 0xffffffffffffffe0;
+        iVar84 = 0;
+        iVar85 = 0;
+        iVar105 = 0;
+        iVar106 = 0;
+        iVar107 = 0;
+        iVar108 = 0;
+        iVar110 = 0;
+        iVar111 = 0;
+        uVar89 = 0;
+        iVar92 = 0;
+        iVar87 = 0;
+        iVar109 = 0;
+        iVar112 = 0;
+        iVar113 = 0;
+        iVar114 = 0;
+        iVar115 = 0;
+        iVar116 = 0;
+        auVar118 = ZEXT1664((undefined1  [16])0x0);
+        auVar120 = ZEXT1664((undefined1  [16])0x0);
+        do {
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x94] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x90] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x94] * 4));
+          iVar84 = auVar76._0_4_ + iVar84;
+          iVar85 = auVar76._4_4_ + iVar85;
+          iVar105 = auVar76._8_4_ + iVar105;
+          iVar106 = auVar76._12_4_ + iVar106;
+          iVar107 = auVar59._0_4_ + iVar107;
+          iVar108 = auVar59._4_4_ + iVar108;
+          iVar110 = auVar59._8_4_ + iVar110;
+          iVar111 = auVar59._12_4_ + iVar111;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x9c] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x98] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x9c] * 4));
+          iVar92 = auVar76._0_4_ + iVar92;
+          iVar87 = auVar76._4_4_ + iVar87;
+          iVar109 = auVar76._8_4_ + iVar109;
+          iVar112 = auVar76._12_4_ + iVar112;
+          iVar113 = auVar59._0_4_ + iVar113;
+          iVar114 = auVar59._4_4_ + iVar114;
+          iVar115 = auVar59._8_4_ + iVar115;
+          iVar116 = auVar59._12_4_ + iVar116;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0xa4] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0xa0] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0xa4] * 4));
+          iVar60 = auVar76._0_4_ + auVar118._0_4_;
+          iVar62 = auVar76._4_4_ + auVar118._4_4_;
+          iVar64 = auVar76._8_4_ + auVar118._8_4_;
+          iVar66 = auVar76._12_4_ + auVar118._12_4_;
+          iVar68 = auVar59._0_4_ + auVar118._16_4_;
+          iVar70 = auVar59._4_4_ + auVar118._20_4_;
+          iVar72 = auVar59._8_4_ + auVar118._24_4_;
+          iVar74 = auVar59._12_4_ + auVar118._28_4_;
+          auVar118 = ZEXT3264(CONCAT428(iVar74,CONCAT424(iVar72,CONCAT420(iVar70,CONCAT416(iVar68,
+                                                  CONCAT412(iVar66,CONCAT48(iVar64,CONCAT44(iVar62,
+                                                  iVar60))))))));
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0xac] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0xa8] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0xac] * 4));
+          iVar61 = auVar76._0_4_ + auVar120._0_4_;
+          iVar63 = auVar76._4_4_ + auVar120._4_4_;
+          iVar65 = auVar76._8_4_ + auVar120._8_4_;
+          iVar67 = auVar76._12_4_ + auVar120._12_4_;
+          iVar69 = auVar59._0_4_ + auVar120._16_4_;
+          iVar71 = auVar59._4_4_ + auVar120._20_4_;
+          iVar73 = auVar59._8_4_ + auVar120._24_4_;
+          iVar75 = auVar59._12_4_ + auVar120._28_4_;
+          auVar120 = ZEXT3264(CONCAT428(iVar75,CONCAT424(iVar73,CONCAT420(iVar71,CONCAT416(iVar69,
+                                                  CONCAT412(iVar67,CONCAT48(iVar65,CONCAT44(iVar63,
+                                                  iVar61))))))));
+          uVar89 = uVar89 + 0x20;
+        } while (uVar90 != uVar89);
+        auVar7._0_4_ = iVar61 + iVar60 + iVar92 + iVar84 + iVar69 + iVar68 + iVar113 + iVar107;
+        auVar7._4_4_ = iVar63 + iVar62 + iVar87 + iVar85 + iVar71 + iVar70 + iVar114 + iVar108;
+        auVar7._8_4_ = iVar65 + iVar64 + iVar109 + iVar105 + iVar73 + iVar72 + iVar115 + iVar110;
+        auVar7._12_4_ = iVar67 + iVar66 + iVar112 + iVar106 + iVar75 + iVar74 + iVar116 + iVar111;
+        auVar59 = vpshufd_avx(auVar7,0xee);
+        auVar8._0_4_ = auVar7._0_4_ + auVar59._0_4_;
+        auVar8._4_4_ = auVar7._4_4_ + auVar59._4_4_;
+        auVar8._8_4_ = auVar7._8_4_ + auVar59._8_4_;
+        auVar8._12_4_ = auVar7._12_4_ + auVar59._12_4_;
+        auVar59 = vpshufd_avx(auVar8,0x55);
+        iVar84 = auVar8._0_4_ + auVar59._0_4_;
+        if (uVar2 != uVar90) {
+          if ((uVar2 & 0x18) != 0) goto LAB_18013027c;
+          goto LAB_180130390;
+        }
+      }
+      iVar84 = iVar84 + 1;
+    }
+    uVar82 = 1;
+    uVar104 = iVar84 + iVar83;
+    if (iVar84 + iVar83 < 2) {
+      uVar104 = uVar82;
+    }
+    bVar1 = param_1[0x130];
+  }
+  if (bVar1 == 1) {
+    uVar2 = *(ulonglong *)(param_1 + 0x1b8);
+    iVar84 = 1;
+    iVar83 = 1;
+    if (uVar2 != 0) {
+      if (uVar2 < 8) {
+        uVar90 = 0;
+        iVar83 = 0;
+LAB_180130830:
+        do {
+          iVar83 = iVar83 + *(int *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x138] * 4);
+          uVar90 = uVar90 + 1;
+joined_r0x000180130824:
+        } while (uVar2 != uVar90);
+      }
+      else {
+        if (uVar2 < 0x20) {
+          uVar90 = 0;
+          iVar83 = 0;
+LAB_18013071c:
+          iVar92 = 0;
+          iVar85 = 0;
+          iVar87 = 0;
+          iVar105 = 0;
+          iVar109 = 0;
+          iVar106 = 0;
+          iVar112 = 0;
+          do {
+            auVar76 = ZEXT116(0) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x13c] * 4)) |
+                      ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x138] * 4));
+            auVar59 = ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x13c] * 4));
+            iVar83 = auVar76._0_4_ + iVar83;
+            iVar92 = auVar76._4_4_ + iVar92;
+            iVar85 = auVar76._8_4_ + iVar85;
+            iVar87 = auVar76._12_4_ + iVar87;
+            iVar105 = auVar59._0_4_ + iVar105;
+            iVar109 = auVar59._4_4_ + iVar109;
+            iVar106 = auVar59._8_4_ + iVar106;
+            iVar112 = auVar59._12_4_ + iVar112;
+            uVar90 = uVar90 + 8;
+          } while ((uVar2 & 0xfffffffffffffff8) != uVar90);
+          auVar13._0_4_ = iVar83 + iVar105;
+          auVar13._4_4_ = iVar92 + iVar109;
+          auVar13._8_4_ = iVar85 + iVar106;
+          auVar13._12_4_ = iVar87 + iVar112;
+          auVar59 = vpshufd_avx(auVar13,0xee);
+          auVar14._0_4_ = auVar13._0_4_ + auVar59._0_4_;
+          auVar14._4_4_ = auVar13._4_4_ + auVar59._4_4_;
+          auVar14._8_4_ = auVar13._8_4_ + auVar59._8_4_;
+          auVar14._12_4_ = auVar13._12_4_ + auVar59._12_4_;
+          auVar59 = vpshufd_avx(auVar14,0x55);
+          iVar83 = auVar14._0_4_ + auVar59._0_4_;
+          uVar90 = uVar2 & 0xfffffffffffffff8;
+          goto joined_r0x000180130824;
+        }
+        uVar90 = uVar2 & 0xffffffffffffffe0;
+        iVar83 = 0;
+        iVar85 = 0;
+        iVar105 = 0;
+        iVar106 = 0;
+        iVar107 = 0;
+        iVar108 = 0;
+        iVar110 = 0;
+        iVar111 = 0;
+        uVar89 = 0;
+        iVar92 = 0;
+        iVar87 = 0;
+        iVar109 = 0;
+        iVar112 = 0;
+        iVar113 = 0;
+        iVar114 = 0;
+        iVar115 = 0;
+        iVar116 = 0;
+        auVar118 = ZEXT1664((undefined1  [16])0x0);
+        auVar120 = ZEXT1664((undefined1  [16])0x0);
+        do {
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x13c] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x138] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x13c] * 4));
+          iVar83 = auVar76._0_4_ + iVar83;
+          iVar85 = auVar76._4_4_ + iVar85;
+          iVar105 = auVar76._8_4_ + iVar105;
+          iVar106 = auVar76._12_4_ + iVar106;
+          iVar107 = auVar59._0_4_ + iVar107;
+          iVar108 = auVar59._4_4_ + iVar108;
+          iVar110 = auVar59._8_4_ + iVar110;
+          iVar111 = auVar59._12_4_ + iVar111;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x144] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x140] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x144] * 4));
+          iVar92 = auVar76._0_4_ + iVar92;
+          iVar87 = auVar76._4_4_ + iVar87;
+          iVar109 = auVar76._8_4_ + iVar109;
+          iVar112 = auVar76._12_4_ + iVar112;
+          iVar113 = auVar59._0_4_ + iVar113;
+          iVar114 = auVar59._4_4_ + iVar114;
+          iVar115 = auVar59._8_4_ + iVar115;
+          iVar116 = auVar59._12_4_ + iVar116;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x14c] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x148] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x14c] * 4));
+          iVar60 = auVar76._0_4_ + auVar118._0_4_;
+          iVar62 = auVar76._4_4_ + auVar118._4_4_;
+          iVar64 = auVar76._8_4_ + auVar118._8_4_;
+          iVar66 = auVar76._12_4_ + auVar118._12_4_;
+          iVar68 = auVar59._0_4_ + auVar118._16_4_;
+          iVar70 = auVar59._4_4_ + auVar118._20_4_;
+          iVar72 = auVar59._8_4_ + auVar118._24_4_;
+          iVar74 = auVar59._12_4_ + auVar118._28_4_;
+          auVar118 = ZEXT3264(CONCAT428(iVar74,CONCAT424(iVar72,CONCAT420(iVar70,CONCAT416(iVar68,
+                                                  CONCAT412(iVar66,CONCAT48(iVar64,CONCAT44(iVar62,
+                                                  iVar60))))))));
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x154] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x150] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x154] * 4));
+          iVar61 = auVar76._0_4_ + auVar120._0_4_;
+          iVar63 = auVar76._4_4_ + auVar120._4_4_;
+          iVar65 = auVar76._8_4_ + auVar120._8_4_;
+          iVar67 = auVar76._12_4_ + auVar120._12_4_;
+          iVar69 = auVar59._0_4_ + auVar120._16_4_;
+          iVar71 = auVar59._4_4_ + auVar120._20_4_;
+          iVar73 = auVar59._8_4_ + auVar120._24_4_;
+          iVar75 = auVar59._12_4_ + auVar120._28_4_;
+          auVar120 = ZEXT3264(CONCAT428(iVar75,CONCAT424(iVar73,CONCAT420(iVar71,CONCAT416(iVar69,
+                                                  CONCAT412(iVar67,CONCAT48(iVar65,CONCAT44(iVar63,
+                                                  iVar61))))))));
+          uVar89 = uVar89 + 0x20;
+        } while (uVar90 != uVar89);
+        auVar11._0_4_ = iVar61 + iVar60 + iVar92 + iVar83 + iVar69 + iVar68 + iVar113 + iVar107;
+        auVar11._4_4_ = iVar63 + iVar62 + iVar87 + iVar85 + iVar71 + iVar70 + iVar114 + iVar108;
+        auVar11._8_4_ = iVar65 + iVar64 + iVar109 + iVar105 + iVar73 + iVar72 + iVar115 + iVar110;
+        auVar11._12_4_ = iVar67 + iVar66 + iVar112 + iVar106 + iVar75 + iVar74 + iVar116 + iVar111;
+        auVar59 = vpshufd_avx(auVar11,0xee);
+        auVar12._0_4_ = auVar11._0_4_ + auVar59._0_4_;
+        auVar12._4_4_ = auVar11._4_4_ + auVar59._4_4_;
+        auVar12._8_4_ = auVar11._8_4_ + auVar59._8_4_;
+        auVar12._12_4_ = auVar11._12_4_ + auVar59._12_4_;
+        auVar59 = vpshufd_avx(auVar12,0x55);
+        iVar83 = auVar12._0_4_ + auVar59._0_4_;
+        if (uVar2 != uVar90) {
+          if ((uVar2 & 0x18) != 0) goto LAB_18013071c;
+          goto LAB_180130830;
+        }
+      }
+      iVar83 = iVar83 + 1;
+    }
+    uVar2 = *(ulonglong *)(param_1 + 0x240);
+    if (uVar2 != 0) {
+      if (uVar2 < 8) {
+        uVar90 = 0;
+        iVar84 = 0;
+LAB_180130ca0:
+        do {
+          iVar84 = iVar84 + *(int *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x1c0] * 4);
+          uVar90 = uVar90 + 1;
+joined_r0x000180130c94:
+        } while (uVar2 != uVar90);
+      }
+      else {
+        if (uVar2 < 0x20) {
+          uVar90 = 0;
+          iVar84 = 0;
+LAB_180130b8c:
+          iVar92 = 0;
+          iVar85 = 0;
+          iVar87 = 0;
+          iVar105 = 0;
+          iVar109 = 0;
+          iVar106 = 0;
+          iVar112 = 0;
+          do {
+            auVar76 = ZEXT116(0) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x1c4] * 4)) |
+                      ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x1c0] * 4));
+            auVar59 = ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x1c4] * 4));
+            iVar84 = auVar76._0_4_ + iVar84;
+            iVar92 = auVar76._4_4_ + iVar92;
+            iVar85 = auVar76._8_4_ + iVar85;
+            iVar87 = auVar76._12_4_ + iVar87;
+            iVar105 = auVar59._0_4_ + iVar105;
+            iVar109 = auVar59._4_4_ + iVar109;
+            iVar106 = auVar59._8_4_ + iVar106;
+            iVar112 = auVar59._12_4_ + iVar112;
+            uVar90 = uVar90 + 8;
+          } while ((uVar2 & 0xfffffffffffffff8) != uVar90);
+          auVar17._0_4_ = iVar84 + iVar105;
+          auVar17._4_4_ = iVar92 + iVar109;
+          auVar17._8_4_ = iVar85 + iVar106;
+          auVar17._12_4_ = iVar87 + iVar112;
+          auVar59 = vpshufd_avx(auVar17,0xee);
+          auVar18._0_4_ = auVar17._0_4_ + auVar59._0_4_;
+          auVar18._4_4_ = auVar17._4_4_ + auVar59._4_4_;
+          auVar18._8_4_ = auVar17._8_4_ + auVar59._8_4_;
+          auVar18._12_4_ = auVar17._12_4_ + auVar59._12_4_;
+          auVar59 = vpshufd_avx(auVar18,0x55);
+          iVar84 = auVar18._0_4_ + auVar59._0_4_;
+          uVar90 = uVar2 & 0xfffffffffffffff8;
+          goto joined_r0x000180130c94;
+        }
+        uVar90 = uVar2 & 0xffffffffffffffe0;
+        iVar84 = 0;
+        iVar85 = 0;
+        iVar105 = 0;
+        iVar106 = 0;
+        iVar107 = 0;
+        iVar108 = 0;
+        iVar110 = 0;
+        iVar111 = 0;
+        uVar89 = 0;
+        iVar92 = 0;
+        iVar87 = 0;
+        iVar109 = 0;
+        iVar112 = 0;
+        iVar113 = 0;
+        iVar114 = 0;
+        iVar115 = 0;
+        iVar116 = 0;
+        auVar118 = ZEXT1664((undefined1  [16])0x0);
+        auVar120 = ZEXT1664((undefined1  [16])0x0);
+        do {
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x1c4] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x1c0] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x1c4] * 4));
+          iVar84 = auVar76._0_4_ + iVar84;
+          iVar85 = auVar76._4_4_ + iVar85;
+          iVar105 = auVar76._8_4_ + iVar105;
+          iVar106 = auVar76._12_4_ + iVar106;
+          iVar107 = auVar59._0_4_ + iVar107;
+          iVar108 = auVar59._4_4_ + iVar108;
+          iVar110 = auVar59._8_4_ + iVar110;
+          iVar111 = auVar59._12_4_ + iVar111;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x1cc] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x1c8] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x1cc] * 4));
+          iVar92 = auVar76._0_4_ + iVar92;
+          iVar87 = auVar76._4_4_ + iVar87;
+          iVar109 = auVar76._8_4_ + iVar109;
+          iVar112 = auVar76._12_4_ + iVar112;
+          iVar113 = auVar59._0_4_ + iVar113;
+          iVar114 = auVar59._4_4_ + iVar114;
+          iVar115 = auVar59._8_4_ + iVar115;
+          iVar116 = auVar59._12_4_ + iVar116;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x1d4] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x1d0] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x1d4] * 4));
+          iVar60 = auVar76._0_4_ + auVar118._0_4_;
+          iVar62 = auVar76._4_4_ + auVar118._4_4_;
+          iVar64 = auVar76._8_4_ + auVar118._8_4_;
+          iVar66 = auVar76._12_4_ + auVar118._12_4_;
+          iVar68 = auVar59._0_4_ + auVar118._16_4_;
+          iVar70 = auVar59._4_4_ + auVar118._20_4_;
+          iVar72 = auVar59._8_4_ + auVar118._24_4_;
+          iVar74 = auVar59._12_4_ + auVar118._28_4_;
+          auVar118 = ZEXT3264(CONCAT428(iVar74,CONCAT424(iVar72,CONCAT420(iVar70,CONCAT416(iVar68,
+                                                  CONCAT412(iVar66,CONCAT48(iVar64,CONCAT44(iVar62,
+                                                  iVar60))))))));
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x1dc] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x1d8] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x1dc] * 4));
+          iVar61 = auVar76._0_4_ + auVar120._0_4_;
+          iVar63 = auVar76._4_4_ + auVar120._4_4_;
+          iVar65 = auVar76._8_4_ + auVar120._8_4_;
+          iVar67 = auVar76._12_4_ + auVar120._12_4_;
+          iVar69 = auVar59._0_4_ + auVar120._16_4_;
+          iVar71 = auVar59._4_4_ + auVar120._20_4_;
+          iVar73 = auVar59._8_4_ + auVar120._24_4_;
+          iVar75 = auVar59._12_4_ + auVar120._28_4_;
+          auVar120 = ZEXT3264(CONCAT428(iVar75,CONCAT424(iVar73,CONCAT420(iVar71,CONCAT416(iVar69,
+                                                  CONCAT412(iVar67,CONCAT48(iVar65,CONCAT44(iVar63,
+                                                  iVar61))))))));
+          uVar89 = uVar89 + 0x20;
+        } while (uVar90 != uVar89);
+        auVar15._0_4_ = iVar61 + iVar60 + iVar92 + iVar84 + iVar69 + iVar68 + iVar113 + iVar107;
+        auVar15._4_4_ = iVar63 + iVar62 + iVar87 + iVar85 + iVar71 + iVar70 + iVar114 + iVar108;
+        auVar15._8_4_ = iVar65 + iVar64 + iVar109 + iVar105 + iVar73 + iVar72 + iVar115 + iVar110;
+        auVar15._12_4_ = iVar67 + iVar66 + iVar112 + iVar106 + iVar75 + iVar74 + iVar116 + iVar111;
+        auVar59 = vpshufd_avx(auVar15,0xee);
+        auVar16._0_4_ = auVar15._0_4_ + auVar59._0_4_;
+        auVar16._4_4_ = auVar15._4_4_ + auVar59._4_4_;
+        auVar16._8_4_ = auVar15._8_4_ + auVar59._8_4_;
+        auVar16._12_4_ = auVar15._12_4_ + auVar59._12_4_;
+        auVar59 = vpshufd_avx(auVar16,0x55);
+        iVar84 = auVar16._0_4_ + auVar59._0_4_;
+        if (uVar2 != uVar90) {
+          if ((uVar2 & 0x18) != 0) goto LAB_180130b8c;
+          goto LAB_180130ca0;
+        }
+      }
+      iVar84 = iVar84 + 1;
+    }
+    uVar82 = uVar82 + 1;
+    if ((int)uVar104 < iVar84 + iVar83) {
+      uVar104 = iVar84 + iVar83;
+    }
+  }
+  if (param_1[0x260] == 1) {
+    uVar2 = *(ulonglong *)(param_1 + 0x2e8);
+    iVar84 = 1;
+    iVar83 = 1;
+    if (uVar2 != 0) {
+      if (uVar2 < 8) {
+        uVar90 = 0;
+        iVar83 = 0;
+LAB_180131930:
+        do {
+          iVar83 = iVar83 + *(int *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x268] * 4);
+          uVar90 = uVar90 + 1;
+joined_r0x000180131924:
+        } while (uVar2 != uVar90);
+      }
+      else {
+        if (uVar2 < 0x20) {
+          uVar90 = 0;
+          iVar83 = 0;
+LAB_18013181c:
+          iVar92 = 0;
+          iVar85 = 0;
+          iVar87 = 0;
+          iVar105 = 0;
+          iVar109 = 0;
+          iVar106 = 0;
+          iVar112 = 0;
+          do {
+            auVar76 = ZEXT116(0) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x26c] * 4)) |
+                      ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x268] * 4));
+            auVar59 = ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x26c] * 4));
+            iVar83 = auVar76._0_4_ + iVar83;
+            iVar92 = auVar76._4_4_ + iVar92;
+            iVar85 = auVar76._8_4_ + iVar85;
+            iVar87 = auVar76._12_4_ + iVar87;
+            iVar105 = auVar59._0_4_ + iVar105;
+            iVar109 = auVar59._4_4_ + iVar109;
+            iVar106 = auVar59._8_4_ + iVar106;
+            iVar112 = auVar59._12_4_ + iVar112;
+            uVar90 = uVar90 + 8;
+          } while ((uVar2 & 0xfffffffffffffff8) != uVar90);
+          auVar21._0_4_ = iVar83 + iVar105;
+          auVar21._4_4_ = iVar92 + iVar109;
+          auVar21._8_4_ = iVar85 + iVar106;
+          auVar21._12_4_ = iVar87 + iVar112;
+          auVar59 = vpshufd_avx(auVar21,0xee);
+          auVar22._0_4_ = auVar21._0_4_ + auVar59._0_4_;
+          auVar22._4_4_ = auVar21._4_4_ + auVar59._4_4_;
+          auVar22._8_4_ = auVar21._8_4_ + auVar59._8_4_;
+          auVar22._12_4_ = auVar21._12_4_ + auVar59._12_4_;
+          auVar59 = vpshufd_avx(auVar22,0x55);
+          iVar83 = auVar22._0_4_ + auVar59._0_4_;
+          uVar90 = uVar2 & 0xfffffffffffffff8;
+          goto joined_r0x000180131924;
+        }
+        uVar90 = uVar2 & 0xffffffffffffffe0;
+        iVar83 = 0;
+        iVar85 = 0;
+        iVar105 = 0;
+        iVar106 = 0;
+        iVar107 = 0;
+        iVar108 = 0;
+        iVar110 = 0;
+        iVar111 = 0;
+        uVar89 = 0;
+        iVar92 = 0;
+        iVar87 = 0;
+        iVar109 = 0;
+        iVar112 = 0;
+        iVar113 = 0;
+        iVar114 = 0;
+        iVar115 = 0;
+        iVar116 = 0;
+        auVar118 = ZEXT1664((undefined1  [16])0x0);
+        auVar120 = ZEXT1664((undefined1  [16])0x0);
+        do {
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x26c] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x268] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x26c] * 4));
+          iVar83 = auVar76._0_4_ + iVar83;
+          iVar85 = auVar76._4_4_ + iVar85;
+          iVar105 = auVar76._8_4_ + iVar105;
+          iVar106 = auVar76._12_4_ + iVar106;
+          iVar107 = auVar59._0_4_ + iVar107;
+          iVar108 = auVar59._4_4_ + iVar108;
+          iVar110 = auVar59._8_4_ + iVar110;
+          iVar111 = auVar59._12_4_ + iVar111;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x274] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x270] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x274] * 4));
+          iVar92 = auVar76._0_4_ + iVar92;
+          iVar87 = auVar76._4_4_ + iVar87;
+          iVar109 = auVar76._8_4_ + iVar109;
+          iVar112 = auVar76._12_4_ + iVar112;
+          iVar113 = auVar59._0_4_ + iVar113;
+          iVar114 = auVar59._4_4_ + iVar114;
+          iVar115 = auVar59._8_4_ + iVar115;
+          iVar116 = auVar59._12_4_ + iVar116;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x27c] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x278] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x27c] * 4));
+          iVar60 = auVar76._0_4_ + auVar118._0_4_;
+          iVar62 = auVar76._4_4_ + auVar118._4_4_;
+          iVar64 = auVar76._8_4_ + auVar118._8_4_;
+          iVar66 = auVar76._12_4_ + auVar118._12_4_;
+          iVar68 = auVar59._0_4_ + auVar118._16_4_;
+          iVar70 = auVar59._4_4_ + auVar118._20_4_;
+          iVar72 = auVar59._8_4_ + auVar118._24_4_;
+          iVar74 = auVar59._12_4_ + auVar118._28_4_;
+          auVar118 = ZEXT3264(CONCAT428(iVar74,CONCAT424(iVar72,CONCAT420(iVar70,CONCAT416(iVar68,
+                                                  CONCAT412(iVar66,CONCAT48(iVar64,CONCAT44(iVar62,
+                                                  iVar60))))))));
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x284] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x280] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x284] * 4));
+          iVar61 = auVar76._0_4_ + auVar120._0_4_;
+          iVar63 = auVar76._4_4_ + auVar120._4_4_;
+          iVar65 = auVar76._8_4_ + auVar120._8_4_;
+          iVar67 = auVar76._12_4_ + auVar120._12_4_;
+          iVar69 = auVar59._0_4_ + auVar120._16_4_;
+          iVar71 = auVar59._4_4_ + auVar120._20_4_;
+          iVar73 = auVar59._8_4_ + auVar120._24_4_;
+          iVar75 = auVar59._12_4_ + auVar120._28_4_;
+          auVar120 = ZEXT3264(CONCAT428(iVar75,CONCAT424(iVar73,CONCAT420(iVar71,CONCAT416(iVar69,
+                                                  CONCAT412(iVar67,CONCAT48(iVar65,CONCAT44(iVar63,
+                                                  iVar61))))))));
+          uVar89 = uVar89 + 0x20;
+        } while (uVar90 != uVar89);
+        auVar19._0_4_ = iVar61 + iVar60 + iVar92 + iVar83 + iVar69 + iVar68 + iVar113 + iVar107;
+        auVar19._4_4_ = iVar63 + iVar62 + iVar87 + iVar85 + iVar71 + iVar70 + iVar114 + iVar108;
+        auVar19._8_4_ = iVar65 + iVar64 + iVar109 + iVar105 + iVar73 + iVar72 + iVar115 + iVar110;
+        auVar19._12_4_ = iVar67 + iVar66 + iVar112 + iVar106 + iVar75 + iVar74 + iVar116 + iVar111;
+        auVar59 = vpshufd_avx(auVar19,0xee);
+        auVar20._0_4_ = auVar19._0_4_ + auVar59._0_4_;
+        auVar20._4_4_ = auVar19._4_4_ + auVar59._4_4_;
+        auVar20._8_4_ = auVar19._8_4_ + auVar59._8_4_;
+        auVar20._12_4_ = auVar19._12_4_ + auVar59._12_4_;
+        auVar59 = vpshufd_avx(auVar20,0x55);
+        iVar83 = auVar20._0_4_ + auVar59._0_4_;
+        if (uVar2 != uVar90) {
+          if ((uVar2 & 0x18) != 0) goto LAB_18013181c;
+          goto LAB_180131930;
+        }
+      }
+      iVar83 = iVar83 + 1;
+    }
+    uVar2 = *(ulonglong *)(param_1 + 0x370);
+    if (uVar2 != 0) {
+      if (uVar2 < 8) {
+        uVar90 = 0;
+        iVar84 = 0;
+LAB_180131da0:
+        do {
+          iVar84 = iVar84 + *(int *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x2f0] * 4);
+          uVar90 = uVar90 + 1;
+joined_r0x000180131d94:
+        } while (uVar2 != uVar90);
+      }
+      else {
+        if (uVar2 < 0x20) {
+          uVar90 = 0;
+          iVar84 = 0;
+LAB_180131c8c:
+          iVar92 = 0;
+          iVar85 = 0;
+          iVar87 = 0;
+          iVar105 = 0;
+          iVar109 = 0;
+          iVar106 = 0;
+          iVar112 = 0;
+          do {
+            auVar76 = ZEXT116(0) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x2f4] * 4)) |
+                      ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x2f0] * 4));
+            auVar59 = ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x2f4] * 4));
+            iVar84 = auVar76._0_4_ + iVar84;
+            iVar92 = auVar76._4_4_ + iVar92;
+            iVar85 = auVar76._8_4_ + iVar85;
+            iVar87 = auVar76._12_4_ + iVar87;
+            iVar105 = auVar59._0_4_ + iVar105;
+            iVar109 = auVar59._4_4_ + iVar109;
+            iVar106 = auVar59._8_4_ + iVar106;
+            iVar112 = auVar59._12_4_ + iVar112;
+            uVar90 = uVar90 + 8;
+          } while ((uVar2 & 0xfffffffffffffff8) != uVar90);
+          auVar25._0_4_ = iVar84 + iVar105;
+          auVar25._4_4_ = iVar92 + iVar109;
+          auVar25._8_4_ = iVar85 + iVar106;
+          auVar25._12_4_ = iVar87 + iVar112;
+          auVar59 = vpshufd_avx(auVar25,0xee);
+          auVar26._0_4_ = auVar25._0_4_ + auVar59._0_4_;
+          auVar26._4_4_ = auVar25._4_4_ + auVar59._4_4_;
+          auVar26._8_4_ = auVar25._8_4_ + auVar59._8_4_;
+          auVar26._12_4_ = auVar25._12_4_ + auVar59._12_4_;
+          auVar59 = vpshufd_avx(auVar26,0x55);
+          iVar84 = auVar26._0_4_ + auVar59._0_4_;
+          uVar90 = uVar2 & 0xfffffffffffffff8;
+          goto joined_r0x000180131d94;
+        }
+        uVar90 = uVar2 & 0xffffffffffffffe0;
+        iVar84 = 0;
+        iVar85 = 0;
+        iVar105 = 0;
+        iVar106 = 0;
+        iVar107 = 0;
+        iVar108 = 0;
+        iVar110 = 0;
+        iVar111 = 0;
+        uVar89 = 0;
+        iVar92 = 0;
+        iVar87 = 0;
+        iVar109 = 0;
+        iVar112 = 0;
+        iVar113 = 0;
+        iVar114 = 0;
+        iVar115 = 0;
+        iVar116 = 0;
+        auVar118 = ZEXT1664((undefined1  [16])0x0);
+        auVar120 = ZEXT1664((undefined1  [16])0x0);
+        do {
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x2f4] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x2f0] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x2f4] * 4));
+          iVar84 = auVar76._0_4_ + iVar84;
+          iVar85 = auVar76._4_4_ + iVar85;
+          iVar105 = auVar76._8_4_ + iVar105;
+          iVar106 = auVar76._12_4_ + iVar106;
+          iVar107 = auVar59._0_4_ + iVar107;
+          iVar108 = auVar59._4_4_ + iVar108;
+          iVar110 = auVar59._8_4_ + iVar110;
+          iVar111 = auVar59._12_4_ + iVar111;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x2fc] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x2f8] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x2fc] * 4));
+          iVar92 = auVar76._0_4_ + iVar92;
+          iVar87 = auVar76._4_4_ + iVar87;
+          iVar109 = auVar76._8_4_ + iVar109;
+          iVar112 = auVar76._12_4_ + iVar112;
+          iVar113 = auVar59._0_4_ + iVar113;
+          iVar114 = auVar59._4_4_ + iVar114;
+          iVar115 = auVar59._8_4_ + iVar115;
+          iVar116 = auVar59._12_4_ + iVar116;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x304] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x300] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x304] * 4));
+          iVar60 = auVar76._0_4_ + auVar118._0_4_;
+          iVar62 = auVar76._4_4_ + auVar118._4_4_;
+          iVar64 = auVar76._8_4_ + auVar118._8_4_;
+          iVar66 = auVar76._12_4_ + auVar118._12_4_;
+          iVar68 = auVar59._0_4_ + auVar118._16_4_;
+          iVar70 = auVar59._4_4_ + auVar118._20_4_;
+          iVar72 = auVar59._8_4_ + auVar118._24_4_;
+          iVar74 = auVar59._12_4_ + auVar118._28_4_;
+          auVar118 = ZEXT3264(CONCAT428(iVar74,CONCAT424(iVar72,CONCAT420(iVar70,CONCAT416(iVar68,
+                                                  CONCAT412(iVar66,CONCAT48(iVar64,CONCAT44(iVar62,
+                                                  iVar60))))))));
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x30c] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x308] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x30c] * 4));
+          iVar61 = auVar76._0_4_ + auVar120._0_4_;
+          iVar63 = auVar76._4_4_ + auVar120._4_4_;
+          iVar65 = auVar76._8_4_ + auVar120._8_4_;
+          iVar67 = auVar76._12_4_ + auVar120._12_4_;
+          iVar69 = auVar59._0_4_ + auVar120._16_4_;
+          iVar71 = auVar59._4_4_ + auVar120._20_4_;
+          iVar73 = auVar59._8_4_ + auVar120._24_4_;
+          iVar75 = auVar59._12_4_ + auVar120._28_4_;
+          auVar120 = ZEXT3264(CONCAT428(iVar75,CONCAT424(iVar73,CONCAT420(iVar71,CONCAT416(iVar69,
+                                                  CONCAT412(iVar67,CONCAT48(iVar65,CONCAT44(iVar63,
+                                                  iVar61))))))));
+          uVar89 = uVar89 + 0x20;
+        } while (uVar90 != uVar89);
+        auVar23._0_4_ = iVar61 + iVar60 + iVar92 + iVar84 + iVar69 + iVar68 + iVar113 + iVar107;
+        auVar23._4_4_ = iVar63 + iVar62 + iVar87 + iVar85 + iVar71 + iVar70 + iVar114 + iVar108;
+        auVar23._8_4_ = iVar65 + iVar64 + iVar109 + iVar105 + iVar73 + iVar72 + iVar115 + iVar110;
+        auVar23._12_4_ = iVar67 + iVar66 + iVar112 + iVar106 + iVar75 + iVar74 + iVar116 + iVar111;
+        auVar59 = vpshufd_avx(auVar23,0xee);
+        auVar24._0_4_ = auVar23._0_4_ + auVar59._0_4_;
+        auVar24._4_4_ = auVar23._4_4_ + auVar59._4_4_;
+        auVar24._8_4_ = auVar23._8_4_ + auVar59._8_4_;
+        auVar24._12_4_ = auVar23._12_4_ + auVar59._12_4_;
+        auVar59 = vpshufd_avx(auVar24,0x55);
+        iVar84 = auVar24._0_4_ + auVar59._0_4_;
+        if (uVar2 != uVar90) {
+          if ((uVar2 & 0x18) != 0) goto LAB_180131c8c;
+          goto LAB_180131da0;
+        }
+      }
+      iVar84 = iVar84 + 1;
+    }
+    uVar82 = uVar82 + 1;
+    if ((int)uVar104 < iVar84 + iVar83) {
+      uVar104 = iVar84 + iVar83;
+    }
+    if (param_1[0x390] == 1) goto LAB_180131dd5;
+LAB_180130ce4:
+    if (param_1[0x4c0] != 1) goto LAB_180130cf3;
+LAB_1801326d5:
+    uVar2 = *(ulonglong *)(param_1 + 0x548);
+    iVar84 = 1;
+    iVar83 = 1;
+    if (uVar2 != 0) {
+      if (uVar2 < 8) {
+        uVar90 = 0;
+        iVar83 = 0;
+LAB_180132b30:
+        do {
+          iVar83 = iVar83 + *(int *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x4c8] * 4);
+          uVar90 = uVar90 + 1;
+joined_r0x000180132b24:
+        } while (uVar2 != uVar90);
+      }
+      else {
+        if (uVar2 < 0x20) {
+          uVar90 = 0;
+          iVar83 = 0;
+LAB_180132a1c:
+          iVar92 = 0;
+          iVar85 = 0;
+          iVar87 = 0;
+          iVar105 = 0;
+          iVar109 = 0;
+          iVar106 = 0;
+          iVar112 = 0;
+          do {
+            auVar76 = ZEXT116(0) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x4cc] * 4)) |
+                      ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x4c8] * 4));
+            auVar59 = ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x4cc] * 4));
+            iVar83 = auVar76._0_4_ + iVar83;
+            iVar92 = auVar76._4_4_ + iVar92;
+            iVar85 = auVar76._8_4_ + iVar85;
+            iVar87 = auVar76._12_4_ + iVar87;
+            iVar105 = auVar59._0_4_ + iVar105;
+            iVar109 = auVar59._4_4_ + iVar109;
+            iVar106 = auVar59._8_4_ + iVar106;
+            iVar112 = auVar59._12_4_ + iVar112;
+            uVar90 = uVar90 + 8;
+          } while ((uVar2 & 0xfffffffffffffff8) != uVar90);
+          auVar37._0_4_ = iVar83 + iVar105;
+          auVar37._4_4_ = iVar92 + iVar109;
+          auVar37._8_4_ = iVar85 + iVar106;
+          auVar37._12_4_ = iVar87 + iVar112;
+          auVar59 = vpshufd_avx(auVar37,0xee);
+          auVar38._0_4_ = auVar37._0_4_ + auVar59._0_4_;
+          auVar38._4_4_ = auVar37._4_4_ + auVar59._4_4_;
+          auVar38._8_4_ = auVar37._8_4_ + auVar59._8_4_;
+          auVar38._12_4_ = auVar37._12_4_ + auVar59._12_4_;
+          auVar59 = vpshufd_avx(auVar38,0x55);
+          iVar83 = auVar38._0_4_ + auVar59._0_4_;
+          uVar90 = uVar2 & 0xfffffffffffffff8;
+          goto joined_r0x000180132b24;
+        }
+        uVar90 = uVar2 & 0xffffffffffffffe0;
+        iVar83 = 0;
+        iVar85 = 0;
+        iVar105 = 0;
+        iVar106 = 0;
+        iVar107 = 0;
+        iVar108 = 0;
+        iVar110 = 0;
+        iVar111 = 0;
+        uVar89 = 0;
+        iVar92 = 0;
+        iVar87 = 0;
+        iVar109 = 0;
+        iVar112 = 0;
+        iVar113 = 0;
+        iVar114 = 0;
+        iVar115 = 0;
+        iVar116 = 0;
+        auVar118 = ZEXT1664((undefined1  [16])0x0);
+        auVar120 = ZEXT1664((undefined1  [16])0x0);
+        do {
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x4cc] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x4c8] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x4cc] * 4));
+          iVar83 = auVar76._0_4_ + iVar83;
+          iVar85 = auVar76._4_4_ + iVar85;
+          iVar105 = auVar76._8_4_ + iVar105;
+          iVar106 = auVar76._12_4_ + iVar106;
+          iVar107 = auVar59._0_4_ + iVar107;
+          iVar108 = auVar59._4_4_ + iVar108;
+          iVar110 = auVar59._8_4_ + iVar110;
+          iVar111 = auVar59._12_4_ + iVar111;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x4d4] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x4d0] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x4d4] * 4));
+          iVar92 = auVar76._0_4_ + iVar92;
+          iVar87 = auVar76._4_4_ + iVar87;
+          iVar109 = auVar76._8_4_ + iVar109;
+          iVar112 = auVar76._12_4_ + iVar112;
+          iVar113 = auVar59._0_4_ + iVar113;
+          iVar114 = auVar59._4_4_ + iVar114;
+          iVar115 = auVar59._8_4_ + iVar115;
+          iVar116 = auVar59._12_4_ + iVar116;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x4dc] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x4d8] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x4dc] * 4));
+          iVar60 = auVar76._0_4_ + auVar118._0_4_;
+          iVar62 = auVar76._4_4_ + auVar118._4_4_;
+          iVar64 = auVar76._8_4_ + auVar118._8_4_;
+          iVar66 = auVar76._12_4_ + auVar118._12_4_;
+          iVar68 = auVar59._0_4_ + auVar118._16_4_;
+          iVar70 = auVar59._4_4_ + auVar118._20_4_;
+          iVar72 = auVar59._8_4_ + auVar118._24_4_;
+          iVar74 = auVar59._12_4_ + auVar118._28_4_;
+          auVar118 = ZEXT3264(CONCAT428(iVar74,CONCAT424(iVar72,CONCAT420(iVar70,CONCAT416(iVar68,
+                                                  CONCAT412(iVar66,CONCAT48(iVar64,CONCAT44(iVar62,
+                                                  iVar60))))))));
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x4e4] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x4e0] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x4e4] * 4));
+          iVar61 = auVar76._0_4_ + auVar120._0_4_;
+          iVar63 = auVar76._4_4_ + auVar120._4_4_;
+          iVar65 = auVar76._8_4_ + auVar120._8_4_;
+          iVar67 = auVar76._12_4_ + auVar120._12_4_;
+          iVar69 = auVar59._0_4_ + auVar120._16_4_;
+          iVar71 = auVar59._4_4_ + auVar120._20_4_;
+          iVar73 = auVar59._8_4_ + auVar120._24_4_;
+          iVar75 = auVar59._12_4_ + auVar120._28_4_;
+          auVar120 = ZEXT3264(CONCAT428(iVar75,CONCAT424(iVar73,CONCAT420(iVar71,CONCAT416(iVar69,
+                                                  CONCAT412(iVar67,CONCAT48(iVar65,CONCAT44(iVar63,
+                                                  iVar61))))))));
+          uVar89 = uVar89 + 0x20;
+        } while (uVar90 != uVar89);
+        auVar35._0_4_ = iVar61 + iVar60 + iVar92 + iVar83 + iVar69 + iVar68 + iVar113 + iVar107;
+        auVar35._4_4_ = iVar63 + iVar62 + iVar87 + iVar85 + iVar71 + iVar70 + iVar114 + iVar108;
+        auVar35._8_4_ = iVar65 + iVar64 + iVar109 + iVar105 + iVar73 + iVar72 + iVar115 + iVar110;
+        auVar35._12_4_ = iVar67 + iVar66 + iVar112 + iVar106 + iVar75 + iVar74 + iVar116 + iVar111;
+        auVar59 = vpshufd_avx(auVar35,0xee);
+        auVar36._0_4_ = auVar35._0_4_ + auVar59._0_4_;
+        auVar36._4_4_ = auVar35._4_4_ + auVar59._4_4_;
+        auVar36._8_4_ = auVar35._8_4_ + auVar59._8_4_;
+        auVar36._12_4_ = auVar35._12_4_ + auVar59._12_4_;
+        auVar59 = vpshufd_avx(auVar36,0x55);
+        iVar83 = auVar36._0_4_ + auVar59._0_4_;
+        if (uVar2 != uVar90) {
+          if ((uVar2 & 0x18) != 0) goto LAB_180132a1c;
+          goto LAB_180132b30;
+        }
+      }
+      iVar83 = iVar83 + 1;
+    }
+    uVar2 = *(ulonglong *)(param_1 + 0x5d0);
+    if (uVar2 != 0) {
+      if (uVar2 < 8) {
+        uVar90 = 0;
+        iVar84 = 0;
+LAB_180132fa0:
+        do {
+          iVar84 = iVar84 + *(int *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x550] * 4);
+          uVar90 = uVar90 + 1;
+joined_r0x000180132f94:
+        } while (uVar2 != uVar90);
+      }
+      else {
+        if (uVar2 < 0x20) {
+          uVar90 = 0;
+          iVar84 = 0;
+LAB_180132e8c:
+          iVar92 = 0;
+          iVar85 = 0;
+          iVar87 = 0;
+          iVar105 = 0;
+          iVar109 = 0;
+          iVar106 = 0;
+          iVar112 = 0;
+          do {
+            auVar76 = ZEXT116(0) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x554] * 4)) |
+                      ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x550] * 4));
+            auVar59 = ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x554] * 4));
+            iVar84 = auVar76._0_4_ + iVar84;
+            iVar92 = auVar76._4_4_ + iVar92;
+            iVar85 = auVar76._8_4_ + iVar85;
+            iVar87 = auVar76._12_4_ + iVar87;
+            iVar105 = auVar59._0_4_ + iVar105;
+            iVar109 = auVar59._4_4_ + iVar109;
+            iVar106 = auVar59._8_4_ + iVar106;
+            iVar112 = auVar59._12_4_ + iVar112;
+            uVar90 = uVar90 + 8;
+          } while ((uVar2 & 0xfffffffffffffff8) != uVar90);
+          auVar41._0_4_ = iVar84 + iVar105;
+          auVar41._4_4_ = iVar92 + iVar109;
+          auVar41._8_4_ = iVar85 + iVar106;
+          auVar41._12_4_ = iVar87 + iVar112;
+          auVar59 = vpshufd_avx(auVar41,0xee);
+          auVar42._0_4_ = auVar41._0_4_ + auVar59._0_4_;
+          auVar42._4_4_ = auVar41._4_4_ + auVar59._4_4_;
+          auVar42._8_4_ = auVar41._8_4_ + auVar59._8_4_;
+          auVar42._12_4_ = auVar41._12_4_ + auVar59._12_4_;
+          auVar59 = vpshufd_avx(auVar42,0x55);
+          iVar84 = auVar42._0_4_ + auVar59._0_4_;
+          uVar90 = uVar2 & 0xfffffffffffffff8;
+          goto joined_r0x000180132f94;
+        }
+        uVar90 = uVar2 & 0xffffffffffffffe0;
+        iVar84 = 0;
+        iVar85 = 0;
+        iVar105 = 0;
+        iVar106 = 0;
+        iVar107 = 0;
+        iVar108 = 0;
+        iVar110 = 0;
+        iVar111 = 0;
+        uVar89 = 0;
+        iVar92 = 0;
+        iVar87 = 0;
+        iVar109 = 0;
+        iVar112 = 0;
+        iVar113 = 0;
+        iVar114 = 0;
+        iVar115 = 0;
+        iVar116 = 0;
+        auVar118 = ZEXT1664((undefined1  [16])0x0);
+        auVar120 = ZEXT1664((undefined1  [16])0x0);
+        do {
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x554] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x550] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x554] * 4));
+          iVar84 = auVar76._0_4_ + iVar84;
+          iVar85 = auVar76._4_4_ + iVar85;
+          iVar105 = auVar76._8_4_ + iVar105;
+          iVar106 = auVar76._12_4_ + iVar106;
+          iVar107 = auVar59._0_4_ + iVar107;
+          iVar108 = auVar59._4_4_ + iVar108;
+          iVar110 = auVar59._8_4_ + iVar110;
+          iVar111 = auVar59._12_4_ + iVar111;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x55c] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x558] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x55c] * 4));
+          iVar92 = auVar76._0_4_ + iVar92;
+          iVar87 = auVar76._4_4_ + iVar87;
+          iVar109 = auVar76._8_4_ + iVar109;
+          iVar112 = auVar76._12_4_ + iVar112;
+          iVar113 = auVar59._0_4_ + iVar113;
+          iVar114 = auVar59._4_4_ + iVar114;
+          iVar115 = auVar59._8_4_ + iVar115;
+          iVar116 = auVar59._12_4_ + iVar116;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x564] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x560] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x564] * 4));
+          iVar60 = auVar76._0_4_ + auVar118._0_4_;
+          iVar62 = auVar76._4_4_ + auVar118._4_4_;
+          iVar64 = auVar76._8_4_ + auVar118._8_4_;
+          iVar66 = auVar76._12_4_ + auVar118._12_4_;
+          iVar68 = auVar59._0_4_ + auVar118._16_4_;
+          iVar70 = auVar59._4_4_ + auVar118._20_4_;
+          iVar72 = auVar59._8_4_ + auVar118._24_4_;
+          iVar74 = auVar59._12_4_ + auVar118._28_4_;
+          auVar118 = ZEXT3264(CONCAT428(iVar74,CONCAT424(iVar72,CONCAT420(iVar70,CONCAT416(iVar68,
+                                                  CONCAT412(iVar66,CONCAT48(iVar64,CONCAT44(iVar62,
+                                                  iVar60))))))));
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x56c] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x568] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x56c] * 4));
+          iVar61 = auVar76._0_4_ + auVar120._0_4_;
+          iVar63 = auVar76._4_4_ + auVar120._4_4_;
+          iVar65 = auVar76._8_4_ + auVar120._8_4_;
+          iVar67 = auVar76._12_4_ + auVar120._12_4_;
+          iVar69 = auVar59._0_4_ + auVar120._16_4_;
+          iVar71 = auVar59._4_4_ + auVar120._20_4_;
+          iVar73 = auVar59._8_4_ + auVar120._24_4_;
+          iVar75 = auVar59._12_4_ + auVar120._28_4_;
+          auVar120 = ZEXT3264(CONCAT428(iVar75,CONCAT424(iVar73,CONCAT420(iVar71,CONCAT416(iVar69,
+                                                  CONCAT412(iVar67,CONCAT48(iVar65,CONCAT44(iVar63,
+                                                  iVar61))))))));
+          uVar89 = uVar89 + 0x20;
+        } while (uVar90 != uVar89);
+        auVar39._0_4_ = iVar61 + iVar60 + iVar92 + iVar84 + iVar69 + iVar68 + iVar113 + iVar107;
+        auVar39._4_4_ = iVar63 + iVar62 + iVar87 + iVar85 + iVar71 + iVar70 + iVar114 + iVar108;
+        auVar39._8_4_ = iVar65 + iVar64 + iVar109 + iVar105 + iVar73 + iVar72 + iVar115 + iVar110;
+        auVar39._12_4_ = iVar67 + iVar66 + iVar112 + iVar106 + iVar75 + iVar74 + iVar116 + iVar111;
+        auVar59 = vpshufd_avx(auVar39,0xee);
+        auVar40._0_4_ = auVar39._0_4_ + auVar59._0_4_;
+        auVar40._4_4_ = auVar39._4_4_ + auVar59._4_4_;
+        auVar40._8_4_ = auVar39._8_4_ + auVar59._8_4_;
+        auVar40._12_4_ = auVar39._12_4_ + auVar59._12_4_;
+        auVar59 = vpshufd_avx(auVar40,0x55);
+        iVar84 = auVar40._0_4_ + auVar59._0_4_;
+        if (uVar2 != uVar90) {
+          if ((uVar2 & 0x18) != 0) goto LAB_180132e8c;
+          goto LAB_180132fa0;
+        }
+      }
+      iVar84 = iVar84 + 1;
+    }
+    uVar82 = uVar82 + 1;
+    if ((int)uVar104 < iVar84 + iVar83) {
+      uVar104 = iVar84 + iVar83;
+    }
+    if (param_1[0x5f0] == 1) goto LAB_180132fd5;
+LAB_180130d02:
+    bVar1 = param_1[0x720];
+  }
+  else {
+    if (param_1[0x390] != 1) goto LAB_180130ce4;
+LAB_180131dd5:
+    uVar2 = *(ulonglong *)(param_1 + 0x418);
+    iVar84 = 1;
+    iVar83 = 1;
+    if (uVar2 != 0) {
+      if (uVar2 < 8) {
+        uVar90 = 0;
+        iVar83 = 0;
+LAB_180132230:
+        do {
+          iVar83 = iVar83 + *(int *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x398] * 4);
+          uVar90 = uVar90 + 1;
+joined_r0x000180132224:
+        } while (uVar2 != uVar90);
+      }
+      else {
+        if (uVar2 < 0x20) {
+          uVar90 = 0;
+          iVar83 = 0;
+LAB_18013211c:
+          iVar92 = 0;
+          iVar85 = 0;
+          iVar87 = 0;
+          iVar105 = 0;
+          iVar109 = 0;
+          iVar106 = 0;
+          iVar112 = 0;
+          do {
+            auVar76 = ZEXT116(0) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x39c] * 4)) |
+                      ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x398] * 4));
+            auVar59 = ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x39c] * 4));
+            iVar83 = auVar76._0_4_ + iVar83;
+            iVar92 = auVar76._4_4_ + iVar92;
+            iVar85 = auVar76._8_4_ + iVar85;
+            iVar87 = auVar76._12_4_ + iVar87;
+            iVar105 = auVar59._0_4_ + iVar105;
+            iVar109 = auVar59._4_4_ + iVar109;
+            iVar106 = auVar59._8_4_ + iVar106;
+            iVar112 = auVar59._12_4_ + iVar112;
+            uVar90 = uVar90 + 8;
+          } while ((uVar2 & 0xfffffffffffffff8) != uVar90);
+          auVar29._0_4_ = iVar83 + iVar105;
+          auVar29._4_4_ = iVar92 + iVar109;
+          auVar29._8_4_ = iVar85 + iVar106;
+          auVar29._12_4_ = iVar87 + iVar112;
+          auVar59 = vpshufd_avx(auVar29,0xee);
+          auVar30._0_4_ = auVar29._0_4_ + auVar59._0_4_;
+          auVar30._4_4_ = auVar29._4_4_ + auVar59._4_4_;
+          auVar30._8_4_ = auVar29._8_4_ + auVar59._8_4_;
+          auVar30._12_4_ = auVar29._12_4_ + auVar59._12_4_;
+          auVar59 = vpshufd_avx(auVar30,0x55);
+          iVar83 = auVar30._0_4_ + auVar59._0_4_;
+          uVar90 = uVar2 & 0xfffffffffffffff8;
+          goto joined_r0x000180132224;
+        }
+        uVar90 = uVar2 & 0xffffffffffffffe0;
+        iVar83 = 0;
+        iVar85 = 0;
+        iVar105 = 0;
+        iVar106 = 0;
+        iVar107 = 0;
+        iVar108 = 0;
+        iVar110 = 0;
+        iVar111 = 0;
+        uVar89 = 0;
+        iVar92 = 0;
+        iVar87 = 0;
+        iVar109 = 0;
+        iVar112 = 0;
+        iVar113 = 0;
+        iVar114 = 0;
+        iVar115 = 0;
+        iVar116 = 0;
+        auVar118 = ZEXT1664((undefined1  [16])0x0);
+        auVar120 = ZEXT1664((undefined1  [16])0x0);
+        do {
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x39c] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x398] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x39c] * 4));
+          iVar83 = auVar76._0_4_ + iVar83;
+          iVar85 = auVar76._4_4_ + iVar85;
+          iVar105 = auVar76._8_4_ + iVar105;
+          iVar106 = auVar76._12_4_ + iVar106;
+          iVar107 = auVar59._0_4_ + iVar107;
+          iVar108 = auVar59._4_4_ + iVar108;
+          iVar110 = auVar59._8_4_ + iVar110;
+          iVar111 = auVar59._12_4_ + iVar111;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x3a4] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x3a0] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x3a4] * 4));
+          iVar92 = auVar76._0_4_ + iVar92;
+          iVar87 = auVar76._4_4_ + iVar87;
+          iVar109 = auVar76._8_4_ + iVar109;
+          iVar112 = auVar76._12_4_ + iVar112;
+          iVar113 = auVar59._0_4_ + iVar113;
+          iVar114 = auVar59._4_4_ + iVar114;
+          iVar115 = auVar59._8_4_ + iVar115;
+          iVar116 = auVar59._12_4_ + iVar116;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x3ac] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x3a8] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x3ac] * 4));
+          iVar60 = auVar76._0_4_ + auVar118._0_4_;
+          iVar62 = auVar76._4_4_ + auVar118._4_4_;
+          iVar64 = auVar76._8_4_ + auVar118._8_4_;
+          iVar66 = auVar76._12_4_ + auVar118._12_4_;
+          iVar68 = auVar59._0_4_ + auVar118._16_4_;
+          iVar70 = auVar59._4_4_ + auVar118._20_4_;
+          iVar72 = auVar59._8_4_ + auVar118._24_4_;
+          iVar74 = auVar59._12_4_ + auVar118._28_4_;
+          auVar118 = ZEXT3264(CONCAT428(iVar74,CONCAT424(iVar72,CONCAT420(iVar70,CONCAT416(iVar68,
+                                                  CONCAT412(iVar66,CONCAT48(iVar64,CONCAT44(iVar62,
+                                                  iVar60))))))));
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x3b4] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x3b0] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x3b4] * 4));
+          iVar61 = auVar76._0_4_ + auVar120._0_4_;
+          iVar63 = auVar76._4_4_ + auVar120._4_4_;
+          iVar65 = auVar76._8_4_ + auVar120._8_4_;
+          iVar67 = auVar76._12_4_ + auVar120._12_4_;
+          iVar69 = auVar59._0_4_ + auVar120._16_4_;
+          iVar71 = auVar59._4_4_ + auVar120._20_4_;
+          iVar73 = auVar59._8_4_ + auVar120._24_4_;
+          iVar75 = auVar59._12_4_ + auVar120._28_4_;
+          auVar120 = ZEXT3264(CONCAT428(iVar75,CONCAT424(iVar73,CONCAT420(iVar71,CONCAT416(iVar69,
+                                                  CONCAT412(iVar67,CONCAT48(iVar65,CONCAT44(iVar63,
+                                                  iVar61))))))));
+          uVar89 = uVar89 + 0x20;
+        } while (uVar90 != uVar89);
+        auVar27._0_4_ = iVar61 + iVar60 + iVar92 + iVar83 + iVar69 + iVar68 + iVar113 + iVar107;
+        auVar27._4_4_ = iVar63 + iVar62 + iVar87 + iVar85 + iVar71 + iVar70 + iVar114 + iVar108;
+        auVar27._8_4_ = iVar65 + iVar64 + iVar109 + iVar105 + iVar73 + iVar72 + iVar115 + iVar110;
+        auVar27._12_4_ = iVar67 + iVar66 + iVar112 + iVar106 + iVar75 + iVar74 + iVar116 + iVar111;
+        auVar59 = vpshufd_avx(auVar27,0xee);
+        auVar28._0_4_ = auVar27._0_4_ + auVar59._0_4_;
+        auVar28._4_4_ = auVar27._4_4_ + auVar59._4_4_;
+        auVar28._8_4_ = auVar27._8_4_ + auVar59._8_4_;
+        auVar28._12_4_ = auVar27._12_4_ + auVar59._12_4_;
+        auVar59 = vpshufd_avx(auVar28,0x55);
+        iVar83 = auVar28._0_4_ + auVar59._0_4_;
+        if (uVar2 != uVar90) {
+          if ((uVar2 & 0x18) != 0) goto LAB_18013211c;
+          goto LAB_180132230;
+        }
+      }
+      iVar83 = iVar83 + 1;
+    }
+    uVar2 = *(ulonglong *)(param_1 + 0x4a0);
+    if (uVar2 != 0) {
+      if (uVar2 < 8) {
+        uVar90 = 0;
+        iVar84 = 0;
+LAB_1801326a0:
+        do {
+          iVar84 = iVar84 + *(int *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x420] * 4);
+          uVar90 = uVar90 + 1;
+joined_r0x000180132694:
+        } while (uVar2 != uVar90);
+      }
+      else {
+        if (uVar2 < 0x20) {
+          uVar90 = 0;
+          iVar84 = 0;
+LAB_18013258c:
+          iVar92 = 0;
+          iVar85 = 0;
+          iVar87 = 0;
+          iVar105 = 0;
+          iVar109 = 0;
+          iVar106 = 0;
+          iVar112 = 0;
+          do {
+            auVar76 = ZEXT116(0) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x424] * 4)) |
+                      ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x420] * 4));
+            auVar59 = ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x424] * 4));
+            iVar84 = auVar76._0_4_ + iVar84;
+            iVar92 = auVar76._4_4_ + iVar92;
+            iVar85 = auVar76._8_4_ + iVar85;
+            iVar87 = auVar76._12_4_ + iVar87;
+            iVar105 = auVar59._0_4_ + iVar105;
+            iVar109 = auVar59._4_4_ + iVar109;
+            iVar106 = auVar59._8_4_ + iVar106;
+            iVar112 = auVar59._12_4_ + iVar112;
+            uVar90 = uVar90 + 8;
+          } while ((uVar2 & 0xfffffffffffffff8) != uVar90);
+          auVar33._0_4_ = iVar84 + iVar105;
+          auVar33._4_4_ = iVar92 + iVar109;
+          auVar33._8_4_ = iVar85 + iVar106;
+          auVar33._12_4_ = iVar87 + iVar112;
+          auVar59 = vpshufd_avx(auVar33,0xee);
+          auVar34._0_4_ = auVar33._0_4_ + auVar59._0_4_;
+          auVar34._4_4_ = auVar33._4_4_ + auVar59._4_4_;
+          auVar34._8_4_ = auVar33._8_4_ + auVar59._8_4_;
+          auVar34._12_4_ = auVar33._12_4_ + auVar59._12_4_;
+          auVar59 = vpshufd_avx(auVar34,0x55);
+          iVar84 = auVar34._0_4_ + auVar59._0_4_;
+          uVar90 = uVar2 & 0xfffffffffffffff8;
+          goto joined_r0x000180132694;
+        }
+        uVar90 = uVar2 & 0xffffffffffffffe0;
+        iVar84 = 0;
+        iVar85 = 0;
+        iVar105 = 0;
+        iVar106 = 0;
+        iVar107 = 0;
+        iVar108 = 0;
+        iVar110 = 0;
+        iVar111 = 0;
+        uVar89 = 0;
+        iVar92 = 0;
+        iVar87 = 0;
+        iVar109 = 0;
+        iVar112 = 0;
+        iVar113 = 0;
+        iVar114 = 0;
+        iVar115 = 0;
+        iVar116 = 0;
+        auVar118 = ZEXT1664((undefined1  [16])0x0);
+        auVar120 = ZEXT1664((undefined1  [16])0x0);
+        do {
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x424] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x420] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x424] * 4));
+          iVar84 = auVar76._0_4_ + iVar84;
+          iVar85 = auVar76._4_4_ + iVar85;
+          iVar105 = auVar76._8_4_ + iVar105;
+          iVar106 = auVar76._12_4_ + iVar106;
+          iVar107 = auVar59._0_4_ + iVar107;
+          iVar108 = auVar59._4_4_ + iVar108;
+          iVar110 = auVar59._8_4_ + iVar110;
+          iVar111 = auVar59._12_4_ + iVar111;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x42c] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x428] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x42c] * 4));
+          iVar92 = auVar76._0_4_ + iVar92;
+          iVar87 = auVar76._4_4_ + iVar87;
+          iVar109 = auVar76._8_4_ + iVar109;
+          iVar112 = auVar76._12_4_ + iVar112;
+          iVar113 = auVar59._0_4_ + iVar113;
+          iVar114 = auVar59._4_4_ + iVar114;
+          iVar115 = auVar59._8_4_ + iVar115;
+          iVar116 = auVar59._12_4_ + iVar116;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x434] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x430] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x434] * 4));
+          iVar60 = auVar76._0_4_ + auVar118._0_4_;
+          iVar62 = auVar76._4_4_ + auVar118._4_4_;
+          iVar64 = auVar76._8_4_ + auVar118._8_4_;
+          iVar66 = auVar76._12_4_ + auVar118._12_4_;
+          iVar68 = auVar59._0_4_ + auVar118._16_4_;
+          iVar70 = auVar59._4_4_ + auVar118._20_4_;
+          iVar72 = auVar59._8_4_ + auVar118._24_4_;
+          iVar74 = auVar59._12_4_ + auVar118._28_4_;
+          auVar118 = ZEXT3264(CONCAT428(iVar74,CONCAT424(iVar72,CONCAT420(iVar70,CONCAT416(iVar68,
+                                                  CONCAT412(iVar66,CONCAT48(iVar64,CONCAT44(iVar62,
+                                                  iVar60))))))));
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x43c] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x438] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x43c] * 4));
+          iVar61 = auVar76._0_4_ + auVar120._0_4_;
+          iVar63 = auVar76._4_4_ + auVar120._4_4_;
+          iVar65 = auVar76._8_4_ + auVar120._8_4_;
+          iVar67 = auVar76._12_4_ + auVar120._12_4_;
+          iVar69 = auVar59._0_4_ + auVar120._16_4_;
+          iVar71 = auVar59._4_4_ + auVar120._20_4_;
+          iVar73 = auVar59._8_4_ + auVar120._24_4_;
+          iVar75 = auVar59._12_4_ + auVar120._28_4_;
+          auVar120 = ZEXT3264(CONCAT428(iVar75,CONCAT424(iVar73,CONCAT420(iVar71,CONCAT416(iVar69,
+                                                  CONCAT412(iVar67,CONCAT48(iVar65,CONCAT44(iVar63,
+                                                  iVar61))))))));
+          uVar89 = uVar89 + 0x20;
+        } while (uVar90 != uVar89);
+        auVar31._0_4_ = iVar61 + iVar60 + iVar92 + iVar84 + iVar69 + iVar68 + iVar113 + iVar107;
+        auVar31._4_4_ = iVar63 + iVar62 + iVar87 + iVar85 + iVar71 + iVar70 + iVar114 + iVar108;
+        auVar31._8_4_ = iVar65 + iVar64 + iVar109 + iVar105 + iVar73 + iVar72 + iVar115 + iVar110;
+        auVar31._12_4_ = iVar67 + iVar66 + iVar112 + iVar106 + iVar75 + iVar74 + iVar116 + iVar111;
+        auVar59 = vpshufd_avx(auVar31,0xee);
+        auVar32._0_4_ = auVar31._0_4_ + auVar59._0_4_;
+        auVar32._4_4_ = auVar31._4_4_ + auVar59._4_4_;
+        auVar32._8_4_ = auVar31._8_4_ + auVar59._8_4_;
+        auVar32._12_4_ = auVar31._12_4_ + auVar59._12_4_;
+        auVar59 = vpshufd_avx(auVar32,0x55);
+        iVar84 = auVar32._0_4_ + auVar59._0_4_;
+        if (uVar2 != uVar90) {
+          if ((uVar2 & 0x18) != 0) goto LAB_18013258c;
+          goto LAB_1801326a0;
+        }
+      }
+      iVar84 = iVar84 + 1;
+    }
+    uVar82 = uVar82 + 1;
+    if ((int)uVar104 < iVar84 + iVar83) {
+      uVar104 = iVar84 + iVar83;
+    }
+    if (param_1[0x4c0] == 1) goto LAB_1801326d5;
+LAB_180130cf3:
+    if (param_1[0x5f0] != 1) goto LAB_180130d02;
+LAB_180132fd5:
+    uVar2 = *(ulonglong *)(param_1 + 0x678);
+    iVar84 = 1;
+    iVar83 = 1;
+    if (uVar2 != 0) {
+      if (uVar2 < 8) {
+        uVar90 = 0;
+        iVar83 = 0;
+LAB_180133430:
+        do {
+          iVar83 = iVar83 + *(int *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x5f8] * 4);
+          uVar90 = uVar90 + 1;
+joined_r0x000180133424:
+        } while (uVar2 != uVar90);
+      }
+      else {
+        if (uVar2 < 0x20) {
+          uVar90 = 0;
+          iVar83 = 0;
+LAB_18013331c:
+          iVar92 = 0;
+          iVar85 = 0;
+          iVar87 = 0;
+          iVar105 = 0;
+          iVar109 = 0;
+          iVar106 = 0;
+          iVar112 = 0;
+          do {
+            auVar76 = ZEXT116(0) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x5fc] * 4)) |
+                      ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x5f8] * 4));
+            auVar59 = ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x5fc] * 4));
+            iVar83 = auVar76._0_4_ + iVar83;
+            iVar92 = auVar76._4_4_ + iVar92;
+            iVar85 = auVar76._8_4_ + iVar85;
+            iVar87 = auVar76._12_4_ + iVar87;
+            iVar105 = auVar59._0_4_ + iVar105;
+            iVar109 = auVar59._4_4_ + iVar109;
+            iVar106 = auVar59._8_4_ + iVar106;
+            iVar112 = auVar59._12_4_ + iVar112;
+            uVar90 = uVar90 + 8;
+          } while ((uVar2 & 0xfffffffffffffff8) != uVar90);
+          auVar45._0_4_ = iVar83 + iVar105;
+          auVar45._4_4_ = iVar92 + iVar109;
+          auVar45._8_4_ = iVar85 + iVar106;
+          auVar45._12_4_ = iVar87 + iVar112;
+          auVar59 = vpshufd_avx(auVar45,0xee);
+          auVar46._0_4_ = auVar45._0_4_ + auVar59._0_4_;
+          auVar46._4_4_ = auVar45._4_4_ + auVar59._4_4_;
+          auVar46._8_4_ = auVar45._8_4_ + auVar59._8_4_;
+          auVar46._12_4_ = auVar45._12_4_ + auVar59._12_4_;
+          auVar59 = vpshufd_avx(auVar46,0x55);
+          iVar83 = auVar46._0_4_ + auVar59._0_4_;
+          uVar90 = uVar2 & 0xfffffffffffffff8;
+          goto joined_r0x000180133424;
+        }
+        uVar90 = uVar2 & 0xffffffffffffffe0;
+        iVar83 = 0;
+        iVar85 = 0;
+        iVar105 = 0;
+        iVar106 = 0;
+        iVar107 = 0;
+        iVar108 = 0;
+        iVar110 = 0;
+        iVar111 = 0;
+        uVar89 = 0;
+        iVar92 = 0;
+        iVar87 = 0;
+        iVar109 = 0;
+        iVar112 = 0;
+        iVar113 = 0;
+        iVar114 = 0;
+        iVar115 = 0;
+        iVar116 = 0;
+        auVar118 = ZEXT1664((undefined1  [16])0x0);
+        auVar120 = ZEXT1664((undefined1  [16])0x0);
+        do {
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x5fc] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x5f8] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x5fc] * 4));
+          iVar83 = auVar76._0_4_ + iVar83;
+          iVar85 = auVar76._4_4_ + iVar85;
+          iVar105 = auVar76._8_4_ + iVar105;
+          iVar106 = auVar76._12_4_ + iVar106;
+          iVar107 = auVar59._0_4_ + iVar107;
+          iVar108 = auVar59._4_4_ + iVar108;
+          iVar110 = auVar59._8_4_ + iVar110;
+          iVar111 = auVar59._12_4_ + iVar111;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x604] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x600] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x604] * 4));
+          iVar92 = auVar76._0_4_ + iVar92;
+          iVar87 = auVar76._4_4_ + iVar87;
+          iVar109 = auVar76._8_4_ + iVar109;
+          iVar112 = auVar76._12_4_ + iVar112;
+          iVar113 = auVar59._0_4_ + iVar113;
+          iVar114 = auVar59._4_4_ + iVar114;
+          iVar115 = auVar59._8_4_ + iVar115;
+          iVar116 = auVar59._12_4_ + iVar116;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x60c] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x608] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x60c] * 4));
+          iVar60 = auVar76._0_4_ + auVar118._0_4_;
+          iVar62 = auVar76._4_4_ + auVar118._4_4_;
+          iVar64 = auVar76._8_4_ + auVar118._8_4_;
+          iVar66 = auVar76._12_4_ + auVar118._12_4_;
+          iVar68 = auVar59._0_4_ + auVar118._16_4_;
+          iVar70 = auVar59._4_4_ + auVar118._20_4_;
+          iVar72 = auVar59._8_4_ + auVar118._24_4_;
+          iVar74 = auVar59._12_4_ + auVar118._28_4_;
+          auVar118 = ZEXT3264(CONCAT428(iVar74,CONCAT424(iVar72,CONCAT420(iVar70,CONCAT416(iVar68,
+                                                  CONCAT412(iVar66,CONCAT48(iVar64,CONCAT44(iVar62,
+                                                  iVar60))))))));
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x614] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x610] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x614] * 4));
+          iVar61 = auVar76._0_4_ + auVar120._0_4_;
+          iVar63 = auVar76._4_4_ + auVar120._4_4_;
+          iVar65 = auVar76._8_4_ + auVar120._8_4_;
+          iVar67 = auVar76._12_4_ + auVar120._12_4_;
+          iVar69 = auVar59._0_4_ + auVar120._16_4_;
+          iVar71 = auVar59._4_4_ + auVar120._20_4_;
+          iVar73 = auVar59._8_4_ + auVar120._24_4_;
+          iVar75 = auVar59._12_4_ + auVar120._28_4_;
+          auVar120 = ZEXT3264(CONCAT428(iVar75,CONCAT424(iVar73,CONCAT420(iVar71,CONCAT416(iVar69,
+                                                  CONCAT412(iVar67,CONCAT48(iVar65,CONCAT44(iVar63,
+                                                  iVar61))))))));
+          uVar89 = uVar89 + 0x20;
+        } while (uVar90 != uVar89);
+        auVar43._0_4_ = iVar61 + iVar60 + iVar92 + iVar83 + iVar69 + iVar68 + iVar113 + iVar107;
+        auVar43._4_4_ = iVar63 + iVar62 + iVar87 + iVar85 + iVar71 + iVar70 + iVar114 + iVar108;
+        auVar43._8_4_ = iVar65 + iVar64 + iVar109 + iVar105 + iVar73 + iVar72 + iVar115 + iVar110;
+        auVar43._12_4_ = iVar67 + iVar66 + iVar112 + iVar106 + iVar75 + iVar74 + iVar116 + iVar111;
+        auVar59 = vpshufd_avx(auVar43,0xee);
+        auVar44._0_4_ = auVar43._0_4_ + auVar59._0_4_;
+        auVar44._4_4_ = auVar43._4_4_ + auVar59._4_4_;
+        auVar44._8_4_ = auVar43._8_4_ + auVar59._8_4_;
+        auVar44._12_4_ = auVar43._12_4_ + auVar59._12_4_;
+        auVar59 = vpshufd_avx(auVar44,0x55);
+        iVar83 = auVar44._0_4_ + auVar59._0_4_;
+        if (uVar2 != uVar90) {
+          if ((uVar2 & 0x18) != 0) goto LAB_18013331c;
+          goto LAB_180133430;
+        }
+      }
+      iVar83 = iVar83 + 1;
+    }
+    uVar2 = *(ulonglong *)(param_1 + 0x700);
+    if (uVar2 != 0) {
+      if (uVar2 < 8) {
+        uVar90 = 0;
+        iVar84 = 0;
+LAB_1801338a0:
+        do {
+          iVar84 = iVar84 + *(int *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x680] * 4);
+          uVar90 = uVar90 + 1;
+joined_r0x000180133894:
+        } while (uVar2 != uVar90);
+      }
+      else {
+        if (uVar2 < 0x20) {
+          uVar90 = 0;
+          iVar84 = 0;
+LAB_18013378c:
+          iVar92 = 0;
+          iVar85 = 0;
+          iVar87 = 0;
+          iVar105 = 0;
+          iVar109 = 0;
+          iVar106 = 0;
+          iVar112 = 0;
+          do {
+            auVar76 = ZEXT116(0) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x684] * 4)) |
+                      ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x680] * 4));
+            auVar59 = ZEXT116(1) *
+                      ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x684] * 4));
+            iVar84 = auVar76._0_4_ + iVar84;
+            iVar92 = auVar76._4_4_ + iVar92;
+            iVar85 = auVar76._8_4_ + iVar85;
+            iVar87 = auVar76._12_4_ + iVar87;
+            iVar105 = auVar59._0_4_ + iVar105;
+            iVar109 = auVar59._4_4_ + iVar109;
+            iVar106 = auVar59._8_4_ + iVar106;
+            iVar112 = auVar59._12_4_ + iVar112;
+            uVar90 = uVar90 + 8;
+          } while ((uVar2 & 0xfffffffffffffff8) != uVar90);
+          auVar49._0_4_ = iVar84 + iVar105;
+          auVar49._4_4_ = iVar92 + iVar109;
+          auVar49._8_4_ = iVar85 + iVar106;
+          auVar49._12_4_ = iVar87 + iVar112;
+          auVar59 = vpshufd_avx(auVar49,0xee);
+          auVar50._0_4_ = auVar49._0_4_ + auVar59._0_4_;
+          auVar50._4_4_ = auVar49._4_4_ + auVar59._4_4_;
+          auVar50._8_4_ = auVar49._8_4_ + auVar59._8_4_;
+          auVar50._12_4_ = auVar49._12_4_ + auVar59._12_4_;
+          auVar59 = vpshufd_avx(auVar50,0x55);
+          iVar84 = auVar50._0_4_ + auVar59._0_4_;
+          uVar90 = uVar2 & 0xfffffffffffffff8;
+          goto joined_r0x000180133894;
+        }
+        uVar90 = uVar2 & 0xffffffffffffffe0;
+        iVar84 = 0;
+        iVar85 = 0;
+        iVar105 = 0;
+        iVar106 = 0;
+        iVar107 = 0;
+        iVar108 = 0;
+        iVar110 = 0;
+        iVar111 = 0;
+        uVar89 = 0;
+        iVar92 = 0;
+        iVar87 = 0;
+        iVar109 = 0;
+        iVar112 = 0;
+        iVar113 = 0;
+        iVar114 = 0;
+        iVar115 = 0;
+        iVar116 = 0;
+        auVar118 = ZEXT1664((undefined1  [16])0x0);
+        auVar120 = ZEXT1664((undefined1  [16])0x0);
+        do {
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x684] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x680] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x684] * 4));
+          iVar84 = auVar76._0_4_ + iVar84;
+          iVar85 = auVar76._4_4_ + iVar85;
+          iVar105 = auVar76._8_4_ + iVar105;
+          iVar106 = auVar76._12_4_ + iVar106;
+          iVar107 = auVar59._0_4_ + iVar107;
+          iVar108 = auVar59._4_4_ + iVar108;
+          iVar110 = auVar59._8_4_ + iVar110;
+          iVar111 = auVar59._12_4_ + iVar111;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x68c] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x688] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x68c] * 4));
+          iVar92 = auVar76._0_4_ + iVar92;
+          iVar87 = auVar76._4_4_ + iVar87;
+          iVar109 = auVar76._8_4_ + iVar109;
+          iVar112 = auVar76._12_4_ + iVar112;
+          iVar113 = auVar59._0_4_ + iVar113;
+          iVar114 = auVar59._4_4_ + iVar114;
+          iVar115 = auVar59._8_4_ + iVar115;
+          iVar116 = auVar59._12_4_ + iVar116;
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x694] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x690] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x694] * 4));
+          iVar60 = auVar76._0_4_ + auVar118._0_4_;
+          iVar62 = auVar76._4_4_ + auVar118._4_4_;
+          iVar64 = auVar76._8_4_ + auVar118._8_4_;
+          iVar66 = auVar76._12_4_ + auVar118._12_4_;
+          iVar68 = auVar59._0_4_ + auVar118._16_4_;
+          iVar70 = auVar59._4_4_ + auVar118._20_4_;
+          iVar72 = auVar59._8_4_ + auVar118._24_4_;
+          iVar74 = auVar59._12_4_ + auVar118._28_4_;
+          auVar118 = ZEXT3264(CONCAT428(iVar74,CONCAT424(iVar72,CONCAT420(iVar70,CONCAT416(iVar68,
+                                                  CONCAT412(iVar66,CONCAT48(iVar64,CONCAT44(iVar62,
+                                                  iVar60))))))));
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x69c] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x698] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x69c] * 4));
+          iVar61 = auVar76._0_4_ + auVar120._0_4_;
+          iVar63 = auVar76._4_4_ + auVar120._4_4_;
+          iVar65 = auVar76._8_4_ + auVar120._8_4_;
+          iVar67 = auVar76._12_4_ + auVar120._12_4_;
+          iVar69 = auVar59._0_4_ + auVar120._16_4_;
+          iVar71 = auVar59._4_4_ + auVar120._20_4_;
+          iVar73 = auVar59._8_4_ + auVar120._24_4_;
+          iVar75 = auVar59._12_4_ + auVar120._28_4_;
+          auVar120 = ZEXT3264(CONCAT428(iVar75,CONCAT424(iVar73,CONCAT420(iVar71,CONCAT416(iVar69,
+                                                  CONCAT412(iVar67,CONCAT48(iVar65,CONCAT44(iVar63,
+                                                  iVar61))))))));
+          uVar89 = uVar89 + 0x20;
+        } while (uVar90 != uVar89);
+        auVar47._0_4_ = iVar61 + iVar60 + iVar92 + iVar84 + iVar69 + iVar68 + iVar113 + iVar107;
+        auVar47._4_4_ = iVar63 + iVar62 + iVar87 + iVar85 + iVar71 + iVar70 + iVar114 + iVar108;
+        auVar47._8_4_ = iVar65 + iVar64 + iVar109 + iVar105 + iVar73 + iVar72 + iVar115 + iVar110;
+        auVar47._12_4_ = iVar67 + iVar66 + iVar112 + iVar106 + iVar75 + iVar74 + iVar116 + iVar111;
+        auVar59 = vpshufd_avx(auVar47,0xee);
+        auVar48._0_4_ = auVar47._0_4_ + auVar59._0_4_;
+        auVar48._4_4_ = auVar47._4_4_ + auVar59._4_4_;
+        auVar48._8_4_ = auVar47._8_4_ + auVar59._8_4_;
+        auVar48._12_4_ = auVar47._12_4_ + auVar59._12_4_;
+        auVar59 = vpshufd_avx(auVar48,0x55);
+        iVar84 = auVar48._0_4_ + auVar59._0_4_;
+        if (uVar2 != uVar90) {
+          if ((uVar2 & 0x18) != 0) goto LAB_18013378c;
+          goto LAB_1801338a0;
+        }
+      }
+      iVar84 = iVar84 + 1;
+    }
+    uVar82 = uVar82 + 1;
+    if ((int)uVar104 < iVar84 + iVar83) {
+      uVar104 = iVar84 + iVar83;
+    }
+    bVar1 = param_1[0x720];
+  }
+  if (bVar1 != 1) goto joined_r0x000180130d13;
+  uVar2 = *(ulonglong *)(param_1 + 0x7a8);
+  iVar84 = 1;
+  iVar83 = 1;
+  if (uVar2 != 0) {
+    if (uVar2 < 8) {
+      uVar90 = 0;
+      iVar83 = 0;
+LAB_180133d30:
+      do {
+        iVar83 = iVar83 + *(int *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x728] * 4);
+        uVar90 = uVar90 + 1;
+joined_r0x000180133d24:
+      } while (uVar2 != uVar90);
+    }
+    else {
+      if (uVar2 < 0x20) {
+        uVar90 = 0;
+        iVar83 = 0;
+LAB_180133c1c:
+        iVar92 = 0;
+        iVar85 = 0;
+        iVar87 = 0;
+        iVar105 = 0;
+        iVar109 = 0;
+        iVar106 = 0;
+        iVar112 = 0;
+        do {
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x72c] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x728] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x72c] * 4));
+          iVar83 = auVar76._0_4_ + iVar83;
+          iVar92 = auVar76._4_4_ + iVar92;
+          iVar85 = auVar76._8_4_ + iVar85;
+          iVar87 = auVar76._12_4_ + iVar87;
+          iVar105 = auVar59._0_4_ + iVar105;
+          iVar109 = auVar59._4_4_ + iVar109;
+          iVar106 = auVar59._8_4_ + iVar106;
+          iVar112 = auVar59._12_4_ + iVar112;
+          uVar90 = uVar90 + 8;
+        } while ((uVar2 & 0xfffffffffffffff8) != uVar90);
+        auVar53._0_4_ = iVar83 + iVar105;
+        auVar53._4_4_ = iVar92 + iVar109;
+        auVar53._8_4_ = iVar85 + iVar106;
+        auVar53._12_4_ = iVar87 + iVar112;
+        auVar59 = vpshufd_avx(auVar53,0xee);
+        auVar54._0_4_ = auVar53._0_4_ + auVar59._0_4_;
+        auVar54._4_4_ = auVar53._4_4_ + auVar59._4_4_;
+        auVar54._8_4_ = auVar53._8_4_ + auVar59._8_4_;
+        auVar54._12_4_ = auVar53._12_4_ + auVar59._12_4_;
+        auVar59 = vpshufd_avx(auVar54,0x55);
+        iVar83 = auVar54._0_4_ + auVar59._0_4_;
+        uVar90 = uVar2 & 0xfffffffffffffff8;
+        goto joined_r0x000180133d24;
+      }
+      uVar90 = uVar2 & 0xffffffffffffffe0;
+      iVar83 = 0;
+      iVar85 = 0;
+      iVar105 = 0;
+      iVar106 = 0;
+      iVar107 = 0;
+      iVar108 = 0;
+      iVar110 = 0;
+      iVar111 = 0;
+      uVar89 = 0;
+      iVar92 = 0;
+      iVar87 = 0;
+      iVar109 = 0;
+      iVar112 = 0;
+      iVar113 = 0;
+      iVar114 = 0;
+      iVar115 = 0;
+      iVar116 = 0;
+      auVar118 = ZEXT1664((undefined1  [16])0x0);
+      auVar120 = ZEXT1664((undefined1  [16])0x0);
+      do {
+        auVar76 = ZEXT116(0) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x72c] * 4)) |
+                  ZEXT116(1) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x728] * 4));
+        auVar59 = ZEXT116(1) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x72c] * 4));
+        iVar83 = auVar76._0_4_ + iVar83;
+        iVar85 = auVar76._4_4_ + iVar85;
+        iVar105 = auVar76._8_4_ + iVar105;
+        iVar106 = auVar76._12_4_ + iVar106;
+        iVar107 = auVar59._0_4_ + iVar107;
+        iVar108 = auVar59._4_4_ + iVar108;
+        iVar110 = auVar59._8_4_ + iVar110;
+        iVar111 = auVar59._12_4_ + iVar111;
+        auVar76 = ZEXT116(0) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x734] * 4)) |
+                  ZEXT116(1) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x730] * 4));
+        auVar59 = ZEXT116(1) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x734] * 4));
+        iVar92 = auVar76._0_4_ + iVar92;
+        iVar87 = auVar76._4_4_ + iVar87;
+        iVar109 = auVar76._8_4_ + iVar109;
+        iVar112 = auVar76._12_4_ + iVar112;
+        iVar113 = auVar59._0_4_ + iVar113;
+        iVar114 = auVar59._4_4_ + iVar114;
+        iVar115 = auVar59._8_4_ + iVar115;
+        iVar116 = auVar59._12_4_ + iVar116;
+        auVar76 = ZEXT116(0) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x73c] * 4)) |
+                  ZEXT116(1) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x738] * 4));
+        auVar59 = ZEXT116(1) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x73c] * 4));
+        iVar60 = auVar76._0_4_ + auVar118._0_4_;
+        iVar62 = auVar76._4_4_ + auVar118._4_4_;
+        iVar64 = auVar76._8_4_ + auVar118._8_4_;
+        iVar66 = auVar76._12_4_ + auVar118._12_4_;
+        iVar68 = auVar59._0_4_ + auVar118._16_4_;
+        iVar70 = auVar59._4_4_ + auVar118._20_4_;
+        iVar72 = auVar59._8_4_ + auVar118._24_4_;
+        iVar74 = auVar59._12_4_ + auVar118._28_4_;
+        auVar118 = ZEXT3264(CONCAT428(iVar74,CONCAT424(iVar72,CONCAT420(iVar70,CONCAT416(iVar68,
+                                                  CONCAT412(iVar66,CONCAT48(iVar64,CONCAT44(iVar62,
+                                                  iVar60))))))));
+        auVar76 = ZEXT116(0) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x744] * 4)) |
+                  ZEXT116(1) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x740] * 4));
+        auVar59 = ZEXT116(1) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x744] * 4));
+        iVar61 = auVar76._0_4_ + auVar120._0_4_;
+        iVar63 = auVar76._4_4_ + auVar120._4_4_;
+        iVar65 = auVar76._8_4_ + auVar120._8_4_;
+        iVar67 = auVar76._12_4_ + auVar120._12_4_;
+        iVar69 = auVar59._0_4_ + auVar120._16_4_;
+        iVar71 = auVar59._4_4_ + auVar120._20_4_;
+        iVar73 = auVar59._8_4_ + auVar120._24_4_;
+        iVar75 = auVar59._12_4_ + auVar120._28_4_;
+        auVar120 = ZEXT3264(CONCAT428(iVar75,CONCAT424(iVar73,CONCAT420(iVar71,CONCAT416(iVar69,
+                                                  CONCAT412(iVar67,CONCAT48(iVar65,CONCAT44(iVar63,
+                                                  iVar61))))))));
+        uVar89 = uVar89 + 0x20;
+      } while (uVar90 != uVar89);
+      auVar51._0_4_ = iVar61 + iVar60 + iVar92 + iVar83 + iVar69 + iVar68 + iVar113 + iVar107;
+      auVar51._4_4_ = iVar63 + iVar62 + iVar87 + iVar85 + iVar71 + iVar70 + iVar114 + iVar108;
+      auVar51._8_4_ = iVar65 + iVar64 + iVar109 + iVar105 + iVar73 + iVar72 + iVar115 + iVar110;
+      auVar51._12_4_ = iVar67 + iVar66 + iVar112 + iVar106 + iVar75 + iVar74 + iVar116 + iVar111;
+      auVar59 = vpshufd_avx(auVar51,0xee);
+      auVar52._0_4_ = auVar51._0_4_ + auVar59._0_4_;
+      auVar52._4_4_ = auVar51._4_4_ + auVar59._4_4_;
+      auVar52._8_4_ = auVar51._8_4_ + auVar59._8_4_;
+      auVar52._12_4_ = auVar51._12_4_ + auVar59._12_4_;
+      auVar59 = vpshufd_avx(auVar52,0x55);
+      iVar83 = auVar52._0_4_ + auVar59._0_4_;
+      if (uVar2 != uVar90) {
+        if ((uVar2 & 0x18) != 0) goto LAB_180133c1c;
+        goto LAB_180133d30;
+      }
+    }
+    iVar83 = iVar83 + 1;
+  }
+  uVar2 = *(ulonglong *)(param_1 + 0x830);
+  if (uVar2 != 0) {
+    if (uVar2 < 8) {
+      uVar90 = 0;
+      iVar84 = 0;
+LAB_1801341a0:
+      do {
+        iVar84 = iVar84 + *(int *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x7b0] * 4);
+        uVar90 = uVar90 + 1;
+joined_r0x000180134194:
+      } while (uVar2 != uVar90);
+    }
+    else {
+      if (uVar2 < 0x20) {
+        uVar90 = 0;
+        iVar84 = 0;
+LAB_18013408c:
+        iVar92 = 0;
+        iVar85 = 0;
+        iVar87 = 0;
+        iVar105 = 0;
+        iVar109 = 0;
+        iVar106 = 0;
+        iVar112 = 0;
+        do {
+          auVar76 = ZEXT116(0) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x7b4] * 4)) |
+                    ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x7b0] * 4));
+          auVar59 = ZEXT116(1) *
+                    ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar90 + 0x7b4] * 4));
+          iVar84 = auVar76._0_4_ + iVar84;
+          iVar92 = auVar76._4_4_ + iVar92;
+          iVar85 = auVar76._8_4_ + iVar85;
+          iVar87 = auVar76._12_4_ + iVar87;
+          iVar105 = auVar59._0_4_ + iVar105;
+          iVar109 = auVar59._4_4_ + iVar109;
+          iVar106 = auVar59._8_4_ + iVar106;
+          iVar112 = auVar59._12_4_ + iVar112;
+          uVar90 = uVar90 + 8;
+        } while ((uVar2 & 0xfffffffffffffff8) != uVar90);
+        auVar57._0_4_ = iVar84 + iVar105;
+        auVar57._4_4_ = iVar92 + iVar109;
+        auVar57._8_4_ = iVar85 + iVar106;
+        auVar57._12_4_ = iVar87 + iVar112;
+        auVar59 = vpshufd_avx(auVar57,0xee);
+        auVar58._0_4_ = auVar57._0_4_ + auVar59._0_4_;
+        auVar58._4_4_ = auVar57._4_4_ + auVar59._4_4_;
+        auVar58._8_4_ = auVar57._8_4_ + auVar59._8_4_;
+        auVar58._12_4_ = auVar57._12_4_ + auVar59._12_4_;
+        auVar59 = vpshufd_avx(auVar58,0x55);
+        iVar84 = auVar58._0_4_ + auVar59._0_4_;
+        uVar90 = uVar2 & 0xfffffffffffffff8;
+        goto joined_r0x000180134194;
+      }
+      uVar90 = uVar2 & 0xffffffffffffffe0;
+      iVar84 = 0;
+      iVar85 = 0;
+      iVar105 = 0;
+      iVar106 = 0;
+      iVar107 = 0;
+      iVar108 = 0;
+      iVar110 = 0;
+      iVar111 = 0;
+      uVar89 = 0;
+      iVar92 = 0;
+      iVar87 = 0;
+      iVar109 = 0;
+      iVar112 = 0;
+      iVar113 = 0;
+      iVar114 = 0;
+      iVar115 = 0;
+      iVar116 = 0;
+      auVar118 = ZEXT1664((undefined1  [16])0x0);
+      auVar120 = ZEXT1664((undefined1  [16])0x0);
+      do {
+        auVar76 = ZEXT116(0) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x7b4] * 4)) |
+                  ZEXT116(1) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x7b0] * 4));
+        auVar59 = ZEXT116(1) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x7b4] * 4));
+        iVar84 = auVar76._0_4_ + iVar84;
+        iVar85 = auVar76._4_4_ + iVar85;
+        iVar105 = auVar76._8_4_ + iVar105;
+        iVar106 = auVar76._12_4_ + iVar106;
+        iVar107 = auVar59._0_4_ + iVar107;
+        iVar108 = auVar59._4_4_ + iVar108;
+        iVar110 = auVar59._8_4_ + iVar110;
+        iVar111 = auVar59._12_4_ + iVar111;
+        auVar76 = ZEXT116(0) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x7bc] * 4)) |
+                  ZEXT116(1) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x7b8] * 4));
+        auVar59 = ZEXT116(1) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x7bc] * 4));
+        iVar92 = auVar76._0_4_ + iVar92;
+        iVar87 = auVar76._4_4_ + iVar87;
+        iVar109 = auVar76._8_4_ + iVar109;
+        iVar112 = auVar76._12_4_ + iVar112;
+        iVar113 = auVar59._0_4_ + iVar113;
+        iVar114 = auVar59._4_4_ + iVar114;
+        iVar115 = auVar59._8_4_ + iVar115;
+        iVar116 = auVar59._12_4_ + iVar116;
+        auVar76 = ZEXT116(0) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x7c4] * 4)) |
+                  ZEXT116(1) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x7c0] * 4));
+        auVar59 = ZEXT116(1) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x7c4] * 4));
+        iVar60 = auVar76._0_4_ + auVar118._0_4_;
+        iVar62 = auVar76._4_4_ + auVar118._4_4_;
+        iVar64 = auVar76._8_4_ + auVar118._8_4_;
+        iVar66 = auVar76._12_4_ + auVar118._12_4_;
+        iVar68 = auVar59._0_4_ + auVar118._16_4_;
+        iVar70 = auVar59._4_4_ + auVar118._20_4_;
+        iVar72 = auVar59._8_4_ + auVar118._24_4_;
+        iVar74 = auVar59._12_4_ + auVar118._28_4_;
+        auVar118 = ZEXT3264(CONCAT428(iVar74,CONCAT424(iVar72,CONCAT420(iVar70,CONCAT416(iVar68,
+                                                  CONCAT412(iVar66,CONCAT48(iVar64,CONCAT44(iVar62,
+                                                  iVar60))))))));
+        auVar76 = ZEXT116(0) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x7cc] * 4)) |
+                  ZEXT116(1) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x7c8] * 4));
+        auVar59 = ZEXT116(1) *
+                  ZEXT416(*(uint *)(&DAT_1806009fc + (ulonglong)param_1[uVar89 + 0x7cc] * 4));
+        iVar61 = auVar76._0_4_ + auVar120._0_4_;
+        iVar63 = auVar76._4_4_ + auVar120._4_4_;
+        iVar65 = auVar76._8_4_ + auVar120._8_4_;
+        iVar67 = auVar76._12_4_ + auVar120._12_4_;
+        iVar69 = auVar59._0_4_ + auVar120._16_4_;
+        iVar71 = auVar59._4_4_ + auVar120._20_4_;
+        iVar73 = auVar59._8_4_ + auVar120._24_4_;
+        iVar75 = auVar59._12_4_ + auVar120._28_4_;
+        auVar120 = ZEXT3264(CONCAT428(iVar75,CONCAT424(iVar73,CONCAT420(iVar71,CONCAT416(iVar69,
+                                                  CONCAT412(iVar67,CONCAT48(iVar65,CONCAT44(iVar63,
+                                                  iVar61))))))));
+        uVar89 = uVar89 + 0x20;
+      } while (uVar90 != uVar89);
+      auVar55._0_4_ = iVar61 + iVar60 + iVar92 + iVar84 + iVar69 + iVar68 + iVar113 + iVar107;
+      auVar55._4_4_ = iVar63 + iVar62 + iVar87 + iVar85 + iVar71 + iVar70 + iVar114 + iVar108;
+      auVar55._8_4_ = iVar65 + iVar64 + iVar109 + iVar105 + iVar73 + iVar72 + iVar115 + iVar110;
+      auVar55._12_4_ = iVar67 + iVar66 + iVar112 + iVar106 + iVar75 + iVar74 + iVar116 + iVar111;
+      auVar59 = vpshufd_avx(auVar55,0xee);
+      auVar56._0_4_ = auVar55._0_4_ + auVar59._0_4_;
+      auVar56._4_4_ = auVar55._4_4_ + auVar59._4_4_;
+      auVar56._8_4_ = auVar55._8_4_ + auVar59._8_4_;
+      auVar56._12_4_ = auVar55._12_4_ + auVar59._12_4_;
+      auVar59 = vpshufd_avx(auVar56,0x55);
+      iVar84 = auVar56._0_4_ + auVar59._0_4_;
+      if (uVar2 != uVar90) {
+        if ((uVar2 & 0x18) != 0) goto LAB_18013408c;
+        goto LAB_1801341a0;
+      }
+    }
+    iVar84 = iVar84 + 1;
+  }
+  uVar82 = uVar82 + 1;
+  if ((int)uVar104 < iVar84 + iVar83) {
+    uVar104 = iVar84 + iVar83;
+  }
+  if (uVar82 != 0) goto LAB_180130d19;
+LAB_1801341ce:
+  param_1[0x851] = 0;
+  param_1[0x89c] = 0;
+LAB_1801341e0:
+  param_1[0x850] = 0;
+  return;
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release

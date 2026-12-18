@@ -1,0 +1,2161 @@
+@page "/"
+@inject AccountService Accounts
+@inject GameService Game
+@inject LoginService Login
+@inject OptionsService Options
+@implements IDisposable
+@rendermode RenderMode.InteractiveServer
+
+<!-- compact topbar: brand | login | identity | build stamp -->
+<div class="topbar">
+    <!-- 2026-10-23 naming: local full-admin emulation dev env = "CWO+";
+         the public hosted build = "cwoE" (the CWOE emulator client). -->
+    <span class="brand">@(WollayClient.Protocol.HostedBuild ? "cwoE" : "CWO+")</span>
+    <span class="text-secondary">[@GameVersionShort]</span>
+
+    @if (Login.SignedIn)
+    {
+        <span class="chip">@IdentityLabel</span>
+    }
+    @if (!WollayClient.Protocol.HostedBuild)
+    {
+    <button class="btn btn-outline-secondary topbtn" @onclick="AddAccount" disabled="@loginBusy"
+            title="Add another wollay.com account via browser sign-in">
+        + account
+    </button>
+    <div class="mx-auto d-flex align-items-center gap-2">
+        <span class="hint">realm:</span>
+        <select class="form-select form-select-sm topselect" style="width:190px" @bind="TopRealm" title="Production realm (EU/US)">
+            <option value="omega-eu-nightbane">EU — Nightbane</option>
+            <option value="omega-us-bluewater">US — Bluewater</option>
+        </select>
+    </div>
+
+    <div class="d-flex align-items-center gap-2">
+            <select class="form-select form-select-sm py-0" style="width:190px" @bind="currentId" @bind:after="OnAccountChanged">
+                @foreach (var a in Accounts.All)
+                {
+                    <option value="@a.Id" title="@(string.IsNullOrWhiteSpace(a.Uid) ? a.Display : a.Uid)">@a.Display</option>
+                }
+            </select>
+
+        @if (Accounts.Current.Emulated)
+        {
+            <input class="form-control form-control-sm py-0" style="width:170px"
+                   placeholder="player name"
+                   value="@Accounts.Local?.Label"
+                   @onchange="OnLocalRename"
+                   title="Player name: sets your chat identity AND keys your server-side characters (custom-chars.<name>.json on the emu). Save before creating characters - the emu reads it when it starts." />
+        }
+
+        @if (Login.SignedIn)
+        {
+            <button class="btn btn-outline-secondary btn-sm py-0 px-2" @onclick="SignOut"
+                    title="Sign out and remove this account from the switcher">
+                sign out
+            </button>
+        }
+
+        @* version chip hidden: version lives next to the brand + on the update button *@
+
+    </div>
+    }
+</div>
+
+<div class="container-fluid py-3 page-body" style="max-width:1180px">
+
+    <!-- launch mode: horizontal picker, collapsed table with the full setup -->
+    <div class="panel py-2">
+        @if (WollayClient.Protocol.HostedBuild)
+        {
+            @* HOSTED CWOE build: locked to CUSTOM-HOSTED, no mode picker. *@
+            <div class="d-flex align-items-center gap-2 flex-wrap py-1">
+                <span class="chip">CUSTOM-HOSTED @emuHostedServer</span>
+                <span class="hint">cwoE (Emulator Client) hosted build - the custom-hosted server on wollay.win is preselected</span>
+            </div>
+        }
+        else
+        {
+        @if (!modeOpen)
+        {
+            <div class="d-flex align-items-center gap-2 flex-wrap py-1">
+                @foreach (var m in new[] { "mitm", "vanilla", "replay", "emu", "emuHosted" })
+                {
+                    var mm = m;
+                    <button class="btn btn-sm @(launchMode == mm ? "btn-primary" : "btn-outline-secondary")" @onclick="() => SetMode(mm)">@ModeLabel(mm)</button>
+                }
+                <span class="hint ms-1" title="Route the official launcher's game UDP through our relay too (forge rewrites realms to :1237/:1238; restart the official launcher to pick it up)">official:</span>
+                <div class="form-check form-switch mb-0" title="Route the official launcher's game UDP through our relay too (forge rewrites realms to :1237/:1238; restart the official launcher to pick it up)">
+                    <input class="form-check-input" type="checkbox" checked="@routeOfficial" @onchange="OnRouteOfficial" />
+                </div>
+                <span class="hint ms-auto" style="cursor:pointer" @onclick="() => modeOpen = true">▸ setup</span>
+            </div>
+        }
+        else
+        {
+            <div class="hint pb-1" style="cursor:pointer" @onclick="() => modeOpen = false">▾ Launch mode: @ModeLabel(launchMode) (hide setup)</div>
+        <table class="table tiny-table">
+            <thead>
+                <tr>
+                    <th style="width:26px"></th>
+                    <th>mode</th><th>server</th><th>realm</th><th>sign-in</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <input class="form-check-input" type="radio" name="mode" value="mitm"
+                               checked="@(launchMode == "mitm")" @onchange="OnModeChanged" />
+                    </td>
+                    <td style="cursor:pointer" @onclick='() => SetMode("mitm")'>MITM</td>
+                    <td><span class="hint">@MitmServerFor(mitmRealm) (auto)</span></td>
+                    <td><select class="form-select form-select-sm" style="width:180px" @bind="mitmRealm" @bind:after="OnMitmRealmChanged">
+                        <option value="omega-eu-nightbane">EU — Nightbane</option>
+                        <option value="omega-us-bluewater">US — Bluewater</option>
+                    </select></td>
+                    <td>prod via UDP relay, auth official direct (full intercept: udp/api/pipe)</td>
+                </tr>
+                <tr>
+                    <td>
+                        <input class="form-check-input" type="radio" name="mode" value="vanilla"
+                               checked="@(launchMode == "vanilla")" @onchange="OnModeChanged" />
+                    </td>
+                    <td style="cursor:pointer" @onclick='() => SetMode("vanilla")'>VANILLA</td>
+                    <td><span class="hint">@VanillaServerFor(vanillaRealm) (auto)</span></td>
+                    <td><select class="form-select form-select-sm" style="width:180px" @bind="vanillaRealm" @bind:after="OnVanillaRealmChanged">
+                        <option value="omega-eu-nightbane">EU — Nightbane</option>
+                        <option value="omega-us-bluewater">US — Bluewater</option>
+                    </select></td>
+                    <td>direct prod, our pipe serves sign-in (needs session)</td>
+                </tr>
+                <tr>
+                    <td>
+                        <input class="form-check-input" type="radio" name="mode" value="replay"
+                               checked="@(launchMode == "replay")" @onchange="OnModeChanged" />
+                    </td>
+                    <td style="cursor:pointer" @onclick='() => SetMode("replay")'>REPLAY</td>
+                    <td><span class="hint">127.0.0.2:1235 (auto)</span></td>
+                    <td>
+                        <select class="form-select form-select-sm" style="width:260px" @bind="selectedTape" @bind:after="OnTapeChanged"
+                                title="recording to replay">
+                            @foreach (var t in GameService.ListReplayTapes())
+                            {
+                                <option value="@t.Path">@t.Name (@t.Size, @t.Ticks ticks, @t.Length)</option>
+                            }
+                        </select>
+                    </td>
+                    <td>recorded world, re-served tick by tick (no prod)</td>
+                </tr>
+                <tr>
+                    <td>
+                        <input class="form-check-input" type="radio" name="mode" value="emu"
+                               checked="@(launchMode == "emu")" @onchange="OnModeChanged" />
+                    </td>
+                    <td style="cursor:pointer" @onclick='() => SetMode("emu")'>CUSTOM</td>
+                    <td><span class="hint">127.0.0.3:1235 (auto)</span></td>
+                    <td>
+                        <select class="form-select form-select-sm" style="width:180px" @bind="emuRealm">
+                            <option value="omega-remote-custom">CWO Custom Server</option>
+                        </select>
+                    </td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>
+                        <input class="form-check-input" type="radio" name="mode" value="emuHosted"
+                               checked="@(launchMode == "emuHosted")" @onchange="OnModeChanged" />
+                    </td>
+                    <td style="cursor:pointer" @onclick='() => SetMode("emuHosted")'>CUSTOM-HOSTED</td>
+                    <td><input class="form-control form-control-sm" style="width:170px" @bind="emuHostedServer"
+                               @bind:after="SaveOptionsNow" title="hosted custom server (wollay.win on the remote box)" /></td>
+                    <td>
+                        <select class="form-select form-select-sm" style="width:180px" @bind="emuRealm">
+                            <option value="omega-remote-custom">CWO Custom Server</option>
+                        </select>
+                    </td>
+                    <td>remote custom server on wollay.win: api + world served by the box, not wollay.com</td>
+                </tr>
+                            </tbody>
+        </table>
+        }
+        }
+    </div>
+
+    <!-- recording: capture live UDP as a replayable tape + browse recordings -->
+    @if (!WollayClient.Protocol.HostedBuild)
+    {
+    <details class="panel wollay-collapse py-2">
+        <summary>Recordings @(Game.IsRecording ? "(REC)" : "")</summary>
+        <div class="pt-2 d-flex align-items-center gap-2 flex-wrap">
+            <input class="form-control form-control-sm" style="width:320px" @bind="recordPath"
+                   title="tape output path (relay appends tick ms hex lines)" />
+            <span class="hint">@recordStatus</span>
+        </div>
+        <table class="table tiny-table mt-2" style="table-layout:fixed;width:100%">
+            <thead>
+                <tr><th>recording</th><th style="width:90px">size</th><th style="width:90px">ticks</th><th style="width:90px">length</th><th class="text-end" style="width:190px"></th></tr>
+            </thead>
+            <tbody>
+                @foreach (var t in GameService.ListRecordings())
+                {
+                    <tr>
+                        <td class="text-break">@t.Name</td><td>@t.Size</td><td>@t.Ticks</td><td>@t.Length</td>
+                        <td class="text-end text-nowrap">
+                            <button class="btn btn-outline-secondary btn-sm" @onclick="() => RestartReplayWith(t.Path)">Replay this</button>
+                            <button class="btn btn-outline-danger btn-sm" @onclick="() => DeleteTapeRow(t.Path)">Delete</button>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </details>
+    }
+
+    <!-- mod loader (CWOML): status + mods, Apply/Disable happens in CWOML itself.
+         CWO+ only: the shipped demo (HostedBuild) has no mod loader section. -->
+    @if (!WollayClient.Protocol.HostedBuild)
+    {
+    <details class="panel wollay-collapse py-2">
+        <summary>Mod loader @(modInfo.Applied ? "(on)" : "")</summary>
+        <div class="pt-2 d-flex align-items-center gap-2 flex-wrap">
+            <span class="hint">@modInfo.Status</span>
+            <span class="hint text-break">@modInfo.DataDir</span>
+            <button class="btn btn-outline-secondary btn-sm ms-auto" @onclick="ApplyMods" disabled="@modBusy"
+                    title="Plan + install the mods with our own port (writes plan.txt, dbghelp.dll, cwoml.txt)">
+                @(modBusy ? "Applying..." : "Apply mods")
+            </button>
+            <button class="btn btn-outline-secondary btn-sm" @onclick="OpenModLoader"
+                    title="Open the CWOML app (Apply/Disable mods there)">
+                Open mod loader
+            </button>
+        </div>
+        @if (modInfo.Mods.Length > 0)
+        {
+            <table class="table tiny-table mt-2" style="table-layout:fixed;width:100%">
+                <thead>
+                    <tr><th>mod</th><th style="width:90px">version</th><th style="width:70px">state</th></tr>
+                </thead>
+                <tbody>
+                    @foreach (var m in modInfo.Mods)
+                    {
+                        <tr>
+                            <td class="text-break" title="@m.Id">@m.Name</td><td>@m.Version</td><td>@m.On</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+    </details>
+    }
+
+    <!-- social: live friends/incoming/outgoing/blocked + add, same data as the pipe -->
+    <details class="panel wollay-collapse py-2">
+        <summary>@(Game.Social.Friends.Length > 0 ? $"Friends ({Game.Social.Friends.Count(f => !string.IsNullOrEmpty(f.Realm))}/{Game.Social.Friends.Length})" : "Social")</summary>
+        <div class="pt-2 d-flex align-items-center gap-2 flex-wrap">
+            <button class="btn btn-outline-secondary btn-sm" @onclick="() => showAddFriend = !showAddFriend">
+                @(showAddFriend ? "Close" : "Add friend")
+            </button>
+            @if (showAddFriend)
+            {
+                <input class="form-control form-control-sm" style="width:200px" @bind="addFriendText"
+                       placeholder="handle or uid" title="Resolve a handle, then send a friend request" />
+                <button class="btn btn-outline-secondary btn-sm" @onclick="AddFriend">Send request</button>
+            <button class="btn btn-outline-warning btn-sm" @onclick="SocialTestAccept" title="Pipe-only fake acceptance: appends TESTACCEPT to the live friends once (cleared next round). Watch the in-game chat panel.">Test accept</button>
+            }
+            <span class="hint">rev @Game.Social.Revision · @Game.Social.At.ToString("HH:mm:ss")</span>
+        </div>
+        @foreach (var cat in new[] { "friends", "incoming", "outgoing", "blocked" })
+        {
+            var list = cat switch
+            {
+                "incoming" => Game.Social.Incoming, "outgoing" => Game.Social.Outgoing,
+                "blocked" => Game.Social.Blocked, _ => Game.Social.Friends,
+            };
+            @if (list.Length > 0)
+            {
+                <div class="hint mt-2">@cat (@list.Length)</div>
+                <table class="table tiny-table soc-table" style="table-layout:fixed;width:100%">
+                    <tbody>
+                        @foreach (var f in list)
+                        {
+                            var ff = f;
+                            <tr>
+                                <td style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis" title="@ff.Name">@ff.Name</td>
+                                <td style="width:140px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis" class="@(string.IsNullOrEmpty(ff.Realm) ? "soc-off" : "soc-realm")" title="@(string.IsNullOrEmpty(ff.Realm) ? "" : ff.Realm)">@(string.IsNullOrEmpty(ff.Realm) ? "-" : RealmShort(ff.Realm))</td>
+                                @if (cat == "incoming")
+                                {
+                                    <td class="text-end text-nowrap" style="width:170px">
+                                        <button class="btn btn-success btn-sm py-0" @onclick='() => SocialAct("accept", ff.Uid, ff.Rev)'>Accept</button>
+                                        <button class="btn btn-danger btn-sm py-0" @onclick='() => SocialAct("decline", ff.Uid, ff.Rev)'>Deny</button>
+                                        <button class="btn btn-outline-secondary btn-sm py-0" @onclick='() => SocialAct("block", ff.Uid, ff.Rev)'>Block</button>
+                                    </td>
+                                }
+                                else if (cat == "outgoing")
+                                {
+                                    <td class="text-end text-nowrap" style="width:170px">
+                                        <button class="btn btn-outline-secondary btn-sm py-0" @onclick='() => SocialAct("cancel", ff.Uid, ff.Rev)'>Cancel</button>
+                                    </td>
+                                }
+                                else if (cat == "friends" && !string.IsNullOrEmpty(ff.Realm) && ff.Realm != TopRealm)
+                                {
+                                    <td class="text-end text-nowrap" style="width:170px">
+                                        <button class="btn btn-outline-secondary btn-sm py-0" title="Relaunch into this account realm (kills current session)" @onclick="() => JoinFriend(ff.Uid)">Join</button>
+                                    </td>
+                                }
+                                else
+                                {
+                                    <td style="width:170px"></td>
+                                }
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            }
+        }
+    </details>
+
+    <!-- realms: live backend list + join (service calls are API-ready for injected GUI later) -->
+    <details class="panel wollay-collapse py-2">
+        <summary>@(Game.Realms.Length > 0 ? $"Realms ({Game.Realms.Length})" : "Realms")</summary>
+        <div class="pt-2 d-flex align-items-center gap-2 flex-wrap">
+            <button class="btn btn-outline-secondary btn-sm" @onclick="RefreshRealms">Refresh</button>
+            <span class="hint">join relaunches into the realm (kills current session)</span>
+        </div>
+        <table class="table tiny-table soc-table" style="table-layout:fixed;width:100%">
+            <tbody>
+                @foreach (var r in Game.Realms)
+                {
+                    var rr = r;
+                    <tr>
+                        <td style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis" title="@rr.Id">@rr.Name</td>
+                        <td style="width:80px" title="region">@rr.Region</td>
+                        <td style="width:140px" title="backend endpoint">@rr.Host:@rr.Port</td>
+                        <td class="text-end text-nowrap" style="width:90px">
+                            <button class="btn btn-outline-secondary btn-sm py-0" title="Relaunch into this realm (kills current session)" @onclick="() => JoinRealm(rr.Id)">Join</button>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </details>
+
+    <!-- game options: options as columns -->
+    <details class="panel wollay-collapse py-2 game-options">
+        <summary>Game options</summary>
+        <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
+            <label class="hint d-flex align-items-center gap-1" title="Rename omega.mp3 while the game runs (restored on quit)">
+                <input type="checkbox" @bind="antiMenuMusic" @bind:after="SaveOptionsNow" />
+                anti menu music
+            </label>
+        </div>
+        <table class="table tiny-table">
+            <thead>
+                <tr>
+                    <th style="width:56px"></th>
+                    <th>game exe</th><th>shadows</th><th>view range</th>
+                    <th>cpu backend</th><th>windowed</th><th>bloom</th><th>vsync</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="hint">value</td>
+                    <td><input class="form-control form-control-sm" @bind="gameExe" /></td>
+                    <td>
+                        <select class="form-select form-select-sm" @bind="shadows" @bind:after="SaveOptionsNow">
+                            <option>off</option><option>low</option><option>medium</option>
+                            <option>high</option><option>ultra</option>
+                        </select>
+                    </td>
+                    <td>
+                        <select class="form-select form-select-sm" @bind="viewRange" @bind:after="SaveOptionsNow">
+                            <option>low</option><option>medium</option><option>high</option><option>ultra</option>
+                        </select>
+                    </td>
+                    <td>
+                        <select class="form-select form-select-sm" @bind="cpuBackend" @bind:after="SaveOptionsNow">
+                            <option>auto</option><option>baseline</option><option>avx2</option>
+                        </select>
+                    </td>
+                    <td><div class="form-check form-switch mb-0"><input class="form-check-input" type="checkbox" @bind="windowed" @bind:after="SaveOptionsNow" /></div></td>
+                    <td><div class="form-check form-switch mb-0"><input class="form-check-input" type="checkbox" @bind="bloom" @bind:after="SaveOptionsNow" /></div></td>
+                    <td><div class="form-check form-switch mb-0"><input class="form-check-input" type="checkbox" @bind="vsync" @bind:after="SaveOptionsNow" /></div></td>
+                </tr>
+                <tr>
+                    <td class="hint">flag</td>
+                    <td class="hint">path</td><td class="hint">--shadows</td><td class="hint">--view-range</td>
+                    <td class="hint">--cpu-backend</td><td class="hint">--windowed</td>
+                    <td class="hint">--bloom</td><td class="hint">--vsync</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </details>
+
+    <!-- terrain gen: seedpatch (tgen seed) + flatpatch (flat world), armed at
+         Play on custom/custom-hosted legs only; real legs (mitm/vanilla/replay)
+         never get patched. -->
+    <details class="panel wollay-collapse py-2">
+        <summary>Terrain gen <span class="hint">(custom legs - seedpatch / world types)</span></summary>
+        <div class="pt-2 d-flex align-items-center gap-3 flex-wrap">
+            <label class="hint d-flex align-items-center gap-1 mb-0"
+                   title="Terrain-gen seed for the custom legs (decimal, hex 0x1f / ff, or -1). Empty = the server's map seed.">
+                tgen seed
+                <input class="form-control form-control-sm" style="width:110px" placeholder="2027"
+                       @bind="tgenSeed" @bind:after="SaveOptionsNow" disabled="@(useServerSeed || worldType != "normal")" />
+            </label>
+            <label class="hint d-flex align-items-center gap-1 mb-0"
+                   title="Use the SERVER's map seed - overwrites the seed input and forces the normal world type (both disabled)">
+                <input type="checkbox" @bind="useServerSeed" @bind:after="UseServerSeedChanged" />
+                use server seed
+            </label>
+            <label class="hint d-flex align-items-center gap-1 mb-0"
+                     title="World type for the custom legs: normal = stock terrain; flat = a constant plain; plotme = a grid of plots; backrooms = an office maze; poolrooms = flooded tiled halls; gallery = the structure museum; matdebug = a room at your character's entry with Water Bubble labels showing each sample's material ID and name; creature exhibit = numbered creature stands.">
+                world type
+                <select class="form-select form-select-sm" style="width:130px"
+                        @bind="worldType" @bind:after="WorldTypeChanged" disabled="@useServerSeed">
+                    <option value="normal">normal</option>
+                    <option value="flat">flat</option>
+                    <option value="plotme">plotme</option>
+                    <option value="backrooms">backrooms</option>
+                    <option value="poolrooms">poolrooms</option>
+                    <option value="gallery">gallery</option>
+                    <option value="matdebug">matdebug</option>
+                    @if (CanSelectExhibit(launchMode))
+                    {
+                        <option value="creaturetest">creature exhibit</option>
+                    }
+                </select>
+            </label>
+            <label class="hint d-flex align-items-center gap-1 mb-0"
+                   title="Flat world height in meters (-255..66000). The engine's sea is a hardcoded plane at z=500: above 500 = pure land, 500 and below = the plain reads as water. Backrooms (750) and poolrooms (497) are FIXED by design - the input disables.">
+                height
+                <input class="form-control form-control-sm" style="width:80px" type="number" step="1"
+                       @bind="flatWorldHeight" @bind:after="SaveOptionsNow"
+                        disabled="@(worldType is "backrooms" or "poolrooms" or "creaturetest")" />
+            </label>
+            <label class="hint d-flex align-items-center gap-1 mb-0"
+                   title="Plot size in blocks (32..1024, default 64) - the INSIDE GREEN of each plot; rounded up to whole 32-block engine chunks, so every plot's green = whole chunks (default 64 = 2x2 = 4 chunks).">
+                plot
+                <input class="form-control form-control-sm" style="width:70px" type="number" step="1"
+                       @bind="plotMeSize" @bind:after="SaveOptionsNow" disabled="@(worldType != "plotme")" />
+            </label>
+            <label class="hint d-flex align-items-center gap-1 mb-0"
+                   title="Plot border width in blocks (0..15, default 2) - the curb ring wraps AROUND the green (outside it); the street fills the rest of the 1-chunk strip (stretched to the full chunk).">
+                border
+                <input class="form-control form-control-sm" style="width:70px" type="number" step="1"
+                       @bind="plotMeRoad" @bind:after="SaveOptionsNow" disabled="@(worldType != "plotme")" />
+            </label>
+            <span class="hint ms-auto" title="seedpatch.txt / flatpatch.txt / plotmepatch.txt are armed in run-mitm at Play; one-shot per game process - a mid-session edit has no effect.">flags: seedpatch / flatpatch / plotmepatch</span>
+        </div>
+        @if ((worldType is "flat" or "plotme" or "gallery") && flatWorldHeight <= 500)
+        {
+            <div class="hint ps-1 text-warning"
+                 title="The game hardcodes the sea at z=500: every voxel at or below 500 that is not solid reads as water. A plain at or under 500 IS the ocean; raise the height above 500 for land.">
+                height &lt;= 500 = at/under the sea plane (flooded plain) - use &gt; 500 for land only
+            </div>
+        }
+        @if (worldType == "creaturetest" && CanSelectExhibit(launchMode))
+        {
+            <div class="hint ps-1">203 pedestals. Face the number: hostile on the left, original form in the center, friendly on the right. A center marked BASE has no recorded stock spawn. Punch any version to copy its look.</div>
+        }
+        @if (worldType == "plotme")
+        {
+            <div class="hint ps-1"
+                 title="The DLL hooks the terrain surface material decider and the structure/feature presence queries in-memory (custom legs only): a CHUNK-ALIGNED plot grid - each plot's inside green = whole 32-block engine chunks (default 4 chunks = 2x2, edges on chunk boundaries), a white curb ring AROUND the green, the street stretched to fill the one chunk between plots, and nothing generated on top - no houses, trees, rocks, stumps or tufts. Goes on forever in every direction.">
+                plotme world v24: chunk-aligned - inside green = 4 chunks per plot, curb ring around it, street = one full chunk - no structures, no trees/rocks, infinite grid
+            </div>
+        }
+        @if (worldType == "backrooms")
+        {
+            <div class="hint ps-1"
+                 title="The DLL's plotme machinery in backrooms mode (custom legs only): a carpet-yellow plain at 750, mono-yellow wallpaper walls 3 high on an 8-block grid with hashed doorways (every wall has one, a quarter are solid), a drop ceiling at 754 with a bright fluorescent panel in every room. No structures, no trees, no rocks - just the maze. Goes on forever.">
+                backrooms: level 0 - damp carpet, mono-yellow 8-grid maze walls with doorways, drop ceiling + fluorescent panels
+            </div>
+        }
+        @if (worldType == "poolrooms")
+        {
+            <div class="hint ps-1"
+                 title="The DLL's plotme machinery in poolrooms mode (custom legs only): the plain sits at 497 and the white-tile deck tops out at 500 - flush with the engine's hardcoded sea plane - so every non-deck cell is REAL swimmable animated water (~65-70% of the world is pools). Light-blue tile pool floors, 1x1 columns on a 16-grid. No structures, no trees, no rocks. Goes on forever.">
+                poolrooms: white-tile deck flush with the sea plane - every open cell is real swimmable water (flooded by design)
+            </div>
+        }
+        @if (worldType == "gallery")
+        {
+            <div class="hint ps-1"
+                  title="The DLL's plotme machinery in gallery mode (custom legs only): a stock flat plain carved into 104-block museum cells (96 interior + 8 painted road, aligned to the engine's own 16-block structure lattice), with an engine-native structure ENFORCED at every plot center via the resolver's GRASS family: mat-5 lawn pads on the 16x16 anchor windows (the family's hard surface requirement), the structq2 type-influence floats forced hot at the exact plot centers (per-cell hashed type = the engine's own structure builders), and BOTH spawn dices patched in-memory (the grass family's 1/8 + the water family's 1/64), so every plot center builds one engine-native structure. The road grid paints like plotme. Fullbright (ambient 3.0) is live, shadows forced off. Goes on forever.">
+                gallery world v23: painted plot grid, one engine-native structure enforced per plot center, fullbright
+            </div>
+        }
+    </details>
+
+    @if (!WollayClient.Protocol.HostedBuild)
+    {
+    <details class="panel wollay-collapse py-2 mt-3 mb-0">
+        <summary>Update client <span class="hint">(current version @GameVersion, build @GameStamp)</span></summary>
+        <div class="pt-2 d-flex align-items-center gap-2">
+            <button class="btn btn-outline-secondary btn-sm" @onclick="Update" disabled="@busy">Check &amp; update</button>
+            <button class="btn btn-outline-secondary btn-sm" @onclick="ArchiveDownload" disabled="@busy"
+                    title="Download the published beta release into game-lib\archive\<build> WITHOUT installing it. installed.json and the active build stay untouched, so Play keeps using the current version; files are verified exactly like a normal update. Use it to keep a copy of an update you do not want to run.">
+                Archive (download only)
+            </button>
+            <span class="hint">channels -&gt; check -&gt; chunks (compressed sha) -&gt; verified, staged per release; archive writes game-lib\archive\&lt;build&gt; and installs nothing</span>
+        </div>
+    </details>
+    }
+
+    @* P2P chat: collapsible, always mounted (connections + history survive collapse).
+       Realm pane = public channel (active realm). Friends pane = auto-DM threads.
+       Username = Wollay sign-in name (fed via data-attrs, polled by js). *@
+    <details class="panel wollay-collapse py-2">
+        <summary>Chat <span class="hint" title="Channel follows the active realm"># @(WollayClient.Protocol.HostedBuild ? "TEST" : TopRealm)</span></summary>
+        <div class="pt-2">
+    @* Native WS chat (cwol-ws.js) hosted by the CWOO overlay server on :5290. The old
+       chitchatter block is kept mounted but hidden so nothing else breaks.
+       ?realm= feeds cwol-ws.js when #ov-realm is absent (the /chat page has none):
+       hosted builds chat in the TEST room, dev legs follow the realm picker. *@
+    <iframe id="cwo-ws-chat" src="http://127.0.0.1:5290/chat?realm=@(WollayClient.Protocol.HostedBuild ? "test" : TopRealm)" title="chat"
+            style="width:100%;height:300px;border:0;border-radius:8px;background:rgba(6,13,24,.6)"></iframe>
+    <div id="cwo-chat-root" style="display:none">
+        <span id="cwo-active-realm" data-realm="@TopRealm" class="d-none" />
+        <span id="cwo-wollay-user" data-name="@Game.ChatName" class="d-none" />
+        <span id="cwo-wollay-uid" data-uid="@Game.ChatUid" class="d-none" />
+        <span id="cwo-friends" data-json="@Game.ChatFriendsJson()" class="d-none" />
+        <div class="cwo-chat-head">
+            <span class="cwo-channel" id="cwo-channel-name"># …</span>
+            <span class="cwo-status" id="cwo-chat-status">starting…</span>
+            <span class="ms-auto d-flex align-items-center gap-2">
+                <span class="cwo-status" id="cwo-nick-display" title="Your chat name = Wollay username">…</span>
+                <img id="cwo-avatar-preview" style="width:28px;height:28px;border-radius:50%;cursor:pointer"
+                     src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Ccircle cx='14' cy='14' r='14' fill='%235865f2'/%3E%3C/svg%3E" />
+            </span>
+        </div>
+        <div class="cwo-subtabs">
+            <button id="cwo-sub-realm" type="button" class="btn btn-sm btn-primary">Realm</button>
+            <button id="cwo-sub-friends" type="button" class="btn btn-sm btn-outline-secondary">Friends <span id="cwo-dm-unread" class="badge bg-danger d-none">0</span></button>
+        </div>
+        <div id="cwo-pane-realm">
+        <div class="cwo-main">
+            <div id="cwo-chat-box">
+                <div class="cwo-sys">Welcome — channel follows the active realm. Friends connect automatically.</div>
+            </div>
+            <div id="cwo-peer-side">
+                <div class="text-uppercase small text-white" id="cwo-peer-count">Online — 0</div>
+                <div id="cwo-peer-list"></div>
+            </div>
+        </div>
+        <div id="cwo-reply-preview" class="d-none"></div>
+        <div class="cwo-foot">
+            <input class="cwo-in flex-fill" id="cwo-msg-input" placeholder="Message" autocomplete="off" />
+            <button class="cwo-iconbtn" id="cwo-emoji-btn" type="button" title="Emoji">🙂</button>
+            <button class="cwo-iconbtn" id="cwo-send-btn" type="button" title="Send">➤</button>
+            <div id="cwo-emoji-row" class="d-none"><span>😊</span><span>👍</span><span>❤️</span><span>😂</span><span>🔥</span><span>🎮</span><span>👋</span><span>💀</span></div>
+            <div id="cwo-profile-panel" class="d-none">
+                <label class="text-muted small">Display Name (Wollay name wins)</label>
+                <input id="cwo-nick-input" class="cwo-in w-100 mb-2" />
+                <label class="text-muted small">Avatar</label>
+                <input type="file" id="cwo-avatar-upload" accept="image/*" class="w-100" />
+                <button id="cwo-profile-save" type="button" class="btn btn-primary btn-sm w-100 mt-2">Save</button>
+            </div>
+        </div>
+        <div id="cwo-pane-friends" style="display:none">
+            <div class="cwo-dm-wrap">
+                <div id="cwo-dm-list"></div>
+                <div id="cwo-dm-thread" class="d-none">
+                    <div class="cwo-dm-threadhead">
+                        <button id="cwo-dm-back" type="button" class="btn btn-sm btn-secondary">‹ Back</button>
+                        <span id="cwo-dm-name" class="cwo-channel"></span>
+                    </div>
+                    <div id="cwo-dm-box"></div>
+                    <div class="cwo-dm-inputrow">
+                        <input class="cwo-in flex-fill" id="cwo-dm-input" placeholder="DM" autocomplete="off" />
+                        <button class="cwo-iconbtn" id="cwo-dm-send" type="button" title="Send">➤</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+        </div>
+    </details>
+
+    <div class="d-flex align-items-center gap-2 flex-wrap ctrl-row">
+        <button class="btn btn-sm px-5" style="background-color:#198754;border-color:#198754;color:#fff" @onclick="Launch" disabled="@busy">
+            @(busy ? "Launching..." : GameRunning ? "Playing" : "Play")
+        </button>
+        <button class="btn btn-sm" style="background-color:#dc3545;border-color:#dc3545;color:#fff" @onclick="KillGame"
+                title="Terminate every running cubeworld.exe (stale instances from an earlier session fight the new one over the same UDP session)">
+            Kill game
+        </button>
+        @if (!WollayClient.Protocol.HostedBuild)
+        {
+            @* record & play are CWO+ MITM tools: the shipped demo (HostedBuild)
+               never shows them - they serve nothing there. *@
+            if (!Game.IsRecording)
+            {
+                <button class="btn btn-sm px-3" style="background-color:#6f42c1;border-color:#6f42c1;color:#fff" @onclick="StartRecord"
+                        title="Record live UDP (via relay) as a replayable tape">
+                    Record
+                </button>
+                <button class="btn btn-sm px-3" style="background-color:#6f42c1;border-color:#6f42c1;color:#fff" @onclick="StartAndRecord"
+                        title="Kill game, start recording, launch MITM">
+                    Play+Rec
+                </button>
+            }
+            else
+            {
+                <button class="btn btn-sm px-3" style="background-color:#6f42c1;border-color:#6f42c1;color:#fff" @onclick="StopRecord"
+                        title="Stop recording">
+                    Stop (@RecordTicks)
+                </button>
+            }
+        }
+        <span class="hint ms-1">walk / swim / fly:</span>
+        @for (int n = 1; n <= 5; n++)
+        {
+            var nn = n;
+            <button class="btn btn-sm @(walkSpeed == nn ? "btn-primary" : "btn-outline-secondary") px-2"
+                    @onclick="() => SetWalkSpeedFromPanel(nn)"
+                    disabled="@(!GameService.PlusAllowedMode(launchMode))"
+                    title="Walking, swimming and flight speed x@(nn) (Numpad1-5 in-game; 1x is normal)">
+                @(nn)x
+            </button>
+        }
+        <span class="hint ms-1">keys:</span>
+        <button class="btn btn-outline-secondary btn-sm" @onclick="() => SendGameKey(0x45, 1)"
+                title="Post E to the game window (respawn after death)">
+            E
+        </button>
+        <button class="btn btn-outline-secondary btn-sm" @onclick="() => SendGameKey(0x45, 3)"
+                title="Post E three times - survives a transition swallowing the first">
+            E-3
+        </button>
+        <button class="btn btn-outline-secondary btn-sm" @onclick="() => SendGameKey(0x1B, 1)"
+                title="Post Escape (menus)">
+            Esc
+        </button>
+        <button class="btn btn-outline-secondary btn-sm" @onclick="() => SendGameKey(0x0D, 1)"
+                title="Post Enter (confirm)">
+            Enter
+        </button>
+    </div>
+    <details class="mt-1">
+        <summary class="hint" style="cursor:pointer">Game debug</summary>
+        <div class="d-flex align-items-center gap-2 flex-wrap ctrl-row mt-1">
+            @{
+                var pos = Game.PlayerPos();
+            }
+            <span class="hint" title="Live player position from last-character.cfg (X Y Z integers, no decimals)">
+                pos @(pos.Live ? $"{pos.X} {pos.Y} {pos.Z}" : "n/a")
+            </span>
+        </div>
+        <div class="d-flex align-items-center gap-1 flex-wrap ctrl-row mt-1">
+            <span class="hint">teleport:</span>
+            <input class="form-control form-control-sm" style="width:130px" placeholder="X" value="@tpX"
+                   @onchange="OnTpXChanged" title="X (cfg file order, double)" />
+            <input class="form-control form-control-sm" style="width:130px" placeholder="Y" value="@tpY"
+                   @onchange="OnTpYChanged" title="Y (cfg file order, double)" />
+            <input class="form-control form-control-sm" style="width:110px" placeholder="Z" value="@tpZ"
+                   @onchange="OnTpZChanged" title="Z (cfg file order, double)" />
+            <label class="hint d-flex align-items-center gap-1" title="Hold the spot via the enforcer loop">
+                <input type="checkbox" checked="@tpFreeze" @onchange="OnTpFreezeChanged" />
+                hold
+            </label>
+            <button class="btn btn-outline-secondary btn-sm" @onclick="SetTp" disabled="@(!GameService.PlusAllowedMode(launchMode))"
+                    title="Scan (per-launch) then write XYZ to every match">
+                Set
+            </button>
+            <button class="btn btn-outline-secondary btn-sm" @onclick="ClearTp"
+                    title="Release the enforcer">
+                Clear
+            </button>
+            <button class="btn btn-outline-secondary btn-sm" @onclick="FillTp"
+                    title="Fill current cfg position">
+                Fill
+            </button>
+            <span class="hint">@tpStatus</span>
+        </div>
+        <div class="d-flex align-items-center gap-1 flex-wrap ctrl-row mt-1">
+            <span class="hint" title="Local character account: the custom-world server (run-emu) keeps a random local id and your created characters. Set the name BEFORE you create in-game - the server reads it when your character is committed.">character:</span>
+            <input class="form-control form-control-sm" style="width:130px" placeholder="new name"
+                   value="@newCharName" @onchange="OnNewCharNameChanged"
+                   title="Name for the character you create next (max 15 chars)" />
+            <button class="btn btn-outline-secondary btn-sm" @onclick="SetCharName"
+                    title="Write the name the local custom-world server commits your created character under">
+                Set
+            </button>
+            <button class="btn btn-outline-secondary btn-sm" @onclick="RefreshChars"
+                    title="Read the local account id and its characters back">
+                Refresh
+            </button>
+            <span class="hint">@charStatus</span>
+        </div>
+        @if (charRows.Count > 0)
+        {
+            <div class="hint mt-1">@string.Join("  ·  ", charRows)</div>
+        }
+    </details>
+    <details class="panel wollay-collapse py-2 mt-1">
+        <summary>CWOO</summary>
+        <div class="pt-2 d-flex align-items-center gap-2 flex-wrap">
+            <button class="btn btn-outline-secondary btn-sm" @onclick="OverlayShow"
+                    title="Show the CWOO (CubeWorld Omega Overlay) interface over the game">
+                Overlay
+            </button>
+            <span class="hint">@overlayStatus</span>
+        </div>
+    </details>
+    @if (launchMode == "mitm")
+    {
+        <div class="d-flex align-items-center gap-1 flex-wrap ctrl-row mt-1" title="MITM time controls (relay only)">
+            <span class="hint">time:</span>
+            <span class="hint">live</span>
+            <input type="number" class="form-control form-control-sm" style="width:60px" min="0.1" max="1" step="0.1"
+                   @bind="liveSpeed" @bind:after="OnLiveSpeedChanged"
+                   title="General live speed (slow-mo only, 0.1-1x: server dictates full speed, lag grows)" />
+            <span class="hint">loop</span>
+            <input type="number" class="form-control form-control-sm" style="width:60px" min="0.1" max="8" step="0.25"
+                   @bind="loopSpeed" @bind:after="OnSpeedChanged"
+                   title="Injected-loop playback speed (0.1-8x)" />
+            <span class="hint">x</span>
+            <button class="btn btn-outline-secondary btn-sm" @onclick="RestartMitm"
+                    title="Restart the MITM UDP relays (game drops ~2s, rejoins on its own)">
+                Relays
+            </button>
+            <button class="btn btn-sm @(tempRecActive ? "btn-danger" : "btn-outline-secondary")" @onclick="TempRec"
+                    title="Record live packets into the temp loop (stays on until TempRec/Inject stops it). Hotkey: Ä in-game">
+                @(tempRecActive ? "StopRec" : "TempRec")
+            </button>
+            <button class="btn btn-outline-secondary btn-sm" @onclick="ToggleInject" disabled="@(!CanInject)"
+                    title="Loop the temp recording into the game at loop speed (live server packets held). Hotkey: Ü in-game">
+                @(Game.IsInjecting(MitmPort) ? "Stop loop" : "Inject")
+            </button>
+        </div>
+    }
+    <div class="hint mt-1">@LaunchHint</div>
+    <div class="hint">@LoopLine</div>
+</div>
+
+<!-- log: fixed bottom section, four tabs (general / WSP1 pipe / API mitm / game MITM) -->
+<div class="bottom-log">
+    <div class="log-head">
+        @foreach (var tabName in LogTabs())
+        {
+            var n = tabName;
+            <button class="@TabClass(n)"
+                    @onclick="() => logTab = n">@n</button>
+        }
+        <button class="btn btn-outline-secondary btn-sm ms-auto" @onclick="ClearLog"
+                title="Clear the log pane (the log file keeps its history)">
+            Clear log
+        </button>
+    </div>
+    @if (logTab == "MITM" || logTab == "MITM(O)")
+    {
+        <div class="d-flex align-items-center gap-2 mitm-status">
+            @{
+                var ups = mitmRelays.Where(r => r.Up && r.Started > 0).ToArray();
+            }
+            @if (ups.Length > 0)
+            {
+                <span class="chip" title="relay group uptime (oldest leg)">up @AgeStr(ups.Min(r => r.Started))</span>
+            }
+            @foreach (var r in mitmRelays)
+            {
+                <span class="chip" title="MITM relay :@r.Port @(r.Up ? "up " + r.Uptime : "DOWN")">:@(r.Port) @(r.Up ? (r.Active ? "live" : "up") : "DOWN")</span>
+            }
+            @if (logTab == "MITM(O)")
+            {
+                <button class="btn btn-outline-secondary btn-sm" @onclick="RestartOffl"
+                        title="Restart the official-routed relay legs :1237/:1238 (official game drops ~2s, rejoins on its own)">
+                    Restart MITM(O)
+                </button>
+                <button class="btn btn-outline-secondary btn-sm" @onclick="StopOffl"
+                        title="Stop the official legs :1237/:1238 (official game drops; stays stopped until Start, watcher included)">
+                    Stop
+                </button>
+                <button class="btn btn-outline-secondary btn-sm" @onclick="StartOffl"
+                        title="Start the official legs :1237/:1238">
+                    Start
+                </button>
+            }
+            else
+            {
+                <button class="btn btn-outline-secondary btn-sm" @onclick="RestartMitm"
+                        title="Restart the MITM UDP relays (game drops ~2s, rejoins on its own)">
+                    Restart MITM
+                </button>
+                <button class="btn btn-outline-secondary btn-sm" @onclick="StopMitm"
+                        title="Stop the MITM legs :1235/:1236 (game drops; stays stopped until Start or Play)">
+                    Stop
+                </button>
+                <button class="btn btn-outline-secondary btn-sm" @onclick="StartMitm"
+                        title="Start the MITM legs :1235/:1236">
+                    Start
+                </button>
+            }
+            <label class="hint d-flex align-items-center gap-1" title="Show raw relay rows instead of decoded descriptions">
+                <input type="checkbox" checked="@(logTab == "MITM(O)" ? offlRaw : mitmRaw)" @onchange="OnRawToggle" /> raw
+            </label>
+            <label class="hint d-flex align-items-center gap-1" title="Hide heartbeat (0x0165) rows">
+                <input type="checkbox" checked="@(logTab == "MITM(O)" ? offlHideHb : mitmHideHb)" @onchange="OnHideHb" /> hide heartbeat
+            </label>
+            <label class="hint d-flex align-items-center gap-1" title="Hide per-tick 03 packet rows">
+                <input type="checkbox" checked="@(logTab == "MITM(O)" ? offlHideTick : mitmHideTick)" @onchange="OnHideTick" /> hide tick
+            </label>
+            <label class="hint d-flex align-items-center gap-1" title="Hide 1-byte keepalive rows">
+                <input type="checkbox" checked="@(logTab == "MITM(O)" ? offlHideKa : mitmHideKa)" @onchange="OnHideKa" /> hide keepalive
+            </label>
+            <label class="hint d-flex align-items-center gap-1" title="Hide empty tick rows (bare advances with no records)">
+                <input type="checkbox" checked="@(logTab == "MITM(O)" ? offlHideEmpty : mitmHideEmpty)" @onchange="OnHideEmpty" /> hide empty
+            </label>
+        </div>
+    }
+    @if (logTab == "API(O)")
+    {
+        <div class="d-flex align-items-center gap-2 mitm-status">
+            <label class="hint d-flex align-items-center gap-1" title="Show full uncut request blocks instead of friendly one-liners">
+                <input type="checkbox" checked="@offlApiRaw" @onchange="OnOfflApiRawToggle" /> raw
+            </label>
+        </div>
+    }
+    <pre class="wollay-log">@LogPaneText()</pre>
+</div>
+
+@code {
+    string currentId = "real";
+    string server = "127.0.0.2:1235";
+      string realm = "omega-eu-nightbane";
+      string vanillaServer = "164.132.168.206:1235"; // 2026-10-27: old EU 34.175.248.218 dead since the 0.1.13 rollout - the backend moved EU to omega-eu-nightbane (164.132.168.206)
+      string vanillaRealm = "omega-eu-nightbane";
+      string mitmServer = "127.0.0.1:1235";
+      string mitmRealm = "omega-eu-nightbane";
+    string emuServer = "127.0.0.3:1235";
+    string emuRealm = "omega-remote-custom";
+    /// <summary>CUSTOM-HOSTED leg: the remote custom server (wollay.win on the box).
+    /// The game's in-memory "wollay.com" api host is patched to wollay.win and
+    /// its hosts entry pins wollay.win to the box, so api + world both land there.</summary>
+    string emuHostedServer = "wollay.win:1235";
+    string launchMode = "mitm";
+    bool modeOpen = false;
+    /// <summary>Production realm picker (topbar): drives both MITM and vanilla legs.</summary>
+    string TopRealm
+    {
+        get => launchMode == "vanilla" ? vanillaRealm : mitmRealm;
+        set
+        {
+            mitmRealm = value; vanillaRealm = value;
+            mitmServer = value == "omega-us-bluewater" ? "127.0.0.1:1236" : "127.0.0.1:1235";
+            // 2026-10-27: the EU realm moved to omega-eu-nightbane (164.132.168.206) - the old EU IP is dead
+            vanillaServer = value == "omega-us-bluewater" ? "34.75.151.184:1235" : "164.132.168.206:1235";
+            SaveOptionsNow();
+            Game.LogLine($"realm: {value}");
+        }
+    }
+    string ModeLabel(string m) => m switch
+    {
+        "vanilla" => "VANILLA", "replay" => "REPLAY", "emu" => "CUSTOM",
+        "emuHosted" => "CUSTOM-HOSTED", _ => "MITM",
+    };
+    /// <summary>Relay group age from a started epoch (single group timer).</summary>
+    static string AgeStr(long epoch)
+    {
+        if (epoch <= 0) return "-";
+        var s = Math.Max(0, DateTimeOffset.UtcNow.ToUnixTimeSeconds() - epoch);
+        return s >= 3600 ? $"{s / 3600}h {(s % 3600) / 60}m" : s >= 60 ? $"{s / 60}m {s % 60}s" : $"{s}s";
+    }
+      static string RealmLabel(string r) => r switch
+      {
+          "omega-eu-nightbane" => "EU — Nightbane",
+          "omega-local-test" => "EU — Greenlands (legacy)",
+          "omega-us-bluewater" => "US — Bluewater",
+          "omega-remote-custom" => "CWO Custom Server",
+          _ => r,
+      };
+    /// <summary>Short presence form for the friends list: EU / US / TEST / -.
+    /// The custom-hosted realm is the demo TEST realm - friends playing there
+    /// show TEST, not the long internal realm id.</summary>
+      static string RealmShort(string r) => r switch
+      {
+          "omega-eu-nightbane" => "EU",
+          "omega-local-test" => "EU",
+          "omega-us-bluewater" => "US",
+          "omega-remote-custom" => "TEST",
+          _ => r,
+      };
+    string shadows = "low";
+    string viewRange = "low";
+    string cpuBackend = "auto";
+    bool windowed = true, bloom = true, vsync = true, maximized = false, antiMenuMusic = false;
+    string worldType = "normal";
+    double flatWorldHeight = 300.0;
+    int plotMeSize = 64, plotMeRoad = 7;
+    string tgenSeed = "";
+    bool useServerSeed = false;
+    string resolution = "Game default";
+    int memoryLimitMb = 1024;
+    string gameExe = GameUpdater.ResolveGameExe() ?? "";
+    string _savedSig = "";
+    DateTime _optSeen = DateTime.MinValue;
+    bool busy, loginBusy, updating;
+    static bool BootSocialRan;
+    string status = "idle";
+    string logText = "";
+    string wspText = "";
+    string apiText = "";
+    string mitmText = "";
+    string offlText = "";
+    string offlApiText = "";
+    string gameText = "";
+    string forgeText = "";
+    string updateText = "";
+    string platText = "";
+    string joinText = "";
+    string evText = "";
+    string authText = "";
+    string logTab = "Log";
+    string GameStamp = "no build";
+    string GameBuildFull = "";
+    string GameVersion = "unknown";
+    string GameVersionShort = "?";
+    System.Timers.Timer? timer;
+
+    static string BetaDir => WollayClient.CwoPaths.BetaDir;
+      string LauncherServer = "164.132.168.206:1235"; // 2026-10-27: old EU 34.175.248.218 dead - the EU realm is omega-eu-nightbane (164.132.168.206)
+      string LauncherRealm = "omega-eu-nightbane";
+    string IdentityLabel =>
+        WollayClient.Protocol.HostedBuild
+            ? "test (wollay.win)"
+            : Accounts.Current.Label.Split(" (")[0] + (Accounts.Current.Emulated ? " (emulated)" : "");
+    bool GameRunning => !WollayClient.Blazor.Cwoe.HttpQa && System.Diagnostics.Process.GetProcessesByName("cubeworld")
+        .Any(p => { try { return p.HandleCount > 0; } catch { return false; } });
+    string ShortUid => Login.Uid.Length > 6 ? Login.Uid[..6] + "..." : Login.Uid;
+    static string VanillaServerFor(string realm) =>
+        // 2026-10-27: the EU realm moved to omega-eu-nightbane (164.132.168.206) - the old EU IP is dead
+        realm == "omega-us-bluewater" ? "34.75.151.184:1235" : "164.132.168.206:1235";
+    static string MitmServerFor(string realm) =>
+        realm == "omega-us-bluewater" ? "127.0.0.1:1236" : "127.0.0.1:1235";
+    string LogPaneText() => LogPaneTextFor(logTab);
+    string LogPaneTextFor(string t) => t switch
+    {
+        "WSP1" => wspText,
+        "API" => apiText,
+        "API(O)" => offlApiText,
+        "MITM" => mitmText,
+        "MITM(O)" => offlText,
+        "GAME" => gameText,
+        "FORGE" => forgeText,
+        "MODS" => ModsPaneText(),
+        "UPDATE" => updateText,
+        "PLAT" => platText,
+        "JOIN" => joinText,
+        "EV" => evText,
+        "AUTH" => authText,
+        _ => logText,
+    };
+
+    /// <summary>Loaded-mods pane (bottom MODS tab): what CWOML last put in the game.</summary>
+    string ModsPaneText()
+    {
+        try
+        {
+            var mi = GameService.ModLoaderInfo();
+            var sb = new System.Text.StringBuilder();
+            sb.AppendLine(mi.Status);
+            if (!string.IsNullOrEmpty(mi.DataDir)) sb.AppendLine(mi.DataDir);
+            foreach (var m in mi.Mods)
+                sb.AppendLine($"[{m.On}] {m.Name} {m.Version} ({m.Id})");
+            var rep = Game.ModReport;
+            if (!string.IsNullOrEmpty(rep)) { sb.AppendLine("--- last apply ---"); sb.AppendLine(rep); }
+            return sb.ToString();
+        }
+        catch { return "?"; }
+    }
+
+    /// <summary>Visible log tabs. UPDATE only exists while an update is running.
+    /// HOSTED build (the CWOE demo): FORGE, MODS and MITM tabs are CWO+ dev
+    /// tools - the demo has no forge proxy, no mod loader and no UDP MITM
+    /// relays (custom-hosted goes direct to wollay.win), so they never show.</summary>
+    string[] LogTabs()
+    {
+        var tabs = new System.Collections.Generic.List<string>(
+            new[] { "Log", "WSP1", "API", "MITM", "GAME", "FORGE", "MODS", "PLAT", "JOIN", "EV", "AUTH" });
+        if (WollayClient.Protocol.HostedBuild)
+            tabs.RemoveAll(t => t is "FORGE" or "MODS" or "MITM");
+        // Official-side tabs, only while routing is on (nothing to show otherwise).
+        if (routeOfficial)
+        {
+            var ai = tabs.IndexOf("API");
+            if (ai >= 0) tabs.Insert(ai + 1, "API(O)");
+            var mi = tabs.IndexOf("MITM");
+            if (mi >= 0) tabs.Insert(mi + 1, "MITM(O)");
+        }
+        if (updating) tabs.Add("UPDATE");
+        return tabs.ToArray();
+    }
+
+    /// <summary>Log tab colors: MITM green = relay up, yellow = game inside (live
+    /// traffic); pipe tabs green once that pipe has served traffic.</summary>
+    GameService.RelayInfo[] mitmRelays = Array.Empty<GameService.RelayInfo>();
+    bool routeOfficial = false;
+    bool mitmRaw = false, offlRaw = false, offlApiRaw = false;
+    bool mitmHideHb = true, mitmHideTick = false, mitmHideKa = true, mitmHideEmpty = true, offlHideHb = true, offlHideTick = false, offlHideKa = true, offlHideEmpty = true;
+    /// <summary>Raw toggle: the checkbox edits the visible MITM pane.</summary>
+    void OnRawToggle(Microsoft.AspNetCore.Components.ChangeEventArgs e)
+    {
+        var on = e.Value is bool b && b;
+        if (logTab == "MITM(O)") offlRaw = on; else mitmRaw = on;
+        StateHasChanged();
+    }
+    /// <summary>Raw toggle for the API(O) pane (friendly vs full blocks).</summary>
+    void OnOfflApiRawToggle(Microsoft.AspNetCore.Components.ChangeEventArgs e)
+    {
+        offlApiRaw = e.Value is bool b && b;
+        StateHasChanged();
+    }
+    void OnHideHb(Microsoft.AspNetCore.Components.ChangeEventArgs e)
+    {
+        var on = e.Value is bool b && b;
+        if (logTab == "MITM(O)") offlHideHb = on; else mitmHideHb = on;
+        StateHasChanged();
+    }
+    void OnHideTick(Microsoft.AspNetCore.Components.ChangeEventArgs e)
+    {
+        var on = e.Value is bool b && b;
+        if (logTab == "MITM(O)") offlHideTick = on; else mitmHideTick = on;
+        StateHasChanged();
+    }
+    void OnHideKa(Microsoft.AspNetCore.Components.ChangeEventArgs e)
+    {
+        var on = e.Value is bool b && b;
+        if (logTab == "MITM(O)") offlHideKa = on; else mitmHideKa = on;
+        StateHasChanged();
+    }
+    void OnHideEmpty(Microsoft.AspNetCore.Components.ChangeEventArgs e)
+    {
+        var on = e.Value is bool b && b;
+        if (logTab == "MITM(O)") offlHideEmpty = on; else mitmHideEmpty = on;
+        StateHasChanged();
+    }
+    /// <summary>Hide heartbeat (0x0165), per-tick 03, keepalive and empty-tick rows.</summary>
+    static bool MitmHidden(string line, bool hideHb, bool hideTick, bool hideKa, bool hideEmpty) =>
+        (hideHb && (line.Contains("HeartBeat(") || line.Contains("\"0165\""))) ||
+        (hideTick && (line.Contains("tick=") || line.Contains("\"tick\""))) ||
+        (hideKa && (line.Contains("KEEPALIVE") || line.Contains("\"ka\""))) ||
+        (hideEmpty && IsEmptyTick(line));
+    /// <summary>Empty tick: a bare tick advance carrying no records or params
+    /// (the s2c 40B nrec=0 flood), or a bare 40B with nothing shown.
+    /// HeartBeat/PING/PONG/KEEPALIVE/EF rows keep their own toggles.</summary>
+    static bool IsEmptyTick(string line)
+    {
+        if (line.Contains("HeartBeat(") || line.Contains("PING") || line.Contains("PONG") ||
+            line.Contains("KEEPALIVE") || line.Contains(" ef") || line.Contains("\"ef\"") ||
+            line.Contains("\"ka\"") || line.Contains("\"0165\""))
+            return false;
+        if (System.Text.RegularExpressions.Regex.IsMatch(line, @"\] tick=\d+$"))
+            return true;
+        // o32 is always rendered, so an "empty" tick looks like `tick=N o32=M`.
+        if (System.Text.RegularExpressions.Regex.IsMatch(line, @"tick=\d+ o32=\d+$"))
+            return true;
+        // Raw rows carry the count outright.
+        if (line.Contains("\"nrec\": 0"))
+            return true;
+        if (System.Text.RegularExpressions.Regex.IsMatch(line, @"\s40B(\s|$)") && !line.Contains("="))
+            return true;
+        return false;
+    }
+    GameService.ModInfo modInfo = new(false, "", "", false, "…", Array.Empty<GameService.ModRow>());
+    bool wspLive, platLive, joinLive, evLive, authLive;
+    string TabClass(string n, string? activeTab = null)
+    {
+        if ((activeTab ?? logTab) == n) return "btn btn-sm btn-primary";
+        if (n == "MITM")
+        {
+            var anyActive = false;
+            var anyUp = false;
+            foreach (var r in mitmRelays) { anyUp |= r.Up; anyActive |= r.Active; }
+            return "btn btn-sm " + (anyActive ? "btn-warning" : anyUp ? "btn-success" : "btn-outline-secondary");
+        }
+        if (n == "MITM(O)") return "btn btn-sm " + (Game.OfflLog.Count > 0 ? "btn-success" : "btn-outline-secondary");
+        if (n == "API(O)") return "btn btn-sm " + (Game.OfflApiLog.Count > 0 ? "btn-success" : "btn-outline-secondary");
+        // In-memory traffic OR recent file activity (survives restarts / stale circuits).
+        if (n == "WSP1") return "btn btn-sm " + ((Game.WspLog.Count > 0 || wspLive) ? "btn-success" : "btn-outline-secondary");
+        if (n == "GAME") return "btn btn-sm " + (Game.GameLog.Count > 0 ? "btn-success" : "btn-outline-secondary");
+        if (n == "FORGE") return "btn btn-sm " + (Game.ForgeLog.Count > 0 ? "btn-success" : "btn-outline-secondary");
+        if (n == "MODS") return "btn btn-sm " + (GameService.ModLoaderInfo().Applied ? "btn-success" : "btn-outline-secondary");
+        var role = n switch { "PLAT" => "platform", "JOIN" => "join", "EV" => "events", "AUTH" => "auth", _ => "" };
+        if (role != "")
+        {
+            var live = role switch { "platform" => platLive, "join" => joinLive, "events" => evLive, _ => authLive };
+            return "btn btn-sm " + ((Game.PipeLog(role).Count > 0 || live) ? "btn-success" : "btn-outline-secondary");
+        }
+        return "btn btn-sm btn-outline-secondary";
+    }
+
+    /// <summary>File-backed pipe liveness: recent [role] tags in blazor-wsp.log.
+    /// Restart-proof (in-memory lists die with the process, the file doesn't).</summary>
+    void RefreshPipeFileFlags()
+    {
+        wspLive = platLive = joinLive = evLive = authLive = false;
+        try
+        {
+            var p = System.IO.Path.Combine(AppContext.BaseDirectory, "blazor-wsp.log");
+            var fi = new System.IO.FileInfo(p);
+            if (!fi.Exists || (DateTime.UtcNow - fi.LastWriteTimeUtc).TotalMinutes > 5) return;
+            using var fs = new System.IO.FileStream(p, System.IO.FileMode.Open, System.IO.FileAccess.Read,
+                System.IO.FileShare.ReadWrite | System.IO.FileShare.Delete);
+            if (fs.Length > 65536) fs.Seek(-65536, System.IO.SeekOrigin.End);
+            using var sr = new System.IO.StreamReader(fs);
+            string? l;
+            while ((l = sr.ReadLine()) is not null)
+            {
+                if (l.Length < 8) continue;
+                wspLive = true;
+                if (l.Contains("[platform]")) platLive = true;
+                else if (l.Contains("[join]")) joinLive = true;
+                else if (l.Contains("[events]")) evLive = true;
+                else if (l.Contains("[auth]")) authLive = true;
+            }
+        }
+        catch { }
+    }
+    string LaunchHint => WollayClient.Blazor.Cwoe.Demo
+        ? "Native Play needs a supported stock-client issuer. The hosted operator can enable the separate CWOE managed guest realm."
+        : WollayClient.Protocol.HostedBuild
+        ? "play the demo world on our wollay.win server - no account, no sign-in, just press Play"
+        : launchMode == "vanilla"        ? "direct production: game + api straight to wollay.com, our pipe for sign-in"
+        : launchMode == "mitm"
+        ? "intercepted production: udp relay + forge proxy, everything recorded"
+        : launchMode == "replay"
+        ? "tape replay: recorded world re-served tick by tick, zero prod contact"
+        : launchMode == "emuHosted"
+        ? "hosted custom world on wollay.win: the game's api is patched to our box, world server remote"
+        : "live synthetic world: real server loop on 127.0.0.3, not a replay";
+
+    protected override void OnInitialized()
+    {
+        // Boot selected account wins: align the service with the persisted
+        // switcher choice BEFORE any restore/sign-in. Otherwise the dropdown
+        // (Kaugumme) and the chip/session (gold default) disagree.
+        LoadOptions();
+        // HOSTED build (the CWOE emulator client from wollay.win): locked to CUSTOM-HOSTED and the
+        // prefilled "test" identity - no mode picker, no real account restore.
+        if (WollayClient.Protocol.HostedBuild)
+        {
+            launchMode = "emuHosted";
+            modeOpen = false;
+            // The hosted build always plays the remote custom realm - never the
+            // last-persisted (possibly real) one.
+            emuRealm = "omega-remote-custom";
+            // Align the legacy production-realm fields with the test realm: the
+            // chat header, friend-join comparison and room naming then all agree
+            // the demo realm (displayed as TEST) is THE realm.
+            mitmRealm = "omega-remote-custom";
+            vanillaRealm = "omega-remote-custom";
+            // Demo parity with CWO+ play: the game window comes up MAXIMIZED
+            // (fresh demo options default to false and there is no toggle in
+            // the demo UI - a small windowed game read as "the maximizer is
+            // broken").
+            maximized = true;
+        }
+        if (WollayClient.Blazor.Cwoe.HttpQa) { ReadGameBuild(); return; }
+        Accounts.Switch(currentId);
+        currentId = Accounts.Current.Id;
+        bool emulatedLists = SelectSocialSource();
+        if (WollayClient.Protocol.HostedBuild) _ = Login.SignInAsync();
+        else if (!emulatedLists) Login.Restore(Accounts.Current.Uid);
+        // Social rounds always use the CURRENT account (the 60s launch loop
+        // asks per round, so a switch mid-session is picked up in a minute).
+        Game.SocialTokenProvider = () => Login.SignedIn ? (Login.IdToken, Login.Uid) : (null, null);
+        Game.SocialRefreshAsync = async () =>
+        {
+            await SignInCurrentAsync();
+            return (Login.IdToken, Login.Uid);
+        };
+        // fill the Social tab on boot (friends + realms), no launch needed;
+        // retry: the first round often races cold TLS/startup. One process-wide
+        // pass (reconnects spawn extra circuits; the gen guard drops the losers).
+        _ = Task.Run(async () =>
+        {
+            try
+            {
+                if (BootSocialRan) return;
+                BootSocialRan = true;
+                if (emulatedLists) { await Game.RefreshSocialAsync(null); return; }
+                for (var i = 0; i < 3; i++)
+                {
+                    try
+                    {
+                        if (!Login.SignedIn || string.IsNullOrWhiteSpace(Login.IdToken) ||
+                            (Login.Expires is not null && Login.Expires <= DateTimeOffset.UtcNow.AddMinutes(2)))
+                            await SignInCurrentAsync();
+                        await Game.RefreshSocialAsync(Login.SignedIn ? Login.IdToken : null, Login.Uid);
+                        try { await Game.RefreshRealmsAsync(Login.SignedIn ? Login.IdToken : null); } catch { }
+                    }
+                    catch { }
+                    if (Game.Social.Friends.Length > 0) break;
+                    await Task.Delay(15000);
+                }
+            }
+            catch { }
+        });
+        Game.HotRecPressed += OnHotRec;
+        Game.HotPlayPressed += OnHotPlay;
+        ReadGameBuild();
+        try { FillTp(); } catch { }
+        try { _optSeen = OptionsService.StoreTime(); } catch { }
+        timer = new System.Timers.Timer(600);
+        timer.Elapsed += (_, _) =>
+        {
+            try { Game.PollMitm(); } catch { }
+            try { Game.PollForge(); } catch { }
+            try { Game.PollOfflApi(); } catch { }
+            try { Game.IdleMitmCheck(); } catch { }
+            logText = string.Join("\n", Game.Log);
+            wspText = string.Join("\n", Game.WspLog);
+            apiText = string.Join("\n", Game.ApiLog);
+            updateText = string.Join("\n", Game.UpdateLog);
+            mitmText = string.Join("\n", (mitmRaw ? Game.MitmRawLog : Game.MitmLog).Where(l => !MitmHidden(l, mitmHideHb, mitmHideTick, mitmHideKa, mitmHideEmpty)));
+            offlText = string.Join("\n", (offlRaw ? Game.OfflRawLog : Game.OfflLog).Where(l => !MitmHidden(l, offlHideHb, offlHideTick, offlHideKa, offlHideEmpty)));
+            offlApiText = string.Join("\n", offlApiRaw ? Game.OfflApiRawLog : Game.OfflApiLog);
+            gameText = string.Join("\n", Game.GameLog);
+            forgeText = string.Join("\n", Game.ForgeLog);
+            platText = string.Join("\n", Game.PipeLog("platform"));
+            joinText = string.Join("\n", Game.PipeLog("join"));
+            evText = string.Join("\n", Game.PipeLog("events"));
+            authText = string.Join("\n", Game.PipeLog("auth"));
+            try
+            {
+                injectStatus = Game.InjectState(MitmPort);
+                tempStatus = Game.TempRecState(MitmPort);
+                tempRecActive = Game.TempRecActive(MitmPort);
+                tempTicks = Game.TempLoopTicks(MitmPort);
+                slowStatus = Game.SlowMoState(MitmPort);
+                mitmRelays = Game.MitmRelays();
+                routeOfficial = Game.RouteOfficial();
+                modInfo = GameService.ModLoaderInfo();
+                walkSpeed = Game.WalkSpeed;
+                RefreshPipeFileFlags();
+            }
+            catch { }
+            try
+            {
+                var mt = OptionsService.StoreTime();
+                if (mt > _optSeen) { _optSeen = mt; Options.Reload(); LoadOptions(); }
+            }
+            catch { }
+            SaveOptionsIfChanged();
+            try { _ = InvokeAsync(StateHasChanged); } catch { }
+        };
+        timer.Start();
+    }
+
+    // AUTOPLAY (demo): the Play button "clicks itself" once the panel is up -
+    // cwoe.exe starts the game, no click needed. One shot per PROCESS: circuit
+    // reconnects re-run the page lifecycle (see the boot-social gen guard) and
+    // must never launch a second game. The manual button still works afterwards
+    // (e.g. relaunch after closing the game) - and autoplay skips whenever a
+    // game is already running (update relaunch, stale instance).
+    static int _autoPlayed;
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (!firstRender || WollayClient.Blazor.Cwoe.HttpQa) return;
+        if (!WollayClient.Protocol.HostedBuild) return;
+        if (System.Threading.Interlocked.Exchange(ref _autoPlayed, 1) != 0) return;
+        _ = Task.Run(async () =>
+        {
+            try
+            {
+                Game.LogLine("autoplay: waiting 2s before auto-launch...");
+                await Task.Delay(2000);   // let the panel settle - then "click" Play
+                await InvokeAsync(async () => 
+                {
+                    Game.LogLine($"autoplay: GameRunning={GameRunning} busy={busy}");
+                    if (!GameRunning && !busy) 
+                    {
+                        Game.LogLine("autoplay: launching game...");
+                        await Launch(); 
+                    }
+                    else
+                    {
+                        Game.LogLine("autoplay: skipped (game running or busy)");
+                    }
+                });
+            }
+            catch (Exception ex) { Game.LogLine($"autoplay: error - {ex.Message}"); }
+        });
+    }
+
+    /// <summary>Restore the persisted launch options (they used to reset on every restart).</summary>
+    void LoadOptions()
+    {
+        var o = Options.Value;
+        server = o.Server;
+        realm = o.Realm;
+        vanillaServer = o.VanillaServer;
+        vanillaRealm = o.VanillaRealm;
+        mitmServer = o.MitmServer;
+        mitmRealm = o.MitmRealm;
+        emuServer = "127.0.0.3:1235"; // local CUSTOM; REPLAY owns .2
+        emuRealm = o.EmuRealm;
+        emuHostedServer = string.IsNullOrWhiteSpace(o.EmuHostedServer) ? emuHostedServer : o.EmuHostedServer;
+        launchMode = o.LaunchMode;
+        shadows = o.Shadows;
+        viewRange = o.ViewRange;
+        cpuBackend = o.CpuBackend;
+        windowed = o.Windowed;
+        bloom = o.Bloom;
+        vsync = o.VSync;
+        antiMenuMusic = o.AntiMenuMusic;
+        // v21 world-type dropdown: WorldType is the single source of
+        // truth; the legacy FlatWorld/PlotMeWorld bools migrate into it
+        // (plotme wins over flat). The new types have FIXED design
+        // heights (backrooms 750; poolrooms 497 = deck flush with the
+        // engine's hardcoded sea plane z=500), so the height snaps.
+        worldType = !string.IsNullOrWhiteSpace(o.WorldType) ? o.WorldType
+            : o.PlotMeWorld ? "plotme"
+            : o.FlatWorld ? "flat" : "normal";
+        if (worldType is not ("normal" or "flat" or "plotme" or "backrooms" or "poolrooms" or "gallery" or "matdebug" or "creaturetest") ||
+            (worldType == "creaturetest" && !CanSelectExhibit(launchMode)))
+            worldType = "normal";
+        flatWorldHeight = o.FlatWorldHeight is >= -255 and <= 66000 ? o.FlatWorldHeight : 600.0;
+        if (worldType == "backrooms") flatWorldHeight = 750.0;
+        if (worldType == "poolrooms") flatWorldHeight = 497.0;
+        if (worldType == "creaturetest") flatWorldHeight = 600.0;
+        // v22j: rescue a saved flooded gallery (switching to gallery straight
+        // from poolrooms used to inherit its 497 - below the hardcoded sea
+        // plane z=500, so the museum spawned underwater). Deliberate land
+        // heights persist; only at/below the sea plane snaps to the default.
+        // v24.36: matdebug gets the same rescue (the specimen cave is a
+        // sunlit LAND build - a flooded cave defeats the material reading).
+        if ((worldType == "gallery" || worldType == "matdebug") && flatWorldHeight <= 500.0)
+            flatWorldHeight = 600.0;
+        plotMeSize = o.PlotMeSize is >= 8 and <= 1024 ? o.PlotMeSize : 64;
+        plotMeRoad = o.PlotMeRoad is >= 0 and <= 15 ? o.PlotMeRoad : 2;
+        tgenSeed = o.TgenSeed ?? "";
+        useServerSeed = o.UseServerSeed;
+        // seed.txt is the live override store (the in-game /seed command
+        // writes it too): what's on disk wins so the input never shows a
+        // stale value after a chat reseed.
+        var liveSeed = Game.ReadTgenSeedOverride();
+        if (liveSeed.Length > 0) tgenSeed = liveSeed;
+        resolution = o.Resolution;
+        maximized = o.Maximized;
+        memoryLimitMb = o.MemoryLimitMb;
+        loopSpeed = o.LoopSpeed is >= 0.1 and <= 8 ? o.LoopSpeed : 1.0;
+        liveSpeed = o.LiveSpeed is >= 0.1 and <= 1 ? o.LiveSpeed : 1.0;
+        // Plus default is 1x at every session start (user request). The
+        // UI must still track the SERVICE's live value: LoadOptions re-runs
+        // whenever the options file changes mid-session (watcher reload), and
+        // a settings reload must not overwrite a walking preset selected in game.
+        // The service is the single source of truth (its ctor resets to 1x
+        // once per panel boot); never write the speed file from here.
+        walkSpeed = Game.WalkSpeed;
+        if (!string.IsNullOrWhiteSpace(o.CurrentAccount)) currentId = o.CurrentAccount;
+        if (!string.IsNullOrWhiteSpace(o.GameExe) && File.Exists(o.GameExe)) gameExe = o.GameExe;
+        _savedSig = Signature();
+        Game.LogLine("options: loaded from blazor-launch-options.json");
+    }
+
+    string Signature() =>
+        $"{launchMode}|{server}|{realm}|{vanillaServer}|{vanillaRealm}|{mitmServer}|{mitmRealm}|{emuServer}|{emuRealm}|{emuHostedServer}|{shadows}|{viewRange}|" +
+        $"{cpuBackend}|{windowed}|{bloom}|{vsync}|{resolution}|{memoryLimitMb}|" +
+        $"{currentId}|{gameExe}|{loopSpeed}|{liveSpeed}|{walkSpeed}|{maximized}|{antiMenuMusic}|{worldType}|{flatWorldHeight}|{tgenSeed}|{useServerSeed}|{plotMeSize}|{plotMeRoad}";
+
+    void SaveOptionsIfChanged()
+    {
+        var sig = Signature();
+        if (sig == _savedSig) return;
+        _savedSig = sig;
+        Options.Save(new LaunchOptions
+        {
+            LaunchMode = launchMode, Server = server, Realm = realm, Shadows = shadows,
+            VanillaServer = vanillaServer, VanillaRealm = vanillaRealm,
+            MitmServer = mitmServer, MitmRealm = mitmRealm,
+            EmuServer = emuServer, EmuRealm = emuRealm, EmuHostedServer = emuHostedServer,
+            ViewRange = viewRange, CpuBackend = cpuBackend, Windowed = windowed, Bloom = bloom,
+            VSync = vsync, Resolution = resolution, AntiMenuMusic = antiMenuMusic,
+            MemoryLimitMb = memoryLimitMb, GameExe = gameExe, CurrentAccount = currentId,
+            LoopSpeed = loopSpeed, LiveSpeed = liveSpeed, WalkSpeed = walkSpeed,
+            Maximized = maximized,
+            WorldType = worldType, FlatWorldHeight = flatWorldHeight,
+            FlatWorld = worldType is not ("normal" or "creaturetest"),
+            PlotMeWorld = worldType is "plotme" or "backrooms" or "poolrooms" or "gallery",
+            PlotMeSize = plotMeSize, PlotMeRoad = plotMeRoad,
+            TgenSeed = tgenSeed, UseServerSeed = useServerSeed,
+        });
+    }
+
+    /// <summary>Write the options to disk the moment a control changes (@bind:after), so nothing is
+    /// lost if the app is closed or killed before the periodic save would have run.</summary>
+    void SaveOptionsNow()
+    {
+        _savedSig = Signature();
+        Options.Save(new LaunchOptions
+        {
+            LaunchMode = launchMode, Server = server, Realm = realm, Shadows = shadows,
+            VanillaServer = vanillaServer, VanillaRealm = vanillaRealm,
+            MitmServer = mitmServer, MitmRealm = mitmRealm,
+            EmuServer = emuServer, EmuRealm = emuRealm, EmuHostedServer = emuHostedServer,
+            ViewRange = viewRange, CpuBackend = cpuBackend, Windowed = windowed, Bloom = bloom,
+            VSync = vsync, Resolution = resolution, AntiMenuMusic = antiMenuMusic,
+            MemoryLimitMb = memoryLimitMb, GameExe = gameExe, CurrentAccount = currentId,
+            LoopSpeed = loopSpeed, LiveSpeed = liveSpeed, WalkSpeed = walkSpeed,
+            Maximized = maximized,
+            WorldType = worldType, FlatWorldHeight = flatWorldHeight,
+            FlatWorld = worldType is not ("normal" or "creaturetest"),
+            PlotMeWorld = worldType is "plotme" or "backrooms" or "poolrooms" or "gallery",
+            PlotMeSize = plotMeSize, PlotMeRoad = plotMeRoad,
+            TgenSeed = tgenSeed, UseServerSeed = useServerSeed,
+        });
+        // Mirror the tgen seed input to seed.txt (the override the launch
+        // gate reads - the chat /seed command writes the same file); "use
+        // server seed" or an empty input REMOVES the override so the
+        // server's map seed applies.
+        try { Game.WriteTgenSeedOverride(useServerSeed ? "" : tgenSeed); } catch { }
+        Game.LogLine($"options: saved (shadows={shadows} view={viewRange} res={resolution} mem={memoryLimitMb}MB world={worldType} h={flatWorldHeight} tgen={tgenSeed}{(useServerSeed ? " (server)" : "")} plot={plotMeSize}/{plotMeRoad})");
+    }
+
+    /// <summary>"use server seed" toggle: the SERVER's map seed wins over the
+    /// manual input AND the world type - the seed input disables and the
+    /// type snaps to normal while checked, the seed input is overwritten
+    /// with the server's seed for feedback.</summary>
+    void UseServerSeedChanged()
+    {
+        if (useServerSeed)
+        {
+            worldType = "normal";
+            tgenSeed = Game.ServerSeedTextFor(ServerSeedHost());
+            StateHasChanged();
+        }
+        SaveOptionsNow();
+    }
+
+    /// <summary>World-type dropdown (normal / flat / plotme / backrooms /
+    /// poolrooms / gallery): backrooms and poolrooms imply a FIXED plain
+    /// height (750 / 497 - the poolrooms deck must top out flush with the
+    /// engine's hardcoded sea plane z=500), so the height input snaps
+    /// and disables; gallery and matdebug use the free height (default
+    /// 600, flooded-state rescue at/below the sea plane); plot/road
+    /// apply to plotme only. All non-normal types arm flatpatch.txt at
+    /// Play (the plotme-machinery types also plotmepatch.txt with a mode
+    /// word); the disabled states are driven by the markup, we only snap
+    /// the height and persist.</summary>
+    void WorldTypeChanged()
+    {
+        if (worldType == "creaturetest") flatWorldHeight = 600.0;
+        if (worldType == "backrooms") flatWorldHeight = 750.0;
+        if (worldType == "poolrooms") flatWorldHeight = 497.0;
+        // v22j: gallery gets a LAND default - switching to gallery right after
+        // poolrooms inherited 497 and the first gallery launched FLOODED (the
+        // engine's sea plane is hardcoded at z=500; at 497 the whole museum is
+        // 3 blocks under water). Snap on switch; the input stays editable.
+        if (worldType == "gallery") flatWorldHeight = 600.0;
+        // v24.36: matdebug - the same flooded-state rescue as the load-time
+        // snap (the specimen cave is a sunlit LAND build): deliberate land
+        // heights persist, only at/below the sea plane snaps to the default.
+        if (worldType == "matdebug" && flatWorldHeight <= 500.0) flatWorldHeight = 600.0;
+        SaveOptionsNow();
+    }
+
+    /// <summary>Host whose server seed the "use server seed" checkbox
+    /// mirrors into the input: the custom leg being launched (custom ->
+    /// local emu host, custom-hosted -> the hosted server).</summary>
+    string ServerSeedHost() => launchMode == "emuHosted" ? emuHostedServer : emuServer;
+
+    void SetWalkSpeedFromPanel(int n)
+    {
+        walkSpeed = n;
+        Game.SetWalkSpeed(n);
+        SaveOptionsNow();
+    }
+
+    /// <summary>
+    /// Build stamp: show WHEN the installed build landed (installed.json generation), with the full
+    /// release + manifest hash (and path) in the hover title.
+    /// </summary>
+    void ReadGameBuild()
+    {
+        try
+        {
+            var p = Path.Combine(BetaDir, "installed.json");
+            if (!File.Exists(p)) { GameStamp = "not installed"; GameBuildFull = p; GameVersion = "not installed"; GameVersionShort = "-"; return; }
+            using var d = System.Text.Json.JsonDocument.Parse(File.ReadAllText(p));
+            var rel = d.RootElement.TryGetProperty("channelRelease", out var r) ? r.GetString() : "?";
+            var act = d.RootElement.TryGetProperty("active", out var a) ? a.GetString() : "?";
+            var gen = d.RootElement.TryGetProperty("generation", out var g) ? g.GetInt64() : 0;
+            var when = gen > 0 ? DateTimeOffset.FromUnixTimeMilliseconds(gen).ToLocalTime() : (DateTimeOffset?)null;
+
+            GameStamp = when is null ? "build ?" : when.Value.ToString("yyyy-MM-dd HH:mm");
+            GameVersion = $"{rel} ({(act?.Length > 12 ? act[..12] : act)})";
+            try
+            {
+                var gv = Path.Combine(BetaDir, "releases", act ?? "", "game-version.txt");
+                if (File.Exists(gv)) GameVersionShort = File.ReadAllText(gv).Trim();
+            }
+            catch { }
+            GameBuildFull =
+                $"release : {rel}\n" +
+                $"manifest: {act}\n" +
+                $"stamped : {(when?.ToString("yyyy-MM-dd HH:mm:ss zzz") ?? "unknown")}\n" +
+                $"releases: {Path.Combine(BetaDir, "releases", act ?? "")}";
+        }
+        catch { GameStamp = "unreadable"; GameBuildFull = "installed.json unreadable"; }
+    }
+
+    void OnLocalRename(Microsoft.AspNetCore.Components.ChangeEventArgs e)
+    {
+        var nm = (e.Value?.ToString() ?? "").Trim();
+        Accounts.RenameLocal(nm);
+        // The top-right name is the PLAYER IDENTITY: chat-name.txt next to
+        // the exe is the chat nickname + ws-ticket identity (the overlay's
+        // ticket mint prefers it), and StartEmu passes it as CWOE_ACCOUNT so
+        // the emu scopes the server-side character store by it
+        // (custom-chars.<name>.json, adopting the previous roster once).
+        try
+        {
+            var name = nm.Length > 24 ? nm[..24] : nm;
+            File.WriteAllText(Path.Combine(AppContext.BaseDirectory, "chat-name.txt"), name);
+            Game.LogLine(name.Length == 0
+                ? "name cleared - chat uses the default identity, characters fall back to the local-id store"
+                : $"player name '{name}' saved (chat identity + character account key)");
+        }
+        catch (Exception ex) { try { Game.LogLine($"player name save failed: {ex.Message}"); } catch { } }
+    }
+
+    bool SelectSocialSource() => Game.SelectSocialSource(launchMode, launchMode == "replay" ? realm : emuRealm,
+        launchMode switch { "emu" => emuServer, "emuHosted" => emuHostedServer, _ => server });
+
+    bool CanSelectExhibit(string mode)
+    {
+        if (mode != "emuHosted") return mode == "emu" && !WollayClient.Protocol.HostedBuild;
+        try { return WorldMatchClient025.HostedOrigin(emuHostedServer) != null; }
+        catch (Exception ex) when (ex is ArgumentException or InvalidOperationException) { return false; }
+    }
+
+    void SetMode(string mode)
+    {
+        if (worldType == "creaturetest" && !CanSelectExhibit(mode)) worldType = "normal";
+        launchMode = mode;
+        // Persist the LEGACY Server field per mode: the options reload path
+        // (line below / LoadOptions) migrates LaunchMode=emu + Server on
+        // 127.0.0.2 back to "replay" because pre-split "emu" meant the tape
+        // replay on .2. Modern CUSTOM runs on .3 (EmuServer); by syncing the
+        // legacy field our saved records stop matching that heuristic, so
+        // the stored Custom mode survives every options reload instead of
+        // flipping back to REPLAY one UI tick after the click.
+        if (mode == "emu") server = emuServer;
+        if (mode == "emuHosted") server = emuHostedServer;
+        if (mode == "replay") server = "127.0.0.2:1235";
+        if (SelectSocialSource()) _ = Game.RefreshSocialAsync(null);
+        SaveOptionsNow();
+        Game.LogLine($"mode: {launchMode}");
+    }
+
+    void OnModeChanged(Microsoft.AspNetCore.Components.ChangeEventArgs e) => SetMode(e.Value?.ToString() ?? "mitm");
+
+    string recordPath = ""; // filled on StartRecording with versioned name v0.1.2 + build
+    // Default to the first REAL tape: options never persist the selection, so
+    // every Blazor restart reset this to DefaultTape (run-emu/tape.hex, which
+    // does not exist) while the dropdown DISPLAYED the first tape - Play then
+    // killed the running server and started a doomed emu (instant offline).
+    string selectedTape = GameService.ListReplayTapes().FirstOrDefault()?.Path
+        ?? WollayClient.CwoPaths.DefaultTape;
+    // MITM packet loop: 5s temp record + inject at loop speed.
+    // Two speed fields: live = general live slow-mo (0.1-1x, server-bound),
+    // loop = injected-loop playback (0.1-8x).
+    double loopSpeed = 1.0;
+    double liveSpeed = 1.0;
+    int walkSpeed = 1;
+    string injectStatus = "off", tempStatus = "idle", slowStatus = "live";
+    bool tempRecActive = false;
+    int tempTicks = 0;
+    int MitmPort => mitmRealm == "omega-us-bluewater" ? 1236 : 1235;
+    string LoopLine => $"walk / fly x{walkSpeed} | loop: {tempTicks} ticks | temprec: {tempStatus} | inject: {injectStatus} | live: {slowStatus}";
+    bool CanInject => tempTicks > 0;
+    void TempRec()
+    {
+        if (Game.TempRecActive(MitmPort)) Game.StopTempRec(MitmPort);
+        else Game.StartTempRec(0, MitmPort); // open-ended: records until TempRec/Inject
+    }
+    void RestartMitm()
+    {
+        Game.RestartMitmRelays();
+    }
+    void RestartOffl()
+    {
+        Game.RestartOfflRelays();
+    }
+    void StopMitm()
+    {
+        Game.StopMitmRelays();
+    }
+    void StartMitm()
+    {
+        _ = Task.Run(() => Game.StartMitmRelays());
+    }
+    void StopOffl()
+    {
+        Game.StopOfflRelays();
+    }
+    void StartOffl()
+    {
+        _ = Task.Run(() => Game.StartOfflRelays());
+    }
+    void OnRouteOfficial(Microsoft.AspNetCore.Components.ChangeEventArgs e)
+    {
+        routeOfficial = e.Value is bool b && b;
+        Game.SetRouteOfficial(routeOfficial);
+        _ = Task.Run(() => Game.EnsureUdpRelays());
+        StateHasChanged();
+    }
+    void OpenModLoader()
+    {
+        Game.OpenModLoader();
+    }
+    bool modBusy = false;
+    async Task ApplyMods()
+    {
+        if (modBusy) return;
+        modBusy = true; StateHasChanged();
+        try { await Task.Run(() => Game.ApplyMods()); } catch { }
+        modBusy = false; StateHasChanged();
+    }
+    string addFriendText = "";
+    bool showAddFriend = false;
+    async Task AddFriend()
+    {
+        var h = addFriendText.Trim();
+        if (string.IsNullOrEmpty(h)) return;
+        addFriendText = "";
+        showAddFriend = false;
+        await Game.SocialAddAsync(h, Login.IdToken);
+        StateHasChanged();
+    }
+    /// <summary>Accept/deny/block/cancel a social entry (Deny = decline route).</summary>
+    void SocialTestAccept() { Game.SocialInjectTest(); }
+
+    async Task SocialAct(string action, string uid, uint rev)
+    {
+        await Game.SocialActAsync(action, uid, rev, Login.IdToken);
+        StateHasChanged();
+    }
+    async Task RefreshRealms() { await Game.RefreshRealmsAsync(Login.IdToken); StateHasChanged(); }
+    void JoinRealm(string realmId)
+    {
+        if (realmId == "emu-local-test") { Game.LogLine("join realm: use emu/custom mode for the emulator realm"); return; }
+        if (launchMode == "mitm")
+        {
+            // Seamless: steer the relay, game rejoins on its own (no exe restart).
+            Game.SwitchRelayRealm(realmId);
+            if (realmId == "omega-local-test" || realmId == "omega-us-bluewater") { mitmRealm = realmId; SaveOptionsNow(); }
+            StateHasChanged();
+            return;
+        }
+        string srv;
+        if (realmId == "omega-local-test" || realmId == "omega-us-bluewater")
+            srv = launchMode == "vanilla" ? VanillaServerFor(realmId) : MitmServerFor(realmId);
+        else
+        {
+            srv = Game.RealmServerFor(realmId);
+            if (string.IsNullOrEmpty(srv)) { Game.LogLine($"join realm: unknown realm {realmId} (refresh realms first)"); return; }
+        }
+        Game.LogLine($"join realm: {realmId} via {srv} (relaunches, kills current session)");
+        Game.KillOurGames();
+        Game.LaunchVanilla(srv, realmId, shadows, viewRange, bloom, vsync, windowed, cpuBackend, gameExe, null, resolution, memoryLimitMb, servePipe: true, maximized: maximized, username: (WollayClient.Protocol.HostedBuild ? "test" : Accounts.Current.Label), idToken: Login.IdToken, antiMenuMusic: antiMenuMusic);
+        StateHasChanged();
+    }
+    void JoinFriend(string uid)
+    {
+        var f = Game.Social.Friends.FirstOrDefault(e => e.Uid == uid);
+        if (f is null || string.IsNullOrWhiteSpace(f.Realm)) { Game.LogLine("join friend: friend offline or gone"); return; }
+        if (f.Realm == TopRealm) { Game.LogLine("join friend: already in that realm"); return; }
+        JoinRealm(f.Realm);
+    }
+    async Task ToggleInject()
+    {
+        if (Game.IsInjecting(MitmPort)) Game.StopInject(MitmPort);
+        else
+        {
+            if (Game.TempRecActive(MitmPort))
+            {
+                Game.StopTempRec(MitmPort); // finalize the capture...
+                await Task.Delay(1200);     // ...let the relay flush it...
+            }
+            Game.StartInject(loopSpeed, MitmPort); // ...then loop it
+        }
+    }
+    void OnSpeedChanged()
+    {
+        loopSpeed = Math.Clamp(loopSpeed, 0.1, 8);
+        if (Game.IsInjecting(MitmPort)) Game.StartInject(loopSpeed, MitmPort); // live-update the relay cfg
+        SaveOptionsNow();
+    }
+    void OnLiveSpeedChanged()
+    {
+        liveSpeed = Math.Clamp(liveSpeed, 0.1, 1);
+        if (liveSpeed >= 1) Game.StopSlowMo(MitmPort);
+        else Game.StartSlowMo(liveSpeed, MitmPort);
+        SaveOptionsNow();
+    }    string recordStatus = "";
+    int RecordTicks
+    {
+        get
+        {
+            try { return Game.TapeLineCount(Game.RecordingTarget); }
+            catch { return 0; }
+        }
+    }
+    void StartRecord()
+    {
+        Game.StartRecording(string.IsNullOrWhiteSpace(recordPath) ? null : recordPath);
+        recordPath = Game.RecordingTarget;
+        recordStatus = $"recording -> {recordPath}";
+    }
+    async Task StartAndRecord()
+    {
+        // One click: fresh game + recording + MITM launch (relay is what records).
+        launchMode = "mitm";
+        SaveOptionsNow();
+        Game.KillAllCubeworld();
+        // KillAllCubeworld only kills cubeworld.exe. A relay left over from an
+        // earlier attempt keeps holding :1235-:1238, so the new relay cannot bind
+        // and the tape captures nothing (seen 2026-11-03: four orphaned
+        // udp_relay.py held 1235-1238). StopRelayPort only touches python
+        // holders, so a foreign process on the port is left alone and logged.
+        Game.RestartMitmRelays();
+        await Task.Delay(1500);
+        Game.StartRecording(null);
+        recordPath = Game.RecordingTarget;
+        // REAL TRAFFIC, not the emulator: replace the plaintext relay on :1235 with the
+        // DTLS proxy, which decrypts the client and re-encrypts toward the live realm.
+        // The relay only ever sees DTLS ciphertext (0x17) and cannot produce a tape.
+        var upstream = mitmRealm == "omega-us-bluewater" ? "34.75.151.184:1235" : "164.132.168.206:1235";
+        Game.RecordRealTraffic(upstream, Game.RecordingTarget);
+        recordStatus = $"recording REAL traffic ({upstream}) -> {Path.GetFileName(recordPath)}";
+        await Launch();
+    }
+    void StopRecord()
+    {
+        Game.StopRecording();
+        recordStatus = "stopped";
+        recordPath = "";
+    }
+    void RestartReplay()
+    {
+        var tape = selectedTape.Split('|')[0];
+        Game.RestartReplayServer(tape);
+        recordStatus = $"replay on {Path.GetFileName(tape)}";
+    }
+    void RestartReplayWith(string tape)
+    {
+        selectedTape = tape;
+        SaveOptionsNow();
+        Game.RestartReplayServer(tape);
+        recordStatus = $"replay on {Path.GetFileName(tape)}";
+    }
+    void DeleteTapeRow(string tape)
+    {
+        Game.DeleteTape(tape);
+        if (selectedTape == tape) selectedTape = GameService.ListReplayTapes().FirstOrDefault()?.Path
+            ?? WollayClient.CwoPaths.DefaultTape;
+        recordStatus = $"deleted {Path.GetFileName(tape)}";
+    }
+    void OnMitmRealmChanged()
+    {
+        // server (relay leg) follows realm pick: EU -> :1235, US -> :1236. Both
+        // legs now default-forward to the US official server (34.75.151.184);
+        // actual EU travel steers the leg via /api/cwo/travel (live realm list).
+        mitmServer = mitmRealm == "omega-us-bluewater" ? "127.0.0.1:1236" : "127.0.0.1:1235";
+        SaveOptionsNow();
+    }
+    void OnVanillaRealmChanged()
+    {
+        // 2026-10-27: the EU realm moved to omega-eu-nightbane (164.132.168.206) - the old EU IP is dead
+        vanillaServer = vanillaRealm == "omega-us-bluewater" ? "34.75.151.184:1235" : "164.132.168.206:1235";
+        SaveOptionsNow();
+    }
+    void OnTapeChanged()
+    {
+        SaveOptionsNow();
+        recordStatus = $"tape selected: {Path.GetFileName(selectedTape)} (applies on Play / Replay this)";
+    }
+
+    /// <summary>Post a key to the game's window (respawn = E, menus = Esc, confirm = Enter).</summary>
+    string tpX = "", tpY = "", tpZ = "";
+    bool tpFreeze = false;
+    string debugStatus = "";
+    string tpStatus = "";
+    void OnTpXChanged(Microsoft.AspNetCore.Components.ChangeEventArgs e) { tpX = e.Value?.ToString() ?? ""; }
+    void OnTpYChanged(Microsoft.AspNetCore.Components.ChangeEventArgs e) { tpY = e.Value?.ToString() ?? ""; }
+    void OnTpZChanged(Microsoft.AspNetCore.Components.ChangeEventArgs e) { tpZ = e.Value?.ToString() ?? ""; }
+    void OnTpFreezeChanged(Microsoft.AspNetCore.Components.ChangeEventArgs e) { tpFreeze = e.Value is bool b && b; }
+    void SetTp()
+    {
+        var inv = System.Globalization.CultureInfo.InvariantCulture;
+        if (!double.TryParse(tpX, System.Globalization.NumberStyles.Float, inv, out var x)
+            || !double.TryParse(tpY, System.Globalization.NumberStyles.Float, inv, out var y)
+            || !double.TryParse(tpZ, System.Globalization.NumberStyles.Float, inv, out var z))
+        { tpStatus = "bad X/Y/Z (doubles, cfg file order)"; return; }
+        tpStatus = Game.TpTeleport(x, y, z, tpFreeze)?.ToString() ?? "";
+    }
+    void ClearTp()
+    {
+        tpStatus = Game.TpClear()?.ToString() ?? "";
+    }
+    void FillTp()
+    {
+        var inv = System.Globalization.CultureInfo.InvariantCulture;
+        var t = Game.CfgTriple();
+        if (t is not null) { tpX = t[0].ToString(inv); tpY = t[1].ToString(inv); tpZ = t[2].ToString(inv); return; }
+        var p = Game.PlayerPos();
+        tpX = p.X.ToString(inv); tpY = p.Y.ToString(inv); tpZ = p.Z.ToString(inv);
+    }
+
+    // ---- local character account (custom-world server) -------------------------
+    // The local custom-world server (run-emu\WollayEmu.Game) owns a random
+    // LOCAL id (run-emu\local-account.txt) and scopes the created characters
+    // by it (custom-chars.<id>.json). The name it commits the created
+    // character under comes from run-emu\create-name.txt - this UI writes it
+    // BEFORE you create in-game (without a name the old server silently
+    // discarded the character; the new one auto-names, but choosing beats
+    // auto).
+    string newCharName = "";
+    string charStatus = "";
+    System.Collections.Generic.List<string> charRows = new();
+    void OnNewCharNameChanged(Microsoft.AspNetCore.Components.ChangeEventArgs e) { newCharName = e.Value?.ToString() ?? ""; }
+    void SetCharName()
+    {
+        var nm = (newCharName ?? "").Trim();
+        if (nm.Length == 0) { charStatus = "enter a name first"; StateHasChanged(); return; }
+        if (nm.Length > 15) { charStatus = "max 15 characters"; StateHasChanged(); return; }
+        try
+        {
+            var dir = System.IO.Path.Combine(WollayClient.CwoPaths.RunEmu, "characters");
+            System.IO.Directory.CreateDirectory(dir);
+            System.IO.File.WriteAllText(System.IO.Path.Combine(dir, "create-name.txt"), nm);
+            charStatus = $"name set: '{nm}' (used when you create in-game)";
+            Game.LogLine($"character: create-name.txt = '{nm}'");
+        }
+        catch (Exception ex) { charStatus = "failed: " + ex.Message; }
+        RefreshCharsCore();
+    }
+    void RefreshChars()
+    {
+        RefreshCharsCore();
+        StateHasChanged();
+    }
+    void RefreshCharsCore()
+    {
+        try
+        {
+            var dir = WollayClient.CwoPaths.RunEmu;
+            var rows = new System.Collections.Generic.List<string>();
+            var pointer = System.IO.Path.Combine(dir, "roster.txt");
+            var saves = System.IO.Path.GetFullPath(System.IO.Path.Combine(dir, "characters"));
+            if (System.IO.File.Exists(pointer))
+            {
+                var f = System.IO.Path.GetFullPath(System.IO.File.ReadAllText(pointer).Trim(), dir);
+                if (string.Equals(System.IO.Path.GetDirectoryName(f), saves, StringComparison.OrdinalIgnoreCase) && System.IO.File.Exists(f))
+                {
+                    using var doc = System.Text.Json.JsonDocument.Parse(System.IO.File.ReadAllText(f));
+                    foreach (var c in doc.RootElement.EnumerateArray())
+                    {
+                        if (c.TryGetProperty("Slot", out var slot) && slot.GetInt32() < 0) continue;
+                        var nm = c.TryGetProperty("Name", out var n) ? n.GetString() : "";
+                        var lv = c.TryGetProperty("Level", out var l) ? l.GetInt32() : 1;
+                        rows.Add($"{nm} L{lv}");
+                    }
+                }
+            }
+            charRows = rows;
+            if (rows.Count == 0) charStatus = "no local account/characters yet (server creates them on first run)";
+        }
+        catch (Exception ex) { charStatus = "failed: " + ex.Message; }
+    }
+    void OverlayShow() { overlayStatus = Game.OverlayShow("cwol")?.ToString() ?? ""; }
+    string overlayStatus = "";
+    void SendGameKey(int vk, int times)    {
+        var result = GameWatcher.PostKeyToGameWindow(vk, times);
+        Game.LogLine("in-game key: " + result);
+        status = "key sent";
+        StateHasChanged();
+    }
+
+    void KillGame()
+    {
+        var n = Game.KillAllCubeworld();
+        status = n > 0 ? $"killed {n} cubeworld instance(s)" : "no cubeworld running";
+        StateHasChanged();
+    }
+
+    void ClearLog()
+    {
+        Game.ClearLog();
+        status = "log cleared";
+        StateHasChanged();
+    }
+
+    /// <summary>Sign in as the selected account and persist its uid (self-heals
+    /// entries saved before uids were stored).</summary>
+    async Task SignInCurrentAsync()
+    {
+        await Login.SignInAsync(Accounts.Current.Uid);
+        try { Accounts.SetUid(Accounts.Current.Id, Login.Uid); } catch { }
+    }
+
+    async Task AddAccount()
+    {
+        loginBusy = true; StateHasChanged();
+        await Login.SignInNewAsync(Accounts);
+        currentId = Accounts.Current.Id;
+        loginBusy = false; StateHasChanged();
+    }
+
+    async Task OnAccountChanged()
+    {
+        Accounts.Switch(currentId);
+        SaveOptionsNow();
+        Game.LogLine($"account: switched to {Accounts.Current.Display}");
+        loginBusy = true; StateHasChanged();
+        await SignInCurrentAsync();
+        if (!Login.SignedIn)
+            Game.LogLine($"account: WARNING switch to {Accounts.Current.Display} did not sign in (429/expired refresh?) - launch will use a stale or missing session");
+        // fill the Social tab right away (friends + realms), no launch needed
+        try { await Game.RefreshSocialAsync(Login.IdToken, Login.Uid); } catch { }
+        loginBusy = false; StateHasChanged();
+    }
+
+    void SignOut()
+    {
+        // Sign out REMOVES the account from the switcher (and its saved token),
+        // like the launcher: no silent re-sign-in afterwards.
+        var label = Accounts.Current.Display;
+        Login.SignOut();
+        if (Accounts.RemoveAccount(Accounts.Current.Id))
+            Game.LogLine($"account: removed {label} (signed out)");
+        currentId = Accounts.Current.Id;
+        SaveOptionsNow();
+        StateHasChanged();
+    }
+
+    async Task Launch()
+    {
+        busy = true; status = "launching..."; StateHasChanged();
+        try
+        {
+            // CUSTOM legs (replay / emu / custom-hosted) are FULLY INDEPENDENT
+            // of wollay.com: the pipe identity, realms doc and join tickets are
+            // all generated/synthesized in-process (Protocol.GenerateTicket +
+            // GameService.LaunchVanilla) - no real account, no real sign-in
+            // required to play. Dev modes (vanilla/mitm) keep the real flow:
+            // a per-challenge ticket needs a LIVE id token there, so make sure
+            // we have a session first - and a FRESH one: a token restored from
+            // cache expires after ~1h and every mint then 401s
+            // ("connection failed"). Same expiry check as the Update flow.
+            var emuLeg = launchMode == "replay" || launchMode == "emu" || launchMode == "emuHosted";
+            if (emuLeg)
+            {
+                Game.LogLine("launch: custom leg - synthetic identity, no wollay.com sign-in required");
+            }
+            else
+            {
+                if (!Login.SignedIn || string.IsNullOrWhiteSpace(Login.IdToken))
+                {
+                    Game.LogLine("launch: no session - signing in first...");
+                    await SignInCurrentAsync();
+                }
+                if (Login.SignedIn && Login.Expires is not null &&
+                    Login.Expires <= DateTimeOffset.UtcNow.AddMinutes(2))
+                {
+                    Game.LogLine("launch: id token expiring - refreshing session...");
+                    await SignInCurrentAsync();
+                }
+                if (!Login.SignedIn || string.IsNullOrWhiteSpace(Login.IdToken))
+                {
+                    Game.LogLine("launch: sign-in failed - cannot start the game");
+                    status = "not signed in - sign in first";
+                    return;
+                }
+                if (!Login.SignedIn) await Login.SignInAsync();
+            }
+            // Five modes, all OUR implementation (official launcher never started):
+            // VANILLA = direct prod; MITM = prod via relay+forge (everything recorded);
+            // REPLAY = recorded tape re-served; CUSTOM = live synthetic server (not a replay);
+            // CUSTOM-HOSTED = same emulator, remote box via wollay.win (the domain
+            // patch rides our DLL, so the game's api never touches wollay.com).
+            // Auth: CUSTOM legs are fully independent - synthetic "test" identity
+            // end-to-end, tickets GENERATED in-process (no auth server involved).
+            // Dev modes (vanilla/mitm) keep real official auth (wollay.com
+            // true-direct) for their per-challenge mints.
+            // MITM still intercepts everything: UDP via relay, HTTPS visible in API tab.
+            Protocol.UseForge = launchMode == "replay" || launchMode == "emu";
+            Game.LogLine(launchMode == "vanilla" ? "auth: official direct (vanilla)"
+                : launchMode == "mitm" ? "auth: official direct, udp via relay (mitm)"
+                : launchMode == "emuHosted" ? "auth: official direct, api patched to wollay.win (custom-hosted)"
+                : "auth: forge synth offline (replay/custom)");
+
+            if (launchMode == "replay")
+                {
+                    // REPLAY ALWAYS PLAYS THE NEWEST RECORDING (user rule). The selection is
+                    // persisted, so a stale pick used to replay an old tape right after a
+                    // fresh Play+Rec; resolve it at launch time instead.
+                    var latest = GameService.LatestTape();
+                    if (!string.IsNullOrWhiteSpace(latest))
+                    {
+                        selectedTape = latest;
+                        recordStatus = $"replay: newest tape {Path.GetFileName(latest)}";
+                    }
+                    else if (!string.IsNullOrWhiteSpace(GameService._lastTapeMismatch))
+                    {
+                        // Refuse to replay a DIFFERENT BASE: the handshake parses and then
+                        // the client stalls at "loading character" (seen with a v0.1.4 tape
+                        // in the v0.2.1 client).
+                        recordStatus = "replay: no tape for this build - record one with Play+Rec (ignoring "
+                            + Path.GetFileName(GameService._lastTapeMismatch) + ")";
+                        Game.LogLine("replay: refused old-base tape " + Path.GetFileName(GameService._lastTapeMismatch));
+                        return;
+                    }
+                    Game.EnsureReplayTape(selectedTape);
+                }
+            // EnsureCustomServer now waits for the DTLS terminator + emu leg to
+            // be actually listening (cold start = ~4s of template loading, and
+            // the game's connect timeout is shorter) - off the UI thread.
+            else if (launchMode == "emu" && !await Task.Run(Game.EnsureCustomServer))
+            {
+                status = "custom server unavailable";
+                return;
+            }
+            var srv = launchMode == "vanilla" ? VanillaServerFor(vanillaRealm)
+                : launchMode == "mitm" ? MitmServerFor(mitmRealm)
+                : launchMode == "replay" ? server
+                : launchMode == "emuHosted" ? emuHostedServer : emuServer;
+            var rlm = launchMode == "vanilla" ? vanillaRealm : launchMode == "mitm" ? mitmRealm
+                : launchMode == "replay" ? realm : emuRealm;
+            // World type (normal/flat/plotme/backrooms/poolrooms, v21
+            // dropdown) rides the service the same way: custom /
+            // custom-hosted legs arm flatpatch.txt (+ plotmepatch.txt
+            // with a mode word for the plotme-machinery types) in the
+            // launch gate; the real legs clear them.
+            Game.WorldType = worldType;
+            Game.FlatWorldHeight = flatWorldHeight;
+            Game.PlotMeSize = plotMeSize;
+            Game.PlotMeRoad = plotMeRoad;
+            // tgen seed rides the service the same way: "use server seed"
+            // makes the gate ignore seed.txt, flat world suppresses the
+            // seedpatch entirely (constant terrain - the seed is moot).
+            // The chat /seed command writes seed.txt behind the UI's back
+            // and relaunches - let the disk value win at Play time so a
+            // chat reseed sticks.
+            var liveSeed = Game.ReadTgenSeedOverride();
+            if (liveSeed.Length > 0) tgenSeed = liveSeed;
+            Game.UseServerSeed = useServerSeed;
+            Game.LaunchVanilla(srv, rlm, shadows, viewRange, bloom, vsync, windowed, cpuBackend,
+                               gameExe, null, resolution, memoryLimitMb, servePipe: true,
+                               maximized: maximized,
+                                username: (emuLeg || WollayClient.Protocol.HostedBuild ? "test" : Accounts.Current.Label),
+                               idToken: Login.IdToken,
+                               antiMenuMusic: antiMenuMusic, mode: launchMode, selectedWorldType: worldType);
+            // Bring the CWOO interface up with the game (it attaches when cubeworld.exe appears).
+            // Play: scan the position first, THEN inject the overlay UI.
+            try { Game.ArmOverlayAfterScan(); } catch { }
+            status = launchMode == "vanilla"
+                ? "launched (vanilla -> production direct, our pipe)"
+                : launchMode == "mitm"
+                ? "launched (mitm -> prod via relay+forge, our pipe)"
+                : launchMode == "replay"
+                ? $"launched (replay {Path.GetFileName(selectedTape)}, our pipe)"
+                : launchMode == "emuHosted"
+                ? $"launched (custom-hosted -> {emuHostedServer} via wollay.win, our pipe)"
+                : "launched (custom -> live server 127.0.0.3, our pipe)";
+        }
+        catch (Exception ex) { Game.LogLine("launch failed: " + ex.Message); status = "failed"; }
+        busy = false; StateHasChanged();
+    }
+
+    Task Update() => RunUpdateAsync(false);
+
+    /// <summary>"Archive (download only)" next to the update button: identical download,
+    /// written to game-lib\archive\&lt;build&gt; and never installed.</summary>
+    Task ArchiveDownload() => RunUpdateAsync(true);
+
+    async Task RunUpdateAsync(bool archive)
+    {
+        var what = archive ? "archive" : "update";
+        busy = true; updating = true; status = archive ? "downloading to archive..." : "updating...";
+        logTab = "UPDATE"; StateHasChanged(); // update gets its own visible tab, only while running
+        try
+        {
+            // Sign-in check first: the update endpoint 401s without a session.
+            // Prefer the live session token, refresh when it is missing/expired.
+            var tok = !string.IsNullOrWhiteSpace(Login.IdToken) ? Login.IdToken : Protocol.ExtractToken();
+            if (string.IsNullOrWhiteSpace(tok) || !Login.SignedIn)
+            {
+                Game.UpdateLogLine($"{what}: no session - signing in first...");
+                await SignInCurrentAsync();
+                tok = !string.IsNullOrWhiteSpace(Login.IdToken) ? Login.IdToken : Protocol.ExtractToken();
+            }
+            if (!string.IsNullOrWhiteSpace(tok) && Login.Expires is not null &&
+                Login.Expires <= DateTimeOffset.UtcNow.AddMinutes(2))
+            {
+                Game.UpdateLogLine($"{what}: id token expiring - refreshing session...");
+                await SignInCurrentAsync();
+                tok = !string.IsNullOrWhiteSpace(Login.IdToken) ? Login.IdToken : Protocol.ExtractToken();
+            }
+            if (string.IsNullOrWhiteSpace(tok))
+            {
+                Game.UpdateLogLine($"{what}: sign-in failed - nothing to do");
+                status = "not signed in - sign in first";
+                return;
+            }
+            Game.UpdateLogLine($"{what}: session ok (uid {ShortUid}), checking beta channel...");
+            var written = archive
+                ? await Game.DownloadArchiveAsync(tok, CancellationToken.None)
+                : await Game.UpdateAsync(tok, CancellationToken.None);
+            if (written < 0)
+            {
+                status = "not signed in - sign in first";
+            }
+            else if (archive)
+            {
+                status = written == 0
+                    ? $"archive already complete - {GameUpdater.ArchiveDir}"
+                    : $"{written} files archived -> {GameUpdater.ArchiveDir}";
+            }
+            else
+            {
+                status = written == 0 ? "already current" : $"{written} files written";
+            }
+            ReadGameBuild();
+        }
+        catch (Exception ex)
+        {
+            Game.UpdateLogLine($"{what} error: " + ex.Message);
+            Game.LogLine($"{what} error: " + ex.Message);
+            status = "failed";
+        }
+        finally
+        {
+            busy = false; updating = false;
+            logTab = "Log"; // back to the normal tab when done (UPDATE hides again)
+            StateHasChanged();
+        }
+    }
+
+    /// <summary>In-game hotkeys (hook thread): Ä toggles temp-loop record, Ü toggles inject.</summary>
+    void OnHotRec()
+    {
+        try { _ = InvokeAsync(() => { TempRec(); StateHasChanged(); }); } catch { }
+    }
+    void OnHotPlay()
+    {
+        try { _ = InvokeAsync(async () => { await ToggleInject(); StateHasChanged(); }); } catch { }
+    }
+
+    public void Dispose()
+    {
+        try { Game.HotRecPressed -= OnHotRec; Game.HotPlayPressed -= OnHotPlay; } catch { }
+        timer?.Dispose();
+    }
+}
+

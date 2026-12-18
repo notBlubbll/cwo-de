@@ -1,0 +1,33 @@
+"""Generic DecompTargets log extractor: pull the decompiled C out of a Ghidra
+headless log into the corpus. Usage: python extract_decomp.py <log> <out.c>"""
+import sys
+
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
+LOG, OUT = sys.argv[1], sys.argv[2]
+
+lines = open(LOG, encoding="utf-8", errors="replace").read().split("\n")
+out = []
+capture = False
+for ln in lines:
+    if "DecompTargets.java> === FUN_" in ln:
+        capture = True
+        out.append(ln.split("DecompTargets.java> ", 1)[1].split("  (GhidraScript)")[0].rstrip())
+        continue
+    if not capture:
+        continue
+    if ln.startswith("INFO  REPORT:"):
+        capture = False
+        continue
+    if ln.startswith("INFO  "):
+        body = ln[len("INFO  "):]
+        if body.startswith("DecompTargets.java> "):
+            body = body[len("DecompTargets.java> "):]
+        elif "GhidraScript" in body:
+            continue
+        out.append(body)
+        continue
+    out.append(ln.rstrip())
+
+open(OUT, "w", encoding="utf-8").write("\n".join(out))
+print("wrote", OUT, len(out), "lines")

@@ -1,0 +1,45 @@
+2026-11-28 16:08:38 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-28 16:08:38 INFO  (LoggingInitialization) Using log file: symsearch-creaturegen.log  
+2026-11-28 16:08:38 INFO  (Preferences) Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences  
+2026-11-28 16:08:38 INFO  (Preferences) Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences  
+2026-11-28 16:08:38 INFO  (ClassSearcher) Searching for classes...  
+2026-11-28 16:08:43 INFO  (ClassSearcher) Class search complete (4581 ms)  
+2026-11-28 16:08:43 INFO  (SSLContextInitializer) Initializing SSL Context  
+2026-11-28 16:08:43 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-28 16:08:43 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-28 16:08:43 INFO  (ApplicationTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-28 16:08:47 INFO  (AnalyzeHeadless) Headless startup complete (20227 ms)  
+2026-11-28 16:08:47 INFO  (ClassSearcher) Class searcher loaded 58 extension points (18 false positives)  
+2026-11-28 16:08:48 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts  
+2026-11-28 16:08:48 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-28 16:08:48 INFO  (HeadlessAnalyzer) Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025  
+2026-11-28 16:08:49 INFO  (HeadlessProject) Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025  
+2026-11-28 16:09:13 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /cubeworld-avx2.dll  
+2026-11-28 16:09:34 INFO  (HeadlessAnalyzer) SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\SymSearch.java  
+2026-11-28 16:09:35 INFO  (GhidraScript) SymSearch.java> # scanned symbols: 28299  hits: 0  
+2026-11-28 16:10:09 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /cubeworld-avx2.dll  

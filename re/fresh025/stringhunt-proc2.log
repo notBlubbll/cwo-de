@@ -1,0 +1,87 @@
+2026-11-28 15:57:50 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-28 15:57:50 INFO  (LoggingInitialization) Using log file: stringhunt-proc2.log  
+2026-11-28 15:57:50 INFO  (Preferences) Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences  
+2026-11-28 15:57:50 INFO  (Preferences) Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences  
+2026-11-28 15:57:50 INFO  (ClassSearcher) Searching for classes...  
+2026-11-28 15:57:55 INFO  (ClassSearcher) Class search complete (5809 ms)  
+2026-11-28 15:57:56 INFO  (SSLContextInitializer) Initializing SSL Context  
+2026-11-28 15:57:56 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-28 15:57:56 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-28 15:57:56 INFO  (ApplicationTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-28 15:57:58 INFO  (AnalyzeHeadless) Headless startup complete (20310 ms)  
+2026-11-28 15:57:58 INFO  (ClassSearcher) Class searcher loaded 58 extension points (18 false positives)  
+2026-11-28 15:58:00 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts  
+2026-11-28 15:58:00 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-28 15:58:00 INFO  (HeadlessAnalyzer) Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025  
+2026-11-28 15:58:01 INFO  (HeadlessProject) Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025  
+2026-11-28 15:58:18 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /cubeworld-avx2.dll  
+2026-11-28 15:58:39 INFO  (HeadlessAnalyzer) SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\StringHunt.java  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java> ### STR @ 1805353a4 len=80 : {ARA|BRAK|CARA|KOR|MESA|RAVA|RIVEN|SCAR|TAL|VAR}{DO|DAN|GOR|KAR|ROK|TAR|VAN|ZAN}  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 1804cfefe in FUN_1804cfe50 @ 1804cfe50 size=1531  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 1804cffc5 in FUN_1804cfe50 @ 1804cfe50 size=1531  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java> ### STR @ 18053a08d len=13 : scarecrow.cub  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 1803badd1 in FUN_1803ba800 @ 1803ba800 size=11455  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java> ### STR @ 18053c463 len=25 : icon-skill-camouflage.cub  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 1803b7d16 in FUN_1803a9cd0 @ 1803a9cd0 size=60338  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java> ### STR @ 18053cd3d len=15 : icon-scared.cub  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 180513a50 (no containing function)  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java> ### STR @ 18053e84e len=10 : SCARE CROW  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 18021ac32 in FUN_18021a7a0 @ 18021a7a0 size=3880  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java> ### STR @ 180540491 len=10 : BEAST SKIN  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 180518240 (no containing function)  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 18051a5a0 (no containing function)  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 18051c200 (no containing function)  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 18051e5a8 (no containing function)  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 1805212d0 (no containing function)  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 180522198 (no containing function)  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java> ### STR @ 180540cb6 len=6 : HUEGEL  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 18051deb0 (no containing function)  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 180532a88 (no containing function)  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java> ### STR @ 1805414b8 len=11 : TINTENFISCH  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 18021b2c1 in FUN_18021a7a0 @ 18021a7a0 size=3880  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 18021b2cf in FUN_18021a7a0 @ 18021a7a0 size=3880  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java> ### STR @ 180541ba1 len=11 : FORSTHUETTE  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 18051e2e0 (no containing function)  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java> ### STR @ 180541bad len=17 : HOLZFAELLERHUETTE  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 18051e2d0 (no containing function)  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java> ### STR @ 180542816 len=10 : CAMOUFLAGE  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 180511e50 (no containing function)  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 180511e80 (no containing function)  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 18051afd0 (no containing function)  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 18051b000 (no containing function)  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java> ### STR @ 1805429d5 len=7 : FURNACE  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 180519c10 (no containing function)  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 18051b820 (no containing function)  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java> ### STR @ 180542d83 len=10 : HUEGELLAND  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 180532aa0 (no containing function)  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java> ### STR @ 180544bbd len=45 : Hits apply bleeding. Further hits refresh it.  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 1802ce352 in FUN_1802ce100 @ 1802ce100 size=9068  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java> ### STR @ 180547125 len=56 : BERSERKERS OVERWHELM THEIR ENEMIES WITH FURIOUS STRIKES.  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java>     ref from 1802c483d in FUN_1802c4650 @ 1802c4650 size=1080  
+2026-11-28 15:58:39 INFO  (GhidraScript) StringHunt.java> # scanned defined data items: 45128  hits: 15  
+2026-11-28 15:58:46 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /cubeworld-avx2.dll  

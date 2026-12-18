@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <!-- 2026-10-23 rename: the product is CWOO (was CWOL). AssemblyName only -
+         internal namespaces/files keep the CWOL prefix (stable plumbing). -->
+    <AssemblyName>CWOO</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <BlazorDisableThrowNavigationException>true</BlazorDisableThrowNavigationException>
+    <!-- Static web assets OFF: CwolServer serves everything itself
+         (UseStaticFiles reads the physical wwwroot in dev; the single exe uses
+         embedded resources + disk-first extraction) - the manifest pipeline is
+         never consulted at runtime. This also stops this app's assets from
+         flowing into referencing projects: the CWOE demo panel (another
+         Sdk.Web app) would otherwise conflict on the shared framework's
+         _framework/blazor.web.js.gz when CWOL.Overlay is linked in-process. -->
+    <StaticWebAssetsEnabled>false</StaticWebAssetsEnabled>
+    <!-- Single-file: bundle wwwroot/appsettings INTO the exe, nothing loose. -->
+    <IncludeAllContentForSelfExtract>false</IncludeAllContentForSelfExtract>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CWO\CWOL.Core\CWOL.Core.csproj" />
+  </ItemGroup>
+
+  <!-- Pixel fonts embedded: chat CSS data-URIs work with zero loose files. -->
+  <ItemGroup>
+    <EmbeddedResource Include="wwwroot\fonts\cwo-cube10.woff2" />
+    <EmbeddedResource Include="wwwroot\fonts\cwo-small8.woff2" />
+  </ItemGroup>
+
+  <!-- Whole wwwroot embedded (disk-first, manifest fallback): the single exe
+       serves css/js/fonts with no loose files and no static-assets manifest. -->
+  <ItemGroup>
+    <EmbeddedResource Include="wwwroot\css\*.css" />
+    <EmbeddedResource Include="wwwroot\js\*.js" />
+    <EmbeddedResource Remove="wwwroot\js\peerjs.min.js" Condition="'$(CwoeDemo)' == 'true'" />
+  </ItemGroup>
+
+</Project>

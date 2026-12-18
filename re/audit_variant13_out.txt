@@ -1,0 +1,16 @@
+--- undead closure FUN_180147740 entry (0x30 bytes) ---
+0x147740: push rsi
+0x147741: push rdi
+0x147742: push rbx
+0x147743: sub rsp, 0x40
+0x147747: mov rax, rdx
+0x14774a: movzx r9d, byte ptr [rcx + 0x18]
+0x14774f: mov r10d, dword ptr [rcx + 8]
+0x147753: mov edx, dword ptr [rcx + 0x10]
+0x147756: lea r8d, [rdx + 2]
+0x14775a: mov r11d, r8d
+0x14775d: shr r11d, 0x10
+0x147761: xor r11d, r8d
+0x147764: xor r11d, 0x3d
+0x147768: lea r8d, [r11 + r11*8]
+0x14776c: mov r11d, r8d

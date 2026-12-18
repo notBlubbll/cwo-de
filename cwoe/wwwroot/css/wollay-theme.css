@@ -1,0 +1,311 @@
+/* Wollay launcher palette ported to Bootstrap 6.
+   Tokens taken from the real launcher UI bundle (release ui-38401115579-1-2946851e,
+   bundleSha256 dab0dd22…), whose :root is:
+
+     --bg:#102440  --panel:#142b49  --raised:#1b3555  --ink:#e7f2ff
+     --dim:#a0b9d6 --line:#2b405e  --accent:#f0c378  --on-accent:#3d2013
+     light:  #c5d8ee / #d7e5f4 / #e5eef9 / #18395f / #426080 / #98b3d0 / #80551e / #fff
+     font: Segoe UI, system-ui, sans-serif; 14px; color-scheme: dark
+*/
+
+:root {
+    --w-bg: #102440;
+    --w-panel: #142b49;
+    --w-raised: #1b3555;
+    --w-ink: #e7f2ff;
+    --w-dim: #a0b9d6;
+    --w-line: #2b405e;
+    --w-accent: #f0c378;
+    --w-on-accent: #3d2013;
+
+    /* Bootstrap 6 variable overrides */
+    --bs-body-bg: var(--w-bg);
+    --bs-body-color: var(--w-ink);
+    --bs-emphasis-color: #ffffff;
+    --bs-secondary-color: var(--w-dim);
+    --bs-tertiary-bg: var(--w-panel);
+    --bs-secondary-bg: var(--w-raised);
+    --bs-border-color: var(--w-line);
+    --bs-primary: var(--w-accent);
+    --bs-primary-rgb: 240, 195, 120;
+    --bs-link-color: var(--w-accent);
+    --bs-link-hover-color: #ffd89a;
+    --bs-font-sans-serif: "Segoe UI", system-ui, sans-serif;
+    --bs-body-font-size: 14px;
+    color-scheme: dark;
+}
+
+body {
+    background: var(--w-bg);
+    color: var(--w-ink);
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 14px;
+}
+
+.topbar {
+    background: var(--w-panel);
+    border-bottom: 1px solid var(--w-line);
+    padding: .22rem .7rem;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-size: 11px;
+}
+
+.topbar .form-select, .topbar .form-control {
+    height: auto;
+    padding: .08rem .4rem;
+    font-size: 11px;
+}
+
+.chip {
+    font-size: 11px;
+    color: var(--w-dim);
+    background: var(--w-raised);
+    border: 1px solid var(--w-line);
+    border-radius: 999px;
+    padding: 1px 9px;
+    white-space: nowrap;
+}
+
+.topbar .brand { color: var(--w-accent); font-weight: 600; letter-spacing: .3px; }
+
+.panel {
+    background: var(--w-panel);
+    border: 1px solid var(--w-line);
+    border-radius: .35rem;
+    padding: .18rem .45rem;
+    margin-bottom: .3rem;
+    font-size: .72rem;
+}
+
+.panel h2 { font-size: .95rem; color: var(--w-accent); margin: 0 0 .6rem; }
+
+.form-control, .form-select {
+    background: var(--w-raised);
+    border-color: var(--w-line);
+    color: var(--w-ink);
+}
+
+    .form-control:focus, .form-select:focus {
+        background: var(--w-raised);
+        color: var(--w-ink);
+        border-color: var(--w-accent);
+        box-shadow: 0 0 0 .18rem rgba(240, 195, 120, .18);
+    }
+
+    .form-select option { background: var(--w-raised); color: var(--w-ink); }
+
+.btn-primary {
+    --bs-btn-bg: var(--w-accent);
+    --bs-btn-border-color: var(--w-accent);
+    --bs-btn-color: var(--w-on-accent);
+    --bs-btn-hover-bg: #ffd89a;
+    --bs-btn-hover-border-color: #ffd89a;
+    --bs-btn-hover-color: var(--w-on-accent);
+    --bs-btn-active-bg: #e0b264;
+}
+
+.btn-outline-secondary {
+    --bs-btn-color: var(--w-dim);
+    --bs-btn-border-color: var(--w-line);
+    --bs-btn-hover-bg: var(--w-raised);
+    --bs-btn-hover-border-color: var(--w-accent);
+    --bs-btn-hover-color: var(--w-accent);
+}
+
+.nav-tabs { --bs-nav-tabs-border-color: var(--w-line); --bs-nav-link-color: var(--w-dim); }
+
+    .nav-tabs .nav-link:hover { color: var(--w-accent); border-color: transparent; }
+
+    .nav-tabs .nav-link.active {
+        background: var(--w-panel);
+        color: var(--w-accent);
+        border-color: var(--w-line) var(--w-line) var(--w-panel);
+    }
+
+.tab-content { background: var(--w-panel); border-color: var(--w-line) !important; }
+
+.table { --bs-table-color: var(--w-ink); --bs-table-bg: transparent; --bs-table-border-color: var(--w-line); }
+    .table thead th { color: var(--w-dim); font-weight: 600; font-size: .8rem; text-transform: uppercase; }
+
+.wollay-label { width: 120px; margin: 0; font-size: .82rem; color: var(--w-dim); }
+.wollay-log { height: 420px; overflow: auto; font: 9pt ui-monospace, monospace; margin: 0; padding: .6rem; border: 1px solid var(--w-line); border-radius: .4rem; background: #0b1a30; color: var(--w-ink); }
+.hint { font-size: 11px; color: var(--w-dim); }
+
+.version-chip {
+    position: fixed;
+    right: 10px;
+    bottom: 6px;
+    font-size: 11px;
+    color: var(--w-dim);
+    background: var(--w-panel);
+    border: 1px solid var(--w-line);
+    border-radius: .4rem;
+    padding: 2px 8px;
+}
+
+details.wollay-collapse { padding-top: .1rem; padding-bottom: .1rem; }
+details.wollay-collapse > summary {
+    cursor: pointer;
+    color: var(--w-dim);
+    font-size: .72rem;
+    padding: 0;
+}
+
+details.wollay-collapse[open] > summary { color: var(--w-accent); }
+
+/* Compact launch-mode table: same columns, much smaller. */
+.tiny-table { font-size: .66rem; margin: 0; }
+.tiny-table th { color: var(--w-dim); font-weight: 600; text-transform: uppercase; font-size: .58rem; padding: .04rem .25rem; border: 0; }
+.tiny-table td { padding: .04rem .25rem; border: 0; vertical-align: middle; }
+.tiny-table .form-control-sm, .tiny-table .form-select-sm { font-size: .64rem; padding: .02rem .2rem; height: auto; }
+.tiny-table .btn-sm { font-size: .64rem; padding: .02rem .3rem; }
+
+/* Compact control rows (Play / MITM time): small buttons + inputs. */
+.ctrl-row { font-size: .75rem; }
+.ctrl-row .btn-sm { font-size: .72rem; padding: .12rem .45rem; }
+.ctrl-row .form-control-sm { font-size: .72rem; padding: .08rem .3rem; height: auto; }
+.ctrl-row .hint { font-size: 10px; }
+
+.topbar .topbtn,
+.topbar .topselect {
+    font-size: .7rem;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.topbar .topbtn {
+    padding-left: .45rem;
+    padding-right: .45rem;
+}
+
+/* Social presence: realms green, offline red. */
+.soc-realm { color: #7ee2a8; }
+.soc-off { color: #e57a7a; }
+
+/* Horizontal separators between social rows. */
+.soc-table tbody tr:not(:last-child) > td {
+    border-bottom: 1px solid var(--w-line);
+}
+
+/* Compact overall density. */
+.page-body {
+    font-size: .75rem;
+}
+
+.page-body .table {
+    font-size: .7rem;
+}
+
+.page-body .panel {
+    padding-top: .3rem;
+    padding-bottom: .3rem;
+    margin-bottom: .45rem;
+}
+
+.page-body .form-control-sm,
+.page-body .form-select-sm,
+.page-body .btn-sm {
+    font-size: .68rem;
+}
+
+/* Log occupies the bottom of the window, always visible. */
+.bottom-log {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 205px;
+    display: flex;
+    flex-direction: column;
+    background: var(--w-panel);
+    border-top: 1px solid var(--w-line);
+}
+
+.bottom-log .log-head {
+    display: flex;
+    align-items: center;
+    gap: .35rem;
+    padding: .2rem .6rem;
+    border-bottom: 1px solid var(--w-line);
+    color: var(--w-accent);
+    font-size: .78rem;
+}
+
+.bottom-log .log-head .btn {
+    padding: 0 .55rem;
+    font-size: .66rem;
+    line-height: 1.6;
+    border: none;
+    border-radius: 0;
+    margin-bottom: -1px;
+    /* chrome-like trapezoid */
+    clip-path: polygon(7px 0, calc(100% - 7px) 0, 100% 100%, 0 100%);
+    padding-left: .7rem;
+    padding-right: .7rem;
+}
+
+.bottom-log .log-head .btn.btn-outline-secondary {
+    background: #16263f;
+    color: var(--w-dim, #8aa0c2);
+}
+
+.bottom-log .log-head .btn.btn-success,
+.bottom-log .log-head .btn.btn-warning {
+    background: #1d3353;
+    color: var(--w-accent);
+}
+
+/* active tab fused with the pane below */
+.bottom-log .log-head .btn.btn-primary {
+    background: #0b1a30;
+    color: #fff;
+    position: relative;
+    z-index: 1;
+}
+
+.bottom-log .wollay-log {
+    flex: 1;
+    height: auto;
+    border: 0;
+    border-radius: 0;
+    background: #0b1a30;
+}
+
+/* Log tabs highlight on hover; Clear goes red. */
+.bottom-log .log-head .btn:hover {
+    filter: brightness(1.4);
+}
+
+.bottom-log .log-head .btn.ms-auto:hover {
+    background: #dc3545;
+    border-color: #dc3545;
+    color: #fff;
+    filter: none;
+}
+
+/* MITM status row inside the MITM tab: relay uptime + restart. */
+.mitm-status {
+    padding: .2rem .8rem;
+    border-bottom: 1px solid var(--w-line);
+    font-size: 11px;
+}
+
+.page-body { padding-bottom: 220px; }
+.page-body.container-fluid { padding-top: .35rem; padding-bottom: 220px; }
+.page-body details.mt-3 { margin-top: .35rem !important; }
+.page-body .hint { font-size: 10px; }
+
+.version-chip { position: static; margin-left: auto; }
+
+
+/* Game options: compact table (labels were too large next to the flags). */
+.game-options summary { font-size: .68rem; }
+.game-options .hint { font-size: .62rem; }
+.game-options .tiny-table { font-size: .56rem; }
+.game-options .tiny-table th { font-size: .5rem; padding: .02rem .16rem; }
+.game-options .tiny-table td { font-size: .56rem; padding: .02rem .16rem; }
+.game-options .tiny-table .form-control-sm,
+.game-options .tiny-table .form-select-sm { font-size: .56rem; padding: 0 .15rem; height: 1.15rem; }
+.game-options .tiny-table .form-check-input { width: .8rem; height: .8rem; margin-top: 0; }

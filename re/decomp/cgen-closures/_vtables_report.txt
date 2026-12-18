@@ -1,0 +1,99 @@
+== lambda vftables (RTTI walk) ==
+
+== rip-relative refs inside FUN_180145690 (180145690..1801461dd) to .rdata/.data ==
+ref-> 0x1804fb290  (from rdata)  dwords: 3f800000 0 0 0 80808002 80808006 8080800a 8080800e  qwords: 3f800000 0 8080800680808002 8080800e8080800a
+ref-> 0x1805019e0  (from rdata)  dwords: 3d 27d4eb2d 51eb851f c8 32 0 0 0  qwords: 27d4eb2d0000003d c851eb851f 32 0
+ref-> 0x1805019e4  (from rdata)  dwords: 27d4eb2d 51eb851f c8 32 0 0 0 1f  qwords: 51eb851f27d4eb2d 32000000c8 0 1f00000000
+ref-> 0x180501b10  (from rdata)  dwords: cccccccd a 0 0 78 6e 0 0  qwords: acccccccd 0 6e00000078 0
+ref-> 0x180501f30  (from rdata)  dwords: 28 0 0 0 b4 8c 0 0  qwords: 28 0 8c000000b4 0
+ref-> 0x180506f2c  (from rdata)  dwords: ffc3e789 ffc3e789 ffc3e789 ffc3e789 ffc3e859 ffc3e859 ffc3e8cb ffc3e8cb  qwords: ffc3e789ffc3e789 ffc3e789ffc3e789 ffc3e859ffc3e859 ffc3e8cbffc3e8cb
+ref-> 0x180507258  (from rdata)  dwords: ffc3eed2 ffc3edb9 ffc3eeed ffc3ee9c ffc3edb9 ffc3edb9 ffc3ef05 ffc3edb9  qwords: ffc3edb9ffc3eed2 ffc3ee9cffc3eeed ffc3edb9ffc3edb9 ffc3edb9ffc3ef05
+ref-> 0x180507280  (from rdata)  dwords: ffc3ef0d ffc3ed91 ffc3ed91 ffc3ed91 ffc3ed91 ffc3ed91 ffc3eef5 ffc3ed91  qwords: ffc3ed91ffc3ef0d ffc3ed91ffc3ed91 ffc3ed91ffc3ed91 ffc3ed91ffc3eef5
+ref-> 0x1805072b0  (from rdata)  dwords: ffc3ef0d ffc3ed61 ffc3ed61 ffc3ed61 ffc3ed61 ffc3ed61 ffc3eef5 ffc3ed61  qwords: ffc3ed61ffc3ef0d ffc3ed61ffc3ed61 ffc3ed61ffc3ed61 ffc3ed61ffc3eef5
+ref-> 0x1805072e0  (from rdata)  dwords: ffc3ece9 ffc3ed1d ffc3ecb3 ffc3ed3c ffc3e6c5 ffc3e6c5 ffc3ecbf ffc3ed31  qwords: ffc3ed1dffc3ece9 ffc3ed3cffc3ecb3 ffc3e6c5ffc3e6c5 ffc3ed31ffc3ecbf
+ref-> 0x180507308  (from rdata)  dwords: ffc3ed4a ffc3ed09 ffc3ed65 ffc3ed2f ffc3ed09 ffc3ed09 ffc3ed80 ffc3ed09  qwords: ffc3ed09ffc3ed4a ffc3ed2fffc3ed65 ffc3ed09ffc3ed09 ffc3ed09ffc3ed80
+ref-> 0x180507330  (from rdata)  dwords: ffc3ed8e ffc3ece1 ffc3eda9 ffc3ed73 ffc3ece1 ffc3ece1 ffc3eddf ffc3ece1  qwords: ffc3ece1ffc3ed8e ffc3ed73ffc3eda9 ffc3ece1ffc3ece1 ffc3ece1ffc3eddf
+ref-> 0x180507358  (from rdata)  dwords: ffc3eb5a ffc3ecb9 ffc3e412 ffc3e412 ffc3ecb9 ffc3ecb9 ffc3eaee ffc3ecb9  qwords: ffc3ecb9ffc3eb5a ffc3e412ffc3e412 ffc3ecb9ffc3ecb9 ffc3ecb9ffc3eaee
+ref-> 0x180507380  (from rdata)  dwords: ffc3eafc ffc3ec91 ffc3e3b1 ffc3e3b1 ffc3ec91 ffc3ec91 ffc3eaab ffc3ec91  qwords: ffc3ec91ffc3eafc ffc3e3b1ffc3e3b1 ffc3ec91ffc3ec91 ffc3ec91ffc3eaab
+ref-> 0x1805073a8  (from rdata)  dwords: ffc3ebac ffc3ec69 ffc3e4a6 ffc3e4a6 ffc3ec69 ffc3ec69 ffc3eb76 ffc3ec69  qwords: ffc3ec69ffc3ebac ffc3e4a6ffc3e4a6 ffc3ec69ffc3ec69 ffc3ec69ffc3eb76
+ref-> 0x1805073d0  (from rdata)  dwords: ffc3eafd ffc3ec41 ffc3e3d3 ffc3e3d3 ffc3ec41 ffc3ec41 ffc3ea91 ffc3ec41  qwords: ffc3ec41ffc3eafd ffc3e3d3ffc3e3d3 ffc3ec41ffc3ec41 ffc3ec41ffc3ea91
+ref-> 0x1805073f8  (from rdata)  dwords: ffc3eb0b ffc3ec19 ffc3e3e4 ffc3e3e4 ffc3ec19 ffc3ec19 ffc3ea9f ffc3ec19  qwords: ffc3ec19ffc3eb0b ffc3e3e4ffc3e3e4 ffc3ec19ffc3ec19 ffc3ec19ffc3ea9f
+ref-> 0x180507420  (from rdata)  dwords: ffc3eb19 ffc3ebf1 ffc3e3f5 ffc3e3f5 ffc3ebf1 ffc3ebf1 ffc3eac8 ffc3ebf1  qwords: ffc3ebf1ffc3eb19 ffc3e3f5ffc3e3f5 ffc3ebf1ffc3ebf1 ffc3ebf1ffc3eac8
+ref-> 0x180507448  (from rdata)  dwords: ffc3e8d5 ffc3ebc9 ffc3e28b ffc3e28b ffc3ebc9 ffc3ebc9 ffc3e8ba ffc3ebc9  qwords: ffc3ebc9ffc3e8d5 ffc3e28bffc3e28b ffc3ebc9ffc3ebc9 ffc3ebc9ffc3e8ba
+ref-> 0x180507478  (from rdata)  dwords: 801461e0 1 80146200 1 80146220 1 801463e0 1  qwords: 1801461e0 180146200 180146220 1801463e0   <== qwords are code ptrs
+ref-> 0x180507538  (from rdata)  dwords: 80146410 1 80146430 1 80146450 1 801465f0 1  qwords: 180146410 180146430 180146450 1801465f0   <== qwords are code ptrs
+ref-> 0x1805075d8  (from rdata)  dwords: 80146620 1 80146640 1 80146660 1 80146680 1  qwords: 180146620 180146640 180146660 180146680   <== qwords are code ptrs
+ref-> 0x180507678  (from rdata)  dwords: 801466b0 1 801466d0 1 801466f0 1 80146710 1  qwords: 1801466b0 1801466d0 1801466f0 180146710   <== qwords are code ptrs
+ref-> 0x180507718  (from rdata)  dwords: 80146740 1 80146760 1 80146780 1 801467f0 1  qwords: 180146740 180146760 180146780 1801467f0   <== qwords are code ptrs
+ref-> 0x1805077b8  (from rdata)  dwords: 80146820 1 80146840 1 80146860 1 801469e0 1  qwords: 180146820 180146840 180146860 1801469e0   <== qwords are code ptrs
+ref-> 0x180507858  (from rdata)  dwords: 80146a10 1 80146a30 1 80146a50 1 80146b90 1  qwords: 180146a10 180146a30 180146a50 180146b90   <== qwords are code ptrs
+ref-> 0x1805078f8  (from rdata)  dwords: 80146bc0 1 80146be0 1 80146c00 1 80146c20 1  qwords: 180146bc0 180146be0 180146c00 180146c20   <== qwords are code ptrs
+ref-> 0x180507998  (from rdata)  dwords: 80146c50 1 80146c70 1 80146c90 1 80146cb0 1  qwords: 180146c50 180146c70 180146c90 180146cb0   <== qwords are code ptrs
+ref-> 0x180507a38  (from rdata)  dwords: 80146ce0 1 80146d00 1 80146d20 1 80146ea0 1  qwords: 180146ce0 180146d00 180146d20 180146ea0   <== qwords are code ptrs
+ref-> 0x180507ad8  (from rdata)  dwords: 80146ed0 1 80146ef0 1 80146f10 1 80147050 1  qwords: 180146ed0 180146ef0 180146f10 180147050   <== qwords are code ptrs
+ref-> 0x180507b78  (from rdata)  dwords: 80147080 1 801470a0 1 801470c0 1 801470e0 1  qwords: 180147080 1801470a0 1801470c0 1801470e0   <== qwords are code ptrs
+ref-> 0x180507c18  (from rdata)  dwords: 80147110 1 80147130 1 80147150 1 80147170 1  qwords: 180147110 180147130 180147150 180147170   <== qwords are code ptrs
+ref-> 0x180507cb8  (from rdata)  dwords: 801471a0 1 801471c0 1 801471e0 1 801473a0 1  qwords: 1801471a0 1801471c0 1801471e0 1801473a0   <== qwords are code ptrs
+ref-> 0x180507d58  (from rdata)  dwords: 801473d0 1 801473f0 1 80147410 1 801475b0 1  qwords: 1801473d0 1801473f0 180147410 1801475b0   <== qwords are code ptrs
+ref-> 0x180507df8  (from rdata)  dwords: 801475e0 1 80147600 1 80147620 1 80147640 1  qwords: 1801475e0 180147600 180147620 180147640   <== qwords are code ptrs
+ref-> 0x180507e98  (from rdata)  dwords: 80147670 1 80147690 1 801476b0 1 801476d0 1  qwords: 180147670 180147690 1801476b0 1801476d0   <== qwords are code ptrs
+ref-> 0x180507f38  (from rdata)  dwords: 80147700 1 80147720 1 80147740 1 80147900 1  qwords: 180147700 180147720 180147740 180147900   <== qwords are code ptrs
+ref-> 0x180507fd8  (from rdata)  dwords: 80147930 1 80147950 1 80147970 1 80147b10 1  qwords: 180147930 180147950 180147970 180147b10   <== qwords are code ptrs
+ref-> 0x180508078  (from rdata)  dwords: 80147b40 1 80147b60 1 80147b80 1 80147ba0 1  qwords: 180147b40 180147b60 180147b80 180147ba0   <== qwords are code ptrs
+ref-> 0x180508118  (from rdata)  dwords: 80147bd0 1 80147bf0 1 80147c10 1 80147c30 1  qwords: 180147bd0 180147bf0 180147c10 180147c30   <== qwords are code ptrs
+ref-> 0x1805081b8  (from rdata)  dwords: 80147c60 1 80147c80 1 80147ca0 1 80147e60 1  qwords: 180147c60 180147c80 180147ca0 180147e60   <== qwords are code ptrs
+ref-> 0x180508258  (from rdata)  dwords: 80147e90 1 80147eb0 1 80147ed0 1 80148050 1  qwords: 180147e90 180147eb0 180147ed0 180148050   <== qwords are code ptrs
+ref-> 0x1805082f8  (from rdata)  dwords: 80148080 1 801480a0 1 801480c0 1 801480e0 1  qwords: 180148080 1801480a0 1801480c0 1801480e0   <== qwords are code ptrs
+ref-> 0x180508398  (from rdata)  dwords: 80148110 1 80148130 1 80148150 1 80148170 1  qwords: 180148110 180148130 180148150 180148170   <== qwords are code ptrs
+ref-> 0x180508438  (from rdata)  dwords: 801481a0 1 801481c0 1 801481e0 1 801483a0 1  qwords: 1801481a0 1801481c0 1801481e0 1801483a0   <== qwords are code ptrs
+ref-> 0x1805084d8  (from rdata)  dwords: 801483d0 1 801483f0 1 80148410 1 80148590 1  qwords: 1801483d0 1801483f0 180148410 180148590   <== qwords are code ptrs
+ref-> 0x180508578  (from rdata)  dwords: 801485c0 1 801485e0 1 80148600 1 80148620 1  qwords: 1801485c0 1801485e0 180148600 180148620   <== qwords are code ptrs
+ref-> 0x180508618  (from rdata)  dwords: 80148650 1 80148670 1 80148690 1 801486b0 1  qwords: 180148650 180148670 180148690 1801486b0   <== qwords are code ptrs
+ref-> 0x1805086b8  (from rdata)  dwords: 801486e0 1 80148700 1 80148720 1 801488c0 1  qwords: 1801486e0 180148700 180148720 1801488c0   <== qwords are code ptrs
+ref-> 0x180508758  (from rdata)  dwords: 801488f0 1 80148910 1 80148930 1 80148ae0 1  qwords: 1801488f0 180148910 180148930 180148ae0   <== qwords are code ptrs
+ref-> 0x1805087f8  (from rdata)  dwords: 80148b10 1 80148b30 1 80148b50 1 80148d00 1  qwords: 180148b10 180148b30 180148b50 180148d00   <== qwords are code ptrs
+ref-> 0x180508898  (from rdata)  dwords: 80148d30 1 80148d50 1 80148d70 1 80148d90 1  qwords: 180148d30 180148d50 180148d70 180148d90   <== qwords are code ptrs
+ref-> 0x180508938  (from rdata)  dwords: 80148dc0 1 80148de0 1 80148e00 1 80148e20 1  qwords: 180148dc0 180148de0 180148e00 180148e20   <== qwords are code ptrs
+ref-> 0x1805089d8  (from rdata)  dwords: 80148e50 1 80148e70 1 80148e90 1 80148fb0 1  qwords: 180148e50 180148e70 180148e90 180148fb0   <== qwords are code ptrs
+ref-> 0x180508a78  (from rdata)  dwords: 80148fe0 1 80149000 1 80149020 1 80149140 1  qwords: 180148fe0 180149000 180149020 180149140   <== qwords are code ptrs
+ref-> 0x180508b18  (from rdata)  dwords: 80149170 1 80149190 1 801491b0 1 801492d0 1  qwords: 180149170 180149190 1801491b0 1801492d0   <== qwords are code ptrs
+ref-> 0x180508bb8  (from rdata)  dwords: 80149300 1 80149320 1 80149340 1 80149460 1  qwords: 180149300 180149320 180149340 180149460   <== qwords are code ptrs
+ref-> 0x180508c58  (from rdata)  dwords: 80149490 1 801494b0 1 801494d0 1 801495f0 1  qwords: 180149490 1801494b0 1801494d0 1801495f0   <== qwords are code ptrs
+ref-> 0x180508cf8  (from rdata)  dwords: 80149620 1 80149630 1 80149640 1 80149650 1  qwords: 180149620 180149630 180149640 180149650   <== qwords are code ptrs
+ref-> 0x180508d98  (from rdata)  dwords: 80149680 1 801496b0 1 801496e0 1 80149700 1  qwords: 180149680 1801496b0 1801496e0 180149700   <== qwords are code ptrs
+ref-> 0x180508e38  (from rdata)  dwords: 80149730 1 80149750 1 80149770 1 80149790 1  qwords: 180149730 180149750 180149770 180149790   <== qwords are code ptrs
+ref-> 0x180508ed8  (from rdata)  dwords: 801497c0 1 801497e0 1 80149800 1 80149820 1  qwords: 1801497c0 1801497e0 180149800 180149820   <== qwords are code ptrs
+ref-> 0x180508f78  (from rdata)  dwords: 80149850 1 80149870 1 80149890 1 801498b0 1  qwords: 180149850 180149870 180149890 1801498b0   <== qwords are code ptrs
+ref-> 0x180509018  (from rdata)  dwords: 801498e0 1 80149900 1 80149920 1 80149940 1  qwords: 1801498e0 180149900 180149920 180149940   <== qwords are code ptrs
+ref-> 0x1805090b8  (from rdata)  dwords: 80149970 1 80149990 1 801499b0 1 801499c0 1  qwords: 180149970 180149990 1801499b0 1801499c0   <== qwords are code ptrs
+ref-> 0x180509158  (from rdata)  dwords: 801499f0 1 80149a10 1 80149a30 1 80149a50 1  qwords: 1801499f0 180149a10 180149a30 180149a50   <== qwords are code ptrs
+ref-> 0x1805091f8  (from rdata)  dwords: 80149a80 1 80149aa0 1 80149ac0 1 80149ae0 1  qwords: 180149a80 180149aa0 180149ac0 180149ae0   <== qwords are code ptrs
+ref-> 0x180509298  (from rdata)  dwords: 80149b10 1 80149b30 1 80149b50 1 80149b60 1  qwords: 180149b10 180149b30 180149b50 180149b60   <== qwords are code ptrs
+ref-> 0x180509338  (from rdata)  dwords: 80149b90 1 80149bb0 1 80149bd0 1 80149be0 1  qwords: 180149b90 180149bb0 180149bd0 180149be0   <== qwords are code ptrs
+ref-> 0x1805093d8  (from rdata)  dwords: 80149c10 1 80149c30 1 80149c50 1 80149c60 1  qwords: 180149c10 180149c30 180149c50 180149c60   <== qwords are code ptrs
+ref-> 0x180509478  (from rdata)  dwords: 80149c90 1 80149cb0 1 80149cd0 1 80149ce0 1  qwords: 180149c90 180149cb0 180149cd0 180149ce0   <== qwords are code ptrs
+ref-> 0x180509518  (from rdata)  dwords: 80149d10 1 80149d30 1 80149d50 1 80149d60 1  qwords: 180149d10 180149d30 180149d50 180149d60   <== qwords are code ptrs
+ref-> 0x1805095b8  (from rdata)  dwords: 80149d90 1 80149db0 1 80149dd0 1 80149de0 1  qwords: 180149d90 180149db0 180149dd0 180149de0   <== qwords are code ptrs
+ref-> 0x180509658  (from rdata)  dwords: 80149e10 1 80149e30 1 80149e50 1 80149e60 1  qwords: 180149e10 180149e30 180149e50 180149e60   <== qwords are code ptrs
+ref-> 0x1805096f8  (from rdata)  dwords: 80149e90 1 80149eb0 1 80149ed0 1 8014a120 1  qwords: 180149e90 180149eb0 180149ed0 18014a120   <== qwords are code ptrs
+ref-> 0x180509798  (from rdata)  dwords: 8014a150 1 8014a170 1 8014a190 1 8014a3e0 1  qwords: 18014a150 18014a170 18014a190 18014a3e0   <== qwords are code ptrs
+ref-> 0x180509838  (from rdata)  dwords: 8014a410 1 8014a430 1 8014a450 1 8014a5c0 1  qwords: 18014a410 18014a430 18014a450 18014a5c0   <== qwords are code ptrs
+ref-> 0x1805098d8  (from rdata)  dwords: 8014a5f0 1 8014a610 1 8014a630 1 8014a7a0 1  qwords: 18014a5f0 18014a610 18014a630 18014a7a0   <== qwords are code ptrs
+ref-> 0x180509978  (from rdata)  dwords: 8014a7d0 1 8014a7f0 1 8014a810 1 8014a930 1  qwords: 18014a7d0 18014a7f0 18014a810 18014a930   <== qwords are code ptrs
+ref-> 0x180509a18  (from rdata)  dwords: 8014a960 1 8014a980 1 8014a9a0 1 8014a9c0 1  qwords: 18014a960 18014a980 18014a9a0 18014a9c0   <== qwords are code ptrs
+ref-> 0x180509ab8  (from rdata)  dwords: 8014a9f0 1 8014aa10 1 8014aa30 1 8014ab50 1  qwords: 18014a9f0 18014aa10 18014aa30 18014ab50   <== qwords are code ptrs
+ref-> 0x180509b58  (from rdata)  dwords: 8014ab80 1 8014aba0 1 8014abc0 1 8014abe0 1  qwords: 18014ab80 18014aba0 18014abc0 18014abe0   <== qwords are code ptrs
+ref-> 0x180509bf8  (from rdata)  dwords: 8014ac10 1 8014ac30 1 8014ac50 1 8014ad20 1  qwords: 18014ac10 18014ac30 18014ac50 18014ad20   <== qwords are code ptrs
+ref-> 0x180509c98  (from rdata)  dwords: 8014ad50 1 8014ad70 1 8014ad90 1 8014ae60 1  qwords: 18014ad50 18014ad70 18014ad90 18014ae60   <== qwords are code ptrs
+ref-> 0x180509d38  (from rdata)  dwords: 8014ae90 1 8014aeb0 1 8014aed0 1 8014afa0 1  qwords: 18014ae90 18014aeb0 18014aed0 18014afa0   <== qwords are code ptrs
+ref-> 0x180509dd8  (from rdata)  dwords: 8014afd0 1 8014aff0 1 8014b010 1 8014b0e0 1  qwords: 18014afd0 18014aff0 18014b010 18014b0e0   <== qwords are code ptrs
+ref-> 0x180509e78  (from rdata)  dwords: 8014b110 1 8014b130 1 8014b150 1 8014b220 1  qwords: 18014b110 18014b130 18014b150 18014b220   <== qwords are code ptrs
+ref-> 0x180509f18  (from rdata)  dwords: 8014b250 1 8014b270 1 8014b290 1 8014b2d0 1  qwords: 18014b250 18014b270 18014b290 18014b2d0   <== qwords are code ptrs
+ref-> 0x180509fb8  (from rdata)  dwords: 8014b300 1 8014b320 1 8014b340 1 8014b350 1  qwords: 18014b300 18014b320 18014b340 18014b350   <== qwords are code ptrs
+ref-> 0x18050a058  (from rdata)  dwords: 8014b380 1 8014b3a0 1 8014b3c0 1 8014b490 1  qwords: 18014b380 18014b3a0 18014b3c0 18014b490   <== qwords are code ptrs
+ref-> 0x18050a0f8  (from rdata)  dwords: 8014b4c0 1 8014b4e0 1 8014b500 1 8014b5d0 1  qwords: 18014b4c0 18014b4e0 18014b500 18014b5d0   <== qwords are code ptrs
+ref-> 0x18050a198  (from rdata)  dwords: 8014b600 1 8014b620 1 8014b640 1 8014b6e0 1  qwords: 18014b600 18014b620 18014b640 18014b6e0   <== qwords are code ptrs
+ref-> 0x18050a238  (from rdata)  dwords: 8014b710 1 8014b730 1 8014b750 1 8014b820 1  qwords: 18014b710 18014b730 18014b750 18014b820   <== qwords are code ptrs
+ref-> 0x18050b98f  (from rdata)  dwords: b851ec40 d70a3d3e 3e 0 8200 6400 0 0  qwords: d70a3d3eb851ec40 3e 640000008200 0
+ref-> 0x18050b9a0  (from rdata)  dwords: 82 64 0 0 3f800000 3f0a3d71 0 0  qwords: 6400000082 0 3f0a3d713f800000 0
+ref-> 0x18050b9b0  (from rdata)  dwords: 3f800000 3f0a3d71 0 0 c8 96 0 0  qwords: 3f0a3d713f800000 0 96000000c8 0

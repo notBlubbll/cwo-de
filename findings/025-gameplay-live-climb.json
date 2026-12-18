@@ -1,0 +1,36 @@
+{
+  "client_pid": 12264,
+  "mode": "CUSTOM private level-2 fixture, regular W and left Ctrl",
+  "rank_xp_before": [
+    1,
+    17
+  ],
+  "rank_xp_after": [
+    2,
+    2
+  ],
+  "wall_climb_frames": 15,
+  "first": {
+    "line": 79,
+    "seq": 65,
+    "flags": "0x1032",
+    "skill": "0x7a",
+    "position": [
+      2147485264.445572,
+      2147486487.577179,
+      639.9109649658203
+    ]
+  },
+  "last": {
+    "line": 93,
+    "seq": 79,
+    "flags": "0x1030",
+    "skill": "0x7a",
+    "position": [
+      2147485264.449173,
+      2147486487.612793,
+      644.6672515869141
+    ]
+  },
+  "dump": "creatures-1795753363258-12264-323307793-F9.txt"
+}

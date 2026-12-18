@@ -1,0 +1,3544 @@
+INFO  Using log config file: jar:file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1583 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3919 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompTargets.java '-timeout' '1500' '1801428c0' '1801428d0' '1801428f0' '180142910' '180142a20' '180142a30' '180142a40' '180142a50' '180142a70' '180142a90' '180142ba0' '180142bb0' '180142bc0' '180142bd0' '180142bf0' '180142c10' '180142d20' '180142d30' '180142d40' '180142d50' '180142d70' '180142d90' '180142ea0' '180142eb0' '180142ec0' '180142ed0' '180142ef0' '180142f10' '180143020' '180143030' '180143040' '180143050' '180143070' '180143090' '1801430b0' '1801430c0' '1801430d0' '1801430e0' '180143100' '180143120' '180143140' '180143150' '180143160' '180143170' '180143190' '1801431b0' '1801431c0' '1801431d0' '1801431e0' '1801431f0' '180143210' '180143230' '180143240' '180143250' '180143260' '180143270' '180143290' '1801432b0' '1801432c0' '1801432d0' '1801432e0' '1801432f0' '180143310' '180143330' '180143340' '180143350' '180143360' '180143370' '180143390' '1801433b0' '1801433c0' '1801433d0' '1801433e0' '1801433f0' '180143410' '180143430' '180143440' '180143450' '180143460' '180143470' '180143490' '1801434b0' '1801434c0' '1801434d0' '1801434e0' '1801434f0' '180143510' '180143530' '180143780' '180143790' '1801437a0' '1801437b0' '1801437d0' '1801437f0' '180143a40' '180143a50' '180143a60' '180143a70' '180143a90' '180143ab0' '180143c20' '180143c30' '180143c40' '180143c50' '180143c70' '180143c90' '180143e00' '180143e10' '180143e20' '180143e30' '180143e50' '180143e70' '180143f90' '180143fa0' '180143fb0' '180143fc0' '180143fe0' '180144000' '180144020' '180144030' '180144040' '180144050' '180144070' '180144090' '1801441b0' '1801441c0' '1801441d0' '1801441e0' '180144200' '180144220' '180144240' '180144250' '180144260' '180144270' '180144290' '1801442b0' '180144380' '180144390' '1801443a0' '1801443b0' '1801443d0' '1801443f0' '1801444c0' '1801444d0' '1801444e0' '1801444f0' '180144510' '180144530' '180144600' '180144610' '180144620' '180144630' '180144650' '180144670' '180144740' '180144750' '180144760' '180144770' '180144790' '1801447b0' '180144880' '180144890' '1801448a0' '1801448b0' '1801448d0' '1801448f0' '180144930' '180144940' '180144950' '180144960' '180144980' '1801449a0' '1801449b0' '1801449c0' '1801449d0' '1801449e0' '180144a00' '180144a20' '180144af0' '180144b00' '180144b10' '180144b20' '180144b40' '180144b60' '180144c30' '180144c40' '180144c50' '180144c60' '180144c80' '180144ca0' '180144d40' '180144d50' '180144d60' '180144d70' '180144d90' '180144db0' '180144e80' '180144e90' '180144ea0' '180144eb0'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\DecompTargets.java (HeadlessAnalyzer)  
+INFO  DecompTargets.java> bad address -timeout: ghidra.program.model.address.AddressFormatException: -timeout contains invalid address hex offset (GhidraScript)  
+INFO  DecompTargets.java> === no function at 00001500 (analysis may have been cut short) === (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801428c0 @ 1801428c0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1801428c0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801428d0 @ 1801428d0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801428d0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_40>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801428f0 @ 1801428f0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801428f0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_40>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142910 @ 180142910  (size 264) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_180142910(longlong param_1,undefined8 param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  undefined1 auVar3 [16];
+  undefined1 auVar4 [16];
+  undefined1 auVar5 [16];
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [16];
+  undefined1 auVar8 [16];
+  undefined8 local_10;
+  float local_8;
+  
+  uVar1 = *(uint *)(param_1 + 0x10);
+  uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+  uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+  local_8 = (float)((uVar2 >> 0xf ^ uVar2) % 0x32);
+  auVar3 = vpsrld_avx(ZEXT416(uVar1),0x10);
+  auVar6._4_4_ = DAT_1804e78a0;
+  auVar6._0_4_ = DAT_1804e78a0;
+  auVar6._8_4_ = DAT_1804e78a0;
+  auVar6._12_4_ = DAT_1804e78a0;
+  auVar6 = ZEXT416(uVar1) ^ auVar3 ^ auVar6;
+  auVar4 = vpslld_avx(auVar6,3);
+  auVar3._0_4_ = auVar6._0_4_ + auVar4._0_4_;
+  auVar3._4_4_ = auVar6._4_4_ + auVar4._4_4_;
+  auVar3._8_4_ = auVar6._8_4_ + auVar4._8_4_;
+  auVar3._12_4_ = auVar6._12_4_ + auVar4._12_4_;
+  auVar4 = vpsrld_avx(auVar3,4);
+  auVar5._4_4_ = DAT_1804e78a4;
+  auVar5._0_4_ = DAT_1804e78a4;
+  auVar5._8_4_ = DAT_1804e78a4;
+  auVar5._12_4_ = DAT_1804e78a4;
+  auVar3 = vpmulld_avx(auVar4 ^ auVar3,auVar5);
+  auVar6 = vpsrld_avx(auVar3,0xf);
+  auVar6 = auVar6 ^ auVar3;
+  auVar7._4_4_ = DAT_1804e79d0;
+  auVar7._0_4_ = DAT_1804e79d0;
+  auVar7._8_4_ = DAT_1804e79d0;
+  auVar7._12_4_ = DAT_1804e79d0;
+  auVar3 = vpshufd_avx(auVar6,0xf5);
+  auVar3 = vpmuludq_avx(auVar3,auVar7);
+  auVar4 = vpmuludq_avx(auVar6,auVar7);
+  auVar4 = vpshufd_avx(auVar4,0xf5);
+  auVar3 = vpblendd_avx2(auVar4,auVar3,10);
+  auVar3 = vpsrld_avx(auVar3,5);
+  auVar8._4_4_ = DAT_1804e7dd0;
+  auVar8._0_4_ = DAT_1804e7dd0;
+  auVar8._8_4_ = DAT_1804e7dd0;
+  auVar8._12_4_ = DAT_1804e7dd0;
+  auVar3 = vpmulld_avx(auVar3,auVar8);
+  auVar3 = vpsubd_avx(auVar6,auVar3);
+  auVar4._0_4_ = auVar3._0_4_ + _DAT_1804f1720;
+  auVar4._4_4_ = auVar3._4_4_ + _UNK_1804f1724;
+  auVar4._8_4_ = auVar3._8_4_ + _UNK_1804f1728;
+  auVar4._12_4_ = auVar3._12_4_ + _UNK_1804f172c;
+  auVar3 = vcvtdq2ps_avx(auVar4);
+  local_10 = vmovlps_avx(auVar3);
+  FUN_180421c20(param_2,&local_10,0);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142a20 @ 180142a20  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180142a20(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_40>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142a30 @ 180142a30  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180142a30(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142a40 @ 180142a40  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180142a40(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142a50 @ 180142a50  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180142a50(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_41>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142a70 @ 180142a70  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180142a70(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_41>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142a90 @ 180142a90  (size 267) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_180142a90(longlong param_1,undefined8 param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  undefined1 auVar3 [16];
+  undefined1 auVar4 [16];
+  undefined1 auVar5 [16];
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [16];
+  undefined1 auVar8 [16];
+  undefined8 local_10;
+  float local_8;
+  
+  uVar1 = *(uint *)(param_1 + 0x10);
+  uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+  uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+  local_8 = (float)((uVar2 >> 0xf ^ uVar2) % 0x32);
+  auVar3 = vpsrld_avx(ZEXT416(uVar1),0x10);
+  auVar6._4_4_ = DAT_1804e78a0;
+  auVar6._0_4_ = DAT_1804e78a0;
+  auVar6._8_4_ = DAT_1804e78a0;
+  auVar6._12_4_ = DAT_1804e78a0;
+  auVar6 = ZEXT416(uVar1) ^ auVar3 ^ auVar6;
+  auVar4 = vpslld_avx(auVar6,3);
+  auVar3._0_4_ = auVar6._0_4_ + auVar4._0_4_;
+  auVar3._4_4_ = auVar6._4_4_ + auVar4._4_4_;
+  auVar3._8_4_ = auVar6._8_4_ + auVar4._8_4_;
+  auVar3._12_4_ = auVar6._12_4_ + auVar4._12_4_;
+  auVar4 = vpsrld_avx(auVar3,4);
+  auVar5._4_4_ = DAT_1804e78a4;
+  auVar5._0_4_ = DAT_1804e78a4;
+  auVar5._8_4_ = DAT_1804e78a4;
+  auVar5._12_4_ = DAT_1804e78a4;
+  auVar3 = vpmulld_avx(auVar4 ^ auVar3,auVar5);
+  auVar6 = vpsrld_avx(auVar3,0xf);
+  auVar6 = auVar6 ^ auVar3;
+  auVar7._4_4_ = DAT_1804e79d0;
+  auVar7._0_4_ = DAT_1804e79d0;
+  auVar7._8_4_ = DAT_1804e79d0;
+  auVar7._12_4_ = DAT_1804e79d0;
+  auVar3 = vpshufd_avx(auVar6,0xf5);
+  auVar3 = vpmuludq_avx(auVar3,auVar7);
+  auVar4 = vpmuludq_avx(auVar6,auVar7);
+  auVar4 = vpshufd_avx(auVar4,0xf5);
+  auVar3 = vpblendd_avx2(auVar4,auVar3,10);
+  auVar3 = vpsrld_avx(auVar3,5);
+  auVar8._4_4_ = DAT_1804e7dd0;
+  auVar8._0_4_ = DAT_1804e7dd0;
+  auVar8._8_4_ = DAT_1804e7dd0;
+  auVar8._12_4_ = DAT_1804e7dd0;
+  auVar3 = vpmulld_avx(auVar3,auVar8);
+  auVar3 = vpsubd_avx(auVar6,auVar3);
+  auVar4._0_4_ = auVar3._0_4_ + _DAT_1804f1720;
+  auVar4._4_4_ = auVar3._4_4_ + _UNK_1804f1724;
+  auVar4._8_4_ = auVar3._8_4_ + _UNK_1804f1728;
+  auVar4._12_4_ = auVar3._12_4_ + _UNK_1804f172c;
+  auVar3 = vcvtdq2ps_avx(auVar4);
+  local_10 = vmovlps_avx(auVar3);
+  FUN_180421c20(param_2,&local_10,1);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142ba0 @ 180142ba0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180142ba0(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_41>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142bb0 @ 180142bb0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180142bb0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142bc0 @ 180142bc0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180142bc0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142bd0 @ 180142bd0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180142bd0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_42>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142bf0 @ 180142bf0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180142bf0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_42>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142c10 @ 180142c10  (size 268) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_180142c10(longlong param_1,undefined8 param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  undefined1 auVar3 [16];
+  undefined1 auVar4 [16];
+  undefined1 auVar5 [16];
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [16];
+  undefined1 auVar8 [16];
+  undefined8 local_10;
+  float local_8;
+  
+  uVar1 = *(uint *)(param_1 + 0x10);
+  uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+  uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+  local_8 = (float)((uVar2 >> 0xf ^ uVar2) % 0x32);
+  auVar3 = vpsrld_avx(ZEXT416(uVar1),0x10);
+  auVar6._4_4_ = DAT_1804e78a0;
+  auVar6._0_4_ = DAT_1804e78a0;
+  auVar6._8_4_ = DAT_1804e78a0;
+  auVar6._12_4_ = DAT_1804e78a0;
+  auVar6 = ZEXT416(uVar1) ^ auVar3 ^ auVar6;
+  auVar4 = vpslld_avx(auVar6,3);
+  auVar3._0_4_ = auVar6._0_4_ + auVar4._0_4_;
+  auVar3._4_4_ = auVar6._4_4_ + auVar4._4_4_;
+  auVar3._8_4_ = auVar6._8_4_ + auVar4._8_4_;
+  auVar3._12_4_ = auVar6._12_4_ + auVar4._12_4_;
+  auVar4 = vpsrld_avx(auVar3,4);
+  auVar5._4_4_ = DAT_1804e78a4;
+  auVar5._0_4_ = DAT_1804e78a4;
+  auVar5._8_4_ = DAT_1804e78a4;
+  auVar5._12_4_ = DAT_1804e78a4;
+  auVar3 = vpmulld_avx(auVar4 ^ auVar3,auVar5);
+  auVar6 = vpsrld_avx(auVar3,0xf);
+  auVar6 = auVar6 ^ auVar3;
+  auVar7._4_4_ = DAT_1804e79d0;
+  auVar7._0_4_ = DAT_1804e79d0;
+  auVar7._8_4_ = DAT_1804e79d0;
+  auVar7._12_4_ = DAT_1804e79d0;
+  auVar3 = vpshufd_avx(auVar6,0xf5);
+  auVar3 = vpmuludq_avx(auVar3,auVar7);
+  auVar4 = vpmuludq_avx(auVar6,auVar7);
+  auVar4 = vpshufd_avx(auVar4,0xf5);
+  auVar3 = vpblendd_avx2(auVar4,auVar3,10);
+  auVar3 = vpsrld_avx(auVar3,5);
+  auVar8._4_4_ = DAT_1804e7dd0;
+  auVar8._0_4_ = DAT_1804e7dd0;
+  auVar8._8_4_ = DAT_1804e7dd0;
+  auVar8._12_4_ = DAT_1804e7dd0;
+  auVar3 = vpmulld_avx(auVar3,auVar8);
+  auVar3 = vpsubd_avx(auVar6,auVar3);
+  auVar4._0_4_ = auVar3._0_4_ + _DAT_1804f1720;
+  auVar4._4_4_ = auVar3._4_4_ + _UNK_1804f1724;
+  auVar4._8_4_ = auVar3._8_4_ + _UNK_1804f1728;
+  auVar4._12_4_ = auVar3._12_4_ + _UNK_1804f172c;
+  auVar3 = vcvtdq2ps_avx(auVar4);
+  local_10 = vmovlps_avx(auVar3);
+  FUN_180422b70(param_2,uVar1 + 0xea,&local_10);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142d20 @ 180142d20  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180142d20(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_42>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142d30 @ 180142d30  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180142d30(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142d40 @ 180142d40  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180142d40(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142d50 @ 180142d50  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180142d50(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_43>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142d70 @ 180142d70  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180142d70(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_43>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142d90 @ 180142d90  (size 268) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_180142d90(longlong param_1,undefined8 param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  undefined1 auVar3 [16];
+  undefined1 auVar4 [16];
+  undefined1 auVar5 [16];
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [16];
+  undefined1 auVar8 [16];
+  undefined8 local_10;
+  float local_8;
+  
+  uVar1 = *(uint *)(param_1 + 0x10);
+  uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+  uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+  local_8 = (float)((uVar2 >> 0xf ^ uVar2) % 0x32);
+  auVar3 = vpsrld_avx(ZEXT416(uVar1),0x10);
+  auVar6._4_4_ = DAT_1804e78a0;
+  auVar6._0_4_ = DAT_1804e78a0;
+  auVar6._8_4_ = DAT_1804e78a0;
+  auVar6._12_4_ = DAT_1804e78a0;
+  auVar6 = ZEXT416(uVar1) ^ auVar3 ^ auVar6;
+  auVar4 = vpslld_avx(auVar6,3);
+  auVar3._0_4_ = auVar6._0_4_ + auVar4._0_4_;
+  auVar3._4_4_ = auVar6._4_4_ + auVar4._4_4_;
+  auVar3._8_4_ = auVar6._8_4_ + auVar4._8_4_;
+  auVar3._12_4_ = auVar6._12_4_ + auVar4._12_4_;
+  auVar4 = vpsrld_avx(auVar3,4);
+  auVar5._4_4_ = DAT_1804e78a4;
+  auVar5._0_4_ = DAT_1804e78a4;
+  auVar5._8_4_ = DAT_1804e78a4;
+  auVar5._12_4_ = DAT_1804e78a4;
+  auVar3 = vpmulld_avx(auVar4 ^ auVar3,auVar5);
+  auVar6 = vpsrld_avx(auVar3,0xf);
+  auVar6 = auVar6 ^ auVar3;
+  auVar7._4_4_ = DAT_1804e79d0;
+  auVar7._0_4_ = DAT_1804e79d0;
+  auVar7._8_4_ = DAT_1804e79d0;
+  auVar7._12_4_ = DAT_1804e79d0;
+  auVar3 = vpshufd_avx(auVar6,0xf5);
+  auVar3 = vpmuludq_avx(auVar3,auVar7);
+  auVar4 = vpmuludq_avx(auVar6,auVar7);
+  auVar4 = vpshufd_avx(auVar4,0xf5);
+  auVar3 = vpblendd_avx2(auVar4,auVar3,10);
+  auVar3 = vpsrld_avx(auVar3,5);
+  auVar8._4_4_ = DAT_1804e7dd0;
+  auVar8._0_4_ = DAT_1804e7dd0;
+  auVar8._8_4_ = DAT_1804e7dd0;
+  auVar8._12_4_ = DAT_1804e7dd0;
+  auVar3 = vpmulld_avx(auVar3,auVar8);
+  auVar3 = vpsubd_avx(auVar6,auVar3);
+  auVar4._0_4_ = auVar3._0_4_ + _DAT_1804f1720;
+  auVar4._4_4_ = auVar3._4_4_ + _UNK_1804f1724;
+  auVar4._8_4_ = auVar3._8_4_ + _UNK_1804f1728;
+  auVar4._12_4_ = auVar3._12_4_ + _UNK_1804f172c;
+  auVar3 = vcvtdq2ps_avx(auVar4);
+  local_10 = vmovlps_avx(auVar3);
+  FUN_180429e80(param_2,uVar1 + 0xc823,&local_10);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142ea0 @ 180142ea0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180142ea0(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_43>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142eb0 @ 180142eb0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180142eb0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142ec0 @ 180142ec0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180142ec0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142ed0 @ 180142ed0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180142ed0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_44>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142ef0 @ 180142ef0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180142ef0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_44>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180142f10 @ 180142f10  (size 261) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_180142f10(longlong param_1,undefined8 param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  undefined1 auVar3 [16];
+  undefined1 auVar4 [16];
+  undefined1 auVar5 [16];
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [16];
+  undefined1 auVar8 [16];
+  undefined8 local_10;
+  float local_8;
+  
+  uVar1 = *(uint *)(param_1 + 0x10);
+  uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+  uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+  local_8 = (float)((uVar2 >> 0xf ^ uVar2) % 0x32);
+  auVar3 = vpsrld_avx(ZEXT416(uVar1),0x10);
+  auVar6._4_4_ = DAT_1804e78a0;
+  auVar6._0_4_ = DAT_1804e78a0;
+  auVar6._8_4_ = DAT_1804e78a0;
+  auVar6._12_4_ = DAT_1804e78a0;
+  auVar6 = ZEXT416(uVar1) ^ auVar3 ^ auVar6;
+  auVar4 = vpslld_avx(auVar6,3);
+  auVar3._0_4_ = auVar6._0_4_ + auVar4._0_4_;
+  auVar3._4_4_ = auVar6._4_4_ + auVar4._4_4_;
+  auVar3._8_4_ = auVar6._8_4_ + auVar4._8_4_;
+  auVar3._12_4_ = auVar6._12_4_ + auVar4._12_4_;
+  auVar4 = vpsrld_avx(auVar3,4);
+  auVar5._4_4_ = DAT_1804e78a4;
+  auVar5._0_4_ = DAT_1804e78a4;
+  auVar5._8_4_ = DAT_1804e78a4;
+  auVar5._12_4_ = DAT_1804e78a4;
+  auVar3 = vpmulld_avx(auVar4 ^ auVar3,auVar5);
+  auVar6 = vpsrld_avx(auVar3,0xf);
+  auVar6 = auVar6 ^ auVar3;
+  auVar7._4_4_ = DAT_1804e79d0;
+  auVar7._0_4_ = DAT_1804e79d0;
+  auVar7._8_4_ = DAT_1804e79d0;
+  auVar7._12_4_ = DAT_1804e79d0;
+  auVar3 = vpshufd_avx(auVar6,0xf5);
+  auVar3 = vpmuludq_avx(auVar3,auVar7);
+  auVar4 = vpmuludq_avx(auVar6,auVar7);
+  auVar4 = vpshufd_avx(auVar4,0xf5);
+  auVar3 = vpblendd_avx2(auVar4,auVar3,10);
+  auVar3 = vpsrld_avx(auVar3,5);
+  auVar8._4_4_ = DAT_1804e7dd0;
+  auVar8._0_4_ = DAT_1804e7dd0;
+  auVar8._8_4_ = DAT_1804e7dd0;
+  auVar8._12_4_ = DAT_1804e7dd0;
+  auVar3 = vpmulld_avx(auVar3,auVar8);
+  auVar3 = vpsubd_avx(auVar6,auVar3);
+  auVar4._0_4_ = auVar3._0_4_ + _DAT_1804f1720;
+  auVar4._4_4_ = auVar3._4_4_ + _UNK_1804f1724;
+  auVar4._8_4_ = auVar3._8_4_ + _UNK_1804f1728;
+  auVar4._12_4_ = auVar3._12_4_ + _UNK_1804f172c;
+  auVar3 = vcvtdq2ps_avx(auVar4);
+  local_10 = vmovlps_avx(auVar3);
+  FUN_180422ab0(param_2,&local_10);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143020 @ 180143020  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180143020(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_44>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143030 @ 180143030  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143030(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143040 @ 180143040  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180143040(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143050 @ 180143050  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143050(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_45>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143070 @ 180143070  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143070(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_45>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143090 @ 180143090  (size 17) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143090(longlong param_1,undefined8 param_2)
+
+{
+  FUN_18044ed00(param_2,*(undefined4 *)(param_1 + 0x10),0);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801430b0 @ 1801430b0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1801430b0(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_45>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801430c0 @ 1801430c0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801430c0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801430d0 @ 1801430d0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1801430d0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801430e0 @ 1801430e0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801430e0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_46>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143100 @ 180143100  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143100(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_46>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143120 @ 180143120  (size 17) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143120(longlong param_1,undefined8 param_2)
+
+{
+  FUN_18044ed00(param_2,*(undefined4 *)(param_1 + 0x10),1);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143140 @ 180143140  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180143140(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_46>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143150 @ 180143150  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143150(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143160 @ 180143160  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180143160(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143170 @ 180143170  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143170(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_47>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143190 @ 180143190  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143190(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_47>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801431b0 @ 1801431b0  (size 14) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801431b0(longlong param_1,undefined8 param_2)
+
+{
+  FUN_18044f710(param_2,*(undefined4 *)(param_1 + 0x10));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801431c0 @ 1801431c0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1801431c0(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_47>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801431d0 @ 1801431d0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801431d0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801431e0 @ 1801431e0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1801431e0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801431f0 @ 1801431f0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801431f0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_48>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143210 @ 180143210  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143210(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_48>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143230 @ 180143230  (size 14) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143230(longlong param_1,undefined8 param_2)
+
+{
+  FUN_180450150(param_2,*(undefined4 *)(param_1 + 0x10));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143240 @ 180143240  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180143240(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_48>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143250 @ 180143250  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143250(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143260 @ 180143260  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180143260(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143270 @ 180143270  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143270(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_49>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143290 @ 180143290  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143290(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_49>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801432b0 @ 1801432b0  (size 14) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801432b0(longlong param_1,undefined8 param_2)
+
+{
+  FUN_1804500f0(param_2,*(undefined4 *)(param_1 + 0x10));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801432c0 @ 1801432c0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1801432c0(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_49>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801432d0 @ 1801432d0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801432d0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801432e0 @ 1801432e0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1801432e0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801432f0 @ 1801432f0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801432f0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_50>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143310 @ 180143310  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143310(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_50>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143330 @ 180143330  (size 14) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143330(longlong param_1,undefined8 param_2)
+
+{
+  FUN_1804501b0(param_2,*(undefined4 *)(param_1 + 0x10));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143340 @ 180143340  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180143340(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_50>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143350 @ 180143350  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143350(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143360 @ 180143360  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180143360(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143370 @ 180143370  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143370(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_51>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143390 @ 180143390  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143390(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_51>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801433b0 @ 1801433b0  (size 14) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801433b0(longlong param_1,undefined8 param_2)
+
+{
+  FUN_180450210(param_2,*(undefined4 *)(param_1 + 0x10));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801433c0 @ 1801433c0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1801433c0(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_51>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801433d0 @ 1801433d0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801433d0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801433e0 @ 1801433e0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1801433e0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801433f0 @ 1801433f0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801433f0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_52>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143410 @ 180143410  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143410(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_52>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143430 @ 180143430  (size 14) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143430(longlong param_1,undefined8 param_2)
+
+{
+  FUN_180450270(param_2,*(undefined4 *)(param_1 + 0x10));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143440 @ 180143440  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180143440(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_52>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143450 @ 180143450  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143450(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143460 @ 180143460  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180143460(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143470 @ 180143470  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143470(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_53>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143490 @ 180143490  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143490(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_53>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801434b0 @ 1801434b0  (size 14) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801434b0(longlong param_1,undefined8 param_2)
+
+{
+  FUN_1804502d0(param_2,*(undefined4 *)(param_1 + 0x10));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801434c0 @ 1801434c0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1801434c0(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_53>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801434d0 @ 1801434d0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801434d0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801434e0 @ 1801434e0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1801434e0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801434f0 @ 1801434f0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801434f0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_54>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143510 @ 180143510  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143510(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_54>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143530 @ 180143530  (size 580) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_180143530(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  undefined1 auVar2 [16];
+  undefined1 auVar3 [16];
+  undefined1 auVar4 [16];
+  uint uVar5;
+  int iVar6;
+  uint uVar7;
+  undefined1 auVar8 [16];
+  undefined1 auVar9 [16];
+  undefined1 auVar10 [16];
+  undefined1 auVar11 [16];
+  undefined1 auVar12 [16];
+  undefined1 auVar13 [16];
+  undefined1 auVar14 [16];
+  undefined1 auVar15 [16];
+  undefined8 local_30;
+  float local_28;
+  float local_24;
+  undefined8 local_20;
+  
+  iVar1 = *(int *)(param_1 + 0x10);
+  auVar13._0_4_ = iVar1 + _DAT_1804f1730;
+  auVar13._4_4_ = iVar1 + _UNK_1804f1734;
+  auVar13._8_4_ = iVar1 + _UNK_1804f1738;
+  auVar13._12_4_ = iVar1 + _UNK_1804f173c;
+  auVar12 = vpsrld_avx(auVar13,0x10);
+  uVar5 = (iVar1 + 0x18077U >> 0x10 ^ iVar1 + 0x18077U ^ 0x3d) * 9;
+  uVar5 = (uVar5 >> 4 ^ uVar5) * 0x27d4eb2d;
+  local_24 = (float)((uVar5 >> 0xf ^ uVar5) % 0x19 + 0xe6);
+  auVar8._4_4_ = DAT_1804e78a0;
+  auVar8._0_4_ = DAT_1804e78a0;
+  auVar8._8_4_ = DAT_1804e78a0;
+  auVar8._12_4_ = DAT_1804e78a0;
+  auVar12 = auVar13 ^ auVar8 ^ auVar12;
+  auVar13 = vpslld_avx(auVar12,3);
+  auVar9._0_4_ = auVar12._0_4_ + auVar13._0_4_;
+  auVar9._4_4_ = auVar12._4_4_ + auVar13._4_4_;
+  auVar9._8_4_ = auVar12._8_4_ + auVar13._8_4_;
+  auVar9._12_4_ = auVar12._12_4_ + auVar13._12_4_;
+  auVar13 = vpsrld_avx(auVar9,4);
+  auVar10._4_4_ = DAT_1804e78a4;
+  auVar10._0_4_ = DAT_1804e78a4;
+  auVar10._8_4_ = DAT_1804e78a4;
+  auVar10._12_4_ = DAT_1804e78a4;
+  auVar13 = vpmulld_avx(auVar13 ^ auVar9,auVar10);
+  auVar12 = vpsrld_avx(auVar13,0xf);
+  auVar12 = auVar12 ^ auVar13;
+  auVar14._4_4_ = DAT_1804e79d0;
+  auVar14._0_4_ = DAT_1804e79d0;
+  auVar14._8_4_ = DAT_1804e79d0;
+  auVar14._12_4_ = DAT_1804e79d0;
+  auVar13 = vpshufd_avx(auVar12,0xf5);
+  auVar13 = vpmuludq_avx(auVar13,auVar14);
+  auVar9 = vpmuludq_avx(auVar12,auVar14);
+  auVar9 = vpshufd_avx(auVar9,0xf5);
+  auVar13 = vpblendd_avx2(auVar9,auVar13,10);
+  auVar13 = vpsrld_avx(auVar13,5);
+  auVar15._4_4_ = DAT_1804e7dd0;
+  auVar15._0_4_ = DAT_1804e7dd0;
+  auVar15._8_4_ = DAT_1804e7dd0;
+  auVar15._12_4_ = DAT_1804e7dd0;
+  auVar13 = vpmulld_avx(auVar13,auVar15);
+  auVar13 = vpsubd_avx(auVar12,auVar13);
+  auVar12._0_4_ = auVar13._0_4_ + DAT_1804f1740;
+  auVar12._4_4_ = auVar13._4_4_ + DAT_1804f1740;
+  auVar12._8_4_ = auVar13._8_4_ + DAT_1804f1740;
+  auVar12._12_4_ = auVar13._12_4_ + DAT_1804f1740;
+  auVar13 = vcvtdq2ps_avx(auVar12);
+  local_20 = vmovlps_avx(auVar13);
+  uVar5 = (iVar1 + 0x18014U >> 0x10 ^ iVar1 + 0x18014U ^ 0x3d) * 9;
+  uVar7 = (uVar5 >> 4 ^ uVar5) * 0x27d4eb2d;
+  uVar5 = (iVar1 + 0x82806U >> 0x10 ^ iVar1 + 0x82806U ^ 0x3d) * 9;
+  uVar5 = (uVar5 >> 4 ^ uVar5) * 0x27d4eb2d;
+  iVar6 = (uVar7 >> 0xf ^ uVar7) % 100 + 0x14;
+  local_28 = (float)((uVar5 >> 0xf ^ uVar5) % 0x14 + iVar6);
+  auVar2._0_4_ = iVar1 + _DAT_1804f1750;
+  auVar2._4_4_ = iVar1 + _UNK_1804f1754;
+  auVar2._8_4_ = iVar1 + _UNK_1804f1758;
+  auVar2._12_4_ = iVar1 + _UNK_1804f175c;
+  auVar13 = vpsrld_avx(auVar2,0x10);
+  auVar13 = auVar2 ^ auVar8 ^ auVar13;
+  auVar9 = vpslld_avx(auVar13,3);
+  auVar3._0_4_ = auVar13._0_4_ + auVar9._0_4_;
+  auVar3._4_4_ = auVar13._4_4_ + auVar9._4_4_;
+  auVar3._8_4_ = auVar13._8_4_ + auVar9._8_4_;
+  auVar3._12_4_ = auVar13._12_4_ + auVar9._12_4_;
+  auVar13 = vpsrld_avx(auVar3,4);
+  auVar13 = vpmulld_avx(auVar13 ^ auVar3,auVar10);
+  auVar12 = vpsrld_avx(auVar13,0xf);
+  auVar12 = auVar12 ^ auVar13;
+  auVar13 = vpshufd_avx(auVar12,0xf5);
+  auVar13 = vpmuludq_avx(auVar13,auVar14);
+  auVar9 = vpmuludq_avx(auVar12,auVar14);
+  auVar9 = vpshufd_avx(auVar9,0xf5);
+  auVar13 = vpblendd_avx2(auVar9,auVar13,10);
+  auVar13 = vpsrld_avx(auVar13,4);
+  auVar11._4_4_ = DAT_1804e8228;
+  auVar11._0_4_ = DAT_1804e8228;
+  auVar11._8_4_ = DAT_1804e8228;
+  auVar11._12_4_ = DAT_1804e8228;
+  auVar13 = vpmulld_avx(auVar13,auVar11);
+  auVar13 = vpsubd_avx(auVar12,auVar13);
+  auVar4._0_4_ = iVar6 + auVar13._0_4_;
+  auVar4._4_4_ = iVar6 + auVar13._4_4_;
+  auVar4._8_4_ = iVar6 + auVar13._8_4_;
+  auVar4._12_4_ = iVar6 + auVar13._12_4_;
+  auVar13 = vcvtdq2ps_avx(auVar4);
+  local_30 = vmovlps_avx(auVar13);
+  FUN_180443f90(param_2,iVar1,&local_30,&local_24);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143780 @ 180143780  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180143780(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_54>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143790 @ 180143790  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143790(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801437a0 @ 1801437a0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1801437a0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801437b0 @ 1801437b0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801437b0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_55>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801437d0 @ 1801437d0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801437d0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_55>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801437f0 @ 1801437f0  (size 587) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_1801437f0(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  undefined1 auVar2 [16];
+  undefined1 auVar3 [16];
+  undefined1 auVar4 [16];
+  uint uVar5;
+  int iVar6;
+  uint uVar7;
+  undefined1 auVar8 [16];
+  undefined1 auVar9 [16];
+  undefined1 auVar10 [16];
+  undefined1 auVar11 [16];
+  undefined1 auVar12 [16];
+  undefined1 auVar13 [16];
+  undefined1 auVar14 [16];
+  undefined1 auVar15 [16];
+  undefined8 local_30;
+  float local_28;
+  float local_24;
+  undefined8 local_20;
+  
+  iVar1 = *(int *)(param_1 + 0x10);
+  auVar13._0_4_ = iVar1 + _DAT_1804f1730;
+  auVar13._4_4_ = iVar1 + _UNK_1804f1734;
+  auVar13._8_4_ = iVar1 + _UNK_1804f1738;
+  auVar13._12_4_ = iVar1 + _UNK_1804f173c;
+  auVar12 = vpsrld_avx(auVar13,0x10);
+  uVar5 = (iVar1 + 0x18077U >> 0x10 ^ iVar1 + 0x18077U ^ 0x3d) * 9;
+  uVar5 = (uVar5 >> 4 ^ uVar5) * 0x27d4eb2d;
+  local_24 = (float)((uVar5 >> 0xf ^ uVar5) % 0x19 + 0xe6);
+  auVar8._4_4_ = DAT_1804e78a0;
+  auVar8._0_4_ = DAT_1804e78a0;
+  auVar8._8_4_ = DAT_1804e78a0;
+  auVar8._12_4_ = DAT_1804e78a0;
+  auVar12 = auVar13 ^ auVar8 ^ auVar12;
+  auVar13 = vpslld_avx(auVar12,3);
+  auVar9._0_4_ = auVar12._0_4_ + auVar13._0_4_;
+  auVar9._4_4_ = auVar12._4_4_ + auVar13._4_4_;
+  auVar9._8_4_ = auVar12._8_4_ + auVar13._8_4_;
+  auVar9._12_4_ = auVar12._12_4_ + auVar13._12_4_;
+  auVar13 = vpsrld_avx(auVar9,4);
+  auVar10._4_4_ = DAT_1804e78a4;
+  auVar10._0_4_ = DAT_1804e78a4;
+  auVar10._8_4_ = DAT_1804e78a4;
+  auVar10._12_4_ = DAT_1804e78a4;
+  auVar13 = vpmulld_avx(auVar13 ^ auVar9,auVar10);
+  auVar12 = vpsrld_avx(auVar13,0xf);
+  auVar12 = auVar12 ^ auVar13;
+  auVar13 = vpshufd_avx(auVar12,0xf5);
+  auVar14._4_4_ = DAT_1804e79d0;
+  auVar14._0_4_ = DAT_1804e79d0;
+  auVar14._8_4_ = DAT_1804e79d0;
+  auVar14._12_4_ = DAT_1804e79d0;
+  auVar13 = vpmuludq_avx(auVar13,auVar14);
+  auVar9 = vpmuludq_avx(auVar12,auVar14);
+  auVar9 = vpshufd_avx(auVar9,0xf5);
+  auVar13 = vpblendd_avx2(auVar9,auVar13,10);
+  auVar13 = vpsrld_avx(auVar13,5);
+  auVar15._4_4_ = DAT_1804e7dd0;
+  auVar15._0_4_ = DAT_1804e7dd0;
+  auVar15._8_4_ = DAT_1804e7dd0;
+  auVar15._12_4_ = DAT_1804e7dd0;
+  auVar13 = vpmulld_avx(auVar13,auVar15);
+  auVar13 = vpsubd_avx(auVar12,auVar13);
+  uVar5 = (iVar1 + 0x18014U >> 0x10 ^ iVar1 + 0x18014U ^ 0x3d) * 9;
+  uVar7 = (uVar5 >> 4 ^ uVar5) * 0x27d4eb2d;
+  uVar5 = (iVar1 + 0x82806U >> 0x10 ^ iVar1 + 0x82806U ^ 0x3d) * 9;
+  uVar5 = (uVar5 >> 4 ^ uVar5) * 0x27d4eb2d;
+  iVar6 = (uVar7 >> 0xf ^ uVar7) % 100 + 0x14;
+  local_28 = (float)((uVar5 >> 0xf ^ uVar5) % 0x14 + iVar6);
+  auVar12._0_4_ = auVar13._0_4_ + DAT_1804f1740;
+  auVar12._4_4_ = auVar13._4_4_ + DAT_1804f1740;
+  auVar12._8_4_ = auVar13._8_4_ + DAT_1804f1740;
+  auVar12._12_4_ = auVar13._12_4_ + DAT_1804f1740;
+  auVar13 = vcvtdq2ps_avx(auVar12);
+  auVar2._0_4_ = iVar1 + _DAT_1804f1750;
+  auVar2._4_4_ = iVar1 + _UNK_1804f1754;
+  auVar2._8_4_ = iVar1 + _UNK_1804f1758;
+  auVar2._12_4_ = iVar1 + _UNK_1804f175c;
+  local_20 = vmovlps_avx(auVar13);
+  auVar13 = vpsrld_avx(auVar2,0x10);
+  auVar13 = auVar2 ^ auVar8 ^ auVar13;
+  auVar9 = vpslld_avx(auVar13,3);
+  auVar3._0_4_ = auVar13._0_4_ + auVar9._0_4_;
+  auVar3._4_4_ = auVar13._4_4_ + auVar9._4_4_;
+  auVar3._8_4_ = auVar13._8_4_ + auVar9._8_4_;
+  auVar3._12_4_ = auVar13._12_4_ + auVar9._12_4_;
+  auVar13 = vpsrld_avx(auVar3,4);
+  auVar13 = vpmulld_avx(auVar13 ^ auVar3,auVar10);
+  auVar12 = vpsrld_avx(auVar13,0xf);
+  auVar12 = auVar12 ^ auVar13;
+  auVar13 = vpshufd_avx(auVar12,0xf5);
+  auVar13 = vpmuludq_avx(auVar13,auVar14);
+  auVar9 = vpmuludq_avx(auVar12,auVar14);
+  auVar9 = vpshufd_avx(auVar9,0xf5);
+  auVar13 = vpblendd_avx2(auVar9,auVar13,10);
+  auVar13 = vpsrld_avx(auVar13,4);
+  auVar11._4_4_ = DAT_1804e8228;
+  auVar11._0_4_ = DAT_1804e8228;
+  auVar11._8_4_ = DAT_1804e8228;
+  auVar11._12_4_ = DAT_1804e8228;
+  auVar13 = vpmulld_avx(auVar13,auVar11);
+  auVar13 = vpsubd_avx(auVar12,auVar13);
+  auVar4._0_4_ = iVar6 + auVar13._0_4_;
+  auVar4._4_4_ = iVar6 + auVar13._4_4_;
+  auVar4._8_4_ = iVar6 + auVar13._8_4_;
+  auVar4._12_4_ = iVar6 + auVar13._12_4_;
+  auVar13 = vcvtdq2ps_avx(auVar4);
+  local_30 = vmovlps_avx(auVar13);
+  FUN_18044ab80(param_2,iVar1 + 0x13af,&local_30,&local_24);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143a40 @ 180143a40  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180143a40(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_55>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143a50 @ 180143a50  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143a50(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143a60 @ 180143a60  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180143a60(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143a70 @ 180143a70  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143a70(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_56>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143a90 @ 180143a90  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143a90(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_56>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143ab0 @ 180143ab0  (size 359) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_180143ab0(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  undefined1 auVar2 [16];
+  int iVar3;
+  uint uVar4;
+  uint uVar5;
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [16];
+  undefined1 auVar8 [16];
+  undefined1 auVar9 [16];
+  undefined1 auVar10 [16];
+  undefined1 auVar11 [16];
+  undefined8 local_10;
+  float local_8;
+  
+  iVar1 = *(int *)(param_1 + 0x10);
+  uVar5 = (iVar1 + 0x18014U >> 0x10 ^ iVar1 + 0x18014U ^ 0x3d) * 9;
+  uVar4 = (uVar5 >> 4 ^ uVar5) * 0x27d4eb2d;
+  uVar5 = (iVar1 + 0x82806U >> 0x10 ^ iVar1 + 0x82806U ^ 0x3d) * 9;
+  uVar5 = (uVar5 >> 4 ^ uVar5) * 0x27d4eb2d;
+  iVar3 = (uVar4 >> 0xf ^ uVar4) % 100 + 0x14;
+  local_8 = (float)((uVar5 >> 0xf ^ uVar5) % 0x14 + iVar3);
+  auVar7._0_4_ = iVar1 + _DAT_1804f1750;
+  auVar7._4_4_ = iVar1 + _UNK_1804f1754;
+  auVar7._8_4_ = iVar1 + _UNK_1804f1758;
+  auVar7._12_4_ = iVar1 + _UNK_1804f175c;
+  auVar6 = vpsrld_avx(auVar7,0x10);
+  auVar9._4_4_ = DAT_1804e78a0;
+  auVar9._0_4_ = DAT_1804e78a0;
+  auVar9._8_4_ = DAT_1804e78a0;
+  auVar9._12_4_ = DAT_1804e78a0;
+  auVar6 = auVar7 ^ auVar9 ^ auVar6;
+  auVar7 = vpslld_avx(auVar6,3);
+  auVar2._0_4_ = auVar6._0_4_ + auVar7._0_4_;
+  auVar2._4_4_ = auVar6._4_4_ + auVar7._4_4_;
+  auVar2._8_4_ = auVar6._8_4_ + auVar7._8_4_;
+  auVar2._12_4_ = auVar6._12_4_ + auVar7._12_4_;
+  auVar7 = vpsrld_avx(auVar2,4);
+  auVar8._4_4_ = DAT_1804e78a4;
+  auVar8._0_4_ = DAT_1804e78a4;
+  auVar8._8_4_ = DAT_1804e78a4;
+  auVar8._12_4_ = DAT_1804e78a4;
+  auVar7 = vpmulld_avx(auVar7 ^ auVar2,auVar8);
+  auVar6 = vpsrld_avx(auVar7,0xf);
+  auVar6 = auVar6 ^ auVar7;
+  auVar7 = vpshufd_avx(auVar6,0xf5);
+  auVar10._4_4_ = DAT_1804e79d0;
+  auVar10._0_4_ = DAT_1804e79d0;
+  auVar10._8_4_ = DAT_1804e79d0;
+  auVar10._12_4_ = DAT_1804e79d0;
+  auVar7 = vpmuludq_avx(auVar7,auVar10);
+  auVar2 = vpmuludq_avx(auVar6,auVar10);
+  auVar2 = vpshufd_avx(auVar2,0xf5);
+  auVar7 = vpblendd_avx2(auVar2,auVar7,10);
+  auVar7 = vpsrld_avx(auVar7,4);
+  auVar11._4_4_ = DAT_1804e8228;
+  auVar11._0_4_ = DAT_1804e8228;
+  auVar11._8_4_ = DAT_1804e8228;
+  auVar11._12_4_ = DAT_1804e8228;
+  auVar7 = vpmulld_avx(auVar7,auVar11);
+  auVar7 = vpsubd_avx(auVar6,auVar7);
+  auVar6._0_4_ = iVar3 + auVar7._0_4_;
+  auVar6._4_4_ = iVar3 + auVar7._4_4_;
+  auVar6._8_4_ = iVar3 + auVar7._8_4_;
+  auVar6._12_4_ = iVar3 + auVar7._12_4_;
+  auVar7 = vcvtdq2ps_avx(auVar6);
+  local_10 = vmovlps_avx(auVar7);
+  FUN_18044a230(param_2,iVar1 + 0xea,&local_10);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143c20 @ 180143c20  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180143c20(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_56>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143c30 @ 180143c30  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143c30(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143c40 @ 180143c40  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180143c40(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143c50 @ 180143c50  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143c50(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_57>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143c70 @ 180143c70  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143c70(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_57>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143c90 @ 180143c90  (size 353) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_180143c90(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  undefined1 auVar2 [16];
+  int iVar3;
+  uint uVar4;
+  uint uVar5;
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [16];
+  undefined1 auVar8 [16];
+  undefined1 auVar9 [16];
+  undefined1 auVar10 [16];
+  undefined1 auVar11 [16];
+  undefined8 local_10;
+  float local_8;
+  
+  iVar1 = *(int *)(param_1 + 0x10);
+  uVar5 = (iVar1 + 0x18014U >> 0x10 ^ iVar1 + 0x18014U ^ 0x3d) * 9;
+  uVar4 = (uVar5 >> 4 ^ uVar5) * 0x27d4eb2d;
+  uVar5 = (iVar1 + 0x82806U >> 0x10 ^ iVar1 + 0x82806U ^ 0x3d) * 9;
+  uVar5 = (uVar5 >> 4 ^ uVar5) * 0x27d4eb2d;
+  iVar3 = (uVar4 >> 0xf ^ uVar4) % 100 + 0x14;
+  local_8 = (float)((uVar5 >> 0xf ^ uVar5) % 0x14 + iVar3);
+  auVar7._0_4_ = iVar1 + _DAT_1804f1750;
+  auVar7._4_4_ = iVar1 + _UNK_1804f1754;
+  auVar7._8_4_ = iVar1 + _UNK_1804f1758;
+  auVar7._12_4_ = iVar1 + _UNK_1804f175c;
+  auVar6 = vpsrld_avx(auVar7,0x10);
+  auVar10._4_4_ = DAT_1804e78a0;
+  auVar10._0_4_ = DAT_1804e78a0;
+  auVar10._8_4_ = DAT_1804e78a0;
+  auVar10._12_4_ = DAT_1804e78a0;
+  auVar6 = auVar7 ^ auVar10 ^ auVar6;
+  auVar7 = vpslld_avx(auVar6,3);
+  auVar2._0_4_ = auVar6._0_4_ + auVar7._0_4_;
+  auVar2._4_4_ = auVar6._4_4_ + auVar7._4_4_;
+  auVar2._8_4_ = auVar6._8_4_ + auVar7._8_4_;
+  auVar2._12_4_ = auVar6._12_4_ + auVar7._12_4_;
+  auVar7 = vpsrld_avx(auVar2,4);
+  auVar8._4_4_ = DAT_1804e78a4;
+  auVar8._0_4_ = DAT_1804e78a4;
+  auVar8._8_4_ = DAT_1804e78a4;
+  auVar8._12_4_ = DAT_1804e78a4;
+  auVar7 = vpmulld_avx(auVar7 ^ auVar2,auVar8);
+  auVar6 = vpsrld_avx(auVar7,0xf);
+  auVar6 = auVar6 ^ auVar7;
+  auVar9._4_4_ = DAT_1804e79d0;
+  auVar9._0_4_ = DAT_1804e79d0;
+  auVar9._8_4_ = DAT_1804e79d0;
+  auVar9._12_4_ = DAT_1804e79d0;
+  auVar7 = vpshufd_avx(auVar6,0xf5);
+  auVar7 = vpmuludq_avx(auVar7,auVar9);
+  auVar2 = vpmuludq_avx(auVar6,auVar9);
+  auVar2 = vpshufd_avx(auVar2,0xf5);
+  auVar7 = vpblendd_avx2(auVar2,auVar7,10);
+  auVar7 = vpsrld_avx(auVar7,4);
+  auVar11._4_4_ = DAT_1804e8228;
+  auVar11._0_4_ = DAT_1804e8228;
+  auVar11._8_4_ = DAT_1804e8228;
+  auVar11._12_4_ = DAT_1804e8228;
+  auVar7 = vpmulld_avx(auVar7,auVar11);
+  auVar7 = vpsubd_avx(auVar6,auVar7);
+  auVar6._0_4_ = iVar3 + auVar7._0_4_;
+  auVar6._4_4_ = iVar3 + auVar7._4_4_;
+  auVar6._8_4_ = iVar3 + auVar7._8_4_;
+  auVar6._12_4_ = iVar3 + auVar7._12_4_;
+  auVar7 = vcvtdq2ps_avx(auVar6);
+  local_10 = vmovlps_avx(auVar7);
+  FUN_18044b4f0(param_2,&local_10);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143e00 @ 180143e00  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180143e00(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_57>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143e10 @ 180143e10  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143e10(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143e20 @ 180143e20  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180143e20(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143e30 @ 180143e30  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143e30(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_58>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143e50 @ 180143e50  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143e50(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_58>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143e70 @ 180143e70  (size 278) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143e70(longlong param_1,undefined8 param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  float local_c;
+  float local_8;
+  float local_4;
+  
+  uVar1 = *(uint *)(param_1 + 0x10);
+  uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+  uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+  local_4 = (float)((uVar2 >> 0xf ^ uVar2) % 10);
+  uVar2 = (uVar1 + 1 >> 0x10 ^ uVar1 + 1 ^ 0x3d) * 9;
+  uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+  uVar2 = uVar2 >> 0xf ^ uVar2;
+  local_8 = (float)(int)((uVar2 / 0x1e) * -0x1f + uVar2 / 0x1e + uVar2 + 200);
+  uVar2 = (uVar1 >> 0x10 ^ uVar1 ^ 0x3d) * 9;
+  uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+  local_c = (float)((uVar2 >> 0xf ^ uVar2) % 0x19 + 0xe6);
+  FUN_18044cca0(param_2,uVar1,&local_c);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143f90 @ 180143f90  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180143f90(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_58>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143fa0 @ 180143fa0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143fa0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143fb0 @ 180143fb0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180143fb0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143fc0 @ 180143fc0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143fc0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_59>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180143fe0 @ 180143fe0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180143fe0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_59>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144000 @ 180144000  (size 19) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144000(longlong param_1,undefined8 param_2)
+
+{
+  FUN_18044bc10(param_2,*(int *)(param_1 + 0x10) + 0x13af);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144020 @ 180144020  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180144020(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_59>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144030 @ 180144030  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144030(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144040 @ 180144040  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180144040(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144050 @ 180144050  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144050(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_60>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144070 @ 180144070  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144070(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_60>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144090 @ 180144090  (size 285) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144090(longlong param_1,undefined8 param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  float local_c;
+  float local_8;
+  float local_4;
+  
+  uVar1 = *(uint *)(param_1 + 0x10);
+  uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+  uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+  local_4 = (float)((uVar2 >> 0xf ^ uVar2) % 10);
+  uVar2 = (uVar1 + 1 >> 0x10 ^ uVar1 + 1 ^ 0x3d) * 9;
+  uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+  uVar2 = uVar2 >> 0xf ^ uVar2;
+  local_8 = (float)(int)((uVar2 / 0x1e) * -0x1f + uVar2 / 0x1e + uVar2 + 200);
+  uVar2 = (uVar1 >> 0x10 ^ uVar1 ^ 0x3d) * 9;
+  uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+  local_c = (float)((uVar2 >> 0xf ^ uVar2) % 0x19 + 0xe6);
+  FUN_18044b760(param_2,uVar1 + 0xea,&local_c);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801441b0 @ 1801441b0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1801441b0(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_60>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801441c0 @ 1801441c0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801441c0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801441d0 @ 1801441d0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1801441d0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801441e0 @ 1801441e0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801441e0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_61>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144200 @ 180144200  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144200(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_61>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144220 @ 180144220  (size 19) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144220(longlong param_1,undefined8 param_2)
+
+{
+  FUN_18044bf70(param_2,*(int *)(param_1 + 0x10) + 0x2668);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144240 @ 180144240  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180144240(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_61>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144250 @ 180144250  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144250(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144260 @ 180144260  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180144260(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144270 @ 180144270  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144270(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_62>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144290 @ 180144290  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144290(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_62>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801442b0 @ 1801442b0  (size 202) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801442b0(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  undefined8 extraout_XMM0_Qa;
+  undefined8 extraout_XMM0_Qa_00;
+  undefined1 extraout_var [56];
+  undefined1 extraout_var_00 [56];
+  undefined1 auVar2 [64];
+  undefined1 auVar3 [64];
+  float local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  
+  iVar1 = rand();
+  auVar2._8_56_ = extraout_var;
+  auVar2._0_8_ = extraout_XMM0_Qa;
+  auVar2 = ZEXT1664(CONCAT124(auVar2._4_12_,(float)(iVar1 % 0x32 + 0x32)));
+  iVar1 = rand();
+  auVar3._8_56_ = extraout_var_00;
+  auVar3._0_8_ = extraout_XMM0_Qa_00;
+  auVar3 = ZEXT1664(CONCAT124(auVar3._4_12_,(float)(iVar1 % 0x32 + 0x50)));
+  iVar1 = rand();
+  local_44 = (float)(iVar1 % 0x37 + 200);
+  local_40 = auVar3._0_4_;
+  local_3c = auVar2._0_4_;
+  FUN_18043dfe0(param_2,*(undefined4 *)(param_1 + 0x10),&local_44);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144380 @ 180144380  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180144380(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_62>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144390 @ 180144390  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144390(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801443a0 @ 1801443a0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1801443a0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801443b0 @ 1801443b0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801443b0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_63>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801443d0 @ 1801443d0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801443d0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_63>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801443f0 @ 1801443f0  (size 207) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801443f0(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  undefined8 extraout_XMM0_Qa;
+  undefined8 extraout_XMM0_Qa_00;
+  undefined1 extraout_var [56];
+  undefined1 extraout_var_00 [56];
+  undefined1 auVar2 [64];
+  undefined1 auVar3 [64];
+  float local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  
+  iVar1 = rand();
+  auVar2._8_56_ = extraout_var;
+  auVar2._0_8_ = extraout_XMM0_Qa;
+  auVar2 = ZEXT1664(CONCAT124(auVar2._4_12_,(float)(iVar1 % 0x32 + 0x32)));
+  iVar1 = rand();
+  auVar3._8_56_ = extraout_var_00;
+  auVar3._0_8_ = extraout_XMM0_Qa_00;
+  auVar3 = ZEXT1664(CONCAT124(auVar3._4_12_,(float)(iVar1 % 0x32 + 0x50)));
+  iVar1 = rand();
+  local_44 = (float)(iVar1 % 0x37 + 200);
+  local_40 = auVar3._0_4_;
+  local_3c = auVar2._0_4_;
+  FUN_18043f4a0(param_2,*(int *)(param_1 + 0x10) + 0x26d2,&local_44);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801444c0 @ 1801444c0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1801444c0(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_63>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801444d0 @ 1801444d0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801444d0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801444e0 @ 1801444e0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1801444e0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801444f0 @ 1801444f0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801444f0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_64>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144510 @ 180144510  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144510(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_64>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144530 @ 180144530  (size 207) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144530(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  undefined8 extraout_XMM0_Qa;
+  undefined8 extraout_XMM0_Qa_00;
+  undefined1 extraout_var [56];
+  undefined1 extraout_var_00 [56];
+  undefined1 auVar2 [64];
+  undefined1 auVar3 [64];
+  float local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  
+  iVar1 = rand();
+  auVar2._8_56_ = extraout_var;
+  auVar2._0_8_ = extraout_XMM0_Qa;
+  auVar2 = ZEXT1664(CONCAT124(auVar2._4_12_,(float)(iVar1 % 0x32 + 0x32)));
+  iVar1 = rand();
+  auVar3._8_56_ = extraout_var_00;
+  auVar3._0_8_ = extraout_XMM0_Qa_00;
+  auVar3 = ZEXT1664(CONCAT124(auVar3._4_12_,(float)(iVar1 % 0x32 + 0x50)));
+  iVar1 = rand();
+  local_44 = (float)(iVar1 % 0x37 + 200);
+  local_40 = auVar3._0_4_;
+  local_3c = auVar2._0_4_;
+  FUN_18043f4a0(param_2,*(int *)(param_1 + 0x10) + 0x2be3,&local_44);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144600 @ 180144600  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180144600(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_64>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144610 @ 180144610  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144610(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144620 @ 180144620  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180144620(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144630 @ 180144630  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144630(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_65>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144650 @ 180144650  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144650(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_65>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144670 @ 180144670  (size 207) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144670(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  undefined8 extraout_XMM0_Qa;
+  undefined8 extraout_XMM0_Qa_00;
+  undefined1 extraout_var [56];
+  undefined1 extraout_var_00 [56];
+  undefined1 auVar2 [64];
+  undefined1 auVar3 [64];
+  float local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  
+  iVar1 = rand();
+  auVar2._8_56_ = extraout_var;
+  auVar2._0_8_ = extraout_XMM0_Qa;
+  auVar2 = ZEXT1664(CONCAT124(auVar2._4_12_,(float)(iVar1 % 0x32 + 0x32)));
+  iVar1 = rand();
+  auVar3._8_56_ = extraout_var_00;
+  auVar3._0_8_ = extraout_XMM0_Qa_00;
+  auVar3 = ZEXT1664(CONCAT124(auVar3._4_12_,(float)(iVar1 % 0x32 + 0x50)));
+  iVar1 = rand();
+  local_44 = (float)(iVar1 % 0x37 + 200);
+  local_40 = auVar3._0_4_;
+  local_3c = auVar2._0_4_;
+  FUN_18043de10(param_2,*(int *)(param_1 + 0x10) + 0x5bca,&local_44);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144740 @ 180144740  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180144740(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_65>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144750 @ 180144750  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144750(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144760 @ 180144760  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180144760(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144770 @ 180144770  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144770(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_66>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144790 @ 180144790  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144790(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_66>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801447b0 @ 1801447b0  (size 207) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801447b0(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  undefined8 extraout_XMM0_Qa;
+  undefined8 extraout_XMM0_Qa_00;
+  undefined1 extraout_var [56];
+  undefined1 extraout_var_00 [56];
+  undefined1 auVar2 [64];
+  undefined1 auVar3 [64];
+  float local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  
+  iVar1 = rand();
+  auVar2._8_56_ = extraout_var;
+  auVar2._0_8_ = extraout_XMM0_Qa;
+  auVar2 = ZEXT1664(CONCAT124(auVar2._4_12_,(float)(iVar1 % 0x32 + 0x32)));
+  iVar1 = rand();
+  auVar3._8_56_ = extraout_var_00;
+  auVar3._0_8_ = extraout_XMM0_Qa_00;
+  auVar3 = ZEXT1664(CONCAT124(auVar3._4_12_,(float)(iVar1 % 0x32 + 0x50)));
+  iVar1 = rand();
+  local_44 = (float)(iVar1 % 0x37 + 200);
+  local_40 = auVar3._0_4_;
+  local_3c = auVar2._0_4_;
+  FUN_180440600(param_2,*(int *)(param_1 + 0x10) + 0xc823,&local_44);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144880 @ 180144880  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180144880(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_66>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144890 @ 180144890  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144890(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801448a0 @ 1801448a0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1801448a0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801448b0 @ 1801448b0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801448b0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_67>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801448d0 @ 1801448d0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801448d0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_67>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801448f0 @ 1801448f0  (size 55) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801448f0(longlong param_1,undefined8 param_2)
+
+{
+  undefined8 local_10;
+  undefined4 local_8;
+  
+  local_10 = DAT_1804f1760;
+  local_8 = 0x43330000;
+  FUN_18043ad80(param_2,*(int *)(param_1 + 0x10) + 0x26d2,&local_10);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144930 @ 180144930  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180144930(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_67>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144940 @ 180144940  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144940(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144950 @ 180144950  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180144950(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144960 @ 180144960  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144960(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_68>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144980 @ 180144980  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144980(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_68>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801449a0 @ 1801449a0  (size 14) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801449a0(longlong param_1,undefined8 param_2)
+
+{
+  FUN_180441320(param_2,*(undefined4 *)(param_1 + 0x10));
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801449b0 @ 1801449b0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_1801449b0(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_68>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801449c0 @ 1801449c0  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801449c0(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801449d0 @ 1801449d0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_1801449d0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801449e0 @ 1801449e0  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_1801449e0(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_69>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144a00 @ 180144a00  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144a00(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_69>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144a20 @ 180144a20  (size 200) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144a20(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  undefined8 extraout_XMM0_Qa;
+  undefined8 extraout_XMM0_Qa_00;
+  undefined1 extraout_var [56];
+  undefined1 extraout_var_00 [56];
+  undefined1 auVar2 [64];
+  undefined1 auVar3 [64];
+  float local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  
+  iVar1 = rand();
+  auVar2._8_56_ = extraout_var;
+  auVar2._0_8_ = extraout_XMM0_Qa;
+  auVar2 = ZEXT1664(CONCAT124(auVar2._4_12_,(float)(iVar1 % 0x37 + 200)));
+  iVar1 = rand();
+  auVar3._8_56_ = extraout_var_00;
+  auVar3._0_8_ = extraout_XMM0_Qa_00;
+  auVar3 = ZEXT1664(CONCAT124(auVar3._4_12_,(float)(iVar1 % 100)));
+  iVar1 = rand();
+  local_44 = (float)(iVar1 % 0x14 + 0x1e);
+  local_40 = auVar3._0_4_;
+  local_3c = auVar2._0_4_;
+  FUN_18043c7c0(param_2,*(undefined4 *)(param_1 + 0x10),&local_44);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144af0 @ 180144af0  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180144af0(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_69>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144b00 @ 180144b00  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144b00(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144b10 @ 180144b10  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180144b10(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144b20 @ 180144b20  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144b20(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_70>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144b40 @ 180144b40  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144b40(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_70>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144b60 @ 180144b60  (size 202) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144b60(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  undefined8 extraout_XMM0_Qa;
+  undefined8 extraout_XMM0_Qa_00;
+  undefined1 extraout_var [56];
+  undefined1 extraout_var_00 [56];
+  undefined1 auVar2 [64];
+  undefined1 auVar3 [64];
+  float local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  
+  iVar1 = rand();
+  auVar2._8_56_ = extraout_var;
+  auVar2._0_8_ = extraout_XMM0_Qa;
+  auVar2 = ZEXT1664(CONCAT124(auVar2._4_12_,(float)(iVar1 % 100 + 0x1e)));
+  iVar1 = rand();
+  auVar3._8_56_ = extraout_var_00;
+  auVar3._0_8_ = extraout_XMM0_Qa_00;
+  auVar3 = ZEXT1664(CONCAT124(auVar3._4_12_,(float)(iVar1 % 0x37 + 200)));
+  iVar1 = rand();
+  local_44 = (float)(iVar1 % 100 + 0x1e);
+  local_40 = auVar3._0_4_;
+  local_3c = auVar2._0_4_;
+  FUN_18043c7c0(param_2,*(undefined4 *)(param_1 + 0x10),&local_44);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144c30 @ 180144c30  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180144c30(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_70>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144c40 @ 180144c40  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144c40(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144c50 @ 180144c50  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180144c50(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144c60 @ 180144c60  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144c60(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_71>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144c80 @ 180144c80  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144c80(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_71>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144ca0 @ 180144ca0  (size 158) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144ca0(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  undefined8 extraout_XMM0_Qa;
+  undefined1 extraout_var [56];
+  undefined1 auVar2 [64];
+  undefined4 local_34;
+  float local_30;
+  undefined4 local_2c;
+  
+  iVar1 = rand();
+  auVar2._8_56_ = extraout_var;
+  auVar2._0_8_ = extraout_XMM0_Qa;
+  auVar2 = ZEXT1664(CONCAT124(auVar2._4_12_,(float)(iVar1 % 100 + 0x1e)));
+  iVar1 = rand();
+  local_30 = (float)(iVar1 % 0x41 + 0xbe);
+  local_34 = 0x437f0000;
+  local_2c = auVar2._0_4_;
+  FUN_18043c7c0(param_2,*(undefined4 *)(param_1 + 0x10),&local_34);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144d40 @ 180144d40  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180144d40(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_71>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144d50 @ 180144d50  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144d50(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144d60 @ 180144d60  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180144d60(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144d70 @ 180144d70  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144d70(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_72>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144d90 @ 180144d90  (size 30) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144d90(longlong param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+  *param_2 = std::
+             _Func_impl_no_alloc<`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'::`1'::<lambda_72>,void,plasma::sprite&___ptr64>
+             ::vftable;
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  param_2[1] = *(undefined8 *)(param_1 + 8);
+  param_2[2] = uVar1;
+  *(undefined4 *)(param_2 + 3) = *(undefined4 *)(param_1 + 0x18);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144db0 @ 180144db0  (size 207) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144db0(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  undefined8 extraout_XMM0_Qa;
+  undefined8 extraout_XMM0_Qa_00;
+  undefined1 extraout_var [56];
+  undefined1 extraout_var_00 [56];
+  undefined1 auVar2 [64];
+  undefined1 auVar3 [64];
+  float local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  
+  iVar1 = rand();
+  auVar2._8_56_ = extraout_var;
+  auVar2._0_8_ = extraout_XMM0_Qa;
+  auVar2 = ZEXT1664(CONCAT124(auVar2._4_12_,(float)(iVar1 % 200 + 0x96)));
+  iVar1 = rand();
+  auVar3._8_56_ = extraout_var_00;
+  auVar3._0_8_ = extraout_XMM0_Qa_00;
+  auVar3 = ZEXT1664(CONCAT124(auVar3._4_12_,(float)(iVar1 % 100 + 0x1e)));
+  iVar1 = rand();
+  local_44 = (float)(iVar1 % 0x37 + 200);
+  local_40 = auVar3._0_4_;
+  local_3c = auVar2._0_4_;
+  FUN_18043c7c0(param_2,*(undefined4 *)(param_1 + 0x10),&local_44);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144e80 @ 180144e80  (size 8) === (GhidraScript)  
+INFO  DecompTargets.java> 
+TypeDescriptor * FUN_180144e80(void)
+
+{
+  return &`class_std::function<void___cdecl(plasma::sprite&___ptr64)>___cdecl_plasma::creaturegen::generator(plasma::creaturegen::parameters_const&___ptr64)'
+          ::__l1::<lambda_72>::RTTI_Type_Descriptor;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144e90 @ 180144e90  (size 15) === (GhidraScript)  
+INFO  DecompTargets.java> 
+void FUN_180144e90(void *param_1,char param_2)
+
+{
+  if (param_2 != '\0') {
+    free(param_1);
+    return;
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144ea0 @ 180144ea0  (size 5) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180144ea0(longlong param_1)
+
+{
+  return param_1 + 8;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180144eb0 @ 180144eb0  (size 295) === (GhidraScript)  
+INFO  DecompTargets.java> 
+longlong FUN_180144eb0(longlong param_1,longlong param_2)
+
+{
+  FUN_180393c90();
+  FUN_180393c90(param_1 + 0x18,param_2 + 0x18);
+  FUN_180393c90(param_1 + 0x30,param_2 + 0x30);
+  FUN_180393c90(param_1 + 0x48,param_2 + 0x48);
+  FUN_180393c90(param_1 + 0x60,param_2 + 0x60);
+  FUN_180393c90(param_1 + 0x78,param_2 + 0x78);
+  FUN_180393c90(param_1 + 0x90,param_2 + 0x90);
+  FUN_180393c90(param_1 + 0xa8,param_2 + 0xa8);
+  FUN_180393c90(param_1 + 0xc0,param_2 + 0xc0);
+  FUN_180393c90(param_1 + 0xd8,param_2 + 0xd8);
+  FUN_180393c90(param_1 + 0xf0,param_2 + 0xf0);
+  FUN_180393c90(param_1 + 0x108,param_2 + 0x108);
+  FUN_180393c90(param_1 + 0x120,param_2 + 0x120);
+  FUN_180393c90(param_1 + 0x138,param_2 + 0x138);
+  FUN_180393c90(param_1 + 0x150,param_2 + 0x150);
+  FUN_180393c90(param_1 + 0x168,param_2 + 0x168);
+  *(undefined1 *)(param_1 + 0x180) = *(undefined1 *)(param_2 + 0x180);
+  return param_1;
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release

@@ -1,0 +1,210 @@
+// FUN_18048c030 @ 18048c030 size 2733
+void FUN_18048c030(undefined8 param_1,undefined4 param_2,undefined4 param_3,int param_4,int param_5,
+                  int param_6,uint param_7,uint param_8,undefined4 param_9,undefined4 param_10,
+                  undefined4 param_11,undefined4 param_12)
+
+{
+  int iVar1;
+  float fVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  longlong lVar6;
+  undefined4 uVar7;
+  uint uVar8;
+  float fVar9;
+  float fVar10;
+  undefined1 auVar11 [16];
+  undefined1 auVar12 [16];
+  float fVar13;
+  float fVar14;
+  undefined4 uVar15;
+  float fVar16;
+  float fVar17;
+  undefined8 in_stack_fffffffffffffdb8;
+  float local_228;
+  float local_224;
+  undefined4 local_220;
+  int local_21c;
+  uint local_218;
+  int local_214;
+  ulonglong local_210;
+  int local_204;
+  undefined4 uStack_200;
+  undefined4 local_1fc;
+  float local_1f8;
+  undefined4 local_1f4;
+  undefined8 local_1f0;
+  uint local_1e8;
+  undefined4 local_1e4;
+  uint local_1e0;
+  int local_1dc;
+  undefined8 local_1d8;
+  undefined4 local_1d0;
+  int local_1cc;
+  undefined8 local_1c8;
+  float local_1c0;
+  undefined4 local_1bc;
+  undefined1 local_1b8 [8];
+  float local_1b0;
+  ulonglong local_1a8;
+  undefined8 local_1a0;
+  uint local_198 [2];
+  undefined8 local_190;
+  int local_188;
+  undefined4 local_17c;
+  undefined4 local_170;
+  undefined4 local_164;
+  undefined4 local_158;
+  undefined4 local_14c;
+  undefined1 local_148 [32];
+  undefined1 local_128 [32];
+  undefined1 auStack_108 [24];
+  undefined8 local_f0;
+  undefined1 auStack_e8 [24];
+  undefined8 local_d0;
+  
+  uVar7 = (undefined4)((ulonglong)in_stack_fffffffffffffdb8 >> 0x20);
+  local_21c = param_4;
+  FUN_180484000(param_4,param_5,local_1b8,&local_1a0,param_9,param_10,param_11,param_12);
+  uVar3 = param_4 * 0x165667b1 + param_5 * 0x27d4eb2f + 0xbf621a4d;
+  uVar4 = (uVar3 >> 0xd ^ uVar3) * 0x4bf19f61;
+  local_1a8 = (ulonglong)uVar4;
+  local_1c0 = DAT_1804fb6e8 * local_1b0;
+  uVar4 = uVar4 >> 0x10 ^ uVar4;
+  local_214 = param_8 + param_6;
+  local_1dc = param_6;
+  local_1d8 = DAT_18052fbb0;
+  local_1d0 = 0x42a00000;
+  auVar11._0_4_ = local_1b8._0_4_ * DAT_1804fb6e8;
+  auVar11._4_4_ = local_1b8._4_4_ * DAT_1804fb6e8;
+  auVar11._8_4_ = DAT_1804fb6e8 * 0.0;
+  auVar11._12_4_ = DAT_1804fb6e8 * 0.0;
+  local_1c8 = vmovlps_avx(auVar11);
+  local_1bc = 0;
+  fVar14 = (float)param_7;
+  auVar12 = ZEXT416(DAT_1804fb290);
+  auVar11 = vmaxss_avx(ZEXT416((uint)(fVar14 * DAT_1804fe518)),auVar12);
+  fVar10 = auVar11._0_4_;
+  fVar13 = DAT_1804fb6e8;
+  local_1cc = local_214;
+  FUN_180488440(param_1,param_2,param_3,&local_1dc,param_4,param_5,param_6,fVar10,
+                CONCAT44(uVar7,fVar10),param_8);
+  auVar11 = vmaxss_avx(ZEXT416((uint)(fVar10 * DAT_1804fe5a0)),auVar12);
+  uVar15 = auVar11._0_4_;
+  local_190 = vmovlps_avx(ZEXT416(DAT_1804fb290));
+  local_188 = 0xbf800000;
+  iVar1 = param_6 + 1;
+  uVar7 = (undefined4)(longlong)(fVar10 + fVar10);
+  FUN_180487a30(&local_204,param_1,param_2,param_3,&local_1dc,param_4,param_5,iVar1,&local_190,
+                uVar15,uVar15,uVar7);
+  local_190 = vmovlps_avx(ZEXT416(DAT_1804fb3c0));
+  local_188 = 0xbf800000;
+  FUN_180487a30(&local_204,param_1,param_2,param_3,&local_1dc,param_4,param_5,iVar1,&local_190,
+                uVar15,uVar15,uVar7);
+  local_190 = DAT_1804fb6a0;
+  local_188 = 0xbf800000;
+  FUN_180487a30(&local_204,param_1,param_2,param_3,&local_1dc,param_4,param_5,iVar1,&local_190,
+                uVar15,uVar15,uVar7);
+  local_190 = DAT_180529fd0;
+  local_188 = 0xbf800000;
+  FUN_180487a30(&local_204,param_1,param_2,param_3,&local_1dc,param_4,param_5,iVar1,&local_190,
+                uVar15,uVar15,uVar7);
+  auVar11 = vmaxss_avx(ZEXT416((uint)(fVar13 * fVar10)),auVar12);
+  auStack_e8 = ZEXT824(0);
+  auStack_108._16_8_ = 0;
+  auStack_108._0_16_ = ZEXT816(0);
+  local_f0 = 0;
+  local_148 = ZEXT1632(ZEXT816(0));
+  local_190 = CONCAT44(param_5,param_4);
+  local_188 = local_214;
+  uVar5 = param_7 >> 1;
+  uVar8 = param_8 >> 1;
+  local_210 = (ulonglong)(param_6 + uVar8);
+  local_1e0 = uVar4 + 1;
+  uVar3 = ((uint)local_1a8 ^ 0x3d) * 9;
+  uVar3 = (uVar3 >> 4 ^ uVar3) * 0x27d4eb2d;
+  fVar10 = DAT_18051f580 * ((float)((uVar3 >> 0xf ^ uVar3) % 1000000) / DAT_1804fb780);
+  uVar7 = auVar11._0_4_;
+  fVar17 = DAT_18051f580;
+  fVar16 = DAT_1804fb780;
+  local_128 = local_148;
+  fVar9 = sinf(fVar10);
+  local_228 = cosf(fVar10);
+  local_220 = 0x3f800000;
+  local_224 = fVar9;
+  local_218 = uVar5;
+  FUN_180487a30(&local_204,param_1,param_2,param_3,&local_1dc,local_21c,param_5,param_6 + uVar8,
+                &local_228,uVar7,uVar7,uVar5);
+  local_17c = local_1fc;
+  uVar3 = (local_1e0 >> 0x10 ^ local_1e0 ^ 0x3d) * 9;
+  uVar3 = (uVar3 >> 4 ^ uVar3) * 0x27d4eb2d;
+  fVar10 = fVar17 * ((float)((uVar3 >> 0xf ^ uVar3) % 1000000) / fVar16);
+  fVar9 = sinf(fVar10);
+  local_228 = cosf(fVar10);
+  iVar1 = local_21c;
+  local_220 = 0x3f800000;
+  local_224 = fVar9;
+  FUN_180487a30(&local_204,param_1,param_2,param_3,&local_1dc,local_21c,param_5,
+                (param_8 >> 3) + (int)local_210,&local_228,uVar7,uVar7,uVar5);
+  local_170 = local_1fc;
+  uVar3 = (uVar4 + 2 >> 0x10 ^ uVar4 + 2 ^ 0x3d) * 9;
+  uVar3 = (uVar3 >> 4 ^ uVar3) * 0x27d4eb2d;
+  fVar10 = fVar17 * ((float)((uVar3 >> 0xf ^ uVar3) % 1000000) / fVar16);
+  fVar9 = sinf(fVar10);
+  local_228 = cosf(fVar10);
+  local_220 = 0x3f800000;
+  local_224 = fVar9;
+  FUN_180487a30(&local_204,param_1,param_2,param_3,&local_1dc,iVar1,param_5,
+                (param_8 >> 2) + (int)local_210,&local_228,uVar7,uVar7,local_218);
+  local_164 = local_1fc;
+  uVar3 = (uVar4 + 3 >> 0x10 ^ uVar4 + 3 ^ 0x3d) * 9;
+  uVar3 = (uVar3 >> 4 ^ uVar3) * 0x27d4eb2d;
+  fVar10 = fVar17 * ((float)((uVar3 >> 0xf ^ uVar3) % 1000000) / fVar16);
+  fVar9 = sinf(fVar10);
+  local_228 = cosf(fVar10);
+  uVar5 = local_218;
+  local_220 = 0x3f800000;
+  local_224 = fVar9;
+  FUN_180487a30(&local_204,param_1,param_2,param_3,&local_1dc,local_21c,param_5,
+                (uVar8 * 3 >> 2) + (int)local_210,&local_228,uVar7,uVar7,local_218);
+  local_158 = local_1fc;
+  uVar3 = (uVar4 + 4 >> 0x10 ^ uVar4 + 4 ^ 0x3d) * 9;
+  uVar3 = (uVar3 >> 4 ^ uVar3) * 0x27d4eb2d;
+  fVar17 = fVar17 * ((float)((uVar3 >> 0xf ^ uVar3) % 1000000) / fVar16);
+  fVar10 = sinf(fVar17);
+  local_228 = cosf(fVar17);
+  iVar1 = local_21c;
+  local_220 = 0x3f800000;
+  local_224 = fVar10;
+  FUN_180487a30(&local_204,param_1,param_2,param_3,&local_1dc,local_21c,param_5,
+                (uVar8 & 0x3fffffff) + (int)local_210,&local_228,uVar7,uVar7,uVar5);
+  local_d0 = 6;
+  local_14c = local_1fc;
+  uVar4 = uVar4 + 6;
+  fVar14 = fVar14 * fVar13;
+  lVar6 = 8;
+  fVar10 = DAT_1804fe530;
+  fVar17 = DAT_1804fe5a0;
+  do {
+    uVar3 = (uVar4 >> 0x10 ^ uVar4 ^ 0x3d) * 9;
+    uVar3 = (uVar3 >> 4 ^ uVar3) * 0x27d4eb2d;
+    fVar9 = fVar14 * (fVar17 + ((float)((uVar3 >> 0xf ^ uVar3) % 1000000) / fVar16) * fVar10);
+    uVar3 = *(uint *)((longlong)&local_190 + lVar6);
+    fVar2 = fVar13 * fVar9;
+    local_204 = uVar3 - uVar8;
+    local_1f8 = local_1b0;
+    uStack_200 = local_1b8._0_4_;
+    local_1fc = local_1b8._4_4_;
+    local_1f4 = (undefined4)(longlong)(fVar2 + (float)uVar3);
+    local_1e8 = local_198[0];
+    local_1f0 = local_1a0;
+    local_1e4 = 0;
+    FUN_180485d30(param_1,param_2,param_3,&local_204,*(undefined4 *)((longlong)local_198 + lVar6),
+                  *(undefined4 *)((longlong)local_198 + lVar6 + 4),uVar3 + 1,fVar9,fVar2);
+    uVar4 = uVar4 + 1;
+    lVar6 = lVar6 + 0xc;
+  } while (lVar6 != 0x50);
+  FUN_18048be90(param_1,param_2,param_3,iVar1,param_5,local_214,param_7,uVar4,param_11);
+  return;
+}

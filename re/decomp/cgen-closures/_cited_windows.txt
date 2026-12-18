@@ -1,0 +1,19 @@
+1804e1290 : interior of FUN_1804ddc90 (+0x3600)  NOT a boundary  decode-from-addr: and al, 0x20 | lea rax, [rip + 0x5209f] | movsxd r10, dword ptr [rax + rdi*4]  dword=8d482024 float=-6.16684e-31
+1804e14e4 : interior of FUN_1804ddc90 (+0x3854)  NOT a boundary  decode-from-addr: lea ebp, [rip + 0x5206e] | movsxd r8, dword ptr [r13 + rdi*4] | add r8, r13  dword=206e2d8d float=2.01745e-19
+1804e16e0 : interior of FUN_1804ddc90 (+0x3a50)  NOT a boundary  decode-from-addr: add al, 0x52 | or byte ptr [r10 + rax*8 + 0x1d], 4 | mov r10d, r9d  dword=80415204 float=-5.99873e-39
+1804e16e8 : interior of FUN_1804ddc90 (+0x3a58)  ON instruction boundary  decode-from-addr: mov r10d, r9d | jmp 0x1804df057 | mov rsi, qword ptr [rsp + 0x18]  dword=e9ca8945 float=-3.06064e+25
+1804e19b0 : interior of FUN_1804ddc90 (+0x3d20)  NOT a boundary  decode-from-addr: mov ecx, dword ptr [rsp + 0x28] | mov edi, r9d | sub edi, esi  dword=28244c8b float=9.12043e-15
+1804e1b68 : interior of FUN_1804ddc90 (+0x3ed8)  NOT a boundary  decode-from-addr: mov edx, ebx | mov ebx, r12d | sub ebx, r10d  dword=8944da89 float=-2.36954e-33
+1804e4e67 : interior of FUN_1804e4df0 (+0x77)  NOT a boundary  decode-from-addr: mov ebx, dword ptr [rbp + 0x70] | lea rcx, [rip + 0xb050f] | call 0x1804f2fc0  dword=48705d8b float=246134
+1804ecb14 : interior of FUN_1804eca20 (+0xf4)  NOT a boundary  decode-from-addr: add eax, 0x8c15ff00 | inc byte ptr [rip + 0x1f0fcc00] | add byte ptr [rax - 0x77], cl  dword=15ff0005 float=1.02994e-25
+1804ed138 : interior of FUN_1804ecb60 (+0x5d8)  NOT a boundary  decode-from-addr: pop rdi | add byte ptr [rax], al | test ebx, ebx  dword=8500005f float=-6.0186e-36
+1804f0250 : no .pdata; bytes at: 493bd175eb418bc0c3cccccccccccccc
+1804f0270 : FN_ENTRY (size 541)  first: push rbp | sub rsp, 0x20 | lea rbp, [rsp + 0x20] | and rbp, 0xffffffffffffffe0
+1804f0280 : interior of FUN_1804f0270 (+0x10)  NOT a boundary  decode-from-addr: mov eax, edx | mov r9, rdx | mov edx, dword ptr [rip + 0xab199]  dword=8b4cc28b float=-3.94353e-32
+1804f0338 : interior of FUN_1804f0270 (+0xc8)  NOT a boundary  decode-from-addr: nop dword ptr [rax + rax] | cmp qword ptr [rdx], rax | cmovl rax, qword ptr [rdx]  dword=00841f0f float=1.21334e-38
+1804f0340 : interior of FUN_1804f0270 (+0xd0)  ON instruction boundary  decode-from-addr: cmp qword ptr [rdx], rax | cmovl rax, qword ptr [rdx] | add rdx, 8  dword=48023948 float=133349
+1804f0350 : interior of FUN_1804f0270 (+0xe0)  ON instruction boundary  decode-from-addr: add rsp, 0x20 | pop rbp | ret   dword=20c48348 float=3.32906e-19
+180150e40 : interior of FUN_18014da20 (+0x3420)  NOT a boundary  decode-from-addr: clc  | adc dword ptr [rdi + 0x10195588], edi | mov dword ptr [rdi + 0x10195598], 0  dword=88bf11f8 float=-1.14996e-33
+180151720 : interior of FUN_18014da20 (+0x3d00)  NOT a boundary  decode-from-addr: clc  | adc dword ptr [rdi + 0x10195f5c], edi | mov dword ptr [rdi + 0x10195f6c], 0  dword=5cbf11f8 float=4.30252e+17
+180155dd0 : interior of FUN_1801557d0 (+0x600)  NOT a boundary  decode-from-addr: jmp 0x180155dd5 | add byte ptr [rbp + rcx*4 + 5], cl | mov ah, 0xa  dword=4c0003eb float=3.35584e+07
+18015b1e2 : interior of FUN_180159ee0 (+0x1302)  NOT a boundary  decode-from-addr: sal dword ptr cs:[rsi + 0x40], 1 | cmp al, 0xa | je 0x18015b226  dword=4076d12e float=3.85652

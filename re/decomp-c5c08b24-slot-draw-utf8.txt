@@ -1,0 +1,614 @@
+﻿INFO  Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences (Preferences)  
+INFO  Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1558 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (4305 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 58 extension points (18 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\ghidra-proj\cwo025 (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\ghidra-proj\cwo025 (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\ghidra_scripts\DecompTargets.java (HeadlessAnalyzer)  
+INFO  DecompTargets.java> === FUN_1802ad500 @ 1802ad500  (size 3307) === (GhidraScript)  
+INFO  DecompTargets.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+ulonglong FUN_1802ad500(longlong param_1)
+
+{
+  ulonglong *puVar1;
+  ushort uVar2;
+  code *pcVar3;
+  float fVar4;
+  int iVar5;
+  uint uVar6;
+  ulonglong uVar7;
+  ulonglong uVar8;
+  longlong lVar9;
+  ulonglong uVar10;
+  uint uVar11;
+  float *pfVar12;
+  ulonglong uVar13;
+  uint unaff_R14D;
+  ulonglong unaff_R15;
+  float fVar14;
+  undefined1 auVar15 [64];
+  float fVar16;
+  float fVar17;
+  float fVar18;
+  float fVar19;
+  float fVar20;
+  float fVar21;
+  float fVar22;
+  float fVar23;
+  float fVar24;
+  float fVar25;
+  undefined1 auVar26 [16];
+  undefined1 in_ZMM6 [64];
+  float fVar27;
+  float fVar28;
+  float fVar29;
+  float fVar30;
+  float fVar31;
+  float fVar32;
+  float fVar33;
+  float fVar34;
+  float fVar35;
+  float fVar36;
+  float fVar37;
+  float fVar38;
+  float fVar39;
+  float fVar40;
+  float fVar41;
+  float fVar42;
+  float fVar43;
+  float fVar44;
+  float fVar45;
+  float fVar46;
+  undefined1 in_ZMM12 [64];
+  float fVar47;
+  float fVar48;
+  float fVar49;
+  float fVar50;
+  undefined1 in_ZMM13 [64];
+  float fVar51;
+  undefined1 in_ZMM14 [64];
+  float local_190;
+  float fStack_18c;
+  undefined8 local_188;
+  float local_180;
+  undefined8 local_178;
+  undefined8 uStack_170;
+  undefined8 uStack_168;
+  undefined8 uStack_160;
+  undefined8 local_158;
+  undefined8 uStack_150;
+  float local_148;
+  float fStack_144;
+  float fStack_140;
+  float fStack_13c;
+  float fStack_138;
+  float fStack_134;
+  float fStack_130;
+  float fStack_12c;
+  float local_128;
+  float fStack_124;
+  float fStack_120;
+  float fStack_11c;
+  float local_118;
+  float fStack_114;
+  float fStack_110;
+  float fStack_10c;
+  undefined **local_108;
+  longlong local_100;
+  undefined ***local_d0;
+  undefined1 local_c8 [16];
+  undefined1 local_68 [16];
+  undefined1 local_58 [16];
+  undefined1 local_48 [16];
+  undefined1 extraout_var [56];
+  
+  local_48 = in_ZMM14._0_16_;
+  local_58 = in_ZMM13._0_16_;
+  local_68 = in_ZMM12._0_16_;
+  local_c8 = in_ZMM6._0_16_;
+  FUN_180358dd0();
+  uVar6 = 0xffffffff;
+  if ((((0.0 <= local_190) && (local_190 < (float)*(uint *)(param_1 + 0xc8290))) &&
+      (0.0 <= fStack_18c)) && (fStack_18c < (float)*(uint *)(param_1 + 0xc8294))) {
+    uVar6 = (uint)(((float)(*(uint *)(param_1 + 0xc8294) - 1) - fStack_18c) / DAT_180502360);
+    uVar11 = 7;
+    if ((int)uVar6 < 7) {
+      uVar11 = uVar6;
+    }
+    uVar6 = 0;
+    if (0 < (int)uVar11) {
+      uVar6 = uVar11;
+    }
+  }
+  LOCK();
+  uVar11 = *(uint *)(param_1 + 0xc8298);
+  *(uint *)(param_1 + 0xc8298) = uVar6;
+  uVar7 = (ulonglong)uVar11;
+  UNLOCK();
+  if (-1 < *(int *)(param_1 + 0xc82ac)) {
+    local_108 = std::
+                _Func_impl_no_alloc<class_`private:_void___cdecl_plasma::character_slot_widget::move_common(void)___ptr64'::`1'::<lambda_0>,void>
+                ::vftable;
+    local_d0 = &local_108;
+    local_100 = param_1;
+    uVar7 = FUN_18016ff40(DAT_18061d600);
+  }
+  uVar13 = DAT_18061d600;
+  if (*(longlong *)(param_1 + 0xc8210) == 0) {
+    uVar6 = *(uint *)(param_1 + 0xc829c);
+    uVar13 = (ulonglong)uVar6;
+    if (uVar6 < DAT_180733ae8) {
+      uVar7 = (ulonglong)(uVar6 >> 6);
+      if (((*(ulonglong *)(DAT_180738a28 + uVar7 * 8) >> (uVar13 & 0x3f) & 1) == 0) &&
+         (*(int *)(DAT_1807386c8 + uVar13 * 4) != -1)) {
+        *(undefined4 *)(DAT_1807386c8 + uVar13 * 4) = 0xffffffff;
+        LOCK();
+        puVar1 = (ulonglong *)(DAT_180738a28 + uVar7 * 8);
+        *puVar1 = *puVar1 | 1L << ((byte)uVar6 & 0x3f);
+        UNLOCK();
+      }
+    }
+    uVar6 = *(uint *)(param_1 + 0xc82a0);
+    uVar13 = (ulonglong)uVar6;
+    if (uVar6 < DAT_180733ae8) {
+      uVar7 = (ulonglong)(uVar6 >> 6);
+      if (((*(ulonglong *)(DAT_180738a28 + uVar7 * 8) >> (uVar13 & 0x3f) & 1) == 0) &&
+         (*(int *)(DAT_1807386c8 + uVar13 * 4) != -1)) {
+        *(undefined4 *)(DAT_1807386c8 + uVar13 * 4) = 0xffffffff;
+        LOCK();
+        puVar1 = (ulonglong *)(DAT_180738a28 + uVar7 * 8);
+        *puVar1 = *puVar1 | 1L << ((byte)uVar6 & 0x3f);
+        UNLOCK();
+      }
+    }
+    return uVar7;
+  }
+  uVar7 = DAT_18061d600 + 0x101518a0;
+  iVar5 = _Mtx_lock(uVar7);
+  if (iVar5 != 0) goto LAB_1802ae0f1;
+  if (*(int *)(uVar13 + 0x101518ec) == 0x7fffffff) goto LAB_1802ae0fb;
+  unaff_R14D = (uint)*(short *)(uVar13 + 0x10294e68);
+  _Mtx_unlock(uVar7);
+  if (7 < unaff_R14D) {
+    uVar6 = *(uint *)(param_1 + 0xc829c);
+    uVar7 = (ulonglong)uVar6;
+    if (DAT_180733ae8 <= uVar6) goto LAB_1802adb0b;
+    if ((*(ulonglong *)(DAT_180738a28 + (ulonglong)(uVar6 >> 6) * 8) >> (uVar7 & 0x3f) & 1) != 0)
+    goto LAB_1802adb0b;
+    if (*(int *)(DAT_1807386c8 + uVar7 * 4) == -1) goto LAB_1802adb0b;
+    *(undefined4 *)(DAT_1807386c8 + uVar7 * 4) = 0xffffffff;
+    LOCK();
+    puVar1 = (ulonglong *)(DAT_180738a28 + (ulonglong)(uVar6 >> 6) * 8);
+    *puVar1 = *puVar1 | 1L << ((byte)uVar6 & 0x3f);
+    UNLOCK();
+    goto LAB_1802adb0b;
+  }
+  uVar6 = *(uint *)(DAT_18061d600 + 0x130);
+  if (*(uint *)(DAT_18061d600 + 0x130) == 0xffffffff) {
+    uVar6 = *(uint *)(DAT_18061d600 + 0xc0);
+  }
+  uVar13 = (ulonglong)uVar6 * 0x640c0 + *(longlong *)(DAT_18061d600 + 0x443838);
+  unaff_R15 = (ulonglong)*(uint *)(param_1 + 0xc8290);
+  uVar8 = _Query_perf_frequency();
+  uVar7 = _Query_perf_counter();
+  if (uVar8 == 10000000) {
+    lVar9 = uVar7 * 100;
+  }
+  else if (uVar8 == 24000000) {
+    lVar9 = (((longlong)uVar7 % 24000000) * 1000000000) / 24000000 +
+            ((longlong)uVar7 / 24000000) * 1000000000;
+  }
+  else {
+    if ((uVar7 | uVar8) >> 0x20 == 0) {
+      uVar10 = (uVar7 & 0xffffffff) / (uVar8 & 0xffffffff);
+      uVar7 = (uVar7 & 0xffffffff) % (uVar8 & 0xffffffff);
+    }
+    else {
+      uVar10 = (longlong)uVar7 / (longlong)uVar8;
+      uVar7 = (longlong)uVar7 % (longlong)uVar8;
+    }
+    uVar7 = uVar7 * 1000000000;
+    if ((uVar8 | uVar7) >> 0x20 == 0) {
+      uVar7 = (uVar7 & 0xffffffff) / (uVar8 & 0xffffffff);
+    }
+    else {
+      uVar7 = (longlong)uVar7 / (longlong)uVar8;
+    }
+    lVar9 = uVar7 + uVar10 * 1000000000;
+  }
+  fVar14 = (float)((lVar9 / 1000000) % 0x5dc) / DAT_1804fe53c;
+  auVar15._0_4_ = cosf((fVar14 + fVar14) * DAT_1804fe538);
+  auVar15._4_4_ = 0;
+  auVar15._8_56_ = extraout_var;
+  in_ZMM6 = ZEXT1664(auVar15._0_16_);
+  uVar7 = (ulonglong)*(uint *)(param_1 + 0xc81f0);
+  if (*(int *)(*(longlong *)((longlong)ThreadLocalStoragePointer + (ulonglong)_tls_index * 8) + 0x3c
+              ) < DAT_18073a488) goto LAB_1802ae10f;
+  do {
+    pfVar12 = (float *)&DAT_18073a438;
+    if ((uint)uVar7 < DAT_180733ae8) {
+      pfVar12 = (float *)(uVar7 * 0x50 + _DAT_180738778);
+    }
+    fVar38 = *pfVar12;
+    fVar40 = pfVar12[1];
+    fVar41 = pfVar12[2];
+    fVar42 = pfVar12[3];
+    fVar31 = pfVar12[4];
+    fVar32 = pfVar12[5];
+    fVar33 = pfVar12[6];
+    fVar34 = pfVar12[7];
+    fVar16 = pfVar12[8];
+    fVar18 = pfVar12[9];
+    fVar19 = pfVar12[10];
+    fVar20 = pfVar12[0xb];
+    fVar27 = pfVar12[0xc];
+    fVar28 = pfVar12[0xd];
+    fVar29 = pfVar12[0xe];
+    fVar30 = pfVar12[0xf];
+    fVar14 = pfVar12[0x12];
+    uStack_150 = 0;
+    local_178 = _DAT_1804fefc0;
+    uStack_170 = _UNK_1804fefc8;
+    uStack_168 = _UNK_1804fefd0;
+    uStack_160 = _UNK_1804fefd8;
+    local_158 = 0x3f800000;
+    uVar7 = uVar13 + 0x64068;
+    in_ZMM6 = ZEXT1664(in_ZMM6._0_16_);
+    auVar26._8_8_ = 0;
+    auVar26._0_8_ = *(ulonglong *)(pfVar12 + 0x10);
+    iVar5 = _Mtx_lock(uVar7);
+    if (iVar5 == 0) {
+      if (*(int *)(uVar13 + 0x640b4) == 0x7fffffff) {
+        *(undefined4 *)(uVar13 + 0x640b4) = 0x7ffffffe;
+        std::_Throw_Cpp_error(6);
+LAB_1802ae17c:
+        FUN_1804eec14(&DAT_18073a488);
+        if (DAT_18073a488 == -1) {
+          _DAT_18073a458 = _DAT_180517a6c;
+          uRam000000018073a460 = _UNK_180517a74;
+          _DAT_18073a468 = _UNK_180517a7c;
+          uRam000000018073a470 = _UNK_180517a84;
+          _DAT_18073a438 = _DAT_180517a4c;
+          uRam000000018073a440 = _UNK_180517a54;
+          _DAT_18073a448 = _UNK_180517a5c;
+          uRam000000018073a450 = _UNK_180517a64;
+          _DAT_18073a478 = ZEXT816(0) << 0x20;
+          _Init_thread_footer(&DAT_18073a488);
+        }
+LAB_1802adbf6:
+        pfVar12 = (float *)&DAT_18073a438;
+        if ((uint)uVar7 < DAT_180733ae8) {
+          pfVar12 = (float *)(uVar7 * 0x50 + _DAT_180738778);
+        }
+        fVar38 = *pfVar12;
+        fVar40 = pfVar12[1];
+        fVar41 = pfVar12[2];
+        fVar42 = pfVar12[3];
+        fVar31 = pfVar12[4];
+        fVar32 = pfVar12[5];
+        fVar33 = pfVar12[6];
+        fVar34 = pfVar12[7];
+        fVar16 = pfVar12[8];
+        fVar18 = pfVar12[9];
+        fVar19 = pfVar12[10];
+        fVar20 = pfVar12[0xb];
+        fVar27 = pfVar12[0xc];
+        fVar28 = pfVar12[0xd];
+        fVar29 = pfVar12[0xe];
+        fVar30 = pfVar12[0xf];
+        fVar14 = pfVar12[0x12];
+        uStack_150 = 0;
+        local_178 = _DAT_1804fefc0;
+        uStack_170 = _UNK_1804fefc8;
+        uStack_168 = _UNK_1804fefd0;
+        uStack_160 = _UNK_1804fefd8;
+        local_158 = 0x3f800000;
+        uVar7 = unaff_R15 + 0x64068;
+        in_ZMM6 = ZEXT864(*(ulonglong *)(pfVar12 + 0x10));
+        iVar5 = _Mtx_lock(uVar7);
+        auVar26 = in_ZMM6._0_16_;
+        if (iVar5 != 0) goto LAB_1802ae0f1;
+        if (*(int *)(unaff_R15 + 0x640b4) == 0x7fffffff) {
+          *(undefined4 *)(unaff_R15 + 0x640b4) = 0x7ffffffe;
+          std::_Throw_Cpp_error(6);
+          pcVar3 = (code *)swi(3);
+          uVar7 = (*pcVar3)();
+          return uVar7;
+        }
+        lVar9 = *(longlong *)(unaff_R15 + 0x64030);
+        uVar6 = *(uint *)(unaff_R15 + 0x64010);
+        _Mtx_unlock(uVar7);
+        fVar25 = (float)*(int *)(unaff_R15 + 0xc) * DAT_1804fe540;
+        fVar37 = (float)*(int *)(unaff_R15 + 8) * DAT_1804fe540;
+        fVar4 = (float)*(int *)(unaff_R15 + 4) * DAT_1804fe540;
+        fVar17 = DAT_180517c38;
+        if ((char)uVar13 == '\0') {
+          fVar17 = DAT_18050ad00;
+        }
+        fVar50 = (float)((*(int *)(param_1 + 0xc8294) + unaff_R14D * -0x18) - 0x14);
+        fVar39 = fVar27 * 0.0;
+        fVar21 = fVar28 * 0.0;
+        fVar22 = fVar29 * 0.0;
+        fVar23 = fVar30 * 0.0;
+        fVar24 = fVar39 + fVar16 * 0.0 + fVar38 + fVar31 * 0.0;
+        fVar47 = fVar21 + fVar18 * 0.0 + fVar40 + fVar32 * 0.0;
+        fVar48 = fVar22 + fVar19 * 0.0 + fVar41 + fVar33 * 0.0;
+        fVar49 = fVar23 + fVar20 * 0.0 + fVar42 + fVar34 * 0.0;
+        fVar43 = fVar39 + fVar16 * 0.0 + fVar38 * 0.0 + fVar31;
+        fVar44 = fVar21 + fVar18 * 0.0 + fVar40 * 0.0 + fVar32;
+        fVar45 = fVar22 + fVar19 * 0.0 + fVar41 * 0.0 + fVar33;
+        fVar46 = fVar23 + fVar20 * 0.0 + fVar42 * 0.0 + fVar34;
+        fVar39 = fVar39 + fVar16 + fVar38 * 0.0 + fVar31 * 0.0;
+        fVar21 = fVar21 + fVar18 + fVar40 * 0.0 + fVar32 * 0.0;
+        fVar22 = fVar22 + fVar19 + fVar41 * 0.0 + fVar33 * 0.0;
+        fVar23 = fVar23 + fVar20 + fVar42 * 0.0 + fVar34 * 0.0;
+        fVar27 = fVar16 * DAT_180517c40 + fVar38 * DAT_180517c3c + fVar31 * fVar50 + fVar27;
+        fVar28 = fVar18 * DAT_180517c40 + fVar40 * DAT_180517c3c + fVar32 * fVar50 + fVar28;
+        fVar29 = fVar19 * DAT_180517c40 + fVar41 * DAT_180517c3c + fVar33 * fVar50 + fVar29;
+        fVar30 = fVar20 * DAT_180517c40 + fVar42 * DAT_180517c3c + fVar34 * fVar50 + fVar30;
+        fVar31 = fVar43 * 0.0;
+        fVar32 = fVar44 * 0.0;
+        fVar33 = fVar45 * 0.0;
+        fVar34 = fVar46 * 0.0;
+        fVar50 = fVar39 * 0.0;
+        fVar51 = fVar21 * 0.0;
+        fVar35 = fVar22 * 0.0;
+        fVar36 = fVar23 * 0.0;
+        fVar38 = fVar27 * 0.0;
+        fVar40 = fVar28 * 0.0;
+        fVar41 = fVar29 * 0.0;
+        fVar42 = fVar30 * 0.0;
+        fVar16 = fVar38 + fVar50 + fVar31 + fVar17 * fVar24;
+        fVar18 = fVar40 + fVar51 + fVar32 + fVar17 * fVar47;
+        fVar19 = fVar41 + fVar35 + fVar33 + fVar17 * fVar48;
+        fVar20 = fVar42 + fVar36 + fVar34 + fVar17 * fVar49;
+        fVar24 = fVar24 * 0.0;
+        fVar47 = fVar47 * 0.0;
+        fVar48 = fVar48 * 0.0;
+        fVar49 = fVar49 * 0.0;
+        fVar43 = fVar38 + fVar50 + fVar24 + fVar17 * fVar43;
+        fVar44 = fVar40 + fVar51 + fVar47 + fVar17 * fVar44;
+        fVar45 = fVar41 + fVar35 + fVar48 + fVar17 * fVar45;
+        fVar46 = fVar42 + fVar36 + fVar49 + fVar17 * fVar46;
+        fVar24 = fVar24 + fVar31;
+        fVar47 = fVar47 + fVar32;
+        fVar48 = fVar48 + fVar33;
+        fVar49 = fVar49 + fVar34;
+        fVar38 = fVar38 + fVar24 + fVar17 * fVar39;
+        fVar40 = fVar40 + fVar47 + fVar17 * fVar21;
+        fVar41 = fVar41 + fVar48 + fVar17 * fVar22;
+        fVar42 = fVar42 + fVar49 + fVar17 * fVar23;
+        fVar27 = fVar50 + fVar24 + fVar27;
+        fVar28 = fVar51 + fVar47 + fVar28;
+        fVar29 = fVar35 + fVar48 + fVar29;
+        fVar30 = fVar36 + fVar49 + fVar30;
+        local_148 = fVar27 * 0.0 + fVar38 * 0.0 + fVar43 * 0.0 + fVar16;
+        fStack_144 = fVar28 * 0.0 + fVar40 * 0.0 + fVar44 * 0.0 + fVar18;
+        fStack_140 = fVar29 * 0.0 + fVar41 * 0.0 + fVar45 * 0.0 + fVar19;
+        fStack_13c = fVar30 * 0.0 + fVar42 * 0.0 + fVar46 * 0.0 + fVar20;
+        fStack_138 = fVar27 * 0.0 + fVar38 * 0.0 + fVar16 * 0.0 + fVar43;
+        fStack_134 = fVar28 * 0.0 + fVar40 * 0.0 + fVar18 * 0.0 + fVar44;
+        fStack_130 = fVar29 * 0.0 + fVar41 * 0.0 + fVar19 * 0.0 + fVar45;
+        fStack_12c = fVar30 + fVar42 + fVar20 * 0.0 + fVar46;
+        local_128 = fVar16 * 0.0 + fVar43 * 0.0 + fVar38 + fVar27 * 0.0;
+        fStack_124 = fVar18 * 0.0 + fVar44 * 0.0 + fVar40 + fVar28 * 0.0;
+        fStack_120 = fVar19 * 0.0 + fVar45 * 0.0 + fVar41 + fVar29 * 0.0;
+        fStack_11c = fVar20 * 0.0 + fVar46 * 0.0 + fVar42 + fVar30 * 0.0;
+        local_118 = fVar27 + fVar25 * fVar38 + fVar4 * fVar16 + fVar43 * fVar37;
+        fStack_114 = fVar28 + fVar25 * fVar40 + fVar4 * fVar18 + fVar44 * fVar37;
+        fStack_110 = fVar29 + fVar25 * fVar41 + fVar4 * fVar19 + fVar45 * fVar37;
+        fStack_10c = fVar30 + fVar25 * fVar42 + fVar4 * fVar20 + fVar46 * fVar37;
+        local_188 = vmovlps_avx(auVar26);
+        local_180 = fVar14;
+        FUN_180219f30(&DAT_180733ae8,*(undefined4 *)(param_1 + 0xc82a0),&local_148,&local_188,
+                      -(uint)(lVar9 == 0) | uVar6,0,&local_178);
+LAB_1802adee7:
+        lVar9 = param_1 + 0x30;
+        FUN_180194b40(DAT_18061d600,lVar9,*(uint *)(param_1 + 0xc8290) >> 1,0x11);
+        FUN_180194b40(DAT_18061d600,lVar9,*(uint *)(param_1 + 0xc8290) >> 1,0x29);
+        FUN_180194b40(DAT_18061d600,lVar9,*(uint *)(param_1 + 0xc8290) >> 1,0x41);
+        FUN_180194b40(DAT_18061d600,lVar9,*(uint *)(param_1 + 0xc8290) >> 1,0x59);
+        FUN_180194b40(DAT_18061d600,lVar9,*(uint *)(param_1 + 0xc8290) >> 1,0x71);
+        FUN_180194b40(DAT_18061d600,lVar9,*(uint *)(param_1 + 0xc8290) >> 1,0x89);
+        FUN_180194b40(DAT_18061d600,lVar9,*(uint *)(param_1 + 0xc8290) >> 1,0xa1);
+        uVar7 = FUN_180194b40(DAT_18061d600,lVar9,*(uint *)(param_1 + 0xc8290) >> 1,0xb9);
+        return uVar7;
+      }
+      fVar37 = (float)(longlong)unaff_R15 * DAT_1804fb6e8;
+      unaff_R15 = CONCAT44((int)(unaff_R15 >> 0x20),(int)fVar37);
+      fVar25 = in_ZMM6._0_4_ * DAT_1804fe628 + DAT_180517c30;
+      iVar5 = unaff_R14D * -0x18;
+      unaff_R14D = -(uint)(*(longlong *)(uVar13 + 0x64030) == 0) | *(uint *)(uVar13 + 0x64010);
+      _Mtx_unlock(uVar7);
+      fVar4 = (float)*(int *)(uVar13 + 0xc) * DAT_1804fe540;
+      fVar17 = (float)*(int *)(uVar13 + 8) * DAT_1804fe540;
+      fVar39 = (float)*(int *)(uVar13 + 4) * DAT_1804fe540;
+      fVar51 = (float)(uint)(iVar5 + -0x12 + *(int *)(param_1 + 0xc8294));
+      fVar21 = fVar27 * 0.0;
+      fVar22 = fVar28 * 0.0;
+      fVar23 = fVar29 * 0.0;
+      fVar24 = fVar30 * 0.0;
+      fVar47 = fVar16 * 0.0 + fVar38 + fVar31 * 0.0 + fVar21;
+      fVar48 = fVar18 * 0.0 + fVar40 + fVar32 * 0.0 + fVar22;
+      fVar49 = fVar19 * 0.0 + fVar41 + fVar33 * 0.0 + fVar23;
+      fVar50 = fVar20 * 0.0 + fVar42 + fVar34 * 0.0 + fVar24;
+      fVar43 = fVar16 * 0.0 + fVar31 + fVar38 * 0.0 + fVar21;
+      fVar44 = fVar18 * 0.0 + fVar32 + fVar40 * 0.0 + fVar22;
+      fVar45 = fVar19 * 0.0 + fVar33 + fVar41 * 0.0 + fVar23;
+      fVar46 = fVar20 * 0.0 + fVar34 + fVar42 * 0.0 + fVar24;
+      fVar21 = fVar21 + fVar16 + fVar38 * 0.0 + fVar31 * 0.0;
+      fVar22 = fVar22 + fVar18 + fVar40 * 0.0 + fVar32 * 0.0;
+      fVar23 = fVar23 + fVar19 + fVar41 * 0.0 + fVar33 * 0.0;
+      fVar24 = fVar24 + fVar20 + fVar42 * 0.0 + fVar34 * 0.0;
+      fVar37 = (float)(int)fVar37;
+      fVar27 = fVar27 + fVar16 * DAT_180517c34 + fVar37 * fVar38 + fVar31 * fVar51;
+      fVar28 = fVar28 + fVar18 * DAT_180517c34 + fVar37 * fVar40 + fVar32 * fVar51;
+      fVar29 = fVar29 + fVar19 * DAT_180517c34 + fVar37 * fVar41 + fVar33 * fVar51;
+      fVar30 = fVar30 + fVar20 * DAT_180517c34 + fVar37 * fVar42 + fVar34 * fVar51;
+      fVar31 = fVar43 * 0.0;
+      fVar32 = fVar44 * 0.0;
+      fVar33 = fVar45 * 0.0;
+      fVar34 = fVar46 * 0.0;
+      fVar37 = fVar21 * 0.0;
+      fVar51 = fVar22 * 0.0;
+      fVar35 = fVar23 * 0.0;
+      fVar36 = fVar24 * 0.0;
+      fVar38 = fVar27 * 0.0;
+      fVar40 = fVar28 * 0.0;
+      fVar41 = fVar29 * 0.0;
+      fVar42 = fVar30 * 0.0;
+      fVar16 = fVar38 + fVar37 + fVar31 + fVar47 * fVar25;
+      fVar18 = fVar40 + fVar51 + fVar32 + fVar48 * fVar25;
+      fVar19 = fVar41 + fVar35 + fVar33 + fVar49 * fVar25;
+      fVar20 = fVar42 + fVar36 + fVar34 + fVar50 * fVar25;
+      fVar47 = fVar47 * 0.0;
+      fVar48 = fVar48 * 0.0;
+      fVar49 = fVar49 * 0.0;
+      fVar50 = fVar50 * 0.0;
+      fVar43 = fVar38 + fVar37 + fVar47 + fVar43 * fVar25;
+      fVar44 = fVar40 + fVar51 + fVar48 + fVar44 * fVar25;
+      fVar45 = fVar41 + fVar35 + fVar49 + fVar45 * fVar25;
+      fVar46 = fVar42 + fVar36 + fVar50 + fVar46 * fVar25;
+      fVar47 = fVar47 + fVar31;
+      fVar48 = fVar48 + fVar32;
+      fVar49 = fVar49 + fVar33;
+      fVar50 = fVar50 + fVar34;
+      fVar38 = fVar38 + fVar47 + fVar25 * fVar21;
+      fVar40 = fVar40 + fVar48 + fVar25 * fVar22;
+      fVar41 = fVar41 + fVar49 + fVar25 * fVar23;
+      fVar42 = fVar42 + fVar50 + fVar25 * fVar24;
+      fVar27 = fVar27 + fVar37 + fVar47;
+      fVar28 = fVar28 + fVar51 + fVar48;
+      fVar29 = fVar29 + fVar35 + fVar49;
+      fVar30 = fVar30 + fVar36 + fVar50;
+      local_148 = fVar27 * 0.0 + fVar38 * 0.0 + fVar43 * 0.0 + fVar16;
+      fStack_144 = fVar28 * 0.0 + fVar40 * 0.0 + fVar44 * 0.0 + fVar18;
+      fStack_140 = fVar29 * 0.0 + fVar41 * 0.0 + fVar45 * 0.0 + fVar19;
+      fStack_13c = fVar30 * 0.0 + fVar42 * 0.0 + fVar46 * 0.0 + fVar20;
+      fStack_138 = fVar27 * 0.0 + fVar38 * 0.0 + fVar16 * 0.0 + fVar43;
+      fStack_134 = fVar28 * 0.0 + fVar40 * 0.0 + fVar18 * 0.0 + fVar44;
+      fStack_130 = fVar29 * 0.0 + fVar41 * 0.0 + fVar19 * 0.0 + fVar45;
+      fStack_12c = fVar30 + fVar42 + fVar20 * 0.0 + fVar46;
+      local_128 = fVar16 * 0.0 + fVar43 * 0.0 + fVar38 + fVar27 * 0.0;
+      fStack_124 = fVar18 * 0.0 + fVar44 * 0.0 + fVar40 + fVar28 * 0.0;
+      fStack_120 = fVar19 * 0.0 + fVar45 * 0.0 + fVar41 + fVar29 * 0.0;
+      fStack_11c = fVar20 * 0.0 + fVar46 * 0.0 + fVar42 + fVar30 * 0.0;
+      local_118 = fVar27 + fVar4 * fVar38 + fVar39 * fVar16 + fVar43 * fVar17;
+      fStack_114 = fVar28 + fVar4 * fVar40 + fVar39 * fVar18 + fVar44 * fVar17;
+      fStack_110 = fVar29 + fVar4 * fVar41 + fVar39 * fVar19 + fVar45 * fVar17;
+      fStack_10c = fVar30 + fVar4 * fVar42 + fVar39 * fVar20 + fVar46 * fVar17;
+      local_188 = vmovlps_avx(auVar26);
+      in_ZMM6 = ZEXT1664(CONCAT412(fVar30,CONCAT48(fVar29,CONCAT44(fVar28,fVar27))));
+      local_180 = fVar14;
+      FUN_180219f30(&DAT_180733ae8,*(undefined4 *)(param_1 + 0xc829c),&local_148,&local_188,
+                    unaff_R14D,0,&local_178);
+LAB_1802adb0b:
+      uVar13 = DAT_18061d600;
+      uVar7 = DAT_18061d600 + 0x101518a0;
+      iVar5 = _Mtx_lock(uVar7);
+      if (iVar5 != 0) goto LAB_1802ae0f1;
+      if (*(int *)(uVar13 + 0x101518ec) != 0x7fffffff) {
+        uVar2 = *(ushort *)(uVar13 + 0x10294e68);
+        _Mtx_unlock(uVar7);
+        uVar13 = DAT_18061d600;
+        if ((7 < (ulonglong)uVar2) || (*(char *)(param_1 + 0xc82a4 + (ulonglong)uVar2) != '\x01')) {
+          uVar6 = *(uint *)(param_1 + 0xc82a0);
+          uVar7 = (ulonglong)uVar6;
+          if (uVar6 < DAT_180733ae8) {
+            if (((*(ulonglong *)(DAT_180738a28 + (ulonglong)(uVar6 >> 6) * 8) >> (uVar7 & 0x3f) & 1)
+                 == 0) && (*(int *)(DAT_1807386c8 + uVar7 * 4) != -1)) {
+              *(undefined4 *)(DAT_1807386c8 + uVar7 * 4) = 0xffffffff;
+              LOCK();
+              puVar1 = (ulonglong *)(DAT_180738a28 + (ulonglong)(uVar6 >> 6) * 8);
+              *puVar1 = *puVar1 | 1L << ((byte)uVar6 & 0x3f);
+              UNLOCK();
+            }
+          }
+          goto LAB_1802adee7;
+        }
+        uVar6 = *(uint *)(DAT_18061d600 + 0x188);
+        if (*(uint *)(DAT_18061d600 + 0x188) == 0xffffffff) {
+          uVar6 = *(uint *)(DAT_18061d600 + 0xc0);
+        }
+        unaff_R15 = (ulonglong)uVar6 * 0x640c0 + *(longlong *)(DAT_18061d600 + 0x443838);
+        uVar7 = DAT_18061d600 + 0x101518a0;
+        iVar5 = _Mtx_lock(uVar7);
+        if (iVar5 != 0) goto LAB_1802ae0f1;
+        if (*(int *)(uVar13 + 0x101518ec) != 0x7fffffff) {
+          unaff_R14D = (uint)*(short *)(uVar13 + 0x10294e68);
+          _Mtx_unlock(uVar7);
+          uVar6 = FUN_1802ad050(param_1,&local_190);
+          uVar13 = (ulonglong)uVar6;
+          uVar7 = (ulonglong)*(uint *)(param_1 + 0xc81f0);
+          if (*(int *)(*(longlong *)
+                        ((longlong)ThreadLocalStoragePointer + (ulonglong)_tls_index * 8) + 0x3c) <
+              DAT_18073a488) goto LAB_1802ae17c;
+          goto LAB_1802adbf6;
+        }
+      }
+    }
+    else {
+LAB_1802ae0f1:
+      std::_Throw_Cpp_error(5);
+    }
+LAB_1802ae0fb:
+    *(undefined4 *)(uVar13 + 0x101518ec) = 0x7ffffffe;
+    std::_Throw_Cpp_error(6);
+LAB_1802ae10f:
+    FUN_1804eec14(&DAT_18073a488);
+    if (DAT_18073a488 == -1) {
+      _DAT_18073a458 = _DAT_180517a6c;
+      uRam000000018073a460 = _UNK_180517a74;
+      _DAT_18073a468 = _UNK_180517a7c;
+      uRam000000018073a470 = _UNK_180517a84;
+      _DAT_18073a438 = _DAT_180517a4c;
+      uRam000000018073a440 = _UNK_180517a54;
+      _DAT_18073a448 = _UNK_180517a5c;
+      uRam000000018073a450 = _UNK_180517a64;
+      _DAT_18073a478 = ZEXT816(0) << 0x20;
+      in_ZMM6 = ZEXT1664(in_ZMM6._0_16_);
+      _Init_thread_footer(&DAT_18073a488);
+    }
+  } while( true );
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  

@@ -1,0 +1,341 @@
+2026-11-28 16:14:22 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-28 16:14:22 INFO  (LoggingInitialization) Using log file: stringhunt-gendispatch.log  
+2026-11-28 16:14:22 INFO  (Preferences) Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences  
+2026-11-28 16:14:22 INFO  (Preferences) Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences  
+2026-11-28 16:14:22 INFO  (ClassSearcher) Searching for classes...  
+2026-11-28 16:14:26 INFO  (ClassSearcher) Class search complete (4313 ms)  
+2026-11-28 16:14:26 INFO  (SSLContextInitializer) Initializing SSL Context  
+2026-11-28 16:14:27 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-28 16:14:27 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-28 16:14:27 INFO  (ApplicationTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-28 16:14:29 INFO  (AnalyzeHeadless) Headless startup complete (12236 ms)  
+2026-11-28 16:14:29 INFO  (ClassSearcher) Class searcher loaded 58 extension points (18 false positives)  
+2026-11-28 16:14:29 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts  
+2026-11-28 16:14:29 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-28 16:14:29 INFO  (HeadlessAnalyzer) Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025  
+2026-11-28 16:14:30 INFO  (HeadlessProject) Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025  
+2026-11-28 16:14:38 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /cubeworld-avx2.dll  
+2026-11-28 16:14:53 INFO  (HeadlessAnalyzer) SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\StringHunt.java  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180587940 len=162 : .?AV?$_Func_impl_no_alloc@V<lambda_0>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180587a00 len=119 : .?AV<lambda_0>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180587a90 len=162 : .?AV?$_Func_impl_no_alloc@V<lambda_1>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180587b50 len=119 : .?AV<lambda_1>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180587be0 len=162 : .?AV?$_Func_impl_no_alloc@V<lambda_2>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180587ca0 len=119 : .?AV<lambda_2>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180587d30 len=162 : .?AV?$_Func_impl_no_alloc@V<lambda_3>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180587df0 len=119 : .?AV<lambda_3>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180587e80 len=162 : .?AV?$_Func_impl_no_alloc@V<lambda_4>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180587f40 len=119 : .?AV<lambda_4>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180587fd0 len=162 : .?AV?$_Func_impl_no_alloc@V<lambda_5>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180588090 len=119 : .?AV<lambda_5>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180588120 len=162 : .?AV?$_Func_impl_no_alloc@V<lambda_6>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 1805881e0 len=119 : .?AV<lambda_6>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180588270 len=162 : .?AV?$_Func_impl_no_alloc@V<lambda_7>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180588330 len=119 : .?AV<lambda_7>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 1805883c0 len=162 : .?AV?$_Func_impl_no_alloc@V<lambda_8>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180588480 len=119 : .?AV<lambda_8>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180588510 len=162 : .?AV?$_Func_impl_no_alloc@V<lambda_9>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 1805885d0 len=119 : .?AV<lambda_9>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180588660 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_10>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180588720 len=120 : .?AV<lambda_10>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 1805887b0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_11>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180588870 len=120 : .?AV<lambda_11>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180588900 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_12>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 1805889c0 len=120 : .?AV<lambda_12>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180588a50 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_13>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180588b10 len=120 : .?AV<lambda_13>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180588ba0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_14>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180588c60 len=120 : .?AV<lambda_14>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180588cf0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_15>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180588db0 len=120 : .?AV<lambda_15>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180588e40 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_16>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180588f00 len=120 : .?AV<lambda_16>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180588f90 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_17>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180589050 len=120 : .?AV<lambda_17>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 1805890e0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_18>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 1805891a0 len=120 : .?AV<lambda_18>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180589230 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_19>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 1805892f0 len=120 : .?AV<lambda_19>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180589380 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_20>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180589440 len=120 : .?AV<lambda_20>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 1805894d0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_21>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180589590 len=120 : .?AV<lambda_21>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180589620 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_22>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 1805896e0 len=120 : .?AV<lambda_22>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180589770 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_23>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180589830 len=120 : .?AV<lambda_23>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 1805898c0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_24>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180589980 len=120 : .?AV<lambda_24>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180589a10 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_25>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180589ad0 len=120 : .?AV<lambda_25>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180589b60 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_26>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180589c20 len=120 : .?AV<lambda_26>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180589cb0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_27>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180589d70 len=120 : .?AV<lambda_27>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180589e00 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_28>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180589ec0 len=120 : .?AV<lambda_28>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 180589f50 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_29>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058a010 len=120 : .?AV<lambda_29>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058a0a0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_30>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058a160 len=120 : .?AV<lambda_30>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058a1f0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_31>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058a2b0 len=120 : .?AV<lambda_31>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058a340 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_32>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058a400 len=120 : .?AV<lambda_32>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058a490 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_33>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058a550 len=120 : .?AV<lambda_33>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058a5e0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_34>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058a6a0 len=120 : .?AV<lambda_34>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058a730 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_35>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058a7f0 len=120 : .?AV<lambda_35>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058a880 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_36>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058a940 len=120 : .?AV<lambda_36>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058a9d0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_37>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058aa90 len=120 : .?AV<lambda_37>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058ab20 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_38>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058abe0 len=120 : .?AV<lambda_38>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058ac70 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_39>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058ad30 len=120 : .?AV<lambda_39>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058adc0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_40>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058ae80 len=120 : .?AV<lambda_40>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058af10 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_41>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058afd0 len=120 : .?AV<lambda_41>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058b060 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_42>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058b120 len=120 : .?AV<lambda_42>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058b1b0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_43>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058b270 len=120 : .?AV<lambda_43>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058b300 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_44>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058b3c0 len=120 : .?AV<lambda_44>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058b450 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_45>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058b510 len=120 : .?AV<lambda_45>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058b5a0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_46>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058b660 len=120 : .?AV<lambda_46>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058b6f0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_47>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058b7b0 len=120 : .?AV<lambda_47>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058b840 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_48>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058b900 len=120 : .?AV<lambda_48>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058b990 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_49>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058ba50 len=120 : .?AV<lambda_49>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058bae0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_50>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058bba0 len=120 : .?AV<lambda_50>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058bc30 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_51>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058bcf0 len=120 : .?AV<lambda_51>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058bd80 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_52>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058be40 len=120 : .?AV<lambda_52>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058bed0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_53>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058bf90 len=120 : .?AV<lambda_53>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058c020 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_54>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058c0e0 len=120 : .?AV<lambda_54>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058c170 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_55>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058c230 len=120 : .?AV<lambda_55>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058c2c0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_56>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058c380 len=120 : .?AV<lambda_56>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058c410 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_57>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058c4d0 len=120 : .?AV<lambda_57>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058c560 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_58>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058c620 len=120 : .?AV<lambda_58>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058c6b0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_59>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058c770 len=120 : .?AV<lambda_59>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058c800 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_60>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058c8c0 len=120 : .?AV<lambda_60>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058c950 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_61>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058ca10 len=120 : .?AV<lambda_61>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058caa0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_62>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058cb60 len=120 : .?AV<lambda_62>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058cbf0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_63>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058ccb0 len=120 : .?AV<lambda_63>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058cd40 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_64>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058ce00 len=120 : .?AV<lambda_64>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058ce90 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_65>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058cf50 len=120 : .?AV<lambda_65>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058cfe0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_66>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058d0a0 len=120 : .?AV<lambda_66>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058d130 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_67>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058d1f0 len=120 : .?AV<lambda_67>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058d280 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_68>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058d340 len=120 : .?AV<lambda_68>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058d3d0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_69>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058d490 len=120 : .?AV<lambda_69>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058d520 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_70>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058d5e0 len=120 : .?AV<lambda_70>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058d670 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_71>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058d730 len=120 : .?AV<lambda_71>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058d7c0 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_72>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058d880 len=120 : .?AV<lambda_72>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058d910 len=163 : .?AV?$_Func_impl_no_alloc@V<lambda_73>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@34@@Z@XAEAVsprite@4@@std@@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> ### STR @ 18058d9d0 len=120 : .?AV<lambda_73>@?0??generator@creaturegen@plasma@@YA?AV?$function@$$A6AXAEAVsprite@plasma@@@Z@std@@AEBUparameters@23@@Z@  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:14:54 INFO  (GhidraScript) StringHunt.java> # scanned defined data items: 45128  hits: 148  
+2026-11-28 16:14:54 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /cubeworld-avx2.dll  

@@ -1,0 +1,170 @@
+﻿INFO  Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences (Preferences)  
+INFO  Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (3282 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (7584 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 58 extension points (18 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025 (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025 (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\ghidra_scripts\DecompTargets.java (HeadlessAnalyzer)  
+INFO  DecompTargets.java> === FUN_1801266a0 @ 1801266a0  (size 93) === (GhidraScript)  
+INFO  DecompTargets.java> 
+bool FUN_1801266a0(longlong param_1,undefined8 param_2,undefined8 param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_18005c4a0(param_2,param_3,0x4021,0,0,param_1);
+  if (iVar1 == 0) {
+    FUN_18005e190(param_1,1);
+    FUN_18005d4f0(param_1,0);
+    *(undefined1 *)(param_1 + 0x3b8) = 1;
+  }
+  return iVar1 == 0;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180126a40 @ 180126a40  (size 534) === (GhidraScript)  
+INFO  DecompTargets.java> 
+ulonglong FUN_180126a40(undefined8 *param_1,undefined8 param_2,undefined8 param_3,undefined8 param_4
+                       )
+
+{
+  undefined8 uVar1;
+  char cVar2;
+  undefined4 uVar3;
+  int iVar4;
+  void *_Dst;
+  ulonglong uVar5;
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [32];
+  void *pvVar8;
+  void *pvVar9;
+  
+  _Dst = operator_new(0x3a370);
+  memset(_Dst,0,0x3a370);
+  *(undefined4 *)((longlong)_Dst + 0x1f2c) = 48000;
+  *(undefined8 *)((longlong)_Dst + 0x1f30) = 0;
+  *(undefined8 *)((longlong)_Dst + 0x1f38) = 0;
+  *(undefined8 *)((longlong)_Dst + 0x1f3a) = 0;
+  *(undefined8 *)((longlong)_Dst + 0x1f42) = 0;
+  auVar6 = ZEXT816(0) << 0x40;
+  *(undefined1 (*) [32])((longlong)_Dst + 0x1f4c) = ZEXT1632(auVar6);
+  *(undefined1 (*) [32])((longlong)_Dst + 0x1f6c) = ZEXT1632(auVar6);
+  auVar7 = ZEXT1632(auVar6);
+  *(undefined1 (*) [32])((longlong)_Dst + 0x1f8c) = auVar7;
+  *(undefined1 (*) [32])((longlong)_Dst + 0x1fac) = auVar7;
+  *(undefined1 (*) [32])((longlong)_Dst + 0x1fcc) = auVar7;
+  *(undefined1 (*) [32])((longlong)_Dst + 0x1fec) = auVar7;
+  auVar7 = ZEXT1632(auVar6);
+  *(undefined1 (*) [32])((longlong)_Dst + 0x200c) = auVar7;
+  *(undefined1 (*) [32])((longlong)_Dst + 0x202c) = auVar7;
+  *(undefined1 (*) [32])((longlong)_Dst + 0x204c) = auVar7;
+  *(undefined1 (*) [32])((longlong)_Dst + 0x206c) = auVar7;
+  *(undefined1 (*) [32])((longlong)_Dst + 0x208c) = auVar7;
+  *(undefined8 *)((longlong)_Dst + 0x20b8) = 0x10000bb80;
+  *(undefined4 *)((longlong)_Dst + 0x20c0) = 0;
+  *(undefined2 *)((longlong)_Dst + 0x20c4) = 0;
+  *(undefined1 (*) [32])((longlong)_Dst + 0x20c8) = auVar7;
+  *(undefined8 *)((longlong)_Dst + 0x20e8) = 0;
+  *(undefined4 *)((longlong)_Dst + 0x20f0) = 1;
+  *(undefined8 *)((longlong)_Dst + 0x20f8) = 0;
+  *(undefined8 *)((longlong)_Dst + 0x2100) = 0;
+  *(undefined8 *)((longlong)_Dst + 0x2108) = 1;
+  auVar6._4_4_ = DAT_1804fb290;
+  auVar6._0_4_ = DAT_1804fb290;
+  auVar6._8_4_ = DAT_1804fb290;
+  auVar6._12_4_ = DAT_1804fb290;
+  uVar1 = vmovlps_avx(auVar6);
+  *(undefined8 *)((longlong)_Dst + 0x2118) = uVar1;
+  *(undefined4 *)((longlong)_Dst + 0x2130) = 1;
+  *(undefined1 (*) [32])((longlong)_Dst + 0x2150) = auVar7;
+  *(undefined1 (*) [32])((longlong)_Dst + 0x2170) = auVar7;
+  *(undefined4 *)((longlong)_Dst + 0x2190) = 0xffffffff;
+  *(undefined4 *)((longlong)_Dst + 0x2148) = 2;
+  memset((void *)((longlong)_Dst + 0x2194),0,0x381d5);
+  pvVar8 = _Dst;
+  uVar3 = FUN_18005a730(param_2);
+  cVar2 = FUN_180127010(_Dst,uVar3,param_3,param_4);
+  if (cVar2 == '\0') {
+LAB_180126be7:
+    uVar5 = 0;
+  }
+  else {
+    iVar4 = FUN_18005d1f0(param_2,_Dst,0x6000,0,param_1 + 1,pvVar8);
+    if (iVar4 != 0) goto LAB_180126be7;
+    FUN_18005d4f0(param_1 + 1,0);
+    pvVar9 = (void *)0x0;
+    pvVar8 = (void *)*param_1;
+    *param_1 = _Dst;
+    _Dst = pvVar9;
+    if (pvVar8 != (void *)0x0) {
+      FUN_1801299f0(pvVar8);
+      free(pvVar8);
+      _Dst = pvVar9;
+    }
+    *(undefined1 *)(param_1 + 0xef) = 1;
+    uVar5 = CONCAT71((int7)((ulonglong)param_1 >> 8),1);
+    if (_Dst == (void *)0x0) goto LAB_180126bfe;
+  }
+  FUN_1801299f0(_Dst);
+  free(_Dst);
+LAB_180126bfe:
+  return uVar5 & 0xffffffff;
+}
+
+ (GhidraScript)  
+INFO  DecompTargets.java> === FUN_180126c90 @ 180126c90  (size 102) === (GhidraScript)  
+INFO  DecompTargets.java> 
+bool FUN_180126c90(longlong param_1,undefined8 param_2,undefined8 param_3)
+
+{
+  longlong lVar1;
+  int iVar2;
+  
+  lVar1 = param_1 + 0x3c0;
+  iVar2 = FUN_18005c4a0(param_2,param_3,0x6021,0,0,lVar1);
+  if (iVar2 == 0) {
+    FUN_18005e190(lVar1,1);
+    FUN_18005d4f0(lVar1,0);
+    *(undefined1 *)(param_1 + 0x779) = 1;
+  }
+  return iVar2 == 0;
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  

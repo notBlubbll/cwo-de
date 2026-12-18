@@ -1,0 +1,171 @@
+INFO  Using log config file: jar:file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1633 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (4154 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\cwo-cur (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RefsTo.java '1801ea250'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\RefsTo.java (HeadlessAnalyzer)  
+INFO  RefsTo.java> ### refs to 1801ea250 (GhidraScript)  
+INFO  RefsTo.java>     1807262cc DATA (GhidraScript)  
+INFO  RefsTo.java>     18014db72 UNCONDITIONAL_CALL in FUN_180147080 @ 180147080 (GhidraScript)  
+INFO  RefsTo.java>     180173b6e UNCONDITIONAL_CALL in FUN_18016c320 @ 18016c320 (GhidraScript)  
+INFO  RefsTo.java>     1802aeee3 UNCONDITIONAL_CALL in FUN_1802aee90 @ 1802aee90 (GhidraScript)  
+INFO  RefsTo.java>     1801543e0 UNCONDITIONAL_CALL in FUN_180153500 @ 180153500 (GhidraScript)  
+INFO  RefsTo.java>     1801553a9 UNCONDITIONAL_CALL in FUN_180153500 @ 180153500 (GhidraScript)  
+INFO  RefsTo.java>     1801557bb UNCONDITIONAL_CALL in FUN_180153500 @ 180153500 (GhidraScript)  
+INFO  RefsTo.java>     180160218 UNCONDITIONAL_CALL in FUN_18015fd00 @ 18015fd00 (GhidraScript)  
+INFO  RefsTo.java>     18018a37b UNCONDITIONAL_CALL in FUN_18018a150 @ 18018a150 (GhidraScript)  
+INFO  RefsTo.java>     1803462c4 UNCONDITIONAL_CALL in FUN_180346280 @ 180346280 (GhidraScript)  
+INFO  REPORT: Execute script: DecompTargets.java '-timeout' '600' '1801ea250'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\DecompTargets.java (HeadlessAnalyzer)  
+INFO  DecompTargets.java> bad address -timeout: ghidra.program.model.address.AddressFormatException: -timeout contains invalid address hex offset (GhidraScript)  
+INFO  DecompTargets.java> === no function at 00000600 (analysis may have been cut short) === (GhidraScript)  
+INFO  DecompTargets.java> === FUN_1801ea250 @ 1801ea250  (size 581) === (GhidraScript)  
+INFO  DecompTargets.java> 
+ulonglong FUN_1801ea250(char param_1,char param_2,char param_3,undefined8 param_4,int *param_5,
+                       uint param_6,uint param_7,uint param_8)
+
+{
+  float fVar1;
+  int iVar2;
+  uint uVar3;
+  float fVar4;
+  ulonglong uVar5;
+  undefined1 auVar6 [64];
+  
+  fVar4 = (float)exp2f(((float)param_6 + DAT_1804e13c0) * DAT_1804e1a90);
+  fVar4 = fVar4 * DAT_1804f8230;
+  if (param_1 == '\0') {
+    fVar4 = fVar4 + fVar4;
+  }
+  fVar1 = fVar4 + fVar4;
+  if (param_3 == '\x01' && param_2 == '\x01') {
+    fVar1 = fVar1 * DAT_1804e458c;
+  }
+  auVar6 = ZEXT464((uint)fVar1);
+  iVar2 = FUN_1800dfd90(fVar4);
+  if (iVar2 == 1) {
+    fVar4 = (float)FUN_1801ea4a0(param_5 + 0x1e);
+    auVar6 = ZEXT464((uint)(auVar6._0_4_ + fVar4));
+  }
+  iVar2 = FUN_1800dfd90(param_5 + 0x23);
+  if (iVar2 == 1) {
+    fVar4 = (float)FUN_1801ea4a0(param_5 + 0x23);
+    auVar6 = ZEXT464((uint)(auVar6._0_4_ + fVar4));
+  }
+  uVar3 = FUN_1800dfd40(param_5 + 10);
+  if ((uVar3 & 0xfffffffe) == 2) {
+    fVar4 = (float)FUN_1801ea4a0(param_5 + 10);
+    auVar6 = ZEXT464((uint)(auVar6._0_4_ + fVar4));
+  }
+  iVar2 = FUN_1800dfd40(param_5 + 0x28);
+  if (iVar2 == 6) {
+    fVar4 = (float)FUN_1801ea4a0(param_5 + 0x28);
+    auVar6 = ZEXT464((uint)(auVar6._0_4_ + fVar4));
+  }
+  iVar2 = FUN_1800dfd40(param_5 + 0xf);
+  if (iVar2 == 5) {
+    fVar4 = (float)FUN_1801ea4a0(param_5 + 0xf);
+    auVar6 = ZEXT464((uint)(auVar6._0_4_ + fVar4));
+  }
+  iVar2 = FUN_1800dfd40(param_5 + 5);
+  if (iVar2 == 4) {
+    fVar4 = (float)FUN_1801ea4a0(param_5 + 5);
+    auVar6 = ZEXT464((uint)(auVar6._0_4_ + fVar4));
+    iVar2 = *param_5;
+  }
+  else {
+    iVar2 = *param_5;
+  }
+  if (iVar2 - 0x15U < 2) {
+    fVar4 = (float)FUN_1801ea4a0(param_5);
+    auVar6 = ZEXT464((uint)(auVar6._0_4_ + fVar4));
+    iVar2 = param_5[0x14];
+  }
+  else {
+    iVar2 = param_5[0x14];
+  }
+  if (iVar2 - 0x13U < 2) {
+    fVar4 = (float)FUN_1801ea4a0(param_5 + 0x14);
+    auVar6 = ZEXT464((uint)(auVar6._0_4_ + fVar4));
+  }
+  if (param_5[0x19] - 0x13U < 2) {
+    fVar4 = (float)FUN_1801ea4a0(param_5 + 0x19);
+    auVar6 = ZEXT464((uint)(auVar6._0_4_ + fVar4));
+  }
+  if ((param_7 & 0x4000000) != 0) {
+    auVar6 = ZEXT464((uint)(auVar6._0_4_ * DAT_1804e45b4));
+  }
+  if ((param_7 & 0x8000000) == 0) {
+    uVar5 = auVar6._0_8_;
+  }
+  else {
+    fVar4 = auVar6._0_4_ * DAT_1804e4634;
+    auVar6 = ZEXT464((uint)fVar4);
+    uVar5 = (ulonglong)(uint)fVar4;
+  }
+  if ((param_7 & 0x40000000) == 0) {
+    if ((param_7 & 0x100000) != 0) {
+      uVar5 = (ulonglong)(uint)((float)uVar5 * DAT_1804e45a0);
+    }
+  }
+  else {
+    uVar5 = (ulonglong)(uint)(auVar6._0_4_ * DAT_1804e4530);
+  }
+  if (param_1 == '\x04') {
+    if (param_8 == 0) {
+      fVar4 = 0.0;
+    }
+    else {
+      uVar3 = 0x15;
+      if (param_8 < 0x15) {
+        uVar3 = param_8;
+      }
+      fVar4 = ((float)(int)(uVar3 - 1) / DAT_1804e1340) * DAT_1804e4538 + 0.0;
+    }
+    uVar5 = (ulonglong)(uint)((float)uVar5 * (fVar4 * DAT_1804e45e4 + DAT_1804e1290));
+  }
+  return uVar5;
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  

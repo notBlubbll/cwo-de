@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <AssemblyName>WollayClient</AssemblyName>
+    <RootNamespace>WollayClient</RootNamespace>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Master copy of OUR patched libssl-3-x64.dll (custom proxy build, 297,251 B
+         - NOT derivable from the 858,624 B stock dll). The updater never verifies
+         or fetches this file; RestoreCustomFiles re-installs this master after
+         every update pass (stock -> libssl-3-x64.dll.old). LogicalName matches
+         the cwoe.payload/* lookup used by GameUpdater.FindCustomMaster. -->
+    <EmbeddedResource Include="libssl-3-x64.dll.custom"
+                      LogicalName="cwoe.payload/libssl-3-x64.dll.custom" />
+    <!-- Stock libssl-3-x64.dll (858,624 B, sha256 FA522F55...) renamed to
+         libssl-orig.dll - the forward target of our proxy's 600 forwarded
+         exports. RestoreCustomFiles plants it into the release dir when no
+         stock libssl ever landed there (fresh CustomFiles-skip installs -
+         without it cubeworld-avx2.dll cannot load at all). -->
+    <EmbeddedResource Include="libssl-orig.dll"
+                      LogicalName="cwoe.payload/libssl-orig.dll" />
+  </ItemGroup>
+
+</Project>

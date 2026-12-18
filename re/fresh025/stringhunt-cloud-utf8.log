@@ -1,0 +1,137 @@
+﻿INFO  Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences (Preferences)  
+INFO  Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (6473 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (12094 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 58 extension points (18 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\cwo025 (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\cwo025 (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+DisasmFunc.java:22: error: cannot find symbol
+            InstructionIterator it = getInstructions(f.getEntryPoint(), true);
+                                     ^
+  symbol:   method getInstructions(ghidra.program.model.address.Address,boolean)
+  location: class DisasmFunc
+skipping C:\Users\User\Desktop\EXPERIMENTS\CWO\re\broken-scripts\DisasmFunc.java
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\StringHunt.java (HeadlessAnalyzer)  
+INFO  StringHunt.java> ### STR @ 180535714 len=134 : {BLACK|DARK|DUN|GRIM|HIGH|IRON|NIGHT|RAVEN|RED|STONE|STORM|THORN|VAL|WARD|WOLF}{BANE|FALL|GARD|HOLD|KEEP|MARCH|REACH|ROCK|SPIRE|WATCH} (GhidraScript)  
+INFO  StringHunt.java>     ref from 18051d6f8 (no containing function) (GhidraScript)  
+INFO  StringHunt.java>     ref from 180532398 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 18053579b len=127 : {ASH|BLACK|CLOUD|EAGLE|FAR|GREY|HIGH|IRON|LONE|NIGHT|RAVEN|STONE|STORM|WARD|WOLF}{BASTION|CROWN|KEEP|LOOKOUT|REACH|SPIRE|WATCH} (GhidraScript)  
+INFO  StringHunt.java>     ref from 18051d760 (no containing function) (GhidraScript)  
+INFO  StringHunt.java>     ref from 18051d768 (no containing function) (GhidraScript)  
+INFO  StringHunt.java>     ref from 18051d800 (no containing function) (GhidraScript)  
+INFO  StringHunt.java>     ref from 180532400 (no containing function) (GhidraScript)  
+INFO  StringHunt.java>     ref from 180532408 (no containing function) (GhidraScript)  
+INFO  StringHunt.java>     ref from 1805324a0 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 18053581b len=130 : {ASH|CLOUD|COLD|EAGLE|GREY|HIGH|IRON|LONE|MIST|PALE|SKY|STONE|STORM|SUN|WHITE}{CROWN|FALL|PEAK|REACH|RIDGE|ROCK|SHELF|SPIRE|WATCH} (GhidraScript)  
+INFO  StringHunt.java>     ref from 18051d728 (no containing function) (GhidraScript)  
+INFO  StringHunt.java>     ref from 18051d730 (no containing function) (GhidraScript)  
+INFO  StringHunt.java>     ref from 1805323c8 (no containing function) (GhidraScript)  
+INFO  StringHunt.java>     ref from 1805323d0 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 18053884a len=39 : terrain instance publication incomplete (GhidraScript)  
+INFO  StringHunt.java>     ref from 180503a08 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180539297 len=27 : terrain_generation_rejected (GhidraScript)  
+INFO  StringHunt.java>     ref from 1804d8d4f in FUN_1804d3ab0 @ 1804d3ab0 size=33645 (GhidraScript)  
+INFO  StringHunt.java>     ref from 1804d4ba6 in FUN_1804d3ab0 @ 1804d3ab0 size=33645 (GhidraScript)  
+INFO  StringHunt.java>     ref from 1804d3c26 in FUN_1804d3ab0 @ 1804d3ab0 size=33645 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 18053de8b len=31 : ambient-weathered-plaque-02.cub (GhidraScript)  
+INFO  StringHunt.java>     ref from 1803af6f3 in FUN_1803a9cd0 @ 1803a9cd0 size=60338 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 18053e358 len=31 : ambient-weathered-plaque-01.cub (GhidraScript)  
+INFO  StringHunt.java>     ref from 1803af646 in FUN_1803a9cd0 @ 1803a9cd0 size=60338 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 18053e801 len=44 : TERRAIN LOG SAVED - PLEASE SEND IT TO WOLLAY (GhidraScript)  
+INFO  StringHunt.java>     ref from 180135ecc in FUN_180135e20 @ 180135e20 size=516 (GhidraScript)  
+INFO  StringHunt.java>     ref from 180135ed3 in FUN_180135e20 @ 180135e20 size=516 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 18053eba1 len=10 : RAINFOREST (GhidraScript)  
+INFO  StringHunt.java>     ref from 180532cf8 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180540a99 len=10 : GRAIN MILL (GhidraScript)  
+INFO  StringHunt.java>     ref from 18051e360 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180541b73 len=16 : WEATHERED PLAQUE (GhidraScript)  
+INFO  StringHunt.java>     ref from 18051a060 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180543011 len=18 : TERRAIN LOG FAILED (GhidraScript)  
+INFO  StringHunt.java>     ref from 1801e8724 in FUN_1801e7cb0 @ 1801e7cb0 size=40779 (GhidraScript)  
+INFO  StringHunt.java>     ref from 180135f52 in FUN_180135e20 @ 180135e20 size=516 (GhidraScript)  
+INFO  StringHunt.java>     ref from 180135fa2 in FUN_180135e20 @ 180135e20 size=516 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 1805453c5 len=75 : The GPU's maximum Vulkan buffer allocation is too small for terrain meshes. (GhidraScript)  
+INFO  StringHunt.java>     ref from 180272118 in FUN_18026de90 @ 18026de90 size=17258 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180545a05 len=30 : Scale walls and steep terrain. (GhidraScript)  
+INFO  StringHunt.java>     ref from 180504570 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180546b01 len=266 : The game could not reserve system memory (RAM / Windows virtual memory). Lower View Distance in Wollay Launcher and restart the game: View Distance controls how much terrain memory is reserved. Close other applications and make sure the Windows page file is enabled. (GhidraScript)  
+INFO  StringHunt.java>     ref from 1800a2b4f in FUN_1800a2b00 @ 1800a2b00 size=393 (GhidraScript)  
+INFO  StringHunt.java>     ref from 1800a2bae in FUN_1800a2b00 @ 1800a2b00 size=393 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 1805479f2 len=8 : terrain- (GhidraScript)  
+INFO  StringHunt.java>     ref from 180132ed1 in FUN_1801326a0 @ 1801326a0 size=7166 (GhidraScript)  
+INFO  StringHunt.java>     ref from 180132ed8 in FUN_1801326a0 @ 1801326a0 size=7166 (GhidraScript)  
+INFO  StringHunt.java>     ref from 180132f21 in FUN_1801326a0 @ 1801326a0 size=7166 (GhidraScript)  
+INFO  StringHunt.java>     ref from 180132f54 in FUN_1801326a0 @ 1801326a0 size=7166 (GhidraScript)  
+INFO  StringHunt.java>     ref from 180132f7c in FUN_1801326a0 @ 1801326a0 size=7166 (GhidraScript)  
+INFO  StringHunt.java>     ref from 180132f90 in FUN_1801326a0 @ 1801326a0 size=7166 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180547fa5 len=46 : Cube World Omega terrain diagnostics v1\nBuilt  (GhidraScript)  
+INFO  StringHunt.java>     ref from 1801336b3 in FUN_1801326a0 @ 1801326a0 size=7166 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 1805486c3 len=27 : Terrain diagnostics saved:  (GhidraScript)  
+INFO  StringHunt.java>     ref from 180133ea1 in FUN_1801326a0 @ 1801326a0 size=7166 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180548732 len=28 : Terrain diagnostics failed:  (GhidraScript)  
+INFO  StringHunt.java>     ref from 1801349e9 in Catch@1801349c0 @ 1801349c0 size=130 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180587620 len=125 : .?AV?$_Func_impl_no_alloc@V<lambda_1>@?0???R1?0??update_terrain_diagnostics@game@plasma@@IEAAXXZ@QEBA?A?<auto>@@XZ@X$$V@std@@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 1805876b0 len=92 : .?AV<lambda_1>@?0???R0?0??update_terrain_diagnostics@game@plasma@@IEAAXXZ@QEBA?A?<auto>@@XZ@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180587720 len=100 : .?AV?$_Func_impl_no_alloc@V<lambda_0>@?0??update_terrain_diagnostics@game@plasma@@IEAAXXZ@X$$V@std@@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 1805877a0 len=67 : .?AV<lambda_0>@?0??update_terrain_diagnostics@game@plasma@@IEAAXXZ@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180594180 len=95 : .?AV?$_Func_impl_no_alloc@V<lambda_11>@?0??drain_schedule_tasks@game@plasma@@IEAAXXZ@X$$V@std@@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 1805941f0 len=62 : .?AV<lambda_11>@?0??drain_schedule_tasks@game@plasma@@IEAAXXZ@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180598a10 len=229 : .?AV?$_Func_impl_no_alloc@V<lambda_1>@?0???R1?0??schedule@scheduler@plasma@@YAXAEAVworld@4@AEBVsprite_manager@4@AEAVworld_thread_pool@34@MAEBU?$vec3@Uufixed64@w@@@w@@_N@Z@QEBA?A?<auto>@@AEBUcolumn@terrain_dispatch@4@@Z@X$$V@std@@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180598b10 len=196 : .?AV<lambda_1>@?0???R0?0??schedule@scheduler@plasma@@YAXAEAVworld@3@AEBVsprite_manager@3@AEAVworld_thread_pool@23@MAEBU?$vec3@Uufixed64@w@@@w@@_N@Z@QEBA?A?<auto>@@AEBUcolumn@terrain_dispatch@3@@Z@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180598bf0 len=495 : .?AV?$_Func_impl_no_alloc@V<lambda_1>@?0???$submit@Vworld_thread_pool@scheduler@plasma@@V<lambda_1>@?0???R4?0??schedule@23@YAXAEAVworld@3@AEBVsprite_manager@3@AEAV123@MAEBU?$vec3@Uufixed64@w@@@w@@_N@Z@QEBA?A?<auto>@@AEBUcolumn@terrain_dispatch@3@@Z@@work_limit@w@@QEAA_NAEAVworld_thread_pool@scheduler@plasma@@I_K$$QEAV1?0???R1?0??schedule@56@YAXAEAVworld@6@AEBVsprite_manager@6@0MAEBU?$vec3@Uufixed64@w@@@3@_N@Z@QEBA?A?<auto>@@AEBUcolumn@terrain_dispatch@6@@Z@AEAU?$atomic@_N@std@@@Z@X$$V@std@@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180598df0 len=462 : .?AV<lambda_1>@?0???$submit@Vworld_thread_pool@scheduler@plasma@@V<lambda_1>@?0???R4?0??schedule@23@YAXAEAVworld@3@AEBVsprite_manager@3@AEAV123@MAEBU?$vec3@Uufixed64@w@@@w@@_N@Z@QEBA?A?<auto>@@AEBUcolumn@terrain_dispatch@3@@Z@@work_limit@w@@QEAA_NAEAVworld_thread_pool@scheduler@plasma@@I_K$$QEAV0?0???R0?0??schedule@45@YAXAEAVworld@5@AEBVsprite_manager@5@0MAEBU?$vec3@Uufixed64@w@@@2@_N@Z@QEBA?A?<auto>@@AEBUcolumn@terrain_dispatch@5@@Z@AEAU?$atomic@_N@std@@@Z@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180598fd0 len=239 : .?AV?$_Func_impl_no_alloc@V<lambda_1>@?0???R<lambda_0>@?0??schedule@scheduler@plasma@@YAXAEAVworld@5@AEBVsprite_manager@5@AEAVworld_thread_pool@45@MAEBU?$vec3@Uufixed64@w@@@w@@_N@Z@QEBA?A?<auto>@@AEBUcolumn@terrain_dispatch@5@@Z@X$$V@std@@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 1805990d0 len=206 : .?AV<lambda_1>@?0???R<lambda_0>@?0??schedule@scheduler@plasma@@YAXAEAVworld@4@AEBVsprite_manager@4@AEAVworld_thread_pool@34@MAEBU?$vec3@Uufixed64@w@@@w@@_N@Z@QEBA?A?<auto>@@AEBUcolumn@terrain_dispatch@4@@Z@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 1805991b0 len=515 : .?AV?$_Func_impl_no_alloc@V<lambda_1>@?0???$submit@Vworld_thread_pool@scheduler@plasma@@V<lambda_1>@?0???R<lambda_0>@?0??schedule@23@YAXAEAVworld@3@AEBVsprite_manager@3@AEAV123@MAEBU?$vec3@Uufixed64@w@@@w@@_N@Z@QEBA?A?<auto>@@AEBUcolumn@terrain_dispatch@3@@Z@@work_limit@w@@QEAA_NAEAVworld_thread_pool@scheduler@plasma@@I_K$$QEAV1?0???R<lambda_0>@?0??schedule@56@YAXAEAVworld@6@AEBVsprite_manager@6@0MAEBU?$vec3@Uufixed64@w@@@3@_N@Z@QEBA?A?<auto>@@AEBUcolumn@terrain_dispatch@6@@Z@AEAU?$atomic@_N@std@@@Z@X$$V@std@@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 1805993d0 len=482 : .?AV<lambda_1>@?0???$submit@Vworld_thread_pool@scheduler@plasma@@V<lambda_1>@?0???R<lambda_0>@?0??schedule@23@YAXAEAVworld@3@AEBVsprite_manager@3@AEAV123@MAEBU?$vec3@Uufixed64@w@@@w@@_N@Z@QEBA?A?<auto>@@AEBUcolumn@terrain_dispatch@3@@Z@@work_limit@w@@QEAA_NAEAVworld_thread_pool@scheduler@plasma@@I_K$$QEAV0?0???R<lambda_0>@?0??schedule@45@YAXAEAVworld@5@AEBVsprite_manager@5@0MAEBU?$vec3@Uufixed64@w@@@2@_N@Z@QEBA?A?<auto>@@AEBUcolumn@terrain_dispatch@5@@Z@AEAU?$atomic@_N@std@@@Z@ (GhidraScript)  
+INFO  StringHunt.java>     (no references) (GhidraScript)  
+INFO  StringHunt.java> # scanned defined data items: 45128  hits: 33 (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  

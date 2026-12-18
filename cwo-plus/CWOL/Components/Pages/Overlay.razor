@@ -1,0 +1,513 @@
+@page "/overlay"
+@layout OverlayLayout
+@using CWOL.Services
+@using Microsoft.AspNetCore.WebUtilities
+@inject GameLaunchService Launch
+@inject LauncherSettingsService Settings
+@inject NavigationManager Nav
+@rendermode InteractiveServer
+
+<PageTitle>CWOO overlay</PageTitle>
+
+<style>
+/* Older CWOO hosts can still have their former gallery canvas in the page. */
+canvas[aria-label="Creature test world map"]{display:none !important}
+@@font-face{font-family:"CWO Cube";src:url("/fonts/cwo-cube10.woff2") format("woff2");font-display:block}
+@@font-face{font-family:"CWO Small";src:url("/fonts/cwo-small8.woff2") format("woff2");font-display:block}
+:root{--text-light:#e3e6ee;--frame-game: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='13' shape-rendering='crispEdges'%3E%3Cpath fill='%2305060a' d='M3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM9 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM0 5h1v1h-1zM2 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM0 6h1v1h-1zM2 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM0 7h1v1h-1zM2 7h1v1h-1zM10 7h1v1h-1zM12 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM9 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM9 11h1v1h-1zM10 11h1v1h-1zM3 12h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1z'/%3E%3Cpath fill='%23e4e5e8' d='M4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM3 2h1v1h-1zM9 2h1v1h-1zM2 3h1v1h-1zM10 3h1v1h-1zM1 4h1v1h-1zM11 4h1v1h-1zM1 5h1v1h-1zM11 5h1v1h-1zM1 6h1v1h-1zM11 6h1v1h-1zM1 7h1v1h-1zM11 7h1v1h-1zM1 8h1v1h-1zM11 8h1v1h-1zM2 9h1v1h-1zM10 9h1v1h-1zM3 10h1v1h-1zM9 10h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1z'/%3E%3Cpath fill='%231b1c22' d='M4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1z'/%3E%3C/svg%3E");--frame-btn: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='13' shape-rendering='crispEdges'%3E%3Cpath fill='%2305060a' d='M3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM9 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM0 5h1v1h-1zM2 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM0 6h1v1h-1zM2 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM0 7h1v1h-1zM2 7h1v1h-1zM10 7h1v1h-1zM12 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM9 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM9 11h1v1h-1zM10 11h1v1h-1zM3 12h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1z'/%3E%3Cpath fill='%23c9ccd3' d='M4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM3 2h1v1h-1zM9 2h1v1h-1zM2 3h1v1h-1zM10 3h1v1h-1zM1 4h1v1h-1zM11 4h1v1h-1zM1 5h1v1h-1zM11 5h1v1h-1zM1 6h1v1h-1zM11 6h1v1h-1zM1 7h1v1h-1zM11 7h1v1h-1zM1 8h1v1h-1zM11 8h1v1h-1zM2 9h1v1h-1zM10 9h1v1h-1zM3 10h1v1h-1zM9 10h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1z'/%3E%3Cpath fill='%231d1e22' d='M4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1z'/%3E%3C/svg%3E");--frame-btn-hover: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='13' shape-rendering='crispEdges'%3E%3Cpath fill='%2305060a' d='M3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM9 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM0 5h1v1h-1zM2 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM0 6h1v1h-1zM2 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM0 7h1v1h-1zM2 7h1v1h-1zM10 7h1v1h-1zM12 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM9 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM9 11h1v1h-1zM10 11h1v1h-1zM3 12h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1z'/%3E%3Cpath fill='%23ffffff' d='M4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM3 2h1v1h-1zM9 2h1v1h-1zM2 3h1v1h-1zM10 3h1v1h-1zM1 4h1v1h-1zM11 4h1v1h-1zM1 5h1v1h-1zM11 5h1v1h-1zM1 6h1v1h-1zM11 6h1v1h-1zM1 7h1v1h-1zM11 7h1v1h-1zM1 8h1v1h-1zM11 8h1v1h-1zM2 9h1v1h-1zM10 9h1v1h-1zM3 10h1v1h-1zM9 10h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1z'/%3E%3Cpath fill='%2327282e' d='M4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1z'/%3E%3C/svg%3E")}
+html,body{background:transparent !important;margin:0;padding:10px;font-family:"CWO Small",monospace;color:#e7f2ff;overflow:hidden;-webkit-font-smoothing:none;font-smooth:never}
+.ov-card{--fpx:2px;border:calc(6 * var(--fpx)) solid transparent;border-image-source:var(--frame-game);border-image-slice:6 fill;border-image-width:calc(6 * var(--fpx));border-image-repeat:stretch;border-radius:0;outline:none;background:none;image-rendering:pixelated;filter:drop-shadow(var(--fpx) var(--fpx) 0 rgba(0,0,0,.55));padding:14px 16px;display:grid;gap:10px;margin-bottom:12px}
+#ov-pos,#ov-ctl,#ov-chatpane{width:auto !important;height:auto !important}
+#ov-chatpane{display:block !important}
+#ov-pos{position:fixed !important;left:8px;top:8px;width:auto !important;min-width:320px;z-index:10}
+#ov-friends{position:fixed !important;left:50%;transform:translateX(-50%);top:8px;width:440px !important;z-index:10}
+#ov-chatpane{position:fixed !important;left:8px;bottom:64px;width:300px !important;z-index:10}
+.ov-title{font-family:"CWO Cube",monospace;font-size:20px;color:#fff;text-transform:uppercase;letter-spacing:.04em}
+.ov-btn{background:transparent;border:none;color:#fff;font-family:"CWO Cube",monospace;font-size:15px;text-transform:uppercase;cursor:pointer;padding:.3rem .2rem}
+.ov-ghost{background:rgba(16,36,64,.6);border:1px solid #7fa8c9;color:#fff;font-family:"CWO Cube",monospace;font-size:15px;text-transform:uppercase;border-radius:.3rem;padding:.45rem;font-size:15px;cursor:pointer}
+.ov-in{background:#060d18;border:1px solid #eaf4ff;color:#fff;border-radius:.3rem;padding:.45rem;font-family:"CWO Small",monospace;font-size:16px;min-width:0;width:100%}
+.ov-in::placeholder{color:#5f7d95}
+.ov-mut{color:#a0b9d6;font-family:"CWO Small",monospace;font-size:16px}
+.ov-card label{font-family:"CWO Cube",monospace;font-size:15px;text-transform:uppercase;color:#fff}
+#ov-chat-box{overflow-y:auto;min-height:0;font-family:"CWO Small",monospace;font-size:16px}
+#ov-chat-box{overflow-y:auto;min-height:0;font-size:12px}
+#ov-chat-box{scrollbar-width:none;-ms-overflow-style:none}
+#ov-chat-box::-webkit-scrollbar{width:0 !important;height:0 !important;display:none !important}
+</style>
+<style>
+.ov-title{font-size:26px;text-shadow:-2px 0 0 #000,2px 0 0 #000,0 -2px 0 #000,0 2px 0 #000,-2px -2px 0 #000,2px 2px 0 #000,-2px 2px 0 #000,2px -2px 0 #000}
+.ov-btn,.ov-ghost,.ov-card label{font-size:18px;text-shadow:-2px 0 0 #000,2px 0 0 #000,0 -2px 0 #000,0 2px 0 #000,-2px -2px 0 #000,2px 2px 0 #000,-2px 2px 0 #000,2px -2px 0 #000}
+.ov-in:focus{outline:2px solid #4fe3ff}
+#ov-xyz{color:#fff;font-size:26px;font-family:"CWO Cube",monospace}
+#ov-pos{background:rgba(10,21,38,.55)}
+#ov-pos.ov-card{padding:0 4px;gap:0;border-radius:4px;outline:none;--fpx:1px}
+#ov-pos #ov-xyz{display:block;line-height:1;margin:-6px 0}
+#ov-friends.ov-card{padding:2px 8px;gap:0;border-radius:8px;outline:none}
+#ov-chatpane.ov-card{padding:2px 8px 4px 8px;gap:0;border-radius:8px;outline:none;background:rgba(6,13,24,.82)}
+/* ---- native chat (cwol-ws) ---- */
+#ov-chatpane{display:flex !important;flex-direction:column;height:300px !important;width:340px !important;overflow:hidden}
+
+.ov-chat-head{display:flex;justify-content:space-between;align-items:baseline;
+  font-family:"CWO Cube",monospace;font-size:15px;color:#9fd7ff;
+  text-shadow:-2px 0 0 #000,2px 0 0 #000,0 -2px 0 #000,0 2px 0 #000,-2px -2px 0 #000,2px 2px 0 #000,-2px 2px 0 #000,2px -2px 0 #000}
+#ov-chat-log{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;display:flex;flex-direction:column;
+  font-family:"CWO Small",monospace;font-size:20px;line-height:1.22;color:#fff;white-space:pre-wrap;word-break:break-word;
+  text-shadow:-2px 0 0 #000,2px 0 0 #000,0 -2px 0 #000,0 2px 0 #000,-2px -2px 0 #000,2px 2px 0 #000,-2px 2px 0 #000,2px -2px 0 #000}
+#ov-chat-log .ov-n{color:#f4e6b0}
+#ov-chat-log .ov-n.ov-me{color:#facc88}
+#ov-chat-log .ov-sys{color:#4fc3ff}#ov-chat-log .ov-t{color:#d6d6d6}#ov-chat-log .ov-row.ov-posline .ov-t{color:#d6d6d6;font-weight:600}
+#ov-chat-log .ov-err{color:#ff9b9b}
+#ov-chat-inputwrap{display:none;flex:0 0 auto;border-top:1px solid rgba(242,248,255,.25);padding-top:2px}
+#ov-chat-input{width:100%;background:transparent;border:none;outline:none;color:#d6d6d6;caret-color:#4fe3ff;
+  font-family:"CWO Small",monospace;font-size:20px;
+  text-shadow:-2px 0 0 #000,2px 0 0 #000,0 -2px 0 #000,0 2px 0 #000,-2px -2px 0 #000,2px 2px 0 #000,-2px 2px 0 #000,2px -2px 0 #000}
+#ov-roster{position:fixed;left:50%;top:110px;transform:translateX(-50%);min-width:300px;max-height:60vh;overflow:hidden;
+  padding:8px 14px;background:none;--fpx:2px;border:calc(6 * var(--fpx)) solid transparent;border-image-source:var(--frame-game);border-image-slice:6 fill;border-image-width:calc(6 * var(--fpx));border-image-repeat:stretch;border-radius:0;outline:none;image-rendering:pixelated;filter:drop-shadow(var(--fpx) var(--fpx) 0 rgba(0,0,0,.55));z-index:30;
+  font-family:"CWO Small",monospace;font-size:20px;color:#fff;
+  text-shadow:-2px 0 0 #000,2px 0 0 #000,0 -2px 0 #000,0 2px 0 #000,-2px -2px 0 #000,2px 2px 0 #000,-2px 2px 0 #000,2px -2px 0 #000}
+.ov-roster-head{font-family:"CWO Cube",monospace;font-size:15px;color:#9fd7ff;margin-bottom:2px}
+.ov-rrow{display:flex;justify-content:space-between;gap:12px}
+.ov-rrow .ov-mutual{color:#f4e6b0}
+.ov-rrow.ov-lobby{opacity:.55}
+.ov-rrealm{color:#9fd7ff;font-size:14px}
+#ov-pos .ov-title{font-size:20px}
+#ov-pos .ov-mut{font-size:14px}
+#ov-pos #ov-xyz{font-size:26px;color:#fff;text-shadow:-2px 0 0 #000,2px 0 0 #000,0 -2px 0 #000,0 2px 0 #000,-2px -2px 0 #000,2px 2px 0 #000,-2px 2px 0 #000,2px -2px 0 #000}
+#ov-xyz .ov-lab{color:#8e94a6}#ov-xyz .ov-val{color:#fff}
+#ov-friends{background:rgba(10,21,38,.55)}
+/* ---- model-testing picker card (M in-game, 2026-10-26) ---- */
+#ov-modelpick{--fpx:3px;position:fixed;left:50%;top:10%;transform:translateX(-50%);width:540px;max-height:72vh;display:none;flex-direction:column;gap:6px;border:calc(6 * var(--fpx)) solid transparent;border-image-source:var(--frame-game);border-image-slice:6 fill;border-image-width:calc(6 * var(--fpx));border-image-repeat:stretch;border-radius:0;outline:none;background:none;image-rendering:pixelated;filter:drop-shadow(var(--fpx) var(--fpx) 0 rgba(0,0,0,.55));padding:10px 14px;z-index:50;font-family:"CWO Small",monospace;font-size:20px;color:var(--text-light);text-shadow:-2px 0 0 #000,2px 0 0 #000,0 -2px 0 #000,0 2px 0 #000,-2px -2px 0 #000,2px 2px 0 #000,-2px 2px 0 #000,2px -2px 0 #000}
+.ov-mp-head{font-family:"CWO Cube",monospace;font-size:16px;color:#9fd7ff;
+  text-shadow:-2px 0 0 #000,2px 0 0 #000,0 -2px 0 #000,0 2px 0 #000,-2px -2px 0 #000,2px 2px 0 #000,-2px 2px 0 #000,2px -2px 0 #000}
+#ov-mp-search{background:#060d18;border:1px solid #eaf4ff;color:#fff;border-radius:.3rem;padding:.4rem;font-family:"CWO Small",monospace;font-size:20px;width:100%}
+#ov-mp-search:focus{outline:2px solid #4fe3ff}
+#ov-mp-list{overflow-y:auto;flex:1 1 auto;min-height:120px;max-height:52vh;scrollbar-width:thin}
+.ov-mp-row{display:flex;justify-content:space-between;gap:10px;padding:1px 4px;cursor:default;white-space:pre}
+.ov-mp-row.ov-mp-sel{background:rgba(79,227,255,.22);outline:2px solid #4fe3ff}
+.ov-mp-row .ov-mp-idx{color:#f4e6b0;min-width:64px}
+.ov-mp-row .ov-mp-ok{color:#7dff9b}
+#ov-mp-status{font-size:16px;color:#9fd7ff;min-height:22px}
+</style>
+<span id="ov-realm" data-realm="@realm" style="display:none"></span>
+
+@if (Show("pos"))
+{
+<div class="ov-card" id="ov-pos" style="display:none">
+    <div style="display:flex;gap:10px;align-items:center;white-space:nowrap"><span id="ov-xyz">@((MarkupString)xyz)</span></div>
+</div>
+<script>
+(function () {
+  if (window.__ovXyzPoll) return; window.__ovXyzPoll = true;
+  function xyzHtml(x, y, z) {
+    return '<span class="ov-lab">X:</span> <span class="ov-val">' + Math.trunc(x) + '</span> '
+         + '<span class="ov-lab">Y:</span> <span class="ov-val">' + Math.trunc(y) + '</span> '
+         + '<span class="ov-lab">Z:</span> <span class="ov-val">' + Math.trunc(z) + '</span>';
+  }
+  async function fill() {
+    try {
+      // /api/plus/pos is the live arena read (the same value /pos prints), and it
+      // tracks teleports immediately. /api/plus/teleport is kept as a fallback for
+      // older backends.
+      var el = document.getElementById("ov-xyz");
+      var card = document.getElementById("ov-pos");
+      try {
+        var pr = await fetch("/api/plus/pos?t=" + Date.now(), { cache: "no-store" });
+        if (pr.ok) {
+          var pj = await pr.json();
+          if (pj && pj.ok) {
+            el.innerHTML = xyzHtml(pj.x, pj.y, pj.z);
+            if (card) card.style.display = "";
+            return;
+          }
+        }
+      } catch (e) { }
+      var r = await fetch("/api/plus/teleport?t=" + Date.now(), { cache: "no-store" });
+      if (!r.ok) return;
+      var j = await r.json();
+      // Show once the position finder has located the live copies (int32 and/or
+      // double), and print the LIVE discovered triple — the cfg is only written
+      // on save, so its numbers can be stale by kilometres.
+      var a = j.arena;
+      // Real time position straight from the game's arena struct (updates every tick,
+      // no save needed). Falls back to the scanned copies / cfg when the game is not
+      // running or the arena pointer is not resolvable yet.
+      if (el && a && a.ok) {
+        el.innerHTML = xyzHtml(a.x, a.y, a.z);
+        if (card) card.style.display = "";
+        return;
+      }
+      var n = (j.ints ? ((j.ints.x || 0) + (j.ints.y || 0) + (j.ints.z || 0)) : 0) + (j.addrs || 0);
+      var s = j.seed && (j.seed.x || j.seed.y) ? j.seed : null;
+      if (el && n === 0 && j.phase) {
+        // Scanning: say what the finder is doing right in the position chip.
+        el.textContent = j.phase;
+        if (card) card.style.display = "";
+      } else if (el && n > 0 && (j.live || s || j.cfg)) {
+        // live = current int32 copies (updates as you move), seed = discovery
+        // values, cfg = last save (slowest fallback).
+        var p = j.live || s || j.cfg;
+        // X, Y, Z in the same order /tp takes them (cfg file order), so the
+        // numbers can be copied straight into the chat command.
+        el.innerHTML = xyzHtml(p.x, p.y, p.z);
+        if (card) card.style.display = "";
+      } else if (card) {
+        card.style.display = "none";
+      }
+    } catch (e) { }
+  }
+  if (document.readyState !== "loading") fill();
+  else document.addEventListener("DOMContentLoaded", fill);
+  setInterval(fill, 400);
+})();
+</script>
+}
+
+@if (Show("ctl"))
+{
+<div class="ov-card" id="ov-ctl">
+    <div class="ov-title">CWOO · <span id="ov-nick"></span></div>
+    <div class="ov-mut">@status</div>
+    <button class="ov-btn" @onclick="DoPlay" disabled="@busy">Play</button>
+    <div style="display:flex;gap:6px">
+        <button class="ov-ghost" style="flex:1" @onclick="() => DoTravel(false)" disabled="@busy">EU</button>
+        <button class="ov-ghost" style="flex:1" @onclick="() => DoTravel(true)" disabled="@busy">US</button>
+    </div>
+    <div class="ov-mut"><span id="ov-chat-status">starting…</span> · <span id="ov-peer-count">Online — 0</span></div>
+</div>
+}
+
+@if (Show("friends"))
+{
+<div class="ov-card" id="ov-friends">
+    <div class="ov-title">FRIENDS IN REALM (@(realm.Contains("remote-custom") ? "TEST" : realm.Contains("us-bluewater") ? "US" : "EU"))</div>
+    @if (!friends.Any(f => !string.IsNullOrWhiteSpace(f.Realm)))
+    {
+        <div class="ov-mut">Nobody online.</div>
+    }
+    else
+    {
+        <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+            @foreach (var f in friends.Where(f => !string.IsNullOrWhiteSpace(f.Realm)))
+            {
+                <span class="ov-mut">@f.Name</span>
+            }
+        </div>
+    }
+</div>
+}
+
+@if (Show("chat"))
+{
+<div class="ov-card" id="ov-chatpane">
+    <div class="ov-chat-head">
+        <span id="ov-chat-mode">WORLD</span>
+        <span id="ov-chat-count">0</span>
+    </div>
+    <div id="ov-chat-log"></div>
+    <div id="ov-chat-inputwrap"><input id="ov-chat-input" autocomplete="off" spellcheck="false" maxlength="500" /></div>
+</div>
+<div id="ov-roster" style="display:none">
+    <div class="ov-roster-head">ONLINE · <span id="ov-roster-count">0</span></div>
+    <div id="ov-roster-list"></div>
+</div>
+}
+
+@if (Show("mp"))
+{
+<div id="ov-modelpick">
+    <div class="ov-mp-head">MODEL PICKER · <span id="ov-mp-count">…</span></div>
+    <input id="ov-mp-search" autocomplete="off" spellcheck="false" placeholder="search name or # (e.g. sheep, 27)" />
+    <div id="ov-mp-list"></div>
+    <div id="ov-mp-status">↑↓ / WHEEL choose · ENTER or , apply · ESC close</div>
+</div>
+<script>
+/* Model-testing picker (2026-10-26): , in-game -> the overlay form (its own
+   low-level hook) forces keyboard focus here and calls window.cwolModelPick(true).
+   Search filters (name or model number), arrows walk, ENTER applies
+   (POST /api/plus/modeltest splices the TEST:09 roster slot + bumps kick.txt =
+   the new model on the next starve-kick sync), ESC closes. Mouse stays
+   click-through: keyboard only, like the chat card. */
+(function () {
+  if (window.__cwolModelPickJs) return; window.__cwolModelPickJs = true;
+  var MODELS = null, open = false, hi = 0, rows = [];
+  function el(id) { return document.getElementById(id); }
+  fetch("/cwo-models.json?t=" + Date.now(), { cache: "no-store" })
+    .then(function (r) { return r.json(); })
+    .then(function (a) { MODELS = a; render(); })
+    .catch(function () { });
+  function matches(e, s) {
+    if (!s) return true;
+    var n = e.n.toUpperCase();
+    if (n.indexOf(s) >= 0) return true;
+    if (/^\d+$/.test(s)) return String(e.m) === s || String(e.m).indexOf(s) === 0;
+    return false;
+  }
+  function render() {
+    var list = el("ov-mp-list"); if (!list) return;
+    if (!MODELS) { list.textContent = "loading…"; return; }
+    var s = (el("ov-mp-search") ? el("ov-mp-search").value : "").trim().toUpperCase();
+    rows = [];
+    for (var i = 0; i < MODELS.length; i++) if (matches(MODELS[i], s)) rows.push(MODELS[i]);
+    if (hi >= rows.length) hi = 0;
+    var h = "";
+    for (var k = 0; k < rows.length; k++) {
+      var e = rows[k];
+      h += '<div class="ov-mp-row' + (k === hi ? " ov-mp-sel" : "") + '" data-k="' + k + '">'
+        + '<span class="ov-mp-idx">' + e.m + (e.g ? "G1" : "G0") + '</span>'
+        + '<span>' + e.n + (e.c ? ' <span class="ov-mp-ok">✓</span>' : "") + '</span></div>';
+    }
+    if (!rows.length) h = '<div class="ov-mp-row"><span>no match</span></div>';
+    list.innerHTML = h;
+    var cnt = el("ov-mp-count"); if (cnt) cnt.textContent = rows.length + "/" + MODELS.length + " forms";
+    var sel = list.querySelector(".ov-mp-sel");
+    if (sel && sel.scrollIntoView) sel.scrollIntoView({ block: "nearest" });
+  }
+  function paintSel() {
+    var list = el("ov-mp-list"); if (!list) return;
+    var r = list.querySelectorAll(".ov-mp-row");
+    for (var i = 0; i < r.length; i++) r[i].className = "ov-mp-row" + (i === hi ? " ov-mp-sel" : "");
+    var sel = list.querySelector(".ov-mp-sel");
+    if (sel && sel.scrollIntoView) sel.scrollIntoView({ block: "nearest" });
+  }
+  function move(d) { if (!rows.length) return; hi = (hi + d + rows.length) % rows.length; paintSel(); }
+  function apply(e) {
+    var st = el("ov-mp-status");
+    if (st) st.textContent = "APPLYING " + e.n + " …";
+    fetch("/api/plus/modeltest", {
+      method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify({ m: e.m, g: e.g })
+    }).then(function (r) { return r.json(); }).then(function (j) {
+      if (!j || !j.ok) { if (st) st.textContent = "FAILED: " + ((j && j.error) || "?"); return; }
+      if (st) st.textContent = "✓ " + e.n + " (" + e.m + (e.g ? "G1" : "G0") + ")"
+        + (j.mode === "relaunch" ? " - relaunching the game with the new form (~10-15s)"
+          : j.unchanged ? " - already active (no kick needed)"
+          : (j.resync ? " - kick sent, instant reconnect (~2s)" : " - kick sent, reconnect on keeper (~24s)"));
+      // Real change -> announce in the overlay chat (the pane reveals
+      // WITHOUT focus: focusing the input would eat the game keys).
+      if (!j.unchanged && window.cwolChatAnnounce)
+        window.cwolChatAnnounce("model switch: " + e.n + " (" + e.m + (e.g ? "G1" : "G0") + ") in progress");
+      setTimeout(function () { window.cwolModelPick(false); }, 1000);
+    }).catch(function (err) { if (st) st.textContent = "FAILED: " + err; });
+  }
+  window.cwolModelPick = function (on) {
+    var card = el("ov-modelpick");
+    if (!card) return;
+    open = on;
+    card.style.display = on ? "flex" : "none";
+    if (on) {
+      hi = 0;
+      var s = el("ov-mp-search"); if (s) s.value = "";
+      render();
+      if (s) { s.focus({preventScroll:true}); s.select(); }
+    } else if (window.chrome && window.chrome.webview) {
+      window.chrome.webview.postMessage("picker-closed");
+    }
+  };
+  window.cwolModelPickOpen = function () { return open; };
+  // Form-driven entry points (2026-10-26): the overlay form's low-level
+  // hook catches , / ENTER / arrows / wheel while the picker is engaged and
+  // calls these directly - zero dependence on DOM focus or key delivery.
+  window.cwolModelPickApply = function () { if (rows.length) apply(rows[hi]); };
+  window.cwolModelPickWheel = function (d) { move(d < 0 ? -1 : 1); };
+  // DOCUMENT-LEVEL delegation (2026-10-26 live fix): the card's elements
+  // can be re-created after this script runs, which silently kills any
+  // element-level listener (the same Blazor pitfall cwol-ws.js documents
+  // for the chat card; live 17:46-17:51: search never filtered, arrows and
+  // Enter never fired - while these window functions kept working). Events
+  // are delegated off the document, which is never replaced.
+  document.addEventListener("input", function (ev) {
+    var t = ev.target;
+    if (t && t.id === "ov-mp-search") { hi = 0; render(); }
+  });
+  document.addEventListener("keydown", function (ev) {
+    var t = ev.target;
+    if (!t || t.id !== "ov-mp-search") return;
+    if (ev.key === "ArrowDown") { ev.preventDefault(); move(1); }
+    else if (ev.key === "ArrowUp") { ev.preventDefault(); move(-1); }
+    else if (ev.key === "Enter") { ev.preventDefault(); if (rows.length) apply(rows[hi]); }
+    else if (ev.key === "Escape") { ev.preventDefault(); window.cwolModelPick(false); }
+  });
+  document.addEventListener("click", function (ev) {
+    if (!open) return;
+    var t = ev.target;
+    while (t && t !== document.body && !(t.classList && t.classList.contains("ov-mp-row"))) t = t.parentNode;
+    if (t && t.classList && t.classList.contains("ov-mp-row")) {
+      var k = t.getAttribute("data-k");
+      if (k !== null && rows[+k]) apply(rows[+k]);
+    }
+  });
+})();
+</script>
+}
+
+@code {
+    private bool busy;
+    private string status = "", realm = "", server = "";
+
+    protected override void OnInitialized()
+    {
+        try
+        {
+            var d = Settings.Load();
+            d.TryGetValue("server", out server!);
+            realm = server?.Contains("34.75.") == true ? "omega-us-bluewater"
+                : server?.Contains("wollay.win") == true ? "omega-remote-custom"
+                : "omega-local-test";
+        }
+        catch { }
+        Refresh();
+    }
+
+    private void Refresh()
+    {
+        try { status = Launch.AnyRunning() ? "Game is running" : "Ready to play"; } catch { status = "?"; }
+        try { LoadFriends(); } catch { }
+        try { LoadXyz(); } catch { }
+        try { LoadRealm(); } catch { }
+    }
+
+    /// <summary>The panel's chat room is the LIVE realm truth. The launcher's
+    /// settings.json can be stale (e.g. a dev replay server left in "server"),
+    /// which made the CWOE demo show FRIENDS IN REALM (EU) even though it plays
+    /// in the TEST realm. cwo_test-chat (demo / omega-remote-custom) maps to
+    /// TEST, cwo_us-chat to US, anything else to EU.</summary>
+    private void LoadRealm()
+    {
+        try
+        {
+            using var http = new System.Net.Http.HttpClient() { Timeout = TimeSpan.FromSeconds(20) };
+            var json = http.GetStringAsync($"http://127.0.0.1:{CwolServer.PanelPort}/api/cwo/chat-room").Result;
+            using var doc = System.Text.Json.JsonDocument.Parse(json);
+            var rm = doc.RootElement.TryGetProperty("room", out var r) ? r.GetString() ?? "" : "";
+            if (rm.IndexOf("test", StringComparison.OrdinalIgnoreCase) >= 0)
+            { realm = "omega-remote-custom"; }
+            else if (rm.EndsWith("-us", StringComparison.OrdinalIgnoreCase))
+            { realm = "omega-us-bluewater"; }
+            else if (rm.Length > 0)
+            { realm = "omega-local-test"; }
+        }
+        catch { }
+    }
+
+    /// <summary>XYZ chip: the LIVE arena position from the panel (the same
+    /// read /pos prints - updates every tick), NOT last-character.cfg (which
+    /// only updates when the game SAVES, so its numbers can be stale by
+    /// kilometres). The cfg parse stays as a fallback while the panel is still
+    /// booting.</summary>
+    private string xyz = "…";
+    private void LoadXyz()
+    {
+        try
+        {
+            using var http = new System.Net.Http.HttpClient() { Timeout = TimeSpan.FromSeconds(5) };
+            var json = http.GetStringAsync($"http://127.0.0.1:{CwolServer.PanelPort}/api/cwo/pos").Result;
+            using var doc = System.Text.Json.JsonDocument.Parse(json);
+            if (doc.RootElement.TryGetProperty("ok", out var okv) && okv.GetBoolean())
+            {
+                double px = doc.RootElement.TryGetProperty("x", out var xe) ? xe.GetDouble() : 0;
+                double py = doc.RootElement.TryGetProperty("y", out var ye) ? ye.GetDouble() : 0;
+                double pz = doc.RootElement.TryGetProperty("z", out var ze) ? ze.GetDouble() : 0;
+                // Same label order as the /api/plus/pos poll that overwrites
+                // this chip every 400ms - no visual jump when it takes over.
+                xyz = XyzPart("X:", (long)px) + " " + XyzPart("Y:", (long)py) + " " + XyzPart("Z:", (long)pz);
+                return;
+            }
+        }
+        catch { }
+        try
+        {
+            var path = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+                "Wollay", "CubeWorldOmega", "last-character.cfg");
+            foreach (var ln in File.ReadAllLines(path))
+            {
+                var p = ln.Split(new[] { ' ', '\t' }, StringSplitOptions.RemoveEmptyEntries);
+                if (p.Length >= 3
+                    && double.TryParse(p[0], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var a)
+                    && double.TryParse(p[1], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var b)
+                    && double.TryParse(p[2], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var c)
+                    && System.Math.Abs(a) > 1 && System.Math.Abs(c) < 100000)
+                {
+                    xyz = XyzPart("X:", (long)a) + " " + XyzPart("Z:", (long)b) + " " + XyzPart("Y:", (long)c);
+                    return;
+                }
+            }
+        }
+        catch { }
+    }
+
+    /// <summary>Position chip fragment: muted axis label (#8e94a6) + white value.</summary>
+    private static string XyzPart(string label, long v)
+        => "<span class=\"ov-lab\">" + label + "</span> <span class=\"ov-val\">"
+           + v.ToString(System.Globalization.CultureInfo.InvariantCulture) + "</span>";
+
+    private sealed record FriendRow(string Name, string Realm);
+    private readonly List<FriendRow> friends = new();
+
+    private void LoadFriends()
+    {
+        try
+        {
+            using var http = new System.Net.Http.HttpClient() { Timeout = TimeSpan.FromSeconds(20) };
+            var json = http.GetStringAsync("http://127.0.0.1:5290/api/plus/social").Result;
+            using var doc = System.Text.Json.JsonDocument.Parse(json);
+            friends.Clear();
+            if (doc.RootElement.TryGetProperty("friends", out var arr))
+                foreach (var e in arr.EnumerateArray())
+                {
+                    var nm = e.TryGetProperty("name", out var n) ? n.GetString() ?? "" : "";
+                    var rm = e.TryGetProperty("realm", out var r) ? r.GetString() ?? "" : "";
+                    if (!string.IsNullOrWhiteSpace(nm)) friends.Add(new FriendRow(nm, rm));
+                }
+        }
+        catch { }
+    }
+
+    private void JoinFriend(string realmId)
+    {
+        try
+        {
+            using var http = new System.Net.Http.HttpClient() { Timeout = TimeSpan.FromSeconds(30) };
+            var json = System.Text.Json.JsonSerializer.Serialize(new { realm = realmId });
+            var resp = http.PostAsync($"http://127.0.0.1:{CwolServer.PanelPort}/api/cwo/travel",
+                new System.Net.Http.StringContent(json, System.Text.Encoding.UTF8, "application/json")).Result;
+            status = resp.IsSuccessStatusCode ? $"travel -> {realmId} (rejoining)" : "travel failed";
+        }
+        catch (Exception ex) { status = "travel failed: " + ex.Message; }
+    }
+
+    private bool Show(string p)
+    {
+        try
+        {
+            var q = QueryHelpers.ParseQuery(new Uri(Nav.Uri).Query);
+            if (!q.TryGetValue("part", out var v)) return p != "ctl"; // full overlay: pos+friends+chat (ctl needs mouse)
+            var s = v.ToString();
+            if (string.IsNullOrEmpty(s) || s == "all") return p != "ctl";
+            return s == p;
+        }
+        catch { return true; }
+    }
+
+    private async System.Threading.Tasks.Task DoPlay()
+    {
+        busy = true;
+        try { status = await System.Threading.Tasks.Task.Run(() => Launch.PlayViaOfficial()); }
+        catch (Exception ex) { status = "launch failed: " + ex.Message; }
+        finally { busy = false; Refresh(); }
+    }
+
+    private void DoTravel(bool us)
+    {
+        busy = true;
+        try
+        {
+            using var http = new System.Net.Http.HttpClient() { Timeout = TimeSpan.FromSeconds(30) };
+            var json = System.Text.Json.JsonSerializer.Serialize(new { realm = us ? "omega-us-bluewater" : "omega-local-test" });
+            var resp = http.PostAsync($"http://127.0.0.1:{CwolServer.PanelPort}/api/cwo/travel",
+                new System.Net.Http.StringContent(json, System.Text.Encoding.UTF8, "application/json")).Result;
+            status = resp.IsSuccessStatusCode ? $"travel -> {(us ? "US" : "EU")} (rejoining)" : "travel failed";
+        }
+        catch (Exception ex) { status = "travel failed: " + ex.Message; }
+        finally { busy = false; }
+    }
+}

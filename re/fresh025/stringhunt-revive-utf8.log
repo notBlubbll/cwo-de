@@ -1,0 +1,83 @@
+﻿INFO  Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences (Preferences)  
+INFO  Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (2939 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (7061 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 58 extension points (18 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\cwo025 (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\cwo025 (HeadlessProject)  
+INFO  REPORT: Processing project file: /cubeworld-avx2.dll (HeadlessAnalyzer)  
+DisasmFunc.java:22: error: cannot find symbol
+            InstructionIterator it = getInstructions(f.getEntryPoint(), true);
+                                     ^
+  symbol:   method getInstructions(ghidra.program.model.address.Address,boolean)
+  location: class DisasmFunc
+skipping C:\Users\User\Desktop\EXPERIMENTS\CWO\re\broken-scripts\DisasmFunc.java
+INFO  SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\StringHunt.java (HeadlessAnalyzer)  
+INFO  StringHunt.java> ### STR @ 18053c078 len=16 : zomos-statue.cub (GhidraScript)  
+INFO  StringHunt.java>     ref from 1803b1689 in FUN_1803a9cd0 @ 1803a9cd0 size=60338 (GhidraScript)  
+INFO  StringHunt.java>     ref from 180514430 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 18053c268 len=23 : icon-ancient-shrine.cub (GhidraScript)  
+INFO  StringHunt.java>     ref from 180514068 (no containing function) (GhidraScript)  
+INFO  StringHunt.java>     ref from 180514410 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 18053de29 len=29 : ambient-ancient-statue-02.cub (GhidraScript)  
+INFO  StringHunt.java>     ref from 1803ad188 in FUN_1803a9cd0 @ 1803a9cd0 size=60338 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 18053de47 len=36 : ambient-ancient-broken-statue-02.cub (GhidraScript)  
+INFO  StringHunt.java>     ref from 1803ad302 in FUN_1803a9cd0 @ 1803a9cd0 size=60338 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 18053de6c len=30 : ambient-mourning-statue-02.cub (GhidraScript)  
+INFO  StringHunt.java>     ref from 1803add06 in FUN_1803a9cd0 @ 1803a9cd0 size=60338 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 18053e2f6 len=29 : ambient-ancient-statue-01.cub (GhidraScript)  
+INFO  StringHunt.java>     ref from 1803ad0cd in FUN_1803a9cd0 @ 1803a9cd0 size=60338 (GhidraScript)  
+INFO  StringHunt.java>     ref from 180514400 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 18053e314 len=36 : ambient-ancient-broken-statue-01.cub (GhidraScript)  
+INFO  StringHunt.java>     ref from 1803ad243 in FUN_1803a9cd0 @ 1803a9cd0 size=60338 (GhidraScript)  
+INFO  StringHunt.java>     ref from 180514418 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 18053e339 len=30 : ambient-mourning-statue-01.cub (GhidraScript)  
+INFO  StringHunt.java>     ref from 1803adc4b in FUN_1803a9cd0 @ 1803a9cd0 size=60338 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 1805401b3 len=11 :  TO RESPAWN (GhidraScript)  
+INFO  StringHunt.java>     ref from 18015c11a in FUN_180159ee0 @ 180159ee0 size=14247 (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180541b28 len=12 : TRAUERSTATUE (GhidraScript)  
+INFO  StringHunt.java>     ref from 180519f78 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180541b35 len=21 : BROKEN ANCIENT STATUE (GhidraScript)  
+INFO  StringHunt.java>     ref from 180519f00 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180541b4b len=15 : MOURNING STATUE (GhidraScript)  
+INFO  StringHunt.java>     ref from 180519f70 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 180541b5b len=23 : ZERBROCHENE ALTE STATUE (GhidraScript)  
+INFO  StringHunt.java>     ref from 180519f08 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> ### STR @ 1805421fe len=14 : ANCIENT SHRINE (GhidraScript)  
+INFO  StringHunt.java>     ref from 18051d9c0 (no containing function) (GhidraScript)  
+INFO  StringHunt.java> # scanned defined data items: 45128  hits: 14 (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /cubeworld-avx2.dll (HeadlessAnalyzer)  

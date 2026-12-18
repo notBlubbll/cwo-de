@@ -1,0 +1,189 @@
+2026-11-28 15:59:28 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-28 15:59:28 INFO  (LoggingInitialization) Using log file: stringhunt-proc3.log  
+2026-11-28 15:59:28 INFO  (Preferences) Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences  
+2026-11-28 15:59:28 INFO  (Preferences) Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences  
+2026-11-28 15:59:28 INFO  (ClassSearcher) Searching for classes...  
+2026-11-28 15:59:33 INFO  (ClassSearcher) Class search complete (5256 ms)  
+2026-11-28 15:59:34 INFO  (SSLContextInitializer) Initializing SSL Context  
+2026-11-28 15:59:34 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-28 15:59:34 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-28 15:59:34 INFO  (ApplicationTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-28 15:59:36 INFO  (AnalyzeHeadless) Headless startup complete (12725 ms)  
+2026-11-28 15:59:36 INFO  (ClassSearcher) Class searcher loaded 58 extension points (18 false positives)  
+2026-11-28 15:59:37 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts  
+2026-11-28 15:59:37 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-28 15:59:37 INFO  (HeadlessAnalyzer) Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025  
+2026-11-28 15:59:38 INFO  (HeadlessProject) Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025  
+2026-11-28 15:59:38 ERROR (HeadlessAnalyzer) Abort due to Headless analyzer error: ghidra.framework.store.LockException: Unable to lock project! C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025 java.io.IOException: ghidra.framework.store.LockException: Unable to lock project! C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025
+	at ghidra.app.util.headless.HeadlessAnalyzer.openProject(HeadlessAnalyzer.java:1816)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:428)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:198)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:81)
+	at ghidra.Ghidra.main(Ghidra.java:54)
+Caused by: ghidra.framework.store.LockException: Unable to lock project! C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025
+	at ghidra.framework.data.DefaultProjectData.getProjectLock(DefaultProjectData.java:353)
+	at ghidra.framework.data.DefaultProjectData.initLock(DefaultProjectData.java:323)
+	at ghidra.framework.data.DefaultProjectData.init(DefaultProjectData.java:315)
+	at ghidra.framework.data.DefaultProjectData.<init>(DefaultProjectData.java:117)
+	at ghidra.framework.project.DefaultProject.<init>(DefaultProject.java:116)
+	at ghidra.app.util.headless.HeadlessAnalyzer$HeadlessProject.<init>(HeadlessAnalyzer.java:1857)
+	at ghidra.app.util.headless.HeadlessAnalyzer.openProject(HeadlessAnalyzer.java:1810)
+	... 4 more
+ 
+2026-11-28 16:02:16 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-28 16:02:16 INFO  (LoggingInitialization) Using log file: stringhunt-proc3.log  
+2026-11-28 16:02:16 INFO  (Preferences) Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences  
+2026-11-28 16:02:16 INFO  (Preferences) Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences  
+2026-11-28 16:02:16 INFO  (ClassSearcher) Searching for classes...  
+2026-11-28 16:02:23 INFO  (ClassSearcher) Class search complete (6221 ms)  
+2026-11-28 16:02:23 INFO  (SSLContextInitializer) Initializing SSL Context  
+2026-11-28 16:02:23 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-28 16:02:23 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-28 16:02:23 INFO  (ApplicationTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-28 16:02:25 INFO  (AnalyzeHeadless) Headless startup complete (16195 ms)  
+2026-11-28 16:02:25 INFO  (ClassSearcher) Class searcher loaded 58 extension points (18 false positives)  
+2026-11-28 16:02:28 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts  
+2026-11-28 16:02:28 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-28 16:02:28 INFO  (HeadlessAnalyzer) Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025  
+2026-11-28 16:02:29 INFO  (HeadlessProject) Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025  
+2026-11-28 16:02:29 ERROR (HeadlessAnalyzer) Abort due to Headless analyzer error: ghidra.framework.store.LockException: Unable to lock project! C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025 java.io.IOException: ghidra.framework.store.LockException: Unable to lock project! C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025
+	at ghidra.app.util.headless.HeadlessAnalyzer.openProject(HeadlessAnalyzer.java:1816)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:428)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:198)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:81)
+	at ghidra.Ghidra.main(Ghidra.java:54)
+Caused by: ghidra.framework.store.LockException: Unable to lock project! C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025
+	at ghidra.framework.data.DefaultProjectData.getProjectLock(DefaultProjectData.java:353)
+	at ghidra.framework.data.DefaultProjectData.initLock(DefaultProjectData.java:323)
+	at ghidra.framework.data.DefaultProjectData.init(DefaultProjectData.java:315)
+	at ghidra.framework.data.DefaultProjectData.<init>(DefaultProjectData.java:117)
+	at ghidra.framework.project.DefaultProject.<init>(DefaultProject.java:116)
+	at ghidra.app.util.headless.HeadlessAnalyzer$HeadlessProject.<init>(HeadlessAnalyzer.java:1857)
+	at ghidra.app.util.headless.HeadlessAnalyzer.openProject(HeadlessAnalyzer.java:1810)
+	... 4 more
+ 
+2026-11-28 16:03:07 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-28 16:03:07 INFO  (LoggingInitialization) Using log file: stringhunt-proc3.log  
+2026-11-28 16:03:07 INFO  (Preferences) Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences  
+2026-11-28 16:03:07 INFO  (Preferences) Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences  
+2026-11-28 16:03:07 INFO  (ClassSearcher) Searching for classes...  
+2026-11-28 16:03:10 INFO  (ClassSearcher) Class search complete (3025 ms)  
+2026-11-28 16:03:11 INFO  (SSLContextInitializer) Initializing SSL Context  
+2026-11-28 16:03:11 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-28 16:03:11 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-28 16:03:11 INFO  (ApplicationTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-28 16:03:12 INFO  (AnalyzeHeadless) Headless startup complete (6749 ms)  
+2026-11-28 16:03:12 INFO  (ClassSearcher) Class searcher loaded 58 extension points (18 false positives)  
+2026-11-28 16:03:12 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts  
+2026-11-28 16:03:12 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-28 16:03:12 INFO  (HeadlessAnalyzer) Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025  
+2026-11-28 16:03:13 INFO  (HeadlessProject) Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025  
+2026-11-28 16:03:22 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /cubeworld-avx2.dll  
+2026-11-28 16:03:33 INFO  (HeadlessAnalyzer) SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\StringHunt.java  
+2026-11-28 16:03:33 INFO  (GhidraScript) StringHunt.java> ### STR @ 180536338 len=9 : Legendary  
+2026-11-28 16:03:33 INFO  (GhidraScript) StringHunt.java>     ref from 18051a220 (no containing function)  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java> ### STR @ 18053e6ed len=9 : LEGENDARY  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java>     ref from 1802c56f7 in FUN_1802c5480 @ 1802c5480 size=27216  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java>     ref from 1802c572e in FUN_1802c5480 @ 1802c5480 size=27216  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java>     ref from 1802c578b in FUN_1802c5480 @ 1802c5480 size=27216  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java>     ref from 1802c5b38 in FUN_1802c5480 @ 1802c5480 size=27216  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java>     ref from 1802c5c8f in FUN_1802c5480 @ 1802c5480 size=27216  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java>     ref from 1802c5caf in FUN_1802c5480 @ 1802c5480 size=27216  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java>     ref from 18051b7d8 (no containing function)  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java> ### STR @ 180543e3a len=33 :  type variation level quality id:  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java>     ref from 18012e8a2 in FUN_18012d090 @ 18012d090 size=8493  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java> ### STR @ 180544676 len=46 : Craft rings and amulets of increasing quality.  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java> ### STR @ 1805446a5 len=36 : Forge weapons of increasing quality.  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java> ### STR @ 1805446ca len=34 : Craft armor of increasing quality.  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java> ### STR @ 18054a3c5 len=77 :   --shadows <quality>            off|low|medium|high|ultra (default: medium)\n  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java>     ref from 1800a1724 (no containing function)  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java> ### STR @ 18054a413 len=74 :   --view-range <quality>          low|medium|high|ultra (default: medium)\n  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java>     ref from 1800a1733 (no containing function)  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java> ### STR @ 18054f750 len=23 : __stdio_common_vfprintf  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java> ### STR @ 18054f76a len=23 : __stdio_common_vsprintf  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java> ### STR @ 180595760 len=102 : .?AV?$_Func_impl_no_alloc@V<lambda_0>@?0??move_common@character_slot_widget@plasma@@AEAAXXZ@X$$V@std@@  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java> ### STR @ 1805957e0 len=69 : .?AV<lambda_0>@?0??move_common@character_slot_widget@plasma@@AEAAXXZ@  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java>     (no references)  
+2026-11-28 16:03:34 INFO  (GhidraScript) StringHunt.java> # scanned defined data items: 45128  hits: 12  
+2026-11-28 16:03:35 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /cubeworld-avx2.dll  

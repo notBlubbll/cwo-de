@@ -1,0 +1,337 @@
+lambda[00] invoke FUN_18013f350 calls FUN_18013f350,FUN_1803b2860
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar3 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+        uVar3 = uVar3 >> 0xf ^ uVar3;
+lambda[01] invoke FUN_18013f580 calls FUN_18043bb30,FUN_18013f580
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar3 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+        uVar3 = uVar3 >> 0xf ^ uVar3;
+lambda[02] invoke FUN_18013f790 calls FUN_18013f790,FUN_180450330
+        FUN_180450330(param_2,*(int *)(param_1 + 0x10) + 0xea);
+        return;
+        }
+lambda[03] invoke FUN_18013f820 calls FUN_18043bc40,FUN_18013f820
+        FUN_18043bc40(param_2,*(int *)(param_1 + 0x10) + 0xc823);
+        return;
+        }
+lambda[04] invoke FUN_18013f8b0 calls FUN_18013f8b0,FUN_1803b2860
+        local_10 = DAT_1804f16e0;
+        local_8 = 0x43660000;
+        bVar1 = *(int *)(param_1 + 8) == 0x82;
+        FUN_1803b2860(param_2,*(undefined4 *)(param_1 + 0x10),*(undefined4 *)(param_1 + 0x14),bVar1 | 2,
+lambda[05] invoke FUN_18013f990 calls FUN_18013f990,FUN_1803c41c0
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar3 = (uVar1 + 1 >> 0x10 ^ uVar1 + 1 ^ 0x3d) * 9;
+        uVar2 = (uVar3 >> 4 ^ uVar3) * 0x27d4eb2d;
+        uVar3 = (uVar1 >> 0x10 ^ uVar1 ^ 0x3d) * 9;
+lambda[06] invoke FUN_18013fb80 calls FUN_18013fb80,FUN_18043bb30
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar3 = (uVar1 + 1 >> 0x10 ^ uVar1 + 1 ^ 0x3d) * 9;
+        uVar2 = (uVar3 >> 4 ^ uVar3) * 0x27d4eb2d;
+        uVar3 = (uVar1 >> 0x10 ^ uVar1 ^ 0x3d) * 9;
+lambda[07] invoke FUN_18013fd30 calls FUN_180450330,FUN_18013fd30
+        FUN_180450330(param_2,*(int *)(param_1 + 0x10) + 0xea);
+        return;
+        }
+lambda[08] invoke FUN_18013fdc0 calls FUN_18043bc40,FUN_18013fdc0
+        FUN_18043bc40(param_2,*(int *)(param_1 + 0x10) + 0xc823);
+        return;
+        }
+lambda[09] invoke FUN_18013fe50 calls FUN_1803d6360,FUN_18013fe50
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar3 = (uVar1 + 1 >> 0x10 ^ uVar1 + 1 ^ 0x3d) * 9;
+        uVar2 = (uVar3 >> 4 ^ uVar3) * 0x27d4eb2d;
+        uVar3 = (uVar1 >> 0x10 ^ uVar1 ^ 0x3d) * 9;
+lambda[10] invoke FUN_180140040 calls FUN_18043bb30,FUN_180140040
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar3 = (uVar1 + 1 >> 0x10 ^ uVar1 + 1 ^ 0x3d) * 9;
+        uVar2 = (uVar3 >> 4 ^ uVar3) * 0x27d4eb2d;
+        uVar3 = (uVar1 >> 0x10 ^ uVar1 ^ 0x3d) * 9;
+lambda[11] invoke FUN_1801401f0 calls FUN_180450330,FUN_1801401f0
+        FUN_180450330(param_2,*(int *)(param_1 + 0x10) + 0xea);
+        return;
+        }
+lambda[12] invoke FUN_180140280 calls FUN_18043bc40,FUN_180140280
+        FUN_18043bc40(param_2,*(int *)(param_1 + 0x10) + 0xc823);
+        return;
+        }
+lambda[13] invoke FUN_180140310 calls FUN_180140310,FUN_1803ea5b0
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar3 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+        uVar3 = uVar3 >> 0xf ^ uVar3;
+lambda[14] invoke FUN_180140540 calls FUN_180140540,FUN_18043bb30
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar3 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+        uVar3 = uVar3 >> 0xf ^ uVar3;
+lambda[15] invoke FUN_180140750 calls FUN_180450330,FUN_180140750
+        FUN_180450330(param_2,*(int *)(param_1 + 0x10) + 0xea);
+        return;
+        }
+lambda[16] invoke FUN_1801407e0 calls FUN_18043bc40,FUN_1801407e0
+        FUN_18043bc40(param_2,*(int *)(param_1 + 0x10) + 0xc823);
+        return;
+        }
+lambda[17] invoke FUN_180140870 calls FUN_1803b7e60,FUN_180140870
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar3 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+        uVar3 = uVar3 >> 0xf ^ uVar3;
+lambda[18] invoke FUN_180140aa0 calls FUN_18043bb30,FUN_180140aa0
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar3 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+        uVar3 = uVar3 >> 0xf ^ uVar3;
+lambda[19] invoke FUN_180140cb0 calls FUN_180450330,FUN_180140cb0
+        FUN_180450330(param_2,*(int *)(param_1 + 0x10) + 0xea);
+        return;
+        }
+lambda[20] invoke FUN_180140d40 calls FUN_18043bc40,FUN_180140d40
+        FUN_18043bc40(param_2,*(int *)(param_1 + 0x10) + 0xc823);
+        return;
+        }
+lambda[21] invoke FUN_180140dd0 calls FUN_1803f6560,FUN_180140dd0
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar5 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar5 >> 4 ^ uVar5) * 0x27d4eb2d;
+        uVar5 = (uVar1 + 1 >> 0x10 ^ uVar1 + 1 ^ 0x3d) * 9;
+lambda[22] invoke FUN_180141000 calls FUN_180141000,FUN_18043bb30
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar4 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar4 >> 4 ^ uVar4) * 0x27d4eb2d;
+        uVar4 = (uVar1 + 1 >> 0x10 ^ uVar1 + 1 ^ 0x3d) * 9;
+lambda[23] invoke FUN_1801411f0 calls FUN_1801411f0,FUN_180450330
+        FUN_180450330(param_2,*(int *)(param_1 + 0x10) + 0xea);
+        return;
+        }
+lambda[24] invoke FUN_180141280 calls FUN_18043bc40,FUN_180141280
+        FUN_18043bc40(param_2,*(int *)(param_1 + 0x10) + 0xc823);
+        return;
+        }
+lambda[25] invoke FUN_180141310 calls FUN_18040aa20,FUN_180141310
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar5 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar5 >> 4 ^ uVar5) * 0x27d4eb2d;
+        uVar5 = (uVar1 + 1 >> 0x10 ^ uVar1 + 1 ^ 0x3d) * 9;
+lambda[26] invoke FUN_180141540 calls FUN_18043bb30,FUN_180141540
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar4 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar4 >> 4 ^ uVar4) * 0x27d4eb2d;
+        uVar4 = (uVar1 + 1 >> 0x10 ^ uVar1 + 1 ^ 0x3d) * 9;
+lambda[27] invoke FUN_180141730 calls FUN_180450330,FUN_180141730
+        FUN_180450330(param_2,*(int *)(param_1 + 0x10) + 0xea);
+        return;
+        }
+lambda[28] invoke FUN_1801417c0 calls FUN_18043bc40,FUN_1801417c0
+        FUN_18043bc40(param_2,*(int *)(param_1 + 0x10) + 0xc823);
+        return;
+        }
+lambda[29] invoke FUN_180141850 calls FUN_18042ac30,FUN_180141850
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar3 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar3 >> 4 ^ uVar3) * 0x27d4eb2d;
+        uVar2 = uVar2 >> 0xf ^ uVar2;
+lambda[30] invoke FUN_180141a60 calls FUN_180141a60,FUN_1804309d0
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar3 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar3 >> 4 ^ uVar3) * 0x27d4eb2d;
+        uVar2 = uVar2 >> 0xf ^ uVar2;
+lambda[31] invoke FUN_180141c80 calls FUN_180141c80,FUN_1804309d0
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar3 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar3 >> 4 ^ uVar3) * 0x27d4eb2d;
+        uVar2 = uVar2 >> 0xf ^ uVar2;
+lambda[32] invoke FUN_180141ea0 calls FUN_180141ea0,FUN_180453c10
+        FUN_180453c10(param_2,*(int *)(param_1 + 0x10) + 0xea);
+        return;
+        }
+lambda[33] invoke FUN_180141f30 calls FUN_180141f30,FUN_18043bc40
+        FUN_18043bc40(param_2,*(int *)(param_1 + 0x10) + 0xc823);
+        return;
+        }
+lambda[34] invoke FUN_180141fc0 calls FUN_180141fc0,FUN_1804327f0
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+        uVar2 = uVar2 >> 0xf ^ uVar2;
+lambda[35] invoke FUN_180142150 calls FUN_180142150,FUN_180421c20
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+        uVar2 = uVar2 >> 0xf ^ uVar2;
+lambda[36] invoke FUN_1801422e0 calls FUN_1801422e0,FUN_180421c20
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+        uVar2 = uVar2 >> 0xf ^ uVar2;
+lambda[37] invoke FUN_180142470 calls FUN_180142470,FUN_180439ef0
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+        uVar2 = uVar2 >> 0xf ^ uVar2;
+lambda[38] invoke FUN_180142600 calls FUN_180142600,FUN_18043ad80
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+        uVar2 = uVar2 >> 0xf ^ uVar2;
+lambda[39] invoke FUN_180142790 calls FUN_180416850,FUN_180142790
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+        local_8 = (float)((uVar2 >> 0xf ^ uVar2) % 0x32);
+lambda[40] invoke FUN_180142910 calls FUN_180142910,FUN_180421c20
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+        local_8 = (float)((uVar2 >> 0xf ^ uVar2) % 0x32);
+lambda[41] invoke FUN_180142a90 calls FUN_180142a90,FUN_180421c20
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+        local_8 = (float)((uVar2 >> 0xf ^ uVar2) % 0x32);
+lambda[42] invoke FUN_180142c10 calls FUN_180422b70,FUN_180142c10
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+        local_8 = (float)((uVar2 >> 0xf ^ uVar2) % 0x32);
+lambda[43] invoke FUN_180142d90 calls FUN_180142d90,FUN_180429e80
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+        local_8 = (float)((uVar2 >> 0xf ^ uVar2) % 0x32);
+lambda[44] invoke FUN_180142f10 calls FUN_180142f10,FUN_180422ab0
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+        local_8 = (float)((uVar2 >> 0xf ^ uVar2) % 0x32);
+lambda[45] invoke FUN_180143090 calls FUN_180143090,FUN_18044ed00
+        FUN_18044ed00(param_2,*(undefined4 *)(param_1 + 0x10),0);
+        return;
+        }
+lambda[46] invoke FUN_180143120 calls FUN_180143120,FUN_18044ed00
+        FUN_18044ed00(param_2,*(undefined4 *)(param_1 + 0x10),1);
+        return;
+        }
+lambda[47] invoke FUN_1801431b0 calls FUN_1801431b0,FUN_18044f710
+        FUN_18044f710(param_2,*(undefined4 *)(param_1 + 0x10));
+        return;
+        }
+lambda[48] invoke FUN_180143230 calls FUN_180450150,FUN_180143230
+        FUN_180450150(param_2,*(undefined4 *)(param_1 + 0x10));
+        return;
+        }
+lambda[49] invoke FUN_1801432b0 calls FUN_1801432b0,FUN_1804500f0
+        FUN_1804500f0(param_2,*(undefined4 *)(param_1 + 0x10));
+        return;
+        }
+lambda[50] invoke FUN_180143330 calls FUN_1804501b0,FUN_180143330
+        FUN_1804501b0(param_2,*(undefined4 *)(param_1 + 0x10));
+        return;
+        }
+lambda[51] invoke FUN_1801433b0 calls FUN_1801433b0,FUN_180450210
+        FUN_180450210(param_2,*(undefined4 *)(param_1 + 0x10));
+        return;
+        }
+lambda[52] invoke FUN_180143430 calls FUN_180143430,FUN_180450270
+        FUN_180450270(param_2,*(undefined4 *)(param_1 + 0x10));
+        return;
+        }
+lambda[53] invoke FUN_1801434b0 calls FUN_1804502d0,FUN_1801434b0
+        FUN_1804502d0(param_2,*(undefined4 *)(param_1 + 0x10));
+        return;
+        }
+lambda[54] invoke FUN_180143530 calls FUN_180143530,FUN_180443f90
+        iVar1 = *(int *)(param_1 + 0x10);
+        auVar13._0_4_ = iVar1 + _DAT_1804f1730;
+        auVar13._4_4_ = iVar1 + _UNK_1804f1734;
+        auVar13._8_4_ = iVar1 + _UNK_1804f1738;
+lambda[55] invoke FUN_1801437f0 calls FUN_1801437f0,FUN_18044ab80
+        iVar1 = *(int *)(param_1 + 0x10);
+        auVar13._0_4_ = iVar1 + _DAT_1804f1730;
+        auVar13._4_4_ = iVar1 + _UNK_1804f1734;
+        auVar13._8_4_ = iVar1 + _UNK_1804f1738;
+lambda[56] invoke FUN_180143ab0 calls FUN_180143ab0,FUN_18044a230
+        iVar1 = *(int *)(param_1 + 0x10);
+        uVar5 = (iVar1 + 0x18014U >> 0x10 ^ iVar1 + 0x18014U ^ 0x3d) * 9;
+        uVar4 = (uVar5 >> 4 ^ uVar5) * 0x27d4eb2d;
+        uVar5 = (iVar1 + 0x82806U >> 0x10 ^ iVar1 + 0x82806U ^ 0x3d) * 9;
+lambda[57] invoke FUN_180143c90 calls FUN_18044b4f0,FUN_180143c90
+        iVar1 = *(int *)(param_1 + 0x10);
+        uVar5 = (iVar1 + 0x18014U >> 0x10 ^ iVar1 + 0x18014U ^ 0x3d) * 9;
+        uVar4 = (uVar5 >> 4 ^ uVar5) * 0x27d4eb2d;
+        uVar5 = (iVar1 + 0x82806U >> 0x10 ^ iVar1 + 0x82806U ^ 0x3d) * 9;
+lambda[58] invoke FUN_180143e70 calls FUN_18044cca0,FUN_180143e70
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+        local_4 = (float)((uVar2 >> 0xf ^ uVar2) % 10);
+lambda[59] invoke FUN_180144000 calls FUN_180144000,FUN_18044bc10
+        FUN_18044bc10(param_2,*(int *)(param_1 + 0x10) + 0x13af);
+        return;
+        }
+lambda[60] invoke FUN_180144090 calls FUN_180144090,FUN_18044b760
+        uVar1 = *(uint *)(param_1 + 0x10);
+        uVar2 = (uVar1 + 2 >> 0x10 ^ uVar1 + 2 ^ 0x3d) * 9;
+        uVar2 = (uVar2 >> 4 ^ uVar2) * 0x27d4eb2d;
+        local_4 = (float)((uVar2 >> 0xf ^ uVar2) % 10);
+lambda[61] invoke FUN_180144220 calls FUN_18044bf70,FUN_180144220
+        FUN_18044bf70(param_2,*(int *)(param_1 + 0x10) + 0x2668);
+        return;
+        }
+lambda[62] invoke FUN_1801442b0 calls FUN_18043dfe0,FUN_1801442b0
+        iVar1 = rand();
+        auVar2._8_56_ = extraout_var;
+        auVar2._0_8_ = extraout_XMM0_Qa;
+        auVar2 = ZEXT1664(CONCAT124(auVar2._4_12_,(float)(iVar1 % 0x32 + 0x32)));
+lambda[63] invoke FUN_1801443f0 calls FUN_1801443f0,FUN_18043f4a0
+        iVar1 = rand();
+        auVar2._8_56_ = extraout_var;
+        auVar2._0_8_ = extraout_XMM0_Qa;
+        auVar2 = ZEXT1664(CONCAT124(auVar2._4_12_,(float)(iVar1 % 0x32 + 0x32)));
+lambda[64] invoke FUN_180144530 calls FUN_180144530,FUN_18043f4a0
+        iVar1 = rand();
+        auVar2._8_56_ = extraout_var;
+        auVar2._0_8_ = extraout_XMM0_Qa;
+        auVar2 = ZEXT1664(CONCAT124(auVar2._4_12_,(float)(iVar1 % 0x32 + 0x32)));
+lambda[65] invoke FUN_180144670 calls FUN_18043de10,FUN_180144670
+        iVar1 = rand();
+        auVar2._8_56_ = extraout_var;
+        auVar2._0_8_ = extraout_XMM0_Qa;
+        auVar2 = ZEXT1664(CONCAT124(auVar2._4_12_,(float)(iVar1 % 0x32 + 0x32)));
+lambda[66] invoke FUN_1801447b0 calls FUN_180440600,FUN_1801447b0
+        iVar1 = rand();
+        auVar2._8_56_ = extraout_var;
+        auVar2._0_8_ = extraout_XMM0_Qa;
+        auVar2 = ZEXT1664(CONCAT124(auVar2._4_12_,(float)(iVar1 % 0x32 + 0x32)));
+lambda[67] invoke FUN_1801448f0 calls FUN_1801448f0,FUN_18043ad80
+        local_10 = DAT_1804f1760;
+        local_8 = 0x43330000;
+        FUN_18043ad80(param_2,*(int *)(param_1 + 0x10) + 0x26d2,&local_10);
+        return;
+lambda[68] invoke FUN_1801449a0 calls FUN_1801449a0,FUN_180441320
+        FUN_180441320(param_2,*(undefined4 *)(param_1 + 0x10));
+        return;
+        }
+lambda[69] invoke FUN_180144a20 calls FUN_18043c7c0,FUN_180144a20
+        iVar1 = rand();
+        auVar2._8_56_ = extraout_var;
+        auVar2._0_8_ = extraout_XMM0_Qa;
+        auVar2 = ZEXT1664(CONCAT124(auVar2._4_12_,(float)(iVar1 % 0x37 + 200)));
+lambda[70] invoke FUN_180144b60 calls FUN_18043c7c0,FUN_180144b60
+        iVar1 = rand();
+        auVar2._8_56_ = extraout_var;
+        auVar2._0_8_ = extraout_XMM0_Qa;
+        auVar2 = ZEXT1664(CONCAT124(auVar2._4_12_,(float)(iVar1 % 100 + 0x1e)));
+lambda[71] invoke FUN_180144ca0 calls FUN_18043c7c0,FUN_180144ca0
+        iVar1 = rand();
+        auVar2._8_56_ = extraout_var;
+        auVar2._0_8_ = extraout_XMM0_Qa;
+        auVar2 = ZEXT1664(CONCAT124(auVar2._4_12_,(float)(iVar1 % 100 + 0x1e)));
+lambda[72] invoke FUN_180144db0 calls FUN_18043c7c0,FUN_180144db0
+        iVar1 = rand();
+        auVar2._8_56_ = extraout_var;
+        auVar2._0_8_ = extraout_XMM0_Qa;
+        auVar2 = ZEXT1664(CONCAT124(auVar2._4_12_,(float)(iVar1 % 200 + 0x96)));

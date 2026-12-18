@@ -1,0 +1,61 @@
+2026-11-28 16:20:52 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Tools/ghidra_11.4.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-28 16:20:52 INFO  (LoggingInitialization) Using log file: rttiprobe-l40.log  
+2026-11-28 16:20:52 INFO  (Preferences) Loading user preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_11.4.3_PUBLIC\preferences  
+2026-11-28 16:20:52 INFO  (Preferences) Loading previous preferences: C:\Users\User\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences  
+2026-11-28 16:20:52 INFO  (ClassSearcher) Searching for classes...  
+2026-11-28 16:20:57 INFO  (ClassSearcher) Class search complete (4550 ms)  
+2026-11-28 16:20:57 INFO  (SSLContextInitializer) Initializing SSL Context  
+2026-11-28 16:20:58 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-28 16:20:58 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-28 16:20:58 INFO  (ApplicationTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-28 16:21:00 INFO  (AnalyzeHeadless) Headless startup complete (12540 ms)  
+2026-11-28 16:21:00 INFO  (ClassSearcher) Class searcher loaded 58 extension points (18 false positives)  
+2026-11-28 16:21:03 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Jython\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\User\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\User\Desktop\EXPERIMENTS\CWO\re
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_11.4.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts  
+2026-11-28 16:21:03 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-28 16:21:03 INFO  (HeadlessAnalyzer) Opening existing project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025  
+2026-11-28 16:21:03 INFO  (HeadlessProject) Opening project: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\fresh025\.\cwo025  
+2026-11-28 16:21:12 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /cubeworld-avx2.dll  
+2026-11-28 16:21:20 INFO  (HeadlessAnalyzer) SCRIPT: C:\Users\User\Desktop\EXPERIMENTS\CWO\re\RttiProbe.java  
+2026-11-28 16:21:20 INFO  (GhidraScript) RttiProbe.java> === name=18058adc0 assumed TD start=18058adb0 ===  
+2026-11-28 16:21:20 INFO  (GhidraScript) RttiProbe.java>   refs to TD start: 2  
+2026-11-28 16:21:20 INFO  (GhidraScript) RttiProbe.java>     ref from 180508ddc  
+2026-11-28 16:21:20 INFO  (GhidraScript) RttiProbe.java>       COL guess @ 180508dd0  
+2026-11-28 16:21:20 INFO  (GhidraScript) RttiProbe.java>       refs to COL guess: 1  
+2026-11-28 16:21:20 INFO  (GhidraScript) RttiProbe.java>         COL referenced from 180508d90  
+2026-11-28 16:21:20 INFO  (GhidraScript) RttiProbe.java>         -> vftable guess @ 180508d98  label=vftable  
+2026-11-28 16:21:20 INFO  (GhidraScript) RttiProbe.java>           slot[0] @ 180508d98 = 180149680  FUNC FUN_180149680 size=33  
+2026-11-28 16:21:20 INFO  (GhidraScript) RttiProbe.java>           slot[1] @ 180508da0 = 1801496b0  FUNC FUN_1801496b0 size=33  
+2026-11-28 16:21:20 INFO  (GhidraScript) RttiProbe.java>           slot[2] @ 180508da8 = 1801496e0  FUNC FUN_1801496e0 size=23  
+2026-11-28 16:21:20 INFO  (GhidraScript) RttiProbe.java>           slot[3] @ 180508db0 = 180149700  FUNC FUN_180149700 size=8  
+2026-11-28 16:21:20 INFO  (GhidraScript) RttiProbe.java>           slot[4] @ 180508db8 = 180149710  FUNC FUN_180149710 size=15  
+2026-11-28 16:21:20 INFO  (GhidraScript) RttiProbe.java>           slot[5] @ 180508dc0 = 180149720  FUNC FUN_180149720 size=5  
+2026-11-28 16:21:20 INFO  (GhidraScript) RttiProbe.java>     ref from 180508e10  
+2026-11-28 16:21:20 INFO  (GhidraScript) RttiProbe.java>       label: RTTI_Base_Class_Descriptor_at_(0,-1,0,64)  
+2026-11-28 16:21:20 INFO  (GhidraScript) RttiProbe.java>       COL guess @ 180508e04  
+2026-11-28 16:21:20 INFO  (GhidraScript) RttiProbe.java>       refs to COL guess: 0  
+2026-11-28 16:21:20 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /cubeworld-avx2.dll  

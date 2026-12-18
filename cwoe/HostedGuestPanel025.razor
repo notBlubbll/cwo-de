@@ -1,0 +1,45 @@
+@inject HostedGuestClient025 Client
+@implements IDisposable
+@rendermode RenderMode.InteractiveServer
+
+<main class="container py-4">
+    <h1>CWOE hosted guest</h1>
+    <p>Join the managed CUSTOM realm as a temporary guest. No official account is used.</p>
+    <label>World type <select @bind="worldType" disabled="@busy"><option value="normal">Normal</option><option value="exhibit">Creature exhibit</option></select></label>
+    <button class="btn btn-primary" disabled="@busy" @onclick="Join">@(busy ? "Connecting…" : view == null ? "Join guest realm" : "Rejoin guest realm")</button>
+    @if (view != null)
+    {
+        <section aria-live="polite" class="mt-3">
+            <h2>@view.Site</h2>
+            <p>@view.Guest joined @view.Realm · @view.WorldType · seed @view.Seed · @view.X, @view.Y</p>
+            <p>Nearby inhabitants: @string.Join(", ", view.Nearby)</p>
+            <p>Other players in this world: @(view.OtherPlayers is { Length: > 0 } players ? string.Join(", ", players) : "None")</p>
+            <button class="btn btn-secondary" disabled="@busy" @onclick="Refresh">Refresh players</button>
+        </section>
+    }
+    @if (error != null) { <p role="alert">@error</p> }
+    <p class="mt-3">This is a managed realm arrival, not a launch of the stock game. Guest sessions do not open existing character saves. Native Play requires a supported independent-server sign-in integration.</p>
+</main>
+
+@code {
+    private readonly CancellationTokenSource stop = new();
+    private Cwo.HostedGuests.GuestRealmView025? view;
+    private string? error;
+    private string worldType = "normal";
+    private bool busy;
+
+    private Task Join() => ReadView(true);
+    private Task Refresh() => ReadView(false);
+
+    private async Task ReadView(bool join)
+    {
+        if (busy) return;
+        busy = true; error = null; view = null;
+        try { view = join ? await Client.JoinAsync(stop.Token, worldType) : await Client.RefreshAsync(stop.Token); }
+        catch (Exception ex) when (ex is HttpRequestException or TaskCanceledException or InvalidDataException or System.Text.Json.JsonException)
+        { error = "The hosted guest realm did not admit this session. Check that the matching CWOE guest service is available, then try again."; }
+        finally { busy = false; }
+    }
+
+    public void Dispose() { stop.Cancel(); stop.Dispose(); }
+}

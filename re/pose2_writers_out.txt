@@ -1,0 +1,65 @@
+﻿== raw imm hits in .text (modrm-disp OR imm32) ==
+imm 0x1cac  hits 3  fns 3  e.g. 0x1801785d9, 0x1801976c3, 0x1801ce9b5
+    FUN_180174520 x1
+    FUN_180195a80 x1
+    FUN_1801ccfe0 x1
+imm 0x1c6c  hits 5  fns 5  e.g. 0x1801786cd, 0x180197664, 0x1801ce973, 0x180228495
+    FUN_180174520 x1
+    FUN_180195a80 x1
+    FUN_1801ccfe0 x1
+    FUN_1802275f0 x1
+imm 0x1e6c  hits 2  fns 2  e.g. 0x1801787de, 0x18022871e
+    FUN_180174520 x1
+    FUN_1802275f0 x1
+imm 0x1e2c  hits 1  fns 1  e.g. 0x180178805
+    FUN_180174520 x1
+imm 0x202c  hits 9  fns 8  e.g. 0x180126ae0, 0x18013c28b, 0x1801673b4, 0x18017871b
+    FUN_1801cf550 x2
+    FUN_180126a40 x1
+    FUN_18013af40 x1
+    FUN_180166b70 x1
+imm 0x206c  hits 7  fns 6  e.g. 0x180126af0, 0x18013c29a, 0x180178742, 0x1801d0422
+    FUN_1801cf550 x2
+    FUN_180126a40 x1
+    FUN_18013af40 x1
+    FUN_180174520 x1
+
+== immediates 0x1c00..0x2100 inside FUN_180174520 ==
+0x1801785d6: lea r9, [r14 + 0x1cac]   ; 0x1cac
+0x180178607: lea r9, [r14 + 0x1d2c]   ; 0x1d2c
+0x18017862e: lea r9, [r14 + 0x1eac]   ; 0x1eac
+0x180178655: lea r9, [r14 + 0x1eec]   ; 0x1eec
+0x18017867c: lea r9, [r14 + 0x1dac]   ; 0x1dac
+0x1801786a3: lea r9, [r14 + 0x1dec]   ; 0x1dec
+0x1801786ca: lea r9, [r14 + 0x1c6c]   ; 0x1c6c
+0x1801786f1: lea r9, [r14 + 0x1f2c]   ; 0x1f2c
+0x180178718: lea r9, [r14 + 0x202c]   ; 0x202c
+0x18017873f: lea r9, [r14 + 0x206c]   ; 0x206c
+0x180178766: lea r9, [r14 + 0x1fac]   ; 0x1fac
+0x18017878d: lea r9, [r14 + 0x1fec]   ; 0x1fec
+0x1801787b4: lea r9, [r14 + 0x20ac]   ; 0x20ac
+0x1801787db: lea r9, [r14 + 0x1e6c]   ; 0x1e6c
+0x180178802: lea r9, [r14 + 0x1e2c]   ; 0x1e2c
+0x180178829: lea r9, [r14 + 0x1f6c]   ; 0x1f6c
+0x180181c23: mov ecx, 0x1fdf   ; 0x1fdf
+
+== word/dword compares against 0x50..0xB4 inside function (skill-like) ==
+0x180177099: cmp word ptr [rax + 0x88], 0x57
+0x18018162f: cmp word ptr [rax + 0x7a0], 0x82
+
+== reads of +0xA8 as word/byte (not stack) ==
+0x18017c0a0: vucomiss xmm7, dword ptr [rax + 0xa8]
+0x18017c171: vmovss xmm1, dword ptr [rax + 0xa8]
+
+== +0x88 / +0x94 / +0xC0 on non-stack ==
+0x180177099: cmp word ptr [rax + 0x88], 0x57
+0x18017ae10: mov eax, dword ptr [rax + 0x88]
+0x18017c0a0: vucomiss xmm7, dword ptr [rax + 0xa8]
+0x18017c171: vmovss xmm1, dword ptr [rax + 0xa8]
+0x18017e758: cmove eax, dword ptr [rdx + 0xc0]
+0x18017f850: cmove eax, dword ptr [rdx + 0xc0]
+0x18017fbdd: cmove eax, dword ptr [rcx + 0xc0]
+0x1801803d3: vmovups ymm0, ymmword ptr [rax + 0xc0]
+0x1801823f0: cmove eax, dword ptr [r11 + 0xc0]
+0x1801830fc: movzx eax, word ptr [rax + 0x88]
+0x18018338e: mov eax, dword ptr [rax + 0x88]

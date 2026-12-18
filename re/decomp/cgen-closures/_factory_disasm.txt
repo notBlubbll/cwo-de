@@ -1,0 +1,692 @@
+== switch-table lea refs in factory ==
+table base 0x180506f2c  referenced at 1801456a4
+table base 0x180507258  referenced at 180145bac
+table base 0x180507280  referenced at 180145c0a
+table base 0x1805072b0  referenced at 180145c8d
+table base 0x1805072e0  referenced at 180145994
+table base 0x180507308  referenced at 180145a6e
+table base 0x180507330  referenced at 180145af1
+table base 0x180507358  referenced at 18014575a
+table base 0x180507380  referenced at 180145721
+table base 0x1805073a8  referenced at 18014583e
+table base 0x1805073d0  referenced at 180145793
+table base 0x1805073f8  referenced at 1801457cc
+table base 0x180507420  referenced at 180145805
+table base 0x180507448  referenced at 1801456c3
+table base 0x18050b9b0  referenced at 180145983
+== vftable leas: 74 ==
+
+table 0x180506f2c : 241 entries, targets span 0x1801456b5..0x180145c68
+table 0x180507258 : 66 entries, targets span 0x18014612a..0x180145f11
+table 0x180507280 : 66 entries, targets span 0x18014618d..0x180145f11
+table 0x1805072b0 : 54 entries, targets span 0x1801461bd..0x180145f41
+table 0x1805072e0 : 92 entries, targets span 0x180145fc9..0x180145ea9
+table 0x180507308 : 82 entries, targets span 0x180146052..0x180145ed1
+table 0x180507330 : 72 entries, targets span 0x1801460be..0x180145ef9
+table 0x180507358 : 62 entries, targets span 0x180145eb2..0x180145f21
+table 0x180507380 : 52 entries, targets span 0x180145e7c..0x180145f49
+table 0x1805073a8 : 42 entries, targets span 0x180145f54..0x180145f71
+table 0x1805073d0 : 32 entries, targets span 0x180145ecd..0x180145f99
+table 0x1805073f8 : 22 entries, targets span 0x180145f03..0x180145fc1
+table 0x180507420 : 20 entries, targets span 0x180145f39..0x180145989
+table 0x180507448 : 10 entries, targets span 0x180145d1d..0x1801459b1
+table 0x18050b9b0 : 0 entries, targets span 0x0..0x0
+
+== full factory disasm (compact) ==
+180145690: push rsi                                    
+180145691: push rdi                                    
+180145692: mov rax, rcx                                
+180145695: mov ecx, dword ptr [rdx]                    
+180145697: cmp rcx, 0xca                               
+18014569e: ja 0x180146011                              
+1801456a4: lea r8, [rip + 0x3c1881]                       ; TABLE base=180506f2c n=241
+1801456ab: movsxd r9, dword ptr [r8 + rcx*4]           
+1801456af: add r9, r8                                  
+1801456b2: jmp r9                                      
+1801456b5: movzx ecx, byte ptr [rdx + 4]               
+1801456b9: cmp rcx, 9                                  
+1801456bd: ja 0x180146011                              
+1801456c3: lea r8, [rip + 0x3c1d7e]                       ; TABLE base=180507448 n=10
+1801456ca: movsxd rcx, dword ptr [r8 + rcx*4]          
+1801456ce: add rcx, r8                                 
+1801456d1: jmp rcx                                     
+1801456d3: mov ecx, dword ptr [rdx + 0x10]             
+1801456d6: mov dword ptr [rax + 0x18], ecx             
+1801456d9: vmovups xmm0, xmmword ptr [rdx]             
+1801456dd: vmovups xmmword ptr [rax + 8], xmm0         
+1801456e2: lea rcx, [rip + 0x3c1e4f]                      ; vftable=180507538 invoke=146450
+1801456e9: jmp 0x1801461d3                             
+1801456ee: cmp byte ptr [rdx + 4], 0                   
+1801456f2: jne 0x180146011                             
+1801456f8: mov ecx, dword ptr [rdx + 0x10]             
+1801456fb: mov dword ptr [rax + 0x18], ecx             
+1801456fe: vmovups xmm0, xmmword ptr [rdx]             
+180145702: vmovups xmmword ptr [rax + 8], xmm0         
+180145707: lea rcx, [rip + 0x3c200a]                      ; vftable=180507718 invoke=146780
+18014570e: jmp 0x1801461d3                             
+180145713: movzx ecx, byte ptr [rdx + 4]               
+180145717: cmp rcx, 9                                  
+18014571b: ja 0x180146011                              
+180145721: lea r8, [rip + 0x3c1c58]                       ; TABLE base=180507380 n=52
+180145728: movsxd rcx, dword ptr [r8 + rcx*4]          
+18014572c: add rcx, r8                                 
+18014572f: jmp rcx                                     
+180145731: mov ecx, dword ptr [rdx + 0x10]             
+180145734: mov dword ptr [rax + 0x18], ecx             
+180145737: vmovups xmm0, xmmword ptr [rdx]             
+18014573b: vmovups xmmword ptr [rax + 8], xmm0         
+180145740: lea rcx, [rip + 0x3c2b11]                      ; vftable=180508258 invoke=147ed0
+180145747: jmp 0x1801461d3                             
+18014574c: movzx ecx, byte ptr [rdx + 4]               
+180145750: cmp rcx, 9                                  
+180145754: ja 0x180146011                              
+18014575a: lea r8, [rip + 0x3c1bf7]                       ; TABLE base=180507358 n=62
+180145761: movsxd rcx, dword ptr [r8 + rcx*4]          
+180145765: add rcx, r8                                 
+180145768: jmp rcx                                     
+18014576a: mov ecx, dword ptr [rdx + 0x10]             
+18014576d: mov dword ptr [rax + 0x18], ecx             
+180145770: vmovups xmm0, xmmword ptr [rdx]             
+180145774: vmovups xmmword ptr [rax + 8], xmm0         
+180145779: lea rcx, [rip + 0x3c2d58]                      ; vftable=1805084d8 invoke=148410
+180145780: jmp 0x1801461d3                             
+180145785: movzx ecx, byte ptr [rdx + 4]               
+180145789: cmp rcx, 9                                  
+18014578d: ja 0x180146011                              
+180145793: lea r8, [rip + 0x3c1c36]                       ; TABLE base=1805073d0 n=32
+18014579a: movsxd rcx, dword ptr [r8 + rcx*4]          
+18014579e: add rcx, r8                                 
+1801457a1: jmp rcx                                     
+1801457a3: mov ecx, dword ptr [rdx + 0x10]             
+1801457a6: mov dword ptr [rax + 0x18], ecx             
+1801457a9: vmovups xmm0, xmmword ptr [rdx]             
+1801457ad: vmovups xmmword ptr [rax + 8], xmm0         
+1801457b2: lea rcx, [rip + 0x3c259f]                      ; vftable=180507d58 invoke=147410
+1801457b9: jmp 0x1801461d3                             
+1801457be: movzx ecx, byte ptr [rdx + 4]               
+1801457c2: cmp rcx, 9                                  
+1801457c6: ja 0x180146011                              
+1801457cc: lea r8, [rip + 0x3c1c25]                       ; TABLE base=1805073f8 n=22
+1801457d3: movsxd rcx, dword ptr [r8 + rcx*4]          
+1801457d7: add rcx, r8                                 
+1801457da: jmp rcx                                     
+1801457dc: mov ecx, dword ptr [rdx + 0x10]             
+1801457df: mov dword ptr [rax + 0x18], ecx             
+1801457e2: vmovups xmm0, xmmword ptr [rdx]             
+1801457e6: vmovups xmmword ptr [rax + 8], xmm0         
+1801457eb: lea rcx, [rip + 0x3c22e6]                      ; vftable=180507ad8 invoke=146f10
+1801457f2: jmp 0x1801461d3                             
+1801457f7: movzx ecx, byte ptr [rdx + 4]               
+1801457fb: cmp rcx, 9                                  
+1801457ff: ja 0x180146011                              
+180145805: lea r8, [rip + 0x3c1c14]                       ; TABLE base=180507420 n=20
+18014580c: movsxd rcx, dword ptr [r8 + rcx*4]          
+180145810: add rcx, r8                                 
+180145813: jmp rcx                                     
+180145815: mov ecx, dword ptr [rdx + 0x10]             
+180145818: mov dword ptr [rax + 0x18], ecx             
+18014581b: vmovups xmm0, xmmword ptr [rdx]             
+18014581f: vmovups xmmword ptr [rax + 8], xmm0         
+180145824: lea rcx, [rip + 0x3c202d]                      ; vftable=180507858 invoke=146a50
+18014582b: jmp 0x1801461d3                             
+180145830: movzx ecx, byte ptr [rdx + 4]               
+180145834: cmp rcx, 9                                  
+180145838: ja 0x180146011                              
+18014583e: lea r8, [rip + 0x3c1b63]                       ; TABLE base=1805073a8 n=42
+180145845: movsxd rcx, dword ptr [r8 + rcx*4]          
+180145849: add rcx, r8                                 
+18014584c: jmp rcx                                     
+18014584e: mov ecx, dword ptr [rdx + 0x10]             
+180145851: mov dword ptr [rax + 0x18], ecx             
+180145854: vmovups xmm0, xmmword ptr [rdx]             
+180145858: vmovups xmmword ptr [rax + 8], xmm0         
+18014585d: lea rcx, [rip + 0x3c2774]                      ; vftable=180507fd8 invoke=147970
+180145864: jmp 0x1801461d3                             
+180145869: xor r9d, r9d                                
+18014586c: cmp ecx, 0xca                               
+180145872: sete r11b                                   
+180145876: movzx r8d, byte ptr [rdx + 4]               
+18014587b: cmp r8, 9                                   
+18014587f: ja 0x180146011                              
+180145885: mov r10d, dword ptr [rdx + 8]               
+180145889: lea esi, [r10 + 2]                          
+18014588d: mov edi, esi                                
+18014588f: shr edi, 0x10                               
+180145892: xor edi, esi                                
+180145894: xor edi, 0x3d                               
+180145897: lea esi, [rdi + rdi*8]                      
+18014589a: mov edi, esi                                
+18014589c: shr edi, 4                                  
+18014589f: xor edi, esi                                
+1801458a1: imul esi, edi, 0x27d4eb2d                   
+1801458a7: mov edi, esi                                
+1801458a9: shr edi, 0xf                                
+1801458ac: xor edi, esi                                
+1801458ae: imul rsi, rdi, 0x51eb851f                   
+1801458b5: shr rsi, 0x24                               
+1801458b9: imul esi, esi, 0x32                         
+1801458bc: sub edi, esi                                
+1801458be: vcvtsi2ss xmm0, xmm0, edi                   
+1801458c2: mov r9b, r11b                               
+1801458c5: lea r11d, [r10 + 1]                         
+1801458c9: mov esi, r11d                               
+1801458cc: shr esi, 0x10                               
+1801458cf: xor esi, r11d                               
+1801458d2: mov r11d, r10d                              
+1801458d5: shr r11d, 0x10                              
+1801458d9: xor r11d, r10d                              
+1801458dc: vmovd xmm1, r9d                             
+1801458e1: vpbroadcastb xmm1, xmm1                     
+1801458e6: vpslld xmm1, xmm1, 0x1f                     
+1801458eb: vbroadcastss xmm2, dword ptr [rip + 0x3b599c]
+1801458f4: vblendvps xmm1, xmm2, xmmword ptr [rip + 0x3c6092], xmm1
+1801458fe: vmovd xmm2, r11d                            
+180145903: vpinsrd xmm2, xmm2, esi, 1                  
+180145909: vpbroadcastd xmm3, dword ptr [rip + 0x3bc0ce]
+180145912: vpxor xmm2, xmm2, xmm3                      
+180145916: vpslld xmm3, xmm2, 3                        
+18014591b: vpaddd xmm2, xmm2, xmm3                     
+18014591f: vpsrld xmm3, xmm2, 4                        
+180145924: vpxor xmm2, xmm3, xmm2                      
+180145928: vpbroadcastd xmm3, dword ptr [rip + 0x3bc0b3]
+180145931: vpmulld xmm2, xmm2, xmm3                    
+180145936: vpsrld xmm3, xmm2, 0xf                      
+18014593b: vpxor xmm2, xmm3, xmm2                      
+18014593f: vpbroadcastd xmm3, dword ptr [rip + 0x3bc1c8]
+180145948: vpshufd xmm4, xmm2, 0xf5                    
+18014594d: vpmuludq xmm4, xmm4, xmm3                   
+180145951: vpmuludq xmm3, xmm2, xmm3                   
+180145955: vpshufd xmm3, xmm3, 0xf5                    
+18014595a: vpblendd xmm3, xmm3, xmm4, 0xa              
+180145960: vpsrld xmm3, xmm3, 5                        
+180145965: vpbroadcastd xmm4, dword ptr [rip + 0x3bc5c2]
+18014596e: vpmulld xmm3, xmm3, xmm4                    
+180145973: vpsubd xmm2, xmm2, xmm3                     
+180145977: vpaddd xmm2, xmm2, xmmword ptr [rip + 0x3c6021]
+18014597f: vcvtdq2ps xmm2, xmm2                        
+180145983: lea r10, [rip + 0x3c6026]                      ; TABLE base=18050b9b0 n=0
+18014598a: vmulss xmm0, xmm0, dword ptr [r10 + r9*4]   
+180145990: vmulps xmm1, xmm1, xmm2                     
+180145994: lea r9, [rip + 0x3c1945]                       ; TABLE base=1805072e0 n=92
+18014599b: movsxd r8, dword ptr [r9 + r8*4]            
+18014599f: add r8, r9                                  
+1801459a2: jmp r8                                      
+1801459a5: lea rcx, [rip + 0x3c370c]                      ; vftable=1805090b8 invoke=1499b0
+1801459ac: jmp 0x180146023                             
+1801459b1: mov ecx, dword ptr [rdx + 0x10]             
+1801459b4: mov dword ptr [rax + 0x18], ecx             
+1801459b7: vmovups xmm0, xmmword ptr [rdx]             
+1801459bb: vmovups xmmword ptr [rax + 8], xmm0         
+1801459c0: lea rcx, [rip + 0x3c1cb1]                      ; vftable=180507678 invoke=1466f0
+1801459c7: jmp 0x1801461d3                             
+1801459cc: cmp byte ptr [rdx + 4], 6                   
+1801459d0: jne 0x180146011                             
+1801459d6: mov ecx, dword ptr [rdx + 0x10]             
+1801459d9: mov dword ptr [rax + 0x18], ecx             
+1801459dc: vmovups xmm0, xmmword ptr [rdx]             
+1801459e0: vmovups xmmword ptr [rax + 8], xmm0         
+1801459e5: lea rcx, [rip + 0x3c3bcc]                      ; vftable=1805095b8 invoke=149dd0
+1801459ec: jmp 0x1801461d3                             
+1801459f1: cmp byte ptr [rdx + 4], 6                   
+1801459f5: jne 0x180146011                             
+1801459fb: mov ecx, dword ptr [rdx + 0x10]             
+1801459fe: mov dword ptr [rax + 0x18], ecx             
+180145a01: vmovups xmm0, xmmword ptr [rdx]             
+180145a05: vmovups xmmword ptr [rax + 8], xmm0         
+180145a0a: lea rcx, [rip + 0x3c4827]                      ; vftable=18050a238 invoke=14b750
+180145a11: jmp 0x1801461d3                             
+180145a16: cmp byte ptr [rdx + 4], 6                   
+180145a1a: jne 0x180146011                             
+180145a20: mov ecx, dword ptr [rdx + 0x10]             
+180145a23: mov dword ptr [rax + 0x18], ecx             
+180145a26: vmovups xmm0, xmmword ptr [rdx]             
+180145a2a: vmovups xmmword ptr [rax + 8], xmm0         
+180145a2f: lea rcx, [rip + 0x3c39a2]                      ; vftable=1805093d8 invoke=149c50
+180145a36: jmp 0x1801461d3                             
+180145a3b: cmp byte ptr [rdx + 4], 6                   
+180145a3f: jne 0x180146011                             
+180145a45: mov ecx, dword ptr [rdx + 0x10]             
+180145a48: mov dword ptr [rax + 0x18], ecx             
+180145a4b: vmovups xmm0, xmmword ptr [rdx]             
+180145a4f: vmovups xmmword ptr [rax + 8], xmm0         
+180145a54: lea rcx, [rip + 0x3c3bfd]                      ; vftable=180509658 invoke=149e50
+180145a5b: jmp 0x1801461d3                             
+180145a60: movzx ecx, byte ptr [rdx + 4]               
+180145a64: cmp rcx, 9                                  
+180145a68: ja 0x180146011                              
+180145a6e: lea r8, [rip + 0x3c1893]                       ; TABLE base=180507308 n=82
+180145a75: movsxd rcx, dword ptr [r8 + rcx*4]          
+180145a79: add rcx, r8                                 
+180145a7c: jmp rcx                                     
+180145a7e: mov ecx, dword ptr [rdx + 0x10]             
+180145a81: mov dword ptr [rax + 0x18], ecx             
+180145a84: vmovups xmm0, xmmword ptr [rdx]             
+180145a88: vmovups xmmword ptr [rax + 8], xmm0         
+180145a8d: lea rcx, [rip + 0x3c31c4]                      ; vftable=180508c58 invoke=1494d0
+180145a94: jmp 0x1801461d3                             
+180145a99: cmp byte ptr [rdx + 4], 6                   
+180145a9d: jne 0x180146011                             
+180145aa3: mov ecx, dword ptr [rdx + 0x10]             
+180145aa6: mov dword ptr [rax + 0x18], ecx             
+180145aa9: vmovups xmm0, xmmword ptr [rdx]             
+180145aad: vmovups xmmword ptr [rax + 8], xmm0         
+180145ab2: lea rcx, [rip + 0x3c46df]                      ; vftable=18050a198 invoke=14b640
+180145ab9: jmp 0x1801461d3                             
+180145abe: cmp byte ptr [rdx + 4], 6                   
+180145ac2: jne 0x180146011                             
+180145ac8: mov ecx, dword ptr [rdx + 0x10]             
+180145acb: mov dword ptr [rax + 0x18], ecx             
+180145ace: vmovups xmm0, xmmword ptr [rdx]             
+180145ad2: vmovups xmmword ptr [rax + 8], xmm0         
+180145ad7: lea rcx, [rip + 0x3c461a]                      ; vftable=18050a0f8 invoke=14b500
+180145ade: jmp 0x1801461d3                             
+180145ae3: movzx ecx, byte ptr [rdx + 4]               
+180145ae7: cmp rcx, 9                                  
+180145aeb: ja 0x180146011                              
+180145af1: lea r8, [rip + 0x3c1838]                       ; TABLE base=180507330 n=72
+180145af8: movsxd rcx, dword ptr [r8 + rcx*4]          
+180145afc: add rcx, r8                                 
+180145aff: jmp rcx                                     
+180145b01: mov ecx, dword ptr [rdx + 0x10]             
+180145b04: mov dword ptr [rax + 0x18], ecx             
+180145b07: vmovups xmm0, xmmword ptr [rdx]             
+180145b0b: vmovups xmmword ptr [rax + 8], xmm0         
+180145b10: lea rcx, [rip + 0x3c2e21]                      ; vftable=180508938 invoke=148e00
+180145b17: jmp 0x1801461d3                             
+180145b1c: movzx ecx, byte ptr [rdx + 4]               
+180145b20: cmp ecx, 9                                  
+180145b23: ja 0x180146011                              
+180145b29: mov r8d, 0x30c                              
+180145b2f: bt r8d, ecx                                 
+180145b33: jae 0x180145f6f                             
+180145b39: mov ecx, dword ptr [rdx + 0x10]             
+180145b3c: mov dword ptr [rax + 0x18], ecx             
+180145b3f: vmovups xmm0, xmmword ptr [rdx]             
+180145b43: vmovups xmmword ptr [rax + 8], xmm0         
+180145b48: lea rcx, [rip + 0x3c43c9]                      ; vftable=180509f18 invoke=14b290
+180145b4f: jmp 0x1801461d3                             
+180145b54: cmp byte ptr [rdx + 4], 6                   
+180145b58: jne 0x180146011                             
+180145b5e: mov ecx, dword ptr [rdx + 0x10]             
+180145b61: mov dword ptr [rax + 0x18], ecx             
+180145b64: vmovups xmm0, xmmword ptr [rdx]             
+180145b68: vmovups xmmword ptr [rax + 8], xmm0         
+180145b6d: lea rcx, [rip + 0x3c44e4]                      ; vftable=18050a058 invoke=14b3c0
+180145b74: jmp 0x1801461d3                             
+180145b79: cmp byte ptr [rdx + 4], 6                   
+180145b7d: jne 0x180146011                             
+180145b83: mov ecx, dword ptr [rdx + 0x10]             
+180145b86: mov dword ptr [rax + 0x18], ecx             
+180145b89: vmovups xmm0, xmmword ptr [rdx]             
+180145b8d: vmovups xmmword ptr [rax + 8], xmm0         
+180145b92: lea rcx, [rip + 0x3c38df]                      ; vftable=180509478 invoke=149cd0
+180145b99: jmp 0x1801461d3                             
+180145b9e: movzx ecx, byte ptr [rdx + 4]               
+180145ba2: cmp rcx, 9                                  
+180145ba6: ja 0x180146011                              
+180145bac: lea r8, [rip + 0x3c16a5]                       ; TABLE base=180507258 n=66
+180145bb3: movsxd rcx, dword ptr [r8 + rcx*4]          
+180145bb7: add rcx, r8                                 
+180145bba: jmp rcx                                     
+180145bbc: mov ecx, dword ptr [rdx + 0x10]             
+180145bbf: mov dword ptr [rax + 0x18], ecx             
+180145bc2: vmovups xmm0, xmmword ptr [rdx]             
+180145bc6: vmovups xmmword ptr [rax + 8], xmm0         
+180145bcb: lea rcx, [rip + 0x3c42a6]                      ; vftable=180509e78 invoke=14b150
+180145bd2: jmp 0x1801461d3                             
+180145bd7: cmp byte ptr [rdx + 4], 6                   
+180145bdb: jne 0x180146011                             
+180145be1: mov ecx, dword ptr [rdx + 0x10]             
+180145be4: mov dword ptr [rax + 0x18], ecx             
+180145be7: vmovups xmm0, xmmword ptr [rdx]             
+180145beb: vmovups xmmword ptr [rax + 8], xmm0         
+180145bf0: lea rcx, [rip + 0x3c3561]                      ; vftable=180509158 invoke=149a30
+180145bf7: jmp 0x1801461d3                             
+180145bfc: movzx ecx, byte ptr [rdx + 4]               
+180145c00: cmp rcx, 0xb                                
+180145c04: ja 0x180146011                              
+180145c0a: lea r8, [rip + 0x3c166f]                       ; TABLE base=180507280 n=66
+180145c11: movsxd rcx, dword ptr [r8 + rcx*4]          
+180145c15: add rcx, r8                                 
+180145c18: jmp rcx                                     
+180145c1a: mov ecx, dword ptr [rdx + 0x10]             
+180145c1d: mov dword ptr [rax + 0x18], ecx             
+180145c20: vmovups xmm0, xmmword ptr [rdx]             
+180145c24: vmovups xmmword ptr [rax + 8], xmm0         
+180145c29: lea rcx, [rip + 0x3c3f28]                      ; vftable=180509b58 invoke=14abc0
+180145c30: jmp 0x1801461d3                             
+180145c35: cmp byte ptr [rdx + 4], 6                   
+180145c39: jne 0x180146011                             
+180145c3f: mov ecx, dword ptr [rdx + 0x10]             
+180145c42: mov dword ptr [rax + 0x18], ecx             
+180145c45: vmovups xmm0, xmmword ptr [rdx]             
+180145c49: vmovups xmmword ptr [rax + 8], xmm0         
+180145c4e: lea rcx, [rip + 0x3c35a3]                      ; vftable=1805091f8 invoke=149ac0
+180145c55: jmp 0x1801461d3                             
+180145c5a: cmp byte ptr [rdx + 4], 6                   
+180145c5e: jne 0x180146011                             
+180145c64: mov ecx, dword ptr [rdx + 0x10]             
+180145c67: mov dword ptr [rax + 0x18], ecx             
+180145c6a: vmovups xmm0, xmmword ptr [rdx]             
+180145c6e: vmovups xmmword ptr [rax + 8], xmm0         
+180145c73: lea rcx, [rip + 0x3c36be]                      ; vftable=180509338 invoke=149bd0
+180145c7a: jmp 0x1801461d3                             
+180145c7f: movzx ecx, byte ptr [rdx + 4]               
+180145c83: cmp rcx, 0xb                                
+180145c87: ja 0x180146011                              
+180145c8d: lea r8, [rip + 0x3c161c]                       ; TABLE base=1805072b0 n=54
+180145c94: movsxd rcx, dword ptr [r8 + rcx*4]          
+180145c98: add rcx, r8                                 
+180145c9b: jmp rcx                                     
+180145c9d: mov ecx, dword ptr [rdx + 0x10]             
+180145ca0: mov dword ptr [rax + 0x18], ecx             
+180145ca3: vmovups xmm0, xmmword ptr [rdx]             
+180145ca7: vmovups xmmword ptr [rax + 8], xmm0         
+180145cac: lea rcx, [rip + 0x3c3c25]                      ; vftable=1805098d8 invoke=14a630
+180145cb3: jmp 0x1801461d3                             
+180145cb8: cmp byte ptr [rdx + 4], 6                   
+180145cbc: jne 0x180146011                             
+180145cc2: mov ecx, dword ptr [rdx + 0x10]             
+180145cc5: mov dword ptr [rax + 0x18], ecx             
+180145cc8: vmovups xmm0, xmmword ptr [rdx]             
+180145ccc: vmovups xmmword ptr [rax + 8], xmm0         
+180145cd1: lea rcx, [rip + 0x3c35c0]                      ; vftable=180509298 invoke=149b50
+180145cd8: jmp 0x1801461d3                             
+180145cdd: cmp byte ptr [rdx + 4], 6                   
+180145ce1: jne 0x180146011                             
+180145ce7: mov ecx, dword ptr [rdx + 0x10]             
+180145cea: mov dword ptr [rax + 0x18], ecx             
+180145ced: vmovups xmm0, xmmword ptr [rdx]             
+180145cf1: vmovups xmmword ptr [rax + 8], xmm0         
+180145cf6: lea rcx, [rip + 0x3c381b]                      ; vftable=180509518 invoke=149d50
+180145cfd: jmp 0x1801461d3                             
+180145d02: mov ecx, dword ptr [rdx + 0x10]             
+180145d05: mov dword ptr [rax + 0x18], ecx             
+180145d08: vmovups xmm0, xmmword ptr [rdx]             
+180145d0c: vmovups xmmword ptr [rax + 8], xmm0         
+180145d11: lea rcx, [rip + 0x3c18c0]                      ; vftable=1805075d8 invoke=146660
+180145d18: jmp 0x1801461d3                             
+180145d1d: mov ecx, dword ptr [rdx + 0x10]             
+180145d20: mov dword ptr [rax + 0x18], ecx             
+180145d23: vmovups xmm0, xmmword ptr [rdx]             
+180145d27: vmovups xmmword ptr [rax + 8], xmm0         
+180145d2c: lea rcx, [rip + 0x3c1745]                      ; vftable=180507478 invoke=146220
+180145d33: jmp 0x1801461d3                             
+180145d38: mov ecx, dword ptr [rdx + 0x10]             
+180145d3b: mov dword ptr [rax + 0x18], ecx             
+180145d3e: vmovups xmm0, xmmword ptr [rdx]             
+180145d42: vmovups xmmword ptr [rax + 8], xmm0         
+180145d47: lea rcx, [rip + 0x3c264a]                      ; vftable=180508398 invoke=148150
+180145d4e: jmp 0x1801461d3                             
+180145d53: mov ecx, dword ptr [rdx + 0x10]             
+180145d56: mov dword ptr [rax + 0x18], ecx             
+180145d59: vmovups xmm0, xmmword ptr [rdx]             
+180145d5d: vmovups xmmword ptr [rax + 8], xmm0         
+180145d62: lea rcx, [rip + 0x3c28af]                      ; vftable=180508618 invoke=148690
+180145d69: jmp 0x1801461d3                             
+180145d6e: mov ecx, dword ptr [rdx + 0x10]             
+180145d71: mov dword ptr [rax + 0x18], ecx             
+180145d74: vmovups xmm0, xmmword ptr [rdx]             
+180145d78: vmovups xmmword ptr [rax + 8], xmm0         
+180145d7d: lea rcx, [rip + 0x3c2114]                      ; vftable=180507e98 invoke=1476b0
+180145d84: jmp 0x1801461d3                             
+180145d89: mov ecx, dword ptr [rdx + 0x10]             
+180145d8c: mov dword ptr [rax + 0x18], ecx             
+180145d8f: vmovups xmm0, xmmword ptr [rdx]             
+180145d93: vmovups xmmword ptr [rax + 8], xmm0         
+180145d98: lea rcx, [rip + 0x3c1e79]                      ; vftable=180507c18 invoke=147150
+180145d9f: jmp 0x1801461d3                             
+180145da4: mov ecx, dword ptr [rdx + 0x10]             
+180145da7: mov dword ptr [rax + 0x18], ecx             
+180145daa: vmovups xmm0, xmmword ptr [rdx]             
+180145dae: vmovups xmmword ptr [rax + 8], xmm0         
+180145db3: lea rcx, [rip + 0x3c1bde]                      ; vftable=180507998 invoke=146c90
+180145dba: jmp 0x1801461d3                             
+180145dbf: mov ecx, dword ptr [rdx + 0x10]             
+180145dc2: mov dword ptr [rax + 0x18], ecx             
+180145dc5: vmovups xmm0, xmmword ptr [rdx]             
+180145dc9: vmovups xmmword ptr [rax + 8], xmm0         
+180145dce: lea rcx, [rip + 0x3c2343]                      ; vftable=180508118 invoke=147c10
+180145dd5: jmp 0x1801461d3                             
+180145dda: mov ecx, dword ptr [rdx + 0x10]             
+180145ddd: mov dword ptr [rax + 0x18], ecx             
+180145de0: vmovups xmm2, xmmword ptr [rdx]             
+180145de4: vmovups xmmword ptr [rax + 8], xmm2         
+180145de9: lea rcx, [rip + 0x3c3228]                      ; vftable=180509018 invoke=149920
+180145df0: jmp 0x180145fb5                             
+180145df5: mov ecx, dword ptr [rdx + 0x10]             
+180145df8: mov dword ptr [rax + 0x18], ecx             
+180145dfb: vmovups xmm0, xmmword ptr [rdx]             
+180145dff: vmovups xmmword ptr [rax + 8], xmm0         
+180145e04: lea rcx, [rip + 0x3c3c0d]                      ; vftable=180509a18 invoke=14a9a0
+180145e0b: jmp 0x1801461d3                             
+180145e10: mov ecx, dword ptr [rdx + 0x10]             
+180145e13: mov dword ptr [rax + 0x18], ecx             
+180145e16: vmovups xmm0, xmmword ptr [rdx]             
+180145e1a: vmovups xmmword ptr [rax + 8], xmm0         
+180145e1f: lea rcx, [rip + 0x3c3972]                      ; vftable=180509798 invoke=14a190
+180145e26: jmp 0x1801461d3                             
+180145e2b: mov ecx, dword ptr [rdx + 0x10]             
+180145e2e: mov dword ptr [rax + 0x18], ecx             
+180145e31: vmovups xmm0, xmmword ptr [rdx]             
+180145e35: vmovups xmmword ptr [rax + 8], xmm0         
+180145e3a: lea rcx, [rip + 0x3c24b7]                      ; vftable=1805082f8 invoke=1480c0
+180145e41: jmp 0x1801461d3                             
+180145e46: mov ecx, dword ptr [rdx + 0x10]             
+180145e49: mov dword ptr [rax + 0x18], ecx             
+180145e4c: vmovups xmm0, xmmword ptr [rdx]             
+180145e50: vmovups xmmword ptr [rax + 8], xmm0         
+180145e55: lea rcx, [rip + 0x3c271c]                      ; vftable=180508578 invoke=148600
+180145e5c: jmp 0x1801461d3                             
+180145e61: mov ecx, dword ptr [rdx + 0x10]             
+180145e64: mov dword ptr [rax + 0x18], ecx             
+180145e67: vmovups xmm0, xmmword ptr [rdx]             
+180145e6b: vmovups xmmword ptr [rax + 8], xmm0         
+180145e70: lea rcx, [rip + 0x3c1f81]                      ; vftable=180507df8 invoke=147620
+180145e77: jmp 0x1801461d3                             
+180145e7c: mov ecx, dword ptr [rdx + 0x10]             
+180145e7f: mov dword ptr [rax + 0x18], ecx             
+180145e82: vmovups xmm0, xmmword ptr [rdx]             
+180145e86: vmovups xmmword ptr [rax + 8], xmm0         
+180145e8b: lea rcx, [rip + 0x3c2326]                      ; vftable=1805081b8 invoke=147ca0
+180145e92: jmp 0x1801461d3                             
+180145e97: mov ecx, dword ptr [rdx + 0x10]             
+180145e9a: mov dword ptr [rax + 0x18], ecx             
+180145e9d: vmovups xmm0, xmmword ptr [rdx]             
+180145ea1: vmovups xmmword ptr [rax + 8], xmm0         
+180145ea6: lea rcx, [rip + 0x3c1ccb]                      ; vftable=180507b78 invoke=1470c0
+180145ead: jmp 0x1801461d3                             
+180145eb2: mov ecx, dword ptr [rdx + 0x10]             
+180145eb5: mov dword ptr [rax + 0x18], ecx             
+180145eb8: vmovups xmm0, xmmword ptr [rdx]             
+180145ebc: vmovups xmmword ptr [rax + 8], xmm0         
+180145ec1: lea rcx, [rip + 0x3c2570]                      ; vftable=180508438 invoke=1481e0
+180145ec8: jmp 0x1801461d3                             
+180145ecd: mov ecx, dword ptr [rdx + 0x10]             
+180145ed0: mov dword ptr [rax + 0x18], ecx             
+180145ed3: vmovups xmm0, xmmword ptr [rdx]             
+180145ed7: vmovups xmmword ptr [rax + 8], xmm0         
+180145edc: lea rcx, [rip + 0x3c1dd5]                      ; vftable=180507cb8 invoke=1471e0
+180145ee3: jmp 0x1801461d3                             
+180145ee8: mov ecx, dword ptr [rdx + 0x10]             
+180145eeb: mov dword ptr [rax + 0x18], ecx             
+180145eee: vmovups xmm0, xmmword ptr [rdx]             
+180145ef2: vmovups xmmword ptr [rax + 8], xmm0         
+180145ef7: lea rcx, [rip + 0x3c19fa]                      ; vftable=1805078f8 invoke=146c00
+180145efe: jmp 0x1801461d3                             
+180145f03: mov ecx, dword ptr [rdx + 0x10]             
+180145f06: mov dword ptr [rax + 0x18], ecx             
+180145f09: vmovups xmm0, xmmword ptr [rdx]             
+180145f0d: vmovups xmmword ptr [rax + 8], xmm0         
+180145f12: lea rcx, [rip + 0x3c1b1f]                      ; vftable=180507a38 invoke=146d20
+180145f19: jmp 0x1801461d3                             
+180145f1e: mov ecx, dword ptr [rdx + 0x10]             
+180145f21: mov dword ptr [rax + 0x18], ecx             
+180145f24: vmovups xmm0, xmmword ptr [rdx]             
+180145f28: vmovups xmmword ptr [rax + 8], xmm0         
+180145f2d: lea rcx, [rip + 0x3c2144]                      ; vftable=180508078 invoke=147b80
+180145f34: jmp 0x1801461d3                             
+180145f39: mov ecx, dword ptr [rdx + 0x10]             
+180145f3c: mov dword ptr [rax + 0x18], ecx             
+180145f3f: vmovups xmm0, xmmword ptr [rdx]             
+180145f43: vmovups xmmword ptr [rax + 8], xmm0         
+180145f48: lea rcx, [rip + 0x3c1869]                      ; vftable=1805077b8 invoke=146860
+180145f4f: jmp 0x1801461d3                             
+180145f54: mov ecx, dword ptr [rdx + 0x10]             
+180145f57: mov dword ptr [rax + 0x18], ecx             
+180145f5a: vmovups xmm0, xmmword ptr [rdx]             
+180145f5e: vmovups xmmword ptr [rax + 8], xmm0         
+180145f63: lea rcx, [rip + 0x3c1fce]                      ; vftable=180507f38 invoke=147740
+180145f6a: jmp 0x1801461d3                             
+180145f6f: cmp ecx, 6                                  
+180145f72: jne 0x180146011                             
+180145f78: mov ecx, dword ptr [rdx + 0x10]             
+180145f7b: mov dword ptr [rax + 0x18], ecx             
+180145f7e: vmovups xmm0, xmmword ptr [rdx]             
+180145f82: vmovups xmmword ptr [rax + 8], xmm0         
+180145f87: lea rcx, [rip + 0x3c402a]                      ; vftable=180509fb8 invoke=14b340
+180145f8e: jmp 0x1801461d3                             
+180145f93: lea rcx, [rip + 0x3c2e9e]                      ; vftable=180508e38 invoke=149770
+180145f9a: jmp 0x180146023                             
+180145f9f: mov ecx, dword ptr [rdx + 0x10]             
+180145fa2: mov dword ptr [rax + 0x18], ecx             
+180145fa5: vmovups xmm2, xmmword ptr [rdx]             
+180145fa9: vmovups xmmword ptr [rax + 8], xmm2         
+180145fae: lea rcx, [rip + 0x3c2fc3]                      ; vftable=180508f78 invoke=149890
+180145fb5: mov qword ptr [rax], rcx                    
+180145fb8: vmovlps qword ptr [rax + 0x1c], xmm1        
+180145fbd: vmovss dword ptr [rax + 0x24], xmm0         
+180145fc2: mov qword ptr [rax + 0x38], rax             
+180145fc6: pop rdi                                     
+180145fc7: pop rsi                                     
+180145fc8: ret                                         
+180145fc9: cmp ecx, 0xca                               
+180145fcf: mov ecx, dword ptr [rdx + 0x10]             
+180145fd2: mov dword ptr [rax + 0x18], ecx             
+180145fd5: vmovups xmm2, xmmword ptr [rdx]             
+180145fd9: vmovups xmmword ptr [rax + 8], xmm2         
+180145fde: lea rcx, [rip + 0x3c2db3]                      ; vftable=180508d98 invoke=1496e0
+180145fe5: mov qword ptr [rax], rcx                    
+180145fe8: vmovlps qword ptr [rax + 0x1c], xmm1        
+180145fed: vmovss dword ptr [rax + 0x24], xmm0         
+180145ff2: sete byte ptr [rax + 0x28]                  
+180145ff6: mov qword ptr [rax + 0x38], rax             
+180145ffa: pop rdi                                     
+180145ffb: pop rsi                                     
+180145ffc: ret                                         
+180145ffd: cmp ecx, 0xca                               
+180146003: jne 0x180146011                             
+180146005: lea rcx, [rip + 0x3c2cec]                      ; vftable=180508cf8 invoke=149640
+18014600c: jmp 0x1801461d3                             
+180146011: mov qword ptr [rax + 0x38], 0               
+180146019: pop rdi                                     
+18014601a: pop rsi                                     
+18014601b: ret                                         
+18014601c: lea rcx, [rip + 0x3c2eb5]                      ; vftable=180508ed8 invoke=149800
+180146023: mov qword ptr [rax], rcx                    
+180146026: vmovlps qword ptr [rax + 8], xmm1           
+18014602b: vmovss dword ptr [rax + 0x10], xmm0         
+180146030: mov qword ptr [rax + 0x38], rax             
+180146034: pop rdi                                     
+180146035: pop rsi                                     
+180146036: ret                                         
+180146037: mov ecx, dword ptr [rdx + 0x10]             
+18014603a: mov dword ptr [rax + 0x18], ecx             
+18014603d: vmovups xmm0, xmmword ptr [rdx]             
+180146041: vmovups xmmword ptr [rax + 8], xmm0         
+180146046: lea rcx, [rip + 0x3c2acb]                      ; vftable=180508b18 invoke=1491b0
+18014604d: jmp 0x1801461d3                             
+180146052: mov ecx, dword ptr [rdx + 0x10]             
+180146055: mov dword ptr [rax + 0x18], ecx             
+180146058: vmovups xmm0, xmmword ptr [rdx]             
+18014605c: vmovups xmmword ptr [rax + 8], xmm0         
+180146061: lea rcx, [rip + 0x3c2970]                      ; vftable=1805089d8 invoke=148e90
+180146068: jmp 0x1801461d3                             
+18014606d: mov ecx, dword ptr [rdx + 0x10]             
+180146070: mov dword ptr [rax + 0x18], ecx             
+180146073: vmovups xmm0, xmmword ptr [rdx]             
+180146077: vmovups xmmword ptr [rax + 8], xmm0         
+18014607c: lea rcx, [rip + 0x3c29f5]                      ; vftable=180508a78 invoke=149020
+180146083: jmp 0x1801461d3                             
+180146088: mov ecx, dword ptr [rdx + 0x10]             
+18014608b: mov dword ptr [rax + 0x18], ecx             
+18014608e: vmovups xmm0, xmmword ptr [rdx]             
+180146092: vmovups xmmword ptr [rax + 8], xmm0         
+180146097: lea rcx, [rip + 0x3c2b1a]                      ; vftable=180508bb8 invoke=149340
+18014609e: jmp 0x1801461d3                             
+1801460a3: mov ecx, dword ptr [rdx + 0x10]             
+1801460a6: mov dword ptr [rax + 0x18], ecx             
+1801460a9: vmovups xmm0, xmmword ptr [rdx]             
+1801460ad: vmovups xmmword ptr [rax + 8], xmm0         
+1801460b2: lea rcx, [rip + 0x3c273f]                      ; vftable=1805087f8 invoke=148b50
+1801460b9: jmp 0x1801461d3                             
+1801460be: mov ecx, dword ptr [rdx + 0x10]             
+1801460c1: mov dword ptr [rax + 0x18], ecx             
+1801460c4: vmovups xmm0, xmmword ptr [rdx]             
+1801460c8: vmovups xmmword ptr [rax + 8], xmm0         
+1801460cd: lea rcx, [rip + 0x3c25e4]                      ; vftable=1805086b8 invoke=148720
+1801460d4: jmp 0x1801461d3                             
+1801460d9: mov ecx, dword ptr [rdx + 0x10]             
+1801460dc: mov dword ptr [rax + 0x18], ecx             
+1801460df: vmovups xmm0, xmmword ptr [rdx]             
+1801460e3: vmovups xmmword ptr [rax + 8], xmm0         
+1801460e8: lea rcx, [rip + 0x3c2669]                      ; vftable=180508758 invoke=148930
+1801460ef: jmp 0x1801461d3                             
+1801460f4: mov ecx, dword ptr [rdx + 0x10]             
+1801460f7: mov dword ptr [rax + 0x18], ecx             
+1801460fa: vmovups xmm0, xmmword ptr [rdx]             
+1801460fe: vmovups xmmword ptr [rax + 8], xmm0         
+180146103: lea rcx, [rip + 0x3c3c2e]                      ; vftable=180509d38 invoke=14aed0
+18014610a: jmp 0x1801461d3                             
+18014610f: mov ecx, dword ptr [rdx + 0x10]             
+180146112: mov dword ptr [rax + 0x18], ecx             
+180146115: vmovups xmm0, xmmword ptr [rdx]             
+180146119: vmovups xmmword ptr [rax + 8], xmm0         
+18014611e: lea rcx, [rip + 0x3c2773]                      ; vftable=180508898 invoke=148d70
+180146125: jmp 0x1801461d3                             
+18014612a: mov ecx, dword ptr [rdx + 0x10]             
+18014612d: mov dword ptr [rax + 0x18], ecx             
+180146130: vmovups xmm0, xmmword ptr [rdx]             
+180146134: vmovups xmmword ptr [rax + 8], xmm0         
+180146139: lea rcx, [rip + 0x3c3ab8]                      ; vftable=180509bf8 invoke=14ac50
+180146140: jmp 0x1801461d3                             
+180146145: mov ecx, dword ptr [rdx + 0x10]             
+180146148: mov dword ptr [rax + 0x18], ecx             
+18014614b: vmovups xmm0, xmmword ptr [rdx]             
+18014614f: vmovups xmmword ptr [rax + 8], xmm0         
+180146154: lea rcx, [rip + 0x3c3b3d]                      ; vftable=180509c98 invoke=14ad90
+18014615b: jmp 0x1801461d3                             
+18014615d: mov ecx, dword ptr [rdx + 0x10]             
+180146160: mov dword ptr [rax + 0x18], ecx             
+180146163: vmovups xmm0, xmmword ptr [rdx]             
+180146167: vmovups xmmword ptr [rax + 8], xmm0         
+18014616c: lea rcx, [rip + 0x3c3c65]                      ; vftable=180509dd8 invoke=14b010
+180146173: jmp 0x1801461d3                             
+180146175: mov ecx, dword ptr [rdx + 0x10]             
+180146178: mov dword ptr [rax + 0x18], ecx             
+18014617b: vmovups xmm0, xmmword ptr [rdx]             
+18014617f: vmovups xmmword ptr [rax + 8], xmm0         
+180146184: lea rcx, [rip + 0x3c392d]                      ; vftable=180509ab8 invoke=14aa30
+18014618b: jmp 0x1801461d3                             
+18014618d: mov ecx, dword ptr [rdx + 0x10]             
+180146190: mov dword ptr [rax + 0x18], ecx             
+180146193: vmovups xmm0, xmmword ptr [rdx]             
+180146197: vmovups xmmword ptr [rax + 8], xmm0         
+18014619c: lea rcx, [rip + 0x3c37d5]                      ; vftable=180509978 invoke=14a810
+1801461a3: jmp 0x1801461d3                             
+1801461a5: mov ecx, dword ptr [rdx + 0x10]             
+1801461a8: mov dword ptr [rax + 0x18], ecx             
+1801461ab: vmovups xmm0, xmmword ptr [rdx]             
+1801461af: vmovups xmmword ptr [rax + 8], xmm0         
+1801461b4: lea rcx, [rip + 0x3c367d]                      ; vftable=180509838 invoke=14a450
+1801461bb: jmp 0x1801461d3                             
+1801461bd: mov ecx, dword ptr [rdx + 0x10]             
+1801461c0: mov dword ptr [rax + 0x18], ecx             
+1801461c3: vmovups xmm0, xmmword ptr [rdx]             
+1801461c7: vmovups xmmword ptr [rax + 8], xmm0         
+1801461cc: lea rcx, [rip + 0x3c3525]                      ; vftable=1805096f8 invoke=149ed0
+1801461d3: mov qword ptr [rax], rcx                    
+1801461d6: mov qword ptr [rax + 0x38], rax             
+1801461da: pop rdi                                     
+1801461db: pop rsi                                     
+1801461dc: ret                                         
